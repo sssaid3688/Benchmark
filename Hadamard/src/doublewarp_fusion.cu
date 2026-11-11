@@ -160,7 +160,7 @@ template <class MShape, class NShape, class KShape, class ClusterShape, class Cl
           bool kEnableRHTColQuant_ = true,
           bool kEnableRowQuant_ = true,
           bool kUseFastMath_ = true>
-__launch_bounds__(512, 1)
+__launch_bounds__(256, 2)
 __global__ static void row_col_rht_gemm_device(
     MShape M,
     NShape N,
@@ -214,7 +214,7 @@ __global__ static void row_col_rht_gemm_device(
   static constexpr bool kEnableStochasticRounding = kEnableStochasticRounding_;
   static constexpr bool kEnableRHTColQuant = kEnableRHTColQuant_;
   static constexpr bool kEnableRowQuant = kEnableRowQuant_;
-  static constexpr bool kEnableColOnlyDualQuantPath = kEnableRHTColQuant && !kEnableRowQuant;
+  static constexpr bool kEnableColOnlyDualQuantPath = false;
   static constexpr bool kUseFastMath = kUseFastMath_;
   static int constexpr RhtTensorSize = 16;
   static int constexpr kTmaRhtTensorTransactionBytes = cutlass::bits_to_bytes(
@@ -314,7 +314,7 @@ __global__ static void row_col_rht_gemm_device(
     }
 
     CUTLASS_DEVICE auto update_work_tile_info() {
-      work_tile_info = next_work_tile_info;
+      work_tile_info = {};
       return;
     }
 
@@ -408,6 +408,13 @@ __global__ static void row_col_rht_gemm_device(
   bool is_epilogue_col_quant_warp = kEnableColOnlyDualQuantPath ? (warp_idx >= 4 && warp_idx <= 11) : (warp_idx >= 4 && warp_idx <= 7);
   bool is_epilogue_col_quant1_warp = kEnableColOnlyDualQuantPath && (warp_idx >= 8 && warp_idx <= 11);
   bool is_epilogue_row_quant_warp = (!kEnableColOnlyDualQuantPath) && (warp_idx >= 8 && warp_idx <= 15);
+  float early_c_global_amax = 0.0f;
+  if constexpr (kEnableRHTColQuant) {
+    if (is_epilogue_col_quant_warp) {
+      asm volatile("ld.global.f32 %0, [%1];" : "=f"(early_c_global_amax) : "l"(c_global_amax) : "memory");
+    }
+  }
+
 
   if (is_epilogue_col_quant_warp && elect_one_sync()) {
     cute::prefetch(raw_pointer_cast(c_global_amax));
@@ -461,40 +468,6 @@ __global__ static void row_col_rht_gemm_device(
     cluster_shape,
     IsInitAccumulatorPipeline{},  // Perform barrier init
     cute::true_type{}); // Delay mask calculation
-  // CLC pipeline
-  typename CLCPipeline::Params clc_pipeline_params;
-  if (is_sched_warp) {
-    clc_pipeline_params.role = CLCPipeline::ThreadCategory::ProducerConsumer;
-  } else {
-    clc_pipeline_params.role = CLCPipeline::ThreadCategory::Consumer;
-  }
-  clc_pipeline_params.producer_blockid = 0;
-  clc_pipeline_params.producer_arv_count = 1;
-  clc_pipeline_params.consumer_arv_count = NumSchedThreads + cluster_size *
-                                                (NumMainloopLoadThreads + NumEpilogueThreads + NumMmaThreadCount);
-  clc_pipeline_params.transaction_bytes = sizeof(CLCResponse);
-  clc_pipeline_params.initializing_warp = 3;
-  CLCPipeline clc_pipeline(shared_storage.clc, clc_pipeline_params, cluster_shape);
-  CLCPipelineState clc_pipeline_consumer_state;
-  CLCPipelineState clc_pipeline_producer_state = cutlass::make_producer_start_state<CLCPipeline>();
-
-  // CLC throttle pipeline
-  typename CLCThrottlePipeline::Params clc_throttle_pipeline_params;
-  if (is_dma_warp) {
-    clc_throttle_pipeline_params.role = CLCThrottlePipeline::ThreadCategory::Producer;
-  }
-  if (is_sched_warp) {
-    clc_throttle_pipeline_params.role = CLCThrottlePipeline::ThreadCategory::Consumer;
-  }
-  clc_throttle_pipeline_params.producer_arv_count = NumMainloopLoadThreads;
-  clc_throttle_pipeline_params.consumer_arv_count = NumSchedThreads;
-  clc_throttle_pipeline_params.dst_blockid = 0;
-  clc_throttle_pipeline_params.initializing_warp = 4;
-
-  CLCThrottlePipeline clc_throttle_pipeline(shared_storage.clc_throttle, clc_throttle_pipeline_params);
-  CLCThrottlePipelineState clc_pipe_throttle_consumer_state;
-  CLCThrottlePipelineState clc_pipe_throttle_producer_state = cutlass::make_producer_start_state<CLCThrottlePipeline>();
-
   if (warp_idx == 2 && elect_one_sync()) {
     cute::initialize_barrier(shared_storage.tma_barrier[0], /* num_threads */ 1);
   }
@@ -548,11 +521,6 @@ __global__ static void row_col_rht_gemm_device(
       uint32_t skip_wait = is_first_wave;
       auto tAgA_mk = tAgA(_,scheduler.tile_m(),_);
       int k_tile = 0;
-      // Throttle CLC producer
-      clc_throttle_pipeline.producer_acquire(clc_pipe_throttle_producer_state);
-      clc_throttle_pipeline.producer_commit(clc_pipe_throttle_producer_state);
-      ++clc_pipe_throttle_producer_state;
-
       CUTLASS_PRAGMA_NO_UNROLL
       while (k_tile < K_TILE_MAX && k_tile + scheduler.tile_n_base() < scheduler.tiles_n()) {
 
@@ -572,8 +540,6 @@ __global__ static void row_col_rht_gemm_device(
             tAsA(_,write_stage));
         }
       }
-      scheduler.fetch_next_work(clc_pipeline, clc_pipeline_consumer_state);
-      ++clc_pipeline_consumer_state;
       scheduler.update_work_tile_info();
     } while (scheduler.is_valid());
     mainloop_pipeline.producer_tail(mainloop_pipe_producer_state);
@@ -591,8 +557,9 @@ __global__ static void row_col_rht_gemm_device(
 
       mma.accumulate_ = UMMA::ScaleOut::Zero;
 
-      tmem_allocator.allocate(TmemAllocator::Sm100TmemCapacityColumns, &shared_storage.tmem_base_ptr);
+      tmem_allocator.allocate(256, &shared_storage.tmem_base_ptr);
       __syncwarp();
+      tmem_allocator.release_allocation_lock();
       tmem_allocation_result_barrier.arrive();
       uint32_t tmem_base_ptr = shared_storage.tmem_base_ptr;
       bulk_tmem_mma.data() = tmem_base_ptr;
@@ -603,8 +570,6 @@ __global__ static void row_col_rht_gemm_device(
         auto barrier_token = mainloop_pipeline.consumer_try_wait(
           mainloop_pipe_consumer_state,
           skip_wait);
-        scheduler.fetch_next_work(clc_pipeline, clc_pipeline_consumer_state);
-        ++clc_pipeline_consumer_state;
         CUTLASS_PRAGMA_NO_UNROLL
         for (int k_tile = 0; k_tile < K_TILE_MAX && k_tile + scheduler.tile_n_base() < scheduler.tiles_n(); ) {
           mainloop_pipeline.consumer_wait(mainloop_pipe_consumer_state, barrier_token);
@@ -637,27 +602,17 @@ __global__ static void row_col_rht_gemm_device(
         }
         scheduler.update_work_tile_info();
       } while (scheduler.is_valid());
-      tmem_allocator.release_allocation_lock();
       accumulator_pipeline.producer_tail(accumulator_pipe_producer_state);
-      tmem_allocator.free(tmem_base_ptr, TmemAllocator::Sm100TmemCapacityColumns);
+      tmem_allocator.free(tmem_base_ptr, 256);
     }
   } else if(is_sched_warp) {
     cutlass::arch::warpgroup_reg_dealloc<32>();
-    do {
-      clc_throttle_pipeline.consumer_wait(clc_pipe_throttle_consumer_state);
-      clc_throttle_pipeline.consumer_release(clc_pipe_throttle_consumer_state);
-      ++clc_pipe_throttle_consumer_state;
-      clc_pipeline_producer_state = scheduler.advance_to_next_work(clc_pipeline, clc_pipeline_producer_state);
-      scheduler.fetch_next_work(clc_pipeline, clc_pipeline_consumer_state);
-      ++clc_pipeline_consumer_state;
-      scheduler.update_work_tile_info();
-    } while (scheduler.is_valid());
   } else if (is_epilogue_col_quant_warp) {
     cutlass::arch::warpgroup_reg_alloc<192>();
     if constexpr (kEnableRHTColQuant) {
       using TMEM_LOAD_NEW = cute::SM100::TMEM::LOAD::SM100_TMEM_LOAD_32dp32b64x;
 
-      float const c_global_amax_val = *c_global_amax;
+      float const c_global_amax_val = early_c_global_amax;
       auto acc_epilogue_pipelined_shape = append(acc_shape_epilogue, Int<AccumulatorPipelineStageCount / EpilogueUnrollFactor>{});
       auto bulk_tmem_epilogue_layout = make_layout(
         acc_epilogue_pipelined_shape,
@@ -730,8 +685,6 @@ __global__ static void row_col_rht_gemm_device(
       auto sfc_converter = cutlass::NumericConverter<TSFD, float>{};
 
       do {
-        scheduler.fetch_next_work(clc_pipeline, clc_pipeline_consumer_state);
-        ++clc_pipeline_consumer_state;
         if (col_quant_group != 0 && scheduler.tile_n_base() < scheduler.tiles_n()) {
           ++accumulator_pipe_consumer_state;
         }
@@ -855,13 +808,33 @@ __global__ static void row_col_rht_gemm_device(
           constexpr int vec_len = 32 / sizeof_bits_v<TSFD>;
           cute::Tensor  tDrSFD_v = recast<uint_bit_t<32>>(tDrSFD);
           cute::Tensor  tDgSFD_v = recast<uint_bit_t<32>>(tDgSFD);
+
+          using LinearScaleLayout = decltype(make_layout(make_shape(0, make_shape(Int<16>{}, 0)), make_stride(0, make_stride(_0{}, _1{}))));
+          constexpr bool kLinearScale = std::is_same<TSFDLayout, LinearScaleLayout>::value;
+
+          if constexpr (kLinearScale && size(tDgSFD_v) == 2) {
+            if (M % 128 == 0 && N % 1024 == 0) {
+              uint64_t word = uint64_t(tDrSFD_v(0)) | (uint64_t(tDrSFD_v(1)) << 32);
+              *reinterpret_cast<uint64_t*>(&tDgSFD_v(0)) = word;
+            } else {
           copy_if(
                   [&](auto coord){
                     cute::Tensor tDpSFD_view = group_modes<1,rank(tDpSFD)>(tDpSFD);
                     return elem_less(tDpSFD_view(_0{}, coord * vec_len), shape(mSFD));
                   },
                   tDrSFD_v, tDgSFD_v);
-          if (k_tile + 1 < K_TILE_MAX && k_tile + 1 + scheduler.tile_n_base() < scheduler.tiles_n()) {
+
+            }
+          } else {
+          copy_if(
+                  [&](auto coord){
+                    cute::Tensor tDpSFD_view = group_modes<1,rank(tDpSFD)>(tDpSFD);
+                    return elem_less(tDpSFD_view(_0{}, coord * vec_len), shape(mSFD));
+                  },
+                  tDrSFD_v, tDgSFD_v);
+
+          }
+          if (NumEpilogueColQuantGroups > 1 && k_tile + 1 < K_TILE_MAX && k_tile + 1 + scheduler.tile_n_base() < scheduler.tiles_n()) {
             ++accumulator_pipe_consumer_state;
           }
         }
@@ -1009,8 +982,6 @@ __global__ static void row_col_rht_gemm_device(
                   },
                   tQArSFA_v, tQAgSFA_v);
         }
-        scheduler.fetch_next_work(clc_pipeline, clc_pipeline_consumer_state);
-        ++clc_pipeline_consumer_state;
         scheduler.update_work_tile_info();
       }while (scheduler.is_valid());
     }
@@ -1047,6 +1018,15 @@ void row_col_rht_gemm_ntt_w_sfc(
     cudaStream_t stream,
     int k_tile_size = 1024) {
   using namespace cute;
+  // This branch specializes the measured columnwise, linear-scale small-shape path.
+  NVTE_CHECK(kEnableRHTColQuant && !kEnableRowQuant &&
+             !kEnableStochasticRounding && !kEnableSwizzleSFOutput && kUseFastMath,
+             "Hadamard_small_opti requires columnwise-only NVFP4, linear scales, "
+             "stochastic_rounding=false and NVTE_USE_FAST_MATH=1.");
+  NVTE_CHECK(k_tile_size == 1024 &&
+             ((sequence_length == 8192 && (hidden_size == 2048 || hidden_size == 4096)) ||
+              (sequence_length == 16384 && hidden_size == 2048)),
+             "Hadamard_small_opti supports 8192x2048, 8192x4096 and 16384x2048.");
   static int constexpr SFVecSize = 16;
   static int constexpr RhtTensorSize = 16;
 
@@ -1123,7 +1103,7 @@ void row_col_rht_gemm_ntt_w_sfc(
       cute::UMMA::Major::MN, TA, SmemShape_M_A, SmemShape_K_A>());
 
   static uint32_t constexpr TotalTmemRows = 128;
-  static uint32_t constexpr Sm100TmemCapacityColumns = 512;
+  static uint32_t constexpr Sm100TmemCapacityColumns = 256;
   static uint32_t constexpr TotalTmem = TotalTmemRows * Sm100TmemCapacityColumns;
   static uint32_t constexpr AccumulatorPipelineStageCount =
       TotalTmem /
@@ -1149,7 +1129,7 @@ void row_col_rht_gemm_ntt_w_sfc(
     cute::size(mma_shape_A) * sizeof(TA) + MainloopPipelineBytes;
   static int constexpr kReservedBytes = ClcResponseBytes + CLCThrottlePipelineBytes + TmemBasePtrsBytes +
                                     CLCPipelineBytes + TmemDeallocBytes+BTensorBytes + AccPipelineBytes; // Reserve for barriers and other uses
-  static int constexpr kMaxStages = (kBlackwellSmemSize - kReservedBytes) / kBytesPerStage;
+  static int constexpr kMaxStages = 3;
   auto sP = Int<kMaxStages>{};      // SMEM pipelines
   auto sA = UMMA::tile_to_mma_shape(
     SmemLayoutAtomA{},
@@ -1180,7 +1160,7 @@ void row_col_rht_gemm_ntt_w_sfc(
   uint32_t tiles_in_n = uint32_t(size(ceil_div(N, k_tile_size)));
   uint32_t tiles = tiles_in_m * tiles_in_n;
 
-  dim3 dimBlock(512);
+  dim3 dimBlock(256);
   dim3 dimCluster(size<0>(cluster_shape), size<1>(cluster_shape), size<2>(cluster_shape));
   dim3 dimGrid(tiles_in_m, tiles_in_n, 1);
 
@@ -1195,6 +1175,7 @@ void row_col_rht_gemm_ntt_w_sfc(
     EpilogueUnrollFactor,
     SchedulerPipelineStageCount>);
 
+  // Use the three-stage SharedStorage footprint.
   auto* kernel_ptr = &row_col_rht_gemm_device<
     decltype(M), decltype(N), decltype(k_tile_size),
     decltype(cluster_shape), decltype(cluster_tile_shape),
@@ -1213,6 +1194,8 @@ void row_col_rht_gemm_ntt_w_sfc(
     kUseFastMath>;
 
   NVTE_CHECK_CUDA(cudaFuncSetAttribute(*kernel_ptr, cudaFuncAttributeMaxDynamicSharedMemorySize, smem_size));
+  NVTE_CHECK_CUDA(cudaFuncSetAttribute(
+      *kernel_ptr, cudaFuncAttributePreferredSharedMemoryCarveout, 100));
 
   cutlass::ClusterLaunchParams params = {dimGrid, dimBlock, dimCluster, smem_size, stream};
   cutlass::Status status = cutlass::launch_kernel_on_cluster(

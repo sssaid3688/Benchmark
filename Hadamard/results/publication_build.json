@@ -1,0 +1,25 @@
+{
+  "platform": "NVIDIA B200, CUDA 13.1, default AMAX, fast_math=1",
+  "optimized_source_sha256": "19083a51508da47017485f18f36245564a3642d5f6814fc95d680ca53b02ef87",
+  "baseline_source_sha256": "7a70c300695128ca049bc986202634a951c392199496126a0f84ee7a9b2b3eb1",
+  "installed_te_library_sha256_unchanged": "488abd1c3b8409d2a04ad77609e05a4e9c74da742d66a025a1b7fce1e1bfb842",
+  "gpu_text_matches_measured_best": true,
+  "sm100a_kernel_text_bytes": 16896,
+  "sm100a_kernel_text_sha256": "0230bd13e2d73d59507609153f7cc17d5a53ef01a8526bef64a9e71f91b69880",
+  "bitwise_cases_passed": 9,
+  "supported_shapes": [
+    [
+      8192,
+      2048
+    ],
+    [
+      8192,
+      4096
+    ],
+    [
+      16384,
+      2048
+    ]
+  ],
+  "unsupported_swizzled_layout_rejected": true
+}

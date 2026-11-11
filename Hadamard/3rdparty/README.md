@@ -17,7 +17,7 @@ CUTLASS 体积较大，本工程**不复制**，直接复用仓库根的同级 s
 ```
 
 编译时需要把 `../../cutlass/include` 加入头文件搜索路径
-（容器内 TE 的增量编译已自动配置，见根 README）。
+（私有构建复用 TE 的 ninja 编译配置，见根 README）。
 
 ## 2. TransformerEngine 私有头 —— 本目录 `te_headers/`
 
@@ -38,7 +38,7 @@ CUTLASS 体积较大，本工程**不复制**，直接复用仓库根的同级 s
 > `doublewarp_fusion.cu` 与 `customized_pipeline.cuh` 同处 `common/hadamard_transform/` 目录，
 > 因此能直接相对引用。本目录保留了与 TE 相同的目录结构，便于对照查阅。
 
-这些头文件从容器内 TE 的 `transformer_engine/` 目录导出，仅含头文件
+本分支的私有构建额外加入 TE common/hadamard_transform 头文件搜索路径，\n因此源码无需覆盖到 TE 目录，也能解析 customized_pipeline.cuh。\n\n这些头文件从容器内 TE 的 `transformer_engine/` 目录导出，仅含头文件
 （`.h` / `.hpp` / `.cuh` / `.inl`），不含 `.cu` / `.cpp` 源文件。
 仅供阅读与排查依赖使用——实际编译仍需在容器内 TE 的完整构建环境中进行
 （详见根 `README.md` 的「工作方式」一节）。

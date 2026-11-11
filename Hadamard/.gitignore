@@ -1,0 +1,8 @@
+nsys_reports/
+__pycache__/
+*.pyc
+*.so
+*.o
+*.sqlite
+*.nsys-rep
+*.log

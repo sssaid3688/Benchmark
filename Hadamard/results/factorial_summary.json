@@ -1,0 +1,74 @@
+[
+  {
+    "variant": "control",
+    "0": {
+      "pooled_median_us": 6.208,
+      "mean_group_medians_us": 6.2159375,
+      "samples": 480
+    },
+    "1": {
+      "pooled_median_us": 10.24,
+      "mean_group_medians_us": 10.236,
+      "samples": 480
+    },
+    "2": {
+      "pooled_median_us": 10.255500000000001,
+      "mean_group_medians_us": 10.2498125,
+      "samples": 480
+    }
+  },
+  {
+    "variant": "dynamic_clc",
+    "0": {
+      "pooled_median_us": 6.688,
+      "mean_group_medians_us": 6.688,
+      "samples": 120
+    },
+    "1": {
+      "pooled_median_us": 13.536,
+      "mean_group_medians_us": 13.53575,
+      "samples": 120
+    },
+    "2": {
+      "pooled_median_us": 13.6,
+      "mean_group_medians_us": 13.616,
+      "samples": 120
+    }
+  },
+  {
+    "variant": "resource_original",
+    "0": {
+      "pooled_median_us": 6.528,
+      "mean_group_medians_us": 6.528,
+      "samples": 120
+    },
+    "1": {
+      "pooled_median_us": 11.904,
+      "mean_group_medians_us": 11.896,
+      "samples": 120
+    },
+    "2": {
+      "pooled_median_us": 11.904,
+      "mean_group_medians_us": 11.92,
+      "samples": 120
+    }
+  },
+  {
+    "variant": "dynamic_old",
+    "0": {
+      "pooled_median_us": 6.528,
+      "mean_group_medians_us": 6.528,
+      "samples": 120
+    },
+    "1": {
+      "pooled_median_us": 10.816,
+      "mean_group_medians_us": 10.82375,
+      "samples": 120
+    },
+    "2": {
+      "pooled_median_us": 10.784,
+      "mean_group_medians_us": 10.776,
+      "samples": 120
+    }
+  }
+]
