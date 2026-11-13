@@ -1,0 +1,59 @@
+{
+  "shape1": {
+    "old_rows": 170112,
+    "padded_rows": 170496,
+    "cols": 5120,
+    "input_dtype": "torch.bfloat16",
+    "valid_prefix_fp4_bitwise_equal": true,
+    "valid_prefix_scale_bitwise_equal": true,
+    "extra_scale_zero": true,
+    "data_sha256": "bb94075ae79728cd1b70959bb4f80b79568af74a161dbb892091fdd230c5de7a",
+    "data_shape": [
+      5120,
+      85248
+    ],
+    "scale_sha256": "0350713bf7326abb6173da3776ddd600e7b32198429e61dc688bcf9cc2bc5e98",
+    "scale_shape": [
+      5120,
+      10656
+    ]
+  },
+  "shape2": {
+    "old_rows": 510336,
+    "padded_rows": 510464,
+    "cols": 5120,
+    "input_dtype": "torch.bfloat16",
+    "valid_prefix_fp4_bitwise_equal": true,
+    "valid_prefix_scale_bitwise_equal": true,
+    "extra_scale_zero": true,
+    "data_sha256": "5af095bb19bf830a8aa2a8d764ea320b328014d7d08da8714b463d4abed5fd8a",
+    "data_shape": [
+      5120,
+      255232
+    ],
+    "scale_sha256": "f960022f49ef65ac5f798ba6f1b55a9207590847158f56c29e409deba48ff232",
+    "scale_shape": [
+      5120,
+      31904
+    ]
+  },
+  "shape3": {
+    "old_rows": 680448,
+    "padded_rows": 680448,
+    "cols": 5120,
+    "input_dtype": "torch.bfloat16",
+    "valid_prefix_fp4_bitwise_equal": true,
+    "valid_prefix_scale_bitwise_equal": true,
+    "extra_scale_zero": true,
+    "data_sha256": "ce3caf1b9cee09a92e7bc8c01ab39d877f146c869c208db448fc5987c322c22a",
+    "data_shape": [
+      5120,
+      340224
+    ],
+    "scale_sha256": "8bce606b59ded40a0eb58cc8e16ed65778e2102d641718b61370861588740f5c",
+    "scale_shape": [
+      5120,
+      42528
+    ]
+  }
+}

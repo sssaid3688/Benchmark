@@ -1,3 +1,4 @@
+#define MERGE_SCALE_128 1
 /*************************************************************************
  * Copyright (c) 2022-2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
  *
@@ -144,6 +145,7 @@ struct SharedStorage {
   alignas(16) CLCThrottlePipelineStorage clc_throttle;
   alignas(16) CLCResponse clc_response[SchedulerPipelineStageCount_];
   uint32_t tmem_base_ptr;
+  alignas(16) volatile uint64_t pair_scale[128][2];
 };
 
 template <class MShape, class NShape, class KShape, class ClusterShape, class ClusterTileShape,
@@ -171,6 +173,7 @@ __global__ static void row_col_rht_gemm_device(
     AStride dA,
     ASmemLayout sAlayout,
     CUTE_GRID_CONSTANT TmaLoadA const tma_load_a,
+    CUTE_GRID_CONSTANT CUtensorMap const input_tma_fixed,
     TB const* B,
     BStride dB,
     BSmemLayout sBlayout,
@@ -242,8 +245,14 @@ __global__ static void row_col_rht_gemm_device(
   CUTE_STATIC_ASSERT(is_static<BSmemLayout>::value);
   CUTE_STATIC_ASSERT(is_static<DSmemLayout>::value);
   auto cluster_size = size<0>(cluster_shape);
-  auto mainloop_tiler = Shape<_128,_16,_128>{};
-  auto epilogue_tiler = Shape<_128,_128,_128>{};
+  // Logical input stage width, inferred from the physical A allocation.
+  static constexpr int kTileN = cosize(take<0,3>(ASmemLayout{})) / 128;
+  static_assert(kTileN == 128 || kTileN == 256);
+  auto mainloop_tiler = Shape<_128,_16,Int<kTileN>>{};
+  auto epilogue_tiler = Shape<_128,Int<kTileN>,Int<kTileN>>{};
+  // Stream two 128-wide register fragments instead of keeping 256 FP32
+  // accumulators per thread live. The TMEM pipeline slot is still 256 wide.
+  auto quant_tiler = Shape<_128,_128,_128>{};
 
   static int constexpr EpilogueUnrollFactor = size<2>(epilogue_tiler) / size<2>(cluster_tile);
 
@@ -379,7 +388,7 @@ __global__ static void row_col_rht_gemm_device(
 
   int block_rank_in_cluster = cute::block_rank_in_cluster();
   auto acc_shape_mma = make_shape(take<0,2>(mainloop_tiler), _1{}, _1{});
-  auto acc_shape_epilogue = make_shape(take<0,2>(epilogue_tiler), _1{}, _1{});
+  auto acc_shape_epilogue = make_shape(take<0,2>(quant_tiler), _1{}, _1{});
 
   auto acc_mainloop_pipelined_shape = append(acc_shape_mma, Int<AccumulatorPipelineStageCount>{});
   auto bulk_tmem_mma = TiledMMA::make_fragment_C(acc_mainloop_pipelined_shape);
@@ -566,10 +575,23 @@ __global__ static void row_col_rht_gemm_device(
         int write_stage = mainloop_pipe_producer_state.index();
         ++mainloop_pipe_producer_state;
         if (cute::elect_one_sync()) {
-          copy(
-            tma_load_a.with(*tma_barrier, tma_mcast_mask_a),
-            tAgA_mk(_,k_tile_idx_n),
-            tAsA(_,write_stage));
+          static constexpr int TileM = size<0>(ClusterTileShape{});
+          static constexpr int TileN = cosize(take<0,3>(ASmemLayout{})) / TileM;
+          auto stage_tensor = tCsA(_,_,_,write_stage);
+          uint32_t destination = cute::cast_smem_ptr_to_uint(cute::raw_pointer_cast(stage_tensor.data()));
+          uint32_t barrier_address = cute::cast_smem_ptr_to_uint(tma_barrier);
+          uint64_t descriptor;
+          asm volatile("mov.b64 %0, %1;" : "=l"(descriptor) : "l"(uint64_t(&input_tma_fixed)));
+          // Same atom, swizzle, cache policy and loop issue policy in all variants.
+          CUTLASS_PRAGMA_NO_UNROLL
+          for (int panel = 0; panel < (TileM / 64) * (TileN / 128); ++panel) {
+            int mp = panel / (TileN / 128), np = panel % (TileN / 128);
+            uint32_t dst = destination + (mp * 64 * TileN + np * 64 * 128) * sizeof(TA);
+            int gm = int(scheduler.tile_m()) * TileM + mp * 64;
+            int gn = k_tile_idx_n * TileN + np * 128;
+            asm volatile("cp.async.bulk.tensor.2d.shared::cta.global.mbarrier::complete_tx::bytes [%0], [%1, {%2,%3}], [%4];" ::
+                "r"(dst), "l"(descriptor), "r"(gm), "r"(gn), "r"(barrier_address) : "memory");
+          }
         }
       }
       scheduler.fetch_next_work(clc_pipeline, clc_pipeline_consumer_state);
@@ -691,22 +713,22 @@ __global__ static void row_col_rht_gemm_device(
         dD); // (M,N)
       cute::Tensor gD_mn = local_tile(
         mD,
-        epilogue_tiler,
+        quant_tiler,
         make_coord(_,_, _),
         Step<_1,_1, X>{}); // (BLK_M,BLK_N)
       cute::Tensor pD = make_identity_tensor(mD.shape());
       cute::Tensor pD_mn = local_tile(
         pD,
-        epilogue_tiler,
+        quant_tiler,
         make_coord(_,_, _),
         Step<_1,_1, X>{}); // (BLK_M,BLK_N)
       cute::Tensor mSFD = make_tensor(make_gmem_ptr(SFD), sfd_layout);
-      cute::Tensor gSFD_mn = local_tile(mSFD, epilogue_tiler, make_coord(_,_, _), Step<_1,_1, X>{});           // (BLK_M,BLK_N)
+      cute::Tensor gSFD_mn = local_tile(mSFD, quant_tiler, make_coord(_,_, _), Step<_1,_1, X>{});           // (BLK_M,BLK_N)
       cute::Tensor pSFD = make_identity_tensor(mSFD.shape());
-      cute::Tensor pSFD_mn = local_tile(pSFD, epilogue_tiler, make_coord(_,_, _), Step<_1,_1, X>{});           // (BLK_M,BLK_N)
+      cute::Tensor pSFD_mn = local_tile(pSFD, quant_tiler, make_coord(_,_, _), Step<_1,_1, X>{});           // (BLK_M,BLK_N)
 
-      cute::Tensor gD_mn_view = tiled_divide(gD_mn, take<0,2>(epilogue_tiler));
-      cute::Tensor pD_mn_view = tiled_divide(pD_mn, take<0,2>(epilogue_tiler));
+      cute::Tensor gD_mn_view = tiled_divide(gD_mn, take<0,2>(quant_tiler));
+      cute::Tensor pD_mn_view = tiled_divide(pD_mn, take<0,2>(quant_tiler));
       auto tiled_t2r = make_tmem_copy(TMEM_LOAD_NEW{}, bulk_tmem_epilogue(_,_,_,_0{}));
       auto tiled_r2g = make_tiled_copy_D(
         Copy_Atom<SM100_STORE_256bit_CACHE_NOALLOCATION, TD>{},
@@ -738,14 +760,20 @@ __global__ static void row_col_rht_gemm_device(
         for (int k_tile = col_quant_group;
              k_tile < K_TILE_MAX && k_tile + scheduler.tile_n_base() < scheduler.tiles_n();
              k_tile += NumEpilogueColQuantGroups) {
-          cute::Tensor tDgD_mn = gD_mn_view(_,_,_,scheduler.tile_m(), scheduler.tile_n_base() + k_tile);
-          cute::Tensor tDgSFD_mn = gSFD_mn(_,_,scheduler.tile_m(), scheduler.tile_n_base() + k_tile);
-          cute::Tensor tDpD_mn = pD_mn_view(_,_,_,scheduler.tile_m(), scheduler.tile_n_base() + k_tile);
-          cute::Tensor tDpSFD_mn = pSFD_mn(_,_,scheduler.tile_m(), scheduler.tile_n_base() + k_tile);
-
           accumulator_pipeline.consumer_wait(accumulator_pipe_consumer_state);
+          uint64_t merged_scale_lo = 0, merged_scale_hi = 0;
+          TSFD* merged_scale_dst = nullptr;
+          bool merged_scale_row_valid = false;
+          int merged_scale_col = 0;
+          CUTLASS_PRAGMA_NO_UNROLL
+          for (int half = 0; half < kTileN / 128; ++half) {
+          cute::Tensor tDgD_mn = gD_mn_view(_,_,_,scheduler.tile_m(), (scheduler.tile_n_base() + k_tile) * (kTileN / 128) + half);
+          cute::Tensor tDgSFD_mn = gSFD_mn(_,_,scheduler.tile_m(), (scheduler.tile_n_base() + k_tile) * (kTileN / 128) + half);
+          cute::Tensor tDpD_mn = pD_mn_view(_,_,_,scheduler.tile_m(), (scheduler.tile_n_base() + k_tile) * (kTileN / 128) + half);
+          cute::Tensor tDpSFD_mn = pSFD_mn(_,_,scheduler.tile_m(), (scheduler.tile_n_base() + k_tile) * (kTileN / 128) + half);
 
           auto Acc = bulk_tmem_epilogue(_,_,_,accumulator_pipe_consumer_state.index());
+          Acc.data() = Acc.data() + half * 128;
           cute::Tensor tDtAcc = thr_t2r.partition_S(Acc); // ((TMEM_LOAD,#TMEM_LOAD),MMA_M,MMA_N)
           cute::Tensor tDgD = thr_t2r.partition_D(tDgD_mn); // ((TMEM_LOAD,#TMEM_LOAD),MMA_M,MMA_N)
           cute::Tensor tDpD = thr_t2r.partition_D(tDpD_mn); // ((TMEM_LOAD,#TMEM_LOAD),MMA_M,MMA_N)
@@ -780,8 +808,9 @@ __global__ static void row_col_rht_gemm_device(
           // TMEM_LOAD
           copy(tiled_t2r, tDtAcc, tTR_rAcc);
           cutlass::arch::fence_view_async_tmem_load();
-          accumulator_pipeline.consumer_release(accumulator_pipe_consumer_state);
-          ++accumulator_pipe_consumer_state;
+          if (half == kTileN / 128 - 1) {
+            accumulator_pipeline.consumer_release(accumulator_pipe_consumer_state);
+          }
 
           if constexpr (!kUseFastMath) {
             // Downcast to BF16 for bit-wise compatibility with
@@ -850,6 +879,18 @@ __global__ static void row_col_rht_gemm_device(
             return elem_less(pSrc_view(_0{},coord), shape(mD));
           });
           copy_if(tiled_r2g, pred_pSrc, src, dst);
+          // Retain genuine per-16 E4M3 scales from each streamed half.
+          if constexpr (kTileN == 256) {
+          auto half_scale_words = recast<uint64_t>(tDrSFD);
+          if (half == 0) merged_scale_lo = half_scale_words(0);
+          else merged_scale_hi = half_scale_words(0);
+          if (half == 0) {
+            merged_scale_dst = raw_pointer_cast(tDgSFD.data());
+            auto coord = tDpSFD(0);
+            merged_scale_row_valid = int(get<0>(coord)) < M;
+            merged_scale_col = int(crd2idx(get<1>(coord), get<1>(shape(mSFD)))) / VectorSize;
+          }
+          } else {
           // 32bit vectorization copy 4 e4m3 SFD for per 64 or(16,4):(0, 1) element
 
           constexpr int vec_len = 32 / sizeof_bits_v<TSFD>;
@@ -861,6 +902,84 @@ __global__ static void row_col_rht_gemm_device(
                     return elem_less(tDpSFD_view(_0{}, coord * vec_len), shape(mSFD));
                   },
                   tDrSFD_v, tDgSFD_v);
+          }
+          } // streamed register halves; release TMEM before final quant/store
+          ++accumulator_pipe_consumer_state;
+          if constexpr (kTileN == 256) {
+            bool pair_active = NumEpilogueColQuantGroups == 2 && N % 512 == 0 &&
+                (k_tile | 1) < K_TILE_MAX && scheduler.tile_n_base() + (k_tile | 1) < scheduler.tiles_n();
+            if (pair_active) {
+              // Both 128-thread groups participate, including invalid hidden rows.
+              // Group 0 publishes only its genuine first-tile scales (16 B/thread).
+              if (col_quant_group == 0) {
+                shared_storage.pair_scale[local_thread_idx][0] = merged_scale_lo;
+                shared_storage.pair_scale[local_thread_idx][1] = merged_scale_hi;
+              }
+              asm volatile("bar.sync 13, 256;" ::: "memory");
+              uint64_t first_lo = 0, first_hi = 0;
+              if (col_quant_group == 1) {
+                first_lo = shared_storage.pair_scale[local_thread_idx][0];
+                first_hi = shared_storage.pair_scale[local_thread_idx][1];
+              }
+              // Readers have captured the first half; allow group 0 to reuse SMEM.
+              // Both TMEM slots were already released by the original read path.
+              asm volatile("bar.sync 13, 256;" ::: "memory");
+              if (col_quant_group == 1 && merged_scale_row_valid) {
+                TSFD* pair_dst = merged_scale_dst - 16;
+                asm volatile("st.global.v8.f32 [%0], {%1,%2,%3,%4,%5,%6,%7,%8};" ::
+                  "l"(pair_dst), "r"(uint32_t(first_lo)), "r"(uint32_t(first_lo >> 32)),
+                  "r"(uint32_t(first_hi)), "r"(uint32_t(first_hi >> 32)),
+                  "r"(uint32_t(merged_scale_lo)), "r"(uint32_t(merged_scale_lo >> 32)),
+                  "r"(uint32_t(merged_scale_hi)), "r"(uint32_t(merged_scale_hi >> 32)) : "memory");
+              }
+            } else {
+          if (merged_scale_row_valid) {
+            int valid_bytes = min(kTileN / VectorSize, N / VectorSize - merged_scale_col);
+#if MERGE_SCALE_128
+            if constexpr (kTileN == 256) {
+              if (valid_bytes == 16 && (reinterpret_cast<uintptr_t>(merged_scale_dst) & 15) == 0) {
+                uint32_t words[4] = {uint32_t(merged_scale_lo), uint32_t(merged_scale_lo >> 32), uint32_t(merged_scale_hi), uint32_t(merged_scale_hi >> 32)};
+                asm volatile("st.global.v4.u32 [%0], {%1, %2, %3, %4};" ::
+                    "l"(merged_scale_dst), "r"(words[0]), "r"(words[1]), "r"(words[2]), "r"(words[3]) : "memory");
+              } else {
+                CUTLASS_PRAGMA_UNROLL
+                for (int word = 0; word < kTileN / 128; ++word) {
+                  if (word * 8 < valid_bytes) {
+                    if ((N % 128) == 0) {
+                      asm volatile("st.global.u64 [%0], %1;" :: "l"(merged_scale_dst + word * 8),
+                          "l"((word == 0 ? merged_scale_lo : merged_scale_hi)) : "memory");
+                    } else {
+                      CUTLASS_PRAGMA_UNROLL
+                      for (int small = 0; small < 2; ++small)
+                        if (word * 8 + small * 4 < valid_bytes)
+                          asm volatile("st.global.u32 [%0], %1;" :: "l"(merged_scale_dst + word * 8 + small * 4),
+                              "r"(uint32_t((word == 0 ? merged_scale_lo : merged_scale_hi) >> (small * 32))) : "memory");
+                    }
+                  }
+                }
+              }
+            } else
+#endif
+            {
+              CUTLASS_PRAGMA_UNROLL
+              for (int word = 0; word < kTileN / 128; ++word) {
+                if (word * 8 < valid_bytes) {
+                  if ((N % 128) == 0) {
+                    asm volatile("st.global.u64 [%0], %1;" :: "l"(merged_scale_dst + word * 8),
+                        "l"((word == 0 ? merged_scale_lo : merged_scale_hi)) : "memory");
+                  } else {
+                    CUTLASS_PRAGMA_UNROLL
+                    for (int small = 0; small < 2; ++small)
+                      if (word * 8 + small * 4 < valid_bytes)
+                        asm volatile("st.global.u32 [%0], %1;" :: "l"(merged_scale_dst + word * 8 + small * 4),
+                            "r"(uint32_t((word == 0 ? merged_scale_lo : merged_scale_hi) >> (small * 32))) : "memory");
+                  }
+                }
+              }
+            }
+          }
+            }
+          }
           if (k_tile + 1 < K_TILE_MAX && k_tile + 1 + scheduler.tile_n_base() < scheduler.tiles_n()) {
             ++accumulator_pipe_consumer_state;
           }
@@ -1088,7 +1207,9 @@ void row_col_rht_gemm_ntt_w_sfc(
   using ClusterShape = Shape<  _1,  _1, _1>;
   auto cluster_shape = ClusterShape{};
   auto cluster_tile_shape = Shape<_128,Int<RhtTensorSize>,Int<RhtTensorSize>>{};
-  auto cluster_tile_mainloop = Shape<_128,Int<RhtTensorSize>,_128>{};
+  static constexpr int kInputTileN =
+      kEnableRHTColQuant && !kEnableRowQuant && !kEnableSwizzleSFOutput && !kEnableStochasticRounding ? 256 : 128;
+  auto cluster_tile_mainloop = Shape<_128,Int<RhtTensorSize>,Int<kInputTileN>>{};
 
   // Each mainloop / epilogue loads 128 x 64 tiles while each MMA proceeds with 128 x 16 tiles
   static int constexpr EpilogueUnrollFactor =
@@ -1148,7 +1269,7 @@ void row_col_rht_gemm_ntt_w_sfc(
   static int constexpr kBytesPerStage =
     cute::size(mma_shape_A) * sizeof(TA) + MainloopPipelineBytes;
   static int constexpr kReservedBytes = ClcResponseBytes + CLCThrottlePipelineBytes + TmemBasePtrsBytes +
-                                    CLCPipelineBytes + TmemDeallocBytes+BTensorBytes + AccPipelineBytes; // Reserve for barriers and other uses
+                                    CLCPipelineBytes + TmemDeallocBytes+BTensorBytes + AccPipelineBytes + 2048; // Reserve for barriers and other uses
   static int constexpr kMaxStages = (kBlackwellSmemSize - kReservedBytes) / kBytesPerStage;
   auto sP = Int<kMaxStages>{};      // SMEM pipelines
   auto sA = UMMA::tile_to_mma_shape(
@@ -1215,9 +1336,19 @@ void row_col_rht_gemm_ntt_w_sfc(
   NVTE_CHECK_CUDA(cudaFuncSetAttribute(*kernel_ptr, cudaFuncAttributeMaxDynamicSharedMemorySize, smem_size));
 
   cutlass::ClusterLaunchParams params = {dimGrid, dimBlock, dimCluster, smem_size, stream};
+  CUtensorMap input_tma_fixed{};
+  cuuint64_t fixed_dims[2] = {cuuint64_t(M), cuuint64_t(N)};
+  cuuint64_t fixed_strides[1] = {cuuint64_t(M) * sizeof(TA)};
+  cuuint32_t fixed_box[2] = {64,128};
+  cuuint32_t fixed_element_strides[2] = {1,1};
+  CUresult fixed_result = cuTensorMapEncodeTiled(&input_tma_fixed, CU_TENSOR_MAP_DATA_TYPE_BFLOAT16, 2,
+      const_cast<TA*>(A), fixed_dims, fixed_strides, fixed_box, fixed_element_strides,
+      CU_TENSOR_MAP_INTERLEAVE_NONE, CU_TENSOR_MAP_SWIZZLE_128B,
+      CU_TENSOR_MAP_L2_PROMOTION_L2_128B, CU_TENSOR_MAP_FLOAT_OOB_FILL_NONE);
+  NVTE_CHECK(fixed_result == CUDA_SUCCESS, "Fixed 16KiB input TMA encoding failed: ", int(fixed_result));
   cutlass::Status status = cutlass::launch_kernel_on_cluster(
      params, (void const *)kernel_ptr, M, N, k_tile_size, cluster_shape, cluster_tile_shape,
-     tensorA.data(), dA, sA, tma_load_a,
+     tensorA.data(), dA, sA, tma_load_a, input_tma_fixed,
      tensorB.data(), dB, sB, tma_load_b,
      tensorD.data(), dD, sD,
      tensorSFD.data(), sfd_layout,

@@ -1,3 +1,21 @@
+# 当前分支：128×256 paired scale 100%（2026-11-13）
+
+本分支的 `src/doublewarp_fusion.cu` 已更新为已验证的 **pair32** 版本：
+保留128×256计算tile和两个TMEM输出slot，跨相邻tile收集scale后用32B一次写回。
+BF16输入、完整Hadamard、真实NVFP4及scale输出；fast-math开启，stochastic rounding关闭。
+
+源码SHA256：`8dc333494d75f851a05564308dabe8dc459506c466808ff58333404fb97aaa38`。
+
+**构建、验证、最新Nsight计时和实验结果请看：**
+[scale_pair256_20261113/README.md](experiments/scale_pair256_20261113/README.md)。
+该目录提供不覆盖默认TE源码/库的私有构建入口，以及50%基线和交接对照。
+100%快路径要求sequence为512倍数；其他情况保留原写回fallback。
+
+> 以下为原始基线的历史文档。下方旧MD5、性能数据及deploy/run步骤不代表当前分支实验，
+> 不要用旧计时脚本复现本次结果；请以上面的新实验说明为准。
+
+---
+
 # Hadamard: doublewarp Hadamard+NVFP4 融合量化 benchmark
 
 B200 GPU 上的 NVFP4 列量化（含 Hadamard 变换）融合 kernel 的性能测试代码。

@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "source_sha256": "b2c0958d8c6b5f9daa8def4916eefd6cdde63ecb6b85fbc2a987df3cf277b9c3",
+    "library_sha256": "ed12ec05afc02b22d473f53d2ef73e7c43225bd5c4656f7fbaec059617a4f90b"
+  },
+  "pair16": {
+    "source_sha256": "9478b6eb3a31b4dc47bf03c8364f24ab7003d17c67b8ec7c2af3d934fdfbc188",
+    "library_sha256": "a68b9dabd2b2cdd09cf3a1d7c32d87809d4e8fec828f62409d1095fa5dcbec90"
+  },
+  "pair32": {
+    "source_sha256": "8dc333494d75f851a05564308dabe8dc459506c466808ff58333404fb97aaa38",
+    "library_sha256": "379df7b23ba5ea2bf44e3259e0c0c8ce34d2960148ce753d1dd9128d8870da1e"
+  }
+}
