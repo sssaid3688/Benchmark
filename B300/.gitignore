@@ -1,0 +1,5 @@
+build/
+FAG/build/
+TransformerEngine/
+results/
+Hadamard/*.so

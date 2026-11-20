@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.20)
+project(B300_FA LANGUAGES CUDA CXX)
+set(CUTLASS_NVCC_ARCHS 103a CACHE STRING "Target architecture")
+set(CUTLASS_NVCC_ARCHS_ENABLED 103a CACHE STRING "Enabled architecture")
+add_subdirectory(../cutlass cutlass_build EXCLUDE_FROM_ALL)
+add_subdirectory(b200_blackwell_fmha_mxfp8)
