@@ -2339,6 +2339,10 @@ struct Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8 {
       tTMEM_LOADrS(i) = params.scale_softmax_log2;
     }
 #endif
+    // P1 aliases the upper part of group 0's S tile. Both groups must
+    // finish their S loads before either can overwrite that region with P.
+    cutlass::arch::fence_view_async_tmem_load();
+    cutlass::arch::NamedBarrier::arrive_and_wait(256, /* score loads complete */ 2u);
     MXFP8_TL_SM(stage, timeline_tile, 2);  // S LDTM issued / register result path entered
 #if defined(MXFP8_EARLY_S_RELEASE) && !defined(MXFP8_2SM_DECOUPLE_PERF)
     // Perf-only lifetime probe. Valid only when P STTM and PV are disabled:
@@ -2468,8 +2472,8 @@ struct Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8 {
     float blk_max_score[2] = { -INFINITY, -INFINITY };
 #endif
     #if defined CUTE_ARCH_TCGEN05_TMEM_STAT_ENABLED
-      auto pos = tTMEM_LOADcS(0);
-      if (!need_apply_mask || (need_apply_mask && (get<0>(pos) >= get<1>(pos) + 12) && (get<1>(pos) < get<1>(problem_shape)))) {
+      // The hardware reduction sees the original scores, before masking.
+      if (!need_apply_mask) {
         float curr_max = tiled_tmem_load.get_max();
         row_max = ::fmax(row_max, curr_max);
       }
@@ -3183,6 +3187,9 @@ struct Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8 {
       // [M3-2 LAZY-MAX] both groups' row_sum is in the SAME scale (w_{n-1},
       // both hold it in row_max) — the final merge is a plain sum exchange,
       // ONCE per kernel (the per-tile B_REDUCE is GONE).
+      // The final sum reuses the max-chain exchange slot. Wait until both
+      // groups have finished the last chain read before overwriting it.
+      cutlass::arch::NamedBarrier::arrive_and_wait(256, /* score loads complete */ 2u);
       smem_sm_exch[stage][thread_idx] = row_sum;
       cutlass::arch::NamedBarrier::arrive_and_wait(256, /*B_FINAL*/ 1u);
       row_sum += smem_sm_exch[stage ^ 1][thread_idx];
@@ -4750,7 +4757,8 @@ struct Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8 {
     correction_epilogue(params.scale_output / e2_final_sum, _0{}, sO,
                         epi_tmem_o);
 #else
-    correction_epilogue(params.scale_output / tTMEM_LOADVrS(kIdxFinalRowSum), _0{}, sO,
+    const float final_row_sum = tTMEM_LOADVrS(kIdxFinalRowSum);
+    correction_epilogue(final_row_sum == 0.0f ? 0.0f : params.scale_output / final_row_sum, _0{}, sO,
                         epi_tmem_o);
 #endif
 

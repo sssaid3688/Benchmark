@@ -204,13 +204,19 @@ struct CausalMask : NoMask {
     // See note below on different ways to think about causal attention
     // Again, we'd add the offset_q into the max_blocks_q calculation
     int max_blocks_k = Base::get_trip_count(blk_coord, tile_shape, problem_size);
+    // A cooperative MMA covers both CTA query tiles. Both CTAs must issue
+    // the same number of KV iterations, using the later tile's bound.
+    int group_end_q_block = get<0>(blk_coord);
+#if defined(FMHA_2CTA)
+    group_end_q_block += 1 - int(cute::block_rank_in_cluster());
+#endif
     if constexpr (IsQBegin) {
-      int max_blocks_q = ceil_div((get<0>(blk_coord) + 1) * get<0>(tile_shape), get<1>(tile_shape));
-      return std::min(max_blocks_k, max_blocks_q);
+      int max_blocks_q = ceil_div((group_end_q_block + 1) * get<0>(tile_shape), get<1>(tile_shape));
+      return max_blocks_k > 0 ? std::max(1, std::min(max_blocks_k, max_blocks_q)) : 0;
     } else {
       const int offset_q = get<1>(problem_size) - get<0>(problem_size);
-      int max_blocks_q = ceil_div((get<0>(blk_coord) + 1) * get<0>(tile_shape) + offset_q, get<1>(tile_shape));
-      return std::min(max_blocks_k, max_blocks_q);
+      int max_blocks_q = ceil_div((group_end_q_block + 1) * get<0>(tile_shape) + offset_q, get<1>(tile_shape));
+      return max_blocks_k > 0 ? std::max(1, std::min(max_blocks_k, max_blocks_q)) : 0;
     }
   }
 
@@ -222,11 +228,19 @@ struct CausalMask : NoMask {
       ProblemSize const& problem_size) {
         
     int trip_count = get_trip_count(blk_coord, tile_shape, problem_size);
+    int local_q_end = (get<0>(blk_coord) + 1) * get<0>(tile_shape);
+    if constexpr (!IsQBegin) {
+      local_q_end += get<1>(problem_size) - get<0>(problem_size);
+    }
+    int local_trip_count = std::max(0, std::min(Base::get_trip_count(blk_coord, tile_shape, problem_size),
+                                    int(ceil_div(local_q_end, get<1>(tile_shape)))));
+    // The earlier CTA masks the extra iterations needed by its peer.
+    int extra_group_tiles = trip_count - local_trip_count;
     if constexpr (IsQBegin) {
-      return std::min(trip_count, int(ceil_div(size<0>(tile_shape), size<1>(tile_shape))));
+      return extra_group_tiles + std::min(local_trip_count, int(ceil_div(size<0>(tile_shape), size<1>(tile_shape))));
     } else {
       const int offset_tile_q = (get<1>(problem_size) - get<0>(problem_size)) % get<1>(tile_shape);
-      return std::min(trip_count, int(ceil_div(get<0>(tile_shape) + offset_tile_q, get<1>(tile_shape))));
+      return extra_group_tiles + std::min(local_trip_count, int(ceil_div(get<0>(tile_shape) + offset_tile_q, get<1>(tile_shape))));
     }
   }
 
@@ -264,11 +278,13 @@ struct CausalMask : NoMask {
         }
       }
     } else {
-      const auto offset_q = get<1>(problem_size) - get<0>(problem_size);
       CUTLASS_PRAGMA_UNROLL
       for (int i = 0; i < size(acc_qk); i++) {
         auto pos = index_qk(i);
-        if ((get<0>(pos) + offset_q < get<1>(pos)) || (get<1>(pos) >= get<1>(problem_size))) {
+        // Widen before subtraction/addition: score coordinates may be unsigned.
+        if ((int64_t(get<0>(pos)) + int64_t(get<1>(problem_size)) -
+             int64_t(get<0>(problem_size)) < int64_t(get<1>(pos))) ||
+            (get<1>(pos) >= get<1>(problem_size))) {
           acc_qk(i) = -INFINITY;
         }
       }

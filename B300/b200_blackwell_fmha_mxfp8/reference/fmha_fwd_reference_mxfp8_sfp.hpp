@@ -306,7 +306,7 @@ void __global__ fmha_reference_mxfp8_kernel_sfp(
 
       sum = ElementAccumulator(sf_group_data[0]);
       ElementAccumulator final_v = ElementAccumulator(sf_group_data[1]);
-      ElementAccumulator inv_sum = 1.0f / sum;
+      ElementAccumulator inv_sum = sum == 0 ? 0.0f : 1.0f / sum;
 
       // // ===== Dump all mS (softmax probabilities) =====
       // if (threadIdx.x == 0) {

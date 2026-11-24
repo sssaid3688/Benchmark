@@ -1,12 +1,6 @@
 #!/usr/bin/env bash
-# The 2-SM benchmark variants can produce non-finite output on B300.
-# Route correctness-sensitive work through the 1-CTA reference implementation.
+# Correctness-checked B300 2-SM MXFP8 FA target (equal Q/K/V head counts).
 set -euo pipefail
 here=$(cd -- "$(dirname -- "$0")" && pwd)
-for arg in "$@"; do
-  if [[ "$arg" == --mask=causal ]]; then
-    echo 'B300 FA causal mode is disabled: the 1024-element test timed out.' >&2
-    exit 2
-  fi
-done
-exec "$here/build/b200_blackwell_fmha_mxfp8/1ctab200_blackwell_fmha_mxfp8" "$@"
+exe=${B300_FA_BIN:-"$here/build/b200_blackwell_fmha_mxfp8/op6static2sm_no_e2rsf_fa4mufu_b200_blackwell_fmha_mxfp8"}
+exec "$exe" "$@"

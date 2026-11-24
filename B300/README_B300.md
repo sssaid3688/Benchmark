@@ -4,14 +4,17 @@
 
 ## FA
 
-```
-cd /home/ubuntu/workwpace/oyhj/Bench/B300
+下面的入口使用修复后的 2-SM MXFP8 前向内核，当前验证范围是 Q、K、V 头数相同、head dimension 为 128。
+
+```bash
+cd /path/to/Benchmark/B300  # 按实际仓库路径调整
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_COMPILER=/usr/local/cuda/bin/nvcc -DCUTLASS_NVCC_ARCHS=103a -DCUTLASS_NVCC_ARCHS_ENABLED=103a
-cmake --build build --target 1ctab200_blackwell_fmha_mxfp8 -j 4
+cmake --build build --target op6static2sm_no_e2rsf_fa4mufu_b200_blackwell_fmha_mxfp8 -j 4
 ./run_fa_b300.sh --b=1 --h=16 --q=8193 --k=8193 --d=128 --mask=no --verify --warmup_iterations=0 --iterations=1
+python3 tests/test_fa_accuracy.py --exe build/b200_blackwell_fmha_mxfp8/op6static2sm_no_e2rsf_fa4mufu_b200_blackwell_fmha_mxfp8 --stress-repetitions 12
 ```
 
-默认 wrapper 选择 1-CTA；2-SM 优化内核在 8193×16 多次产生 NaN，不能用于正确性要求。1-CTA 的 causal 1024 测试 90 秒超时，wrapper 明确拒绝 causal。示例验证覆盖范围见本地分析文档，并非所有输入均有保证。
+修复的同步、因果掩码和验证方法见 [FA 精度排查记录](FA_accuracy_debug_zh.md)。较大的性能测试一般无法运行完整 golden，不能以性能测试替代精度验证。
 
 ## FAG
 
