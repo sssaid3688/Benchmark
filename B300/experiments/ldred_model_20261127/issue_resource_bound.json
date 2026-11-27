@@ -1,0 +1,95 @@
+{
+  "status": "partial optimistic issue-work bound; not a full FA prediction",
+  "sass_sha256": "31a34dc7caa842882440efbe8b34d1f12d045935a09fa2d3cd452bb53533a785",
+  "path_ranges_hex": {
+    "softmax_g0": [
+      [
+        "0x9b00",
+        "0x9ce0"
+      ],
+      [
+        "0x9d70",
+        "0xac90"
+      ],
+      [
+        "0xad00",
+        "0xad60"
+      ],
+      [
+        "0xae20",
+        "0xae80"
+      ]
+    ],
+    "softmax_g1": [
+      [
+        "0x9b00",
+        "0x9c40"
+      ],
+      [
+        "0x9ce0",
+        "0x9d00"
+      ],
+      [
+        "0x9d70",
+        "0xa3f0"
+      ],
+      [
+        "0xa450",
+        "0xad00"
+      ],
+      [
+        "0xad40",
+        "0xad60"
+      ],
+      [
+        "0xae20",
+        "0xae80"
+      ]
+    ],
+    "correction_no_rescale": [
+      [
+        "0x7c60",
+        "0x7d70"
+      ],
+      [
+        "0x82f0",
+        "0x8350"
+      ]
+    ],
+    "mma_controller": [
+      [
+        "0x2820",
+        "0x2fd0"
+      ],
+      [
+        "0x3000",
+        "0x3530"
+      ]
+    ]
+  },
+  "instructions_per_warp": {
+    "softmax_g0": 284,
+    "softmax_g1": 273,
+    "correction_no_rescale": 23,
+    "mma_controller": 206
+  },
+  "leader_sm_instructions_per_tile_at_least": 2526,
+  "issue_limit_warp_instructions_per_sm_cycle": 4,
+  "issue_limit_warp_instructions_per_scheduler_cycle": 1,
+  "issue_limit_evidence": "NCU device attributes in ncu_model_q170100_raw.csv",
+  "mapping_independent_issue_cycles_at_least": 631.5,
+  "conditional_mod4_mapping_issue_cycles_at_least": 786,
+  "conditional_mod4_same_clock_dense_peak_fraction_at_most": 0.6513994910941476,
+  "conditional_mod4_ceiling_using_nominal_4_5_PFLOPS": 2.931297709923664,
+  "conditional_mod4_ceiling_at_2032_MHz_PFLOPS": 3.20961376016285,
+  "assumptions": [
+    "ResidualMask steady unmasked native A path, same audited binary",
+    "All listed predicated instructions consume one issue slot",
+    "Four warp schedulers, at most one issued warp instruction each/cycle",
+    "786-cycle bound additionally assumes static warp_index modulo 4 mapping",
+    "Exact modulo-4 mapping has not been independently verified on this GPU",
+    "Load-warp work, polling, correction rescale, tails and other delays omitted",
+    "Bounds constrain throughput; a scheduler simulation is not a proof of tightness",
+    "No equation here asserts issue capacity is the actual maximum bottleneck"
+  ]
+}

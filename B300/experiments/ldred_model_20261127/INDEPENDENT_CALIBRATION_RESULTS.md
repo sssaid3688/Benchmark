@@ -88,3 +88,39 @@ PC sampling 中 long-scoreboard 的主要位置是 correction 等待 softmax sta
 单次 TMEM load 的假设参数不能准确预测两次 load 组合；进一步加入 issue 间隔后，8-warp 留出验证仍不匹配。`tmem_parameter_inference.json` 保留失败结果。不能采用这些参数来调出接近实测的 FA 理论周期。
 
 待完成：以独立参数和真实缓冲生命周期构造完整循环依赖图，明确哪个回路决定周期，并与硬件资源下界取最大值。当前数值只用于约束模型，不宣称已完成全流水建模。
+
+## 补充：commit 频率不能解释主要吞吐差距
+
+`mma_commit_frequency.cu` 保持四条 K32 MMA 构成一个 K128 tile，分别测试每 batch 一次 commit、每 tile 一次和每 tile 三次 commit。barrier 的到达计数在计时区间外设置；每个输出都验证为 `iterations * batch * 128`。SASS 审计确认六个内核均保留四条循环内 MMA，数据为 `mma_commit_frequency_try0.*`。
+
+| 操作 | commit 方式 | batch=1 cycles/tile | batch=64 cycles/tile | batch=4/16/64 拟合服务斜率 |
+|---|---|---:|---:|---:|
+| QK SS | 每 batch 一次 | 672 | 262.500000 | 256 |
+| QK SS | 每 tile 一次 | 685 | 262.703125 | 256 |
+| QK SS | 每 tile 三次 | 689 | 262.765625 | 256 |
+| PV TS | 每 batch 一次 | 641 | 262.015625 | 256 |
+| PV TS | 每 tile 一次 | 658 | 262.281250 | 256 |
+| PV TS | 每 tile 三次 | 661 | 262.328125 | 256 |
+
+这个独立微基准没有显示 commit 频率导致 TC 稳态服务吞吐下降。它不能排除完整 FA 中 consumer 唤醒、操作数就绪和 producer 控制流造成的等待，也不是把完整 FA 的 commit 删除后得到的消融。
+
+## 补充：指令发射资源的约束
+
+`issue_resource_bound.py` 从同一 native A 臂 ResidualMask SASS 计算动态稳态路径长度，不读取 FA 时延或 TFLOPS。每个 warp、每个 tile 的最短路径分别为 G0=284、G1=273、correction 不 rescale=23、MMA controller=206 条。leader SM 的最低发射工作量因此为：
+
+```
+4 * (284 + 273 + 23) + 206 = 2526 warp instructions
+T_issue >= 2526 / 4 = 631.5 cycles
+```
+
+NCU 设备属性给出每 SM 最大 IPC=4、每 scheduler 最大 IPC=1。以上忽略 load warp、额外轮询、O rescale 等工作；还依赖所列谓词指令均消耗发射槽这一假设。
+
+如果 warp 采用固定 `warp_index % 4` 分配到 scheduler，则 warp 0/4/8/12 同时承载 G0、G1、correction 和 MMA，最忙 scheduler 的工作量为 **786 条，至少 786 cycles**，对应同频 dense peak 的 65.14%。但本机精确映射尚未独立验证，**786 是额外假设下的条件下界，不是已确定的 FA 周期**。不采用该映射假设时，只保留 631.5 的总资源约束。先前只模拟两个 softmax warp 的 scheduler 会漏掉其他角色的发射竞争。
+
+## 正在等待运行的补充实验
+
+- `mma_ready_handoff.cu`：producer 发出 1/2/4/8 条 K32 MMA，1/4/8 个 consumer warp 等待完成；只比较同一 SM 的时间戳，并逐元素检查输出。编译后的计时起点到第一条 MMA 之间仍有操作数准备指令，结果必须解释为组合跨度，不能直接称为纯 MMA latency。
+- `tmem_store_probe.cu`：独立测试 x2/x16/x64 store、wait、源寄存器覆盖的依赖链，审计保留目标 store 和等待。`fence_view_async_tmem_store` 实际包含 `tcgen05.wait::st.sync.aligned`，不能简单记为零成本。结果仍含循环和寄存器覆盖成本。
+- `b300_fa_role_delay`：同一二进制使用运行时参数，分别在 MMA、softmax、correction 的入口插入已审计的 clock 延迟；先检查精度与零延迟基线，再做同频敏感性实验。注入代码改变了整数指令调度和寄存器分配，不能忽略它与 native 的差异。native 中减少的 HFMA2 均为常量构造，核心 score 浮点运算及 TC/TMEM opcode 数保持不变。角色敏感性只验证依赖图，不作为理论 cycles 的拟合输入。
+
+上述三个实验由 `run_tail_calibrations.py` 串行执行。2026-11-28 01:03（北京时间）仍在等待其他 GPU 任务结束，尚无可接受的新测量结果。没有终止其他用户的进程。

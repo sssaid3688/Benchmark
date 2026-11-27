@@ -1,0 +1,147 @@
+{
+  "sha256": "9da8ff15e11a9745e2beaa2e56600bfeb1028ce94f02288a0eba6956b9a9ba25",
+  "kernels": {
+    "ResidualMask": {
+      "instructions": 4840,
+      "clock_reads": [
+        [
+          "0x2830",
+          "S2UR UR10, SR_CLOCKLO"
+        ],
+        [
+          "0x2870",
+          "S2UR UR9, SR_CLOCKLO"
+        ],
+        [
+          "0x7ee0",
+          "S2UR UR8, SR_CLOCKLO"
+        ],
+        [
+          "0x7f20",
+          "S2UR UR6, SR_CLOCKLO"
+        ],
+        [
+          "0x9e80",
+          "S2UR UR11, SR_CLOCKLO"
+        ],
+        [
+          "0x9ec0",
+          "S2UR UR7, SR_CLOCKLO"
+        ],
+        [
+          "0xb360",
+          "S2UR UR10, SR_CLOCKLO"
+        ],
+        [
+          "0xb380",
+          "S2UR UR4, SR_CLOCKLO"
+        ]
+      ],
+      "all_opcode_differences_from_native": {
+        "UISETP.GE.U32.AND": 4,
+        "LDL.64": -6,
+        "UISETP.NE.OR": 4,
+        "MOV": -192,
+        "BRA": 2,
+        "USHF.R.U32.HI": -11,
+        "USHF.L.U32": 2,
+        "MOV.SPILL": -11,
+        "UMOV": 11,
+        "BRA.U": 10,
+        "CS2R": -2,
+        "IMAD.MOV": 4,
+        "STL.64": -8,
+        "LEA": -26,
+        "IMAD": 24,
+        "IMAD.SHL.U32": 3,
+        "LDCU": 3,
+        "UIADD3": 3,
+        "UISETP.NE.AND": 4,
+        "VIADD": 14,
+        "SHF.L.U32": -3,
+        "USHF.R.S32.HI": 2,
+        "IADD3": -20,
+        "RPCMOV.32": -4,
+        "HFMA2": -59,
+        "R2UR": -63,
+        "IMAD.MOV.U32": 133,
+        "S2UR": -6,
+        "NOP": 16,
+        "LDL.LU.64": -2,
+        "IMAD.U32": 83,
+        "R2UR.FILL": -11,
+        "IMAD.IADD": 4,
+        "LDCU.64": 4,
+        "S2R": -2
+      },
+      "arithmetic_and_tensor_differences_from_native": {}
+    },
+    "NoMask": {
+      "instructions": 4240,
+      "clock_reads": [
+        [
+          "0x2830",
+          "S2UR UR10, SR_CLOCKLO"
+        ],
+        [
+          "0x2870",
+          "S2UR UR9, SR_CLOCKLO"
+        ],
+        [
+          "0x7ee0",
+          "S2UR UR8, SR_CLOCKLO"
+        ],
+        [
+          "0x7f20",
+          "S2UR UR6, SR_CLOCKLO"
+        ],
+        [
+          "0x9db0",
+          "S2UR UR8, SR_CLOCKLO"
+        ],
+        [
+          "0x9df0",
+          "S2UR UR5, SR_CLOCKLO"
+        ]
+      ],
+      "all_opcode_differences_from_native": {
+        "UISETP.GE.U32.AND": 3,
+        "LDL.64": -6,
+        "UISETP.NE.OR": 3,
+        "MOV": -187,
+        "BRA": 2,
+        "USHF.R.U32.HI": -11,
+        "USHF.L.U32": 2,
+        "MOV.SPILL": -11,
+        "UMOV": 11,
+        "BRA.U": 8,
+        "CS2R": 1,
+        "IMAD.MOV": 4,
+        "STL.64": -8,
+        "LEA": -17,
+        "IMAD": 16,
+        "IMAD.SHL.U32": 2,
+        "LDCU": 3,
+        "UIADD3": 2,
+        "UISETP.NE.AND": 3,
+        "VIADD": 11,
+        "SHF.L.U32": -2,
+        "USHF.R.S32.HI": 2,
+        "IADD3": -18,
+        "RPCMOV.32": -4,
+        "HFMA2": -58,
+        "R2UR": -64,
+        "IMAD.MOV.U32": 125,
+        "S2UR": -8,
+        "NOP": 12,
+        "LDL.LU.64": -2,
+        "IMAD.U32": 79,
+        "R2UR.FILL": -11,
+        "IMAD.IADD": 4,
+        "LDCU.64": 3,
+        "S2R": -1
+      },
+      "arithmetic_and_tensor_differences_from_native": {}
+    }
+  }
+}

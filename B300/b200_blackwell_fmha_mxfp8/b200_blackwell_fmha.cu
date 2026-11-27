@@ -1824,6 +1824,16 @@ int main_single(int argc, char const **args) {
   Options options;
 
   options.parse(argc, args);
+#if defined(MXFP8_ROLE_DELAY_PROBE)
+  unsigned cfg[2] = {0,0};
+  if (char const* v=std::getenv("FA_DELAY_ROLE")) cfg[0]=unsigned(std::strtoul(v,nullptr,10));
+  if (char const* v=std::getenv("FA_DELAY_CYCLES")) cfg[1]=unsigned(std::strtoul(v,nullptr,10));
+  if (cfg[0]>3 || cfg[1]>65536) { std::cerr<<"Invalid delay configuration"<<std::endl; return 2; }
+  cudaError_t delay_error=cudaMemcpyToSymbol(g_mxfp8_delay_cfg,cfg,sizeof(cfg));
+  if (delay_error!=cudaSuccess) { std::cerr<<cudaGetErrorString(delay_error)<<std::endl; return 2; }
+  std::cout<<"[ROLE_DELAY] role="<<cfg[0]<<" cycles="<<cfg[1]<<std::endl;
+#endif
+
 
   if (options.help) {
     options.print_usage(std::cout) << std::endl;

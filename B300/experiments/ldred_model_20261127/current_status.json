@@ -1,5 +1,5 @@
 {
-  "updated_unix": 1795796729.729075,
+  "updated_unix": 1795799098.284466,
   "priority_ablation": "complete",
   "accepted_runs": 36,
   "measured_samples": 360,
@@ -10,9 +10,20 @@
   "mma_calibration": "complete_try3",
   "full_fa_diagnostics": "complete_base_clock",
   "theoretical_model": "conditional_controller_704cycle_bound_only_full_recurrence_unfinished",
-  "checkpoint_commit": "0f35630d0",
+  "checkpoint_commit": "731d3e7b0",
   "barrier_handoff": "complete_try0",
   "mma_operand_feedback": "complete_try0_not_pure_1factor_ablation",
   "utccp_calibration": "complete_try0_composite",
-  "active_gpu_job": null
+  "active_gpu_job": "none_own_controller_waiting",
+  "new_calibration_text_backup": "remote_snapshot/calibration_20261128",
+  "mma_commit_frequency": "complete_try0_service_256_all_commit_frequencies",
+  "issue_resource_model": "631.5_unconditional_map_786_conditional_map_not_full_model",
+  "active_controller": {
+    "remote_pid": 4023156,
+    "exec_session": 29041,
+    "script": "run_tail_calibrations.py"
+  },
+  "mma_ready_handoff": "compiled_audited_waiting_idle_not_runtime_validated",
+  "tmem_store_probe": "compiled_audited_waiting_idle_not_runtime_validated",
+  "role_delay": "compiled_audited_waiting_idle_zero_baseline_required"
 }

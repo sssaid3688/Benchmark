@@ -19,3 +19,6 @@ experiment.patch
 unmasked_schedule.txt
 mma_read_feedback
 utccp_microbench
+mma_commit_frequency
+mma_ready_handoff
+tmem_store_probe

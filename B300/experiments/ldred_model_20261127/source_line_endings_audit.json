@@ -1,0 +1,20 @@
+[
+  {
+    "path": "B300/experiments/ldred_model_20261127/mma_commit_frequency.cu",
+    "before_sha256": "50fefccc51fae210f42f0771bab6c5c153161f039182fec0fa4dae1ed110986b",
+    "after_sha256": "4b4f0486937f2c56f0b1d10dcfd0bb1fbc094ec045c801f0db10f541f6430488",
+    "change": "CRLF to LF only; no code/token change; compiled binaries unchanged"
+  },
+  {
+    "path": "B300/experiments/ldred_model_20261127/mma_ready_handoff.cu",
+    "before_sha256": "82ba20108381649af30a37ed61e5844993f7566bc6635132f3f20eaca029ce9b",
+    "after_sha256": "527cde057217666ded700b3fbad649989bd71c49cd544e123c62bbfce2b9cfa4",
+    "change": "CRLF to LF only; no code/token change; compiled binaries unchanged"
+  },
+  {
+    "path": "B300/experiments/ldred_model_20261127/run_mma_commit_frequency.py",
+    "before_sha256": "1d68b6508d4e35cd1ea6c58f371dee475219e3bf318368187e591e58c65abf9a",
+    "after_sha256": "fc4462e53a5668db1e517706c8417b25b54847333c81ddc4c7208a745131ab27",
+    "change": "CRLF to LF only; no code/token change; compiled binaries unchanged"
+  }
+]

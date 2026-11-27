@@ -1,0 +1,1190 @@
+{
+  "cubin_sha256": "43bc73f77f0d76caaf734843e30b4b69b2e4b0eec40b5e049a24acb5caa4e58d",
+  "kernels": [
+    {
+      "name": "_Z11store_chainILi64EEvPjPmij",
+      "clocks": [
+        960,
+        2224
+      ],
+      "store": [
+        {
+          "pc": 2160,
+          "asm": "STTM.x64 tmem[UR4], R4",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 0,
+          "wait": 0
+        }
+      ],
+      "waiters": [
+        {
+          "pc": 992,
+          "asm": "UISETP.GE.AND UP0, UPT, UR4, 0x1, UPT",
+          "stall": 9,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 1
+        },
+        {
+          "pc": 1072,
+          "asm": "LEA R4, R9, UR5, 0x7",
+          "stall": 5,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 1
+        },
+        {
+          "pc": 2192,
+          "asm": "VIADD R4, R4, 0x1",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 1
+        }
+      ],
+      "backedge": [
+        2096,
+        2208
+      ],
+      "body": [
+        {
+          "pc": 976,
+          "asm": "LDCU UR4, c[0x0][0x390]",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 0,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 992,
+          "asm": "UISETP.GE.AND UP0, UPT, UR4, 0x1, UPT",
+          "stall": 9,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 1
+        },
+        {
+          "pc": 1008,
+          "asm": "BRA.U !UP0, 0x8b0",
+          "stall": 5,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1024,
+          "asm": "LDCU UR5, c[0x0][0x394]",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 0,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1040,
+          "asm": "UIADD3 UR4, UPT, UPT, -UR4, URZ, URZ",
+          "stall": 6,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1056,
+          "asm": "IMAD.U32 R68, RZ, RZ, UR4",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1072,
+          "asm": "LEA R4, R9, UR5, 0x7",
+          "stall": 5,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 1
+        },
+        {
+          "pc": 1088,
+          "asm": "VIADD R67, R4.reuse, 0x3f",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1104,
+          "asm": "VIADD R66, R4.reuse, 0x3e",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1120,
+          "asm": "VIADD R62, R4.reuse, 0x3a",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1136,
+          "asm": "VIADD R56, R4.reuse, 0x34",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1152,
+          "asm": "VIADD R55, R4.reuse, 0x33",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1168,
+          "asm": "VIADD R54, R4, 0x32",
+          "stall": 2,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1184,
+          "asm": "VIADD R53, R4.reuse, 0x31",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1200,
+          "asm": "VIADD R52, R4.reuse, 0x30",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1216,
+          "asm": "VIADD R51, R4.reuse, 0x2f",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1232,
+          "asm": "VIADD R50, R4.reuse, 0x2e",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1248,
+          "asm": "VIADD R49, R4.reuse, 0x2d",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1264,
+          "asm": "VIADD R48, R4, 0x2c",
+          "stall": 2,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1280,
+          "asm": "VIADD R47, R4.reuse, 0x2b",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1296,
+          "asm": "VIADD R46, R4.reuse, 0x2a",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1312,
+          "asm": "VIADD R45, R4.reuse, 0x29",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1328,
+          "asm": "VIADD R44, R4.reuse, 0x28",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1344,
+          "asm": "VIADD R43, R4.reuse, 0x27",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1360,
+          "asm": "VIADD R42, R4, 0x26",
+          "stall": 2,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1376,
+          "asm": "VIADD R41, R4.reuse, 0x25",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1392,
+          "asm": "VIADD R40, R4.reuse, 0x24",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1408,
+          "asm": "VIADD R39, R4.reuse, 0x23",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1424,
+          "asm": "VIADD R38, R4.reuse, 0x22",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1440,
+          "asm": "VIADD R37, R4.reuse, 0x21",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1456,
+          "asm": "VIADD R36, R4, 0x20",
+          "stall": 2,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1472,
+          "asm": "VIADD R35, R4.reuse, 0x1f",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1488,
+          "asm": "VIADD R34, R4.reuse, 0x1e",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1504,
+          "asm": "VIADD R33, R4.reuse, 0x1d",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1520,
+          "asm": "VIADD R32, R4.reuse, 0x1c",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1536,
+          "asm": "VIADD R31, R4.reuse, 0x1b",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1552,
+          "asm": "VIADD R30, R4, 0x1a",
+          "stall": 2,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1568,
+          "asm": "VIADD R27, R4.reuse, 0x17",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1584,
+          "asm": "VIADD R26, R4.reuse, 0x16",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1600,
+          "asm": "VIADD R25, R4.reuse, 0x15",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1616,
+          "asm": "VIADD R24, R4.reuse, 0x14",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1632,
+          "asm": "VIADD R23, R4.reuse, 0x13",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1648,
+          "asm": "VIADD R22, R4, 0x12",
+          "stall": 2,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1664,
+          "asm": "VIADD R21, R4.reuse, 0x11",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1680,
+          "asm": "VIADD R20, R4.reuse, 0x10",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1696,
+          "asm": "VIADD R19, R4.reuse, 0xf",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1712,
+          "asm": "VIADD R18, R4.reuse, 0xe",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1728,
+          "asm": "VIADD R17, R4.reuse, 0xd",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1744,
+          "asm": "VIADD R16, R4, 0xc",
+          "stall": 2,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1760,
+          "asm": "VIADD R15, R4.reuse, 0xb",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1776,
+          "asm": "VIADD R14, R4.reuse, 0xa",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1792,
+          "asm": "VIADD R11, R4.reuse, 0x7",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1808,
+          "asm": "VIADD R10, R4.reuse, 0x6",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1824,
+          "asm": "VIADD R9, R4.reuse, 0x5",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1840,
+          "asm": "VIADD R8, R4, 0x4",
+          "stall": 2,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1856,
+          "asm": "VIADD R7, R4.reuse, 0x3",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1872,
+          "asm": "VIADD R6, R4.reuse, 0x2",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1888,
+          "asm": "VIADD R5, R4.reuse, 0x1",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1904,
+          "asm": "VIADD R12, R4.reuse, 0x8",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1920,
+          "asm": "VIADD R13, R4.reuse, 0x9",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1936,
+          "asm": "VIADD R29, R4, 0x19",
+          "stall": 2,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1952,
+          "asm": "VIADD R61, R4.reuse, 0x39",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1968,
+          "asm": "VIADD R65, R4.reuse, 0x3d",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1984,
+          "asm": "VIADD R64, R4.reuse, 0x3c",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 2000,
+          "asm": "VIADD R63, R4.reuse, 0x3b",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 2016,
+          "asm": "VIADD R60, R4.reuse, 0x38",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 2032,
+          "asm": "VIADD R28, R4, 0x18",
+          "stall": 2,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 2048,
+          "asm": "VIADD R58, R4.reuse, 0x36",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 2064,
+          "asm": "VIADD R59, R4.reuse, 0x37",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 2080,
+          "asm": "VIADD R57, R4, 0x35",
+          "stall": 7,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 2096,
+          "asm": "VIADD R68, R68, 0x1",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 2112,
+          "asm": "WARPSYNC.ALL",
+          "stall": 5,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 2128,
+          "asm": "R2UR UR4, R0",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 2144,
+          "asm": "ISETP.NE.AND P1, PT, R68, RZ, PT",
+          "stall": 11,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 2160,
+          "asm": "STTM.x64 tmem[UR4], R4",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 0,
+          "wait": 0
+        },
+        {
+          "pc": 2176,
+          "asm": "FENCE.VIEW.ASYNC.T",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 1,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 2192,
+          "asm": "VIADD R4, R4, 0x1",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 1
+        },
+        {
+          "pc": 2208,
+          "asm": "@P1 BRA 0x830",
+          "stall": 6,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 2
+        }
+      ]
+    },
+    {
+      "name": "_Z11store_chainILi16EEvPjPmij",
+      "clocks": [
+        992,
+        1440
+      ],
+      "store": [
+        {
+          "pc": 1376,
+          "asm": "STTM.x16 tmem[UR4], R4",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 0,
+          "wait": 0
+        }
+      ],
+      "waiters": [
+        {
+          "pc": 1408,
+          "asm": "VIADD R4, R4, 0x1",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 1
+        }
+      ],
+      "backedge": [
+        1312,
+        1424
+      ],
+      "body": [
+        {
+          "pc": 1008,
+          "asm": "UISETP.GE.AND UP0, UPT, UR4, 0x1, UPT",
+          "stall": 9,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1024,
+          "asm": "BRA.U !UP0, 0x5a0",
+          "stall": 5,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1040,
+          "asm": "UIADD3 UR4, UPT, UPT, -UR4, URZ, URZ",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1056,
+          "asm": "VIADD R19, R4.reuse, 0xf",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1072,
+          "asm": "VIADD R18, R4.reuse, 0xe",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1088,
+          "asm": "VIADD R17, R4.reuse, 0xd",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1104,
+          "asm": "IMAD.U32 R21, RZ, RZ, UR4",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1120,
+          "asm": "VIADD R16, R4.reuse, 0xc",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1136,
+          "asm": "VIADD R15, R4, 0xb",
+          "stall": 2,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1152,
+          "asm": "VIADD R14, R4.reuse, 0xa",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1168,
+          "asm": "VIADD R13, R4.reuse, 0x9",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1184,
+          "asm": "VIADD R12, R4.reuse, 0x8",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1200,
+          "asm": "VIADD R11, R4.reuse, 0x7",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1216,
+          "asm": "VIADD R10, R4.reuse, 0x6",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1232,
+          "asm": "VIADD R9, R4, 0x5",
+          "stall": 2,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1248,
+          "asm": "VIADD R8, R4.reuse, 0x4",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1264,
+          "asm": "VIADD R7, R4.reuse, 0x3",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1280,
+          "asm": "VIADD R6, R4.reuse, 0x2",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1296,
+          "asm": "VIADD R5, R4, 0x1",
+          "stall": 7,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1312,
+          "asm": "VIADD R21, R21, 0x1",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1328,
+          "asm": "WARPSYNC.ALL",
+          "stall": 5,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1344,
+          "asm": "R2UR UR4, R3",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1360,
+          "asm": "ISETP.NE.AND P1, PT, R21, RZ, PT",
+          "stall": 11,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1376,
+          "asm": "STTM.x16 tmem[UR4], R4",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 0,
+          "wait": 0
+        },
+        {
+          "pc": 1392,
+          "asm": "FENCE.VIEW.ASYNC.T",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 1,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1408,
+          "asm": "VIADD R4, R4, 0x1",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 1
+        },
+        {
+          "pc": 1424,
+          "asm": "@P1 BRA 0x520",
+          "stall": 6,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 2
+        }
+      ]
+    },
+    {
+      "name": "_Z11store_chainILi2EEvPjPmij",
+      "clocks": [
+        992,
+        1216
+      ],
+      "store": [
+        {
+          "pc": 1152,
+          "asm": "STTM.x2 tmem[UR4], R6",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 0,
+          "wait": 2
+        }
+      ],
+      "waiters": [
+        {
+          "pc": 1184,
+          "asm": "VIADD R6, R6, 0x1",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 1
+        }
+      ],
+      "backedge": [
+        1088,
+        1200
+      ],
+      "body": [
+        {
+          "pc": 1008,
+          "asm": "UISETP.GE.AND UP0, UPT, UR4, 0x1, UPT",
+          "stall": 9,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1024,
+          "asm": "BRA.U !UP0, 0x4c0",
+          "stall": 5,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1040,
+          "asm": "UIADD3 UR4, UPT, UPT, -UR4, URZ, URZ",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1056,
+          "asm": "VIADD R7, R6, 0x1",
+          "stall": 5,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1072,
+          "asm": "IMAD.U32 R8, RZ, RZ, UR4",
+          "stall": 7,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1088,
+          "asm": "VIADD R8, R8, 0x1",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1104,
+          "asm": "WARPSYNC.ALL",
+          "stall": 5,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1120,
+          "asm": "R2UR UR4, R10",
+          "stall": 2,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1136,
+          "asm": "ISETP.NE.AND P1, PT, R8, RZ, PT",
+          "stall": 11,
+          "yield": 0,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1152,
+          "asm": "STTM.x2 tmem[UR4], R6",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 0,
+          "wait": 2
+        },
+        {
+          "pc": 1168,
+          "asm": "FENCE.VIEW.ASYNC.T",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 1,
+          "rdbar": 7,
+          "wait": 0
+        },
+        {
+          "pc": 1184,
+          "asm": "VIADD R6, R6, 0x1",
+          "stall": 1,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 1
+        },
+        {
+          "pc": 1200,
+          "asm": "@P1 BRA 0x440",
+          "stall": 6,
+          "yield": 1,
+          "wrbar": 7,
+          "rdbar": 7,
+          "wait": 0
+        }
+      ]
+    }
+  ]
+}

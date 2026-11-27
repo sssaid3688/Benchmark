@@ -1,0 +1,349 @@
+{
+  "sha256": "a8e0492ebe04bbcc8ed6ac5db225a7f59e95aeeeb1e65880c61fd998f76b25e1",
+  "kernels": [
+    {
+      "name": "_Z9mma_probeILi128ELb1ELi8EEvPfPyiih",
+      "commands": 8,
+      "clocks": [
+        [
+          "0x2960",
+          "CS2R R8, SR_CLOCKLO"
+        ],
+        [
+          "0x2970",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x29d0",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x2b70",
+          "CS2R R12, SR_CLOCKLO"
+        ],
+        [
+          "0x2cd0",
+          "CS2R R10, SR_CLOCKLO"
+        ]
+      ],
+      "mma": [
+        [
+          "0x2ab0",
+          "UTCQMMA.2CTA tmem[UR33], gdesc[UR20], tmem[UR32], tmem[UR4], idesc[UR5], tmem[UR22], UPT"
+        ],
+        [
+          "0x2ac0",
+          "UTCQMMA.2CTA tmem[UR34], gdesc[UR18], tmem[UR32], tmem[UR6], idesc[UR7], tmem[UR24], UPT"
+        ],
+        [
+          "0x2ae0",
+          "UTCQMMA.2CTA tmem[UR35], gdesc[UR16], tmem[UR32], tmem[UR8], idesc[UR9], tmem[UR26], UPT"
+        ],
+        [
+          "0x2af0",
+          "UTCQMMA.2CTA tmem[UR36], gdesc[UR12], tmem[UR32], tmem[UR10], idesc[UR11], tmem[UR28], UPT"
+        ],
+        [
+          "0x2b00",
+          "UTCQMMA.2CTA tmem[UR33], gdesc[UR20], tmem[UR32], tmem[UR4], idesc[UR5], tmem[UR22], UPT"
+        ],
+        [
+          "0x2b10",
+          "UTCQMMA.2CTA tmem[UR34], gdesc[UR18], tmem[UR32], tmem[UR6], idesc[UR7], tmem[UR24], UPT"
+        ],
+        [
+          "0x2b20",
+          "UTCQMMA.2CTA tmem[UR35], gdesc[UR16], tmem[UR32], tmem[UR8], idesc[UR9], tmem[UR26], UPT"
+        ],
+        [
+          "0x2b30",
+          "UTCQMMA.2CTA tmem[UR36], gdesc[UR12], tmem[UR32], tmem[UR10], idesc[UR11], tmem[UR28], UPT"
+        ]
+      ]
+    },
+    {
+      "name": "_Z9mma_probeILi128ELb1ELi4EEvPfPyiih",
+      "commands": 4,
+      "clocks": [
+        [
+          "0x2920",
+          "CS2R R8, SR_CLOCKLO"
+        ],
+        [
+          "0x2930",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x2990",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x2b30",
+          "CS2R R12, SR_CLOCKLO"
+        ],
+        [
+          "0x2c90",
+          "CS2R R10, SR_CLOCKLO"
+        ]
+      ],
+      "mma": [
+        [
+          "0x2aa0",
+          "UTCQMMA.2CTA tmem[UR32], gdesc[UR18], tmem[UR31], tmem[UR4], idesc[UR5], tmem[UR28], UPT"
+        ],
+        [
+          "0x2ab0",
+          "UTCQMMA.2CTA tmem[UR33], gdesc[UR16], tmem[UR31], tmem[UR6], idesc[UR7], tmem[UR22], UPT"
+        ],
+        [
+          "0x2ad0",
+          "UTCQMMA.2CTA tmem[UR34], gdesc[UR14], tmem[UR31], tmem[UR8], idesc[UR9], tmem[UR24], UPT"
+        ],
+        [
+          "0x2b00",
+          "UTCQMMA.2CTA tmem[UR35], gdesc[UR12], tmem[UR31], tmem[UR10], idesc[UR11], tmem[UR26], UPT"
+        ]
+      ]
+    },
+    {
+      "name": "_Z9mma_probeILi128ELb1ELi2EEvPfPyiih",
+      "commands": 2,
+      "clocks": [
+        [
+          "0x2820",
+          "CS2R R8, SR_CLOCKLO"
+        ],
+        [
+          "0x2830",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x2890",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x2990",
+          "CS2R R12, SR_CLOCKLO"
+        ],
+        [
+          "0x2af0",
+          "CS2R R10, SR_CLOCKLO"
+        ]
+      ],
+      "mma": [
+        [
+          "0x2950",
+          "UTCQMMA.2CTA tmem[UR21], gdesc[UR10], tmem[UR13], tmem[UR4], idesc[UR5], tmem[UR16], UPT"
+        ],
+        [
+          "0x2960",
+          "UTCQMMA.2CTA tmem[UR20], gdesc[UR8], tmem[UR13], tmem[UR6], idesc[UR7], tmem[UR18], UPT"
+        ]
+      ]
+    },
+    {
+      "name": "_Z9mma_probeILi128ELb1ELi1EEvPfPyiih",
+      "commands": 1,
+      "clocks": [
+        [
+          "0x2780",
+          "CS2R R8, SR_CLOCKLO"
+        ],
+        [
+          "0x2790",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x27f0",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x28c0",
+          "CS2R R12, SR_CLOCKLO"
+        ],
+        [
+          "0x2a20",
+          "CS2R R10, SR_CLOCKLO"
+        ]
+      ],
+      "mma": [
+        [
+          "0x2890",
+          "UTCQMMA.2CTA tmem[UR14], gdesc[UR6], tmem[UR9], tmem[UR4], idesc[UR5], tmem[UR12], UPT"
+        ]
+      ]
+    },
+    {
+      "name": "_Z9mma_probeILi128ELb0ELi8EEvPfPyiih",
+      "commands": 8,
+      "clocks": [
+        [
+          "0x2cf0",
+          "CS2R R8, SR_CLOCKLO"
+        ],
+        [
+          "0x2d00",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x2d60",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x2ed0",
+          "CS2R R12, SR_CLOCKLO"
+        ],
+        [
+          "0x3030",
+          "CS2R R10, SR_CLOCKLO"
+        ]
+      ],
+      "mma": [
+        [
+          "0x2e10",
+          "UTCQMMA.2CTA gdesc[UR30], gdesc[UR32], tmem[UR39], tmem[UR4], idesc[UR5], tmem[UR18], UPT"
+        ],
+        [
+          "0x2e20",
+          "UTCQMMA.2CTA gdesc[UR26], gdesc[UR34], tmem[UR39], tmem[UR6], idesc[UR7], tmem[UR20], UPT"
+        ],
+        [
+          "0x2e40",
+          "UTCQMMA.2CTA gdesc[UR28], gdesc[UR36], tmem[UR39], tmem[UR8], idesc[UR9], tmem[UR22], UPT"
+        ],
+        [
+          "0x2e50",
+          "UTCQMMA.2CTA gdesc[UR12], gdesc[UR14], tmem[UR39], tmem[UR10], idesc[UR11], tmem[UR24], UPT"
+        ],
+        [
+          "0x2e60",
+          "UTCQMMA.2CTA gdesc[UR30], gdesc[UR32], tmem[UR39], tmem[UR4], idesc[UR5], tmem[UR18], UPT"
+        ],
+        [
+          "0x2e70",
+          "UTCQMMA.2CTA gdesc[UR26], gdesc[UR34], tmem[UR39], tmem[UR6], idesc[UR7], tmem[UR20], UPT"
+        ],
+        [
+          "0x2e80",
+          "UTCQMMA.2CTA gdesc[UR28], gdesc[UR36], tmem[UR39], tmem[UR8], idesc[UR9], tmem[UR22], UPT"
+        ],
+        [
+          "0x2e90",
+          "UTCQMMA.2CTA gdesc[UR12], gdesc[UR14], tmem[UR39], tmem[UR10], idesc[UR11], tmem[UR24], UPT"
+        ]
+      ]
+    },
+    {
+      "name": "_Z9mma_probeILi128ELb0ELi4EEvPfPyiih",
+      "commands": 4,
+      "clocks": [
+        [
+          "0x2c70",
+          "CS2R R6, SR_CLOCKLO"
+        ],
+        [
+          "0x2c80",
+          "CS2R R8, SR_CLOCKLO"
+        ],
+        [
+          "0x2ce0",
+          "CS2R R8, SR_CLOCKLO"
+        ],
+        [
+          "0x2e80",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x2ff0",
+          "CS2R R8, SR_CLOCKLO"
+        ]
+      ],
+      "mma": [
+        [
+          "0x2df0",
+          "UTCQMMA.2CTA gdesc[UR18], gdesc[UR26], tmem[UR38], tmem[UR4], idesc[UR5], tmem[UR30], UPT"
+        ],
+        [
+          "0x2e00",
+          "UTCQMMA.2CTA gdesc[UR16], gdesc[UR24], tmem[UR38], tmem[UR6], idesc[UR7], tmem[UR32], UPT"
+        ],
+        [
+          "0x2e20",
+          "UTCQMMA.2CTA gdesc[UR14], gdesc[UR22], tmem[UR38], tmem[UR8], idesc[UR9], tmem[UR34], UPT"
+        ],
+        [
+          "0x2e50",
+          "UTCQMMA.2CTA gdesc[UR12], gdesc[UR20], tmem[UR38], tmem[UR10], idesc[UR11], tmem[UR36], UPT"
+        ]
+      ]
+    },
+    {
+      "name": "_Z9mma_probeILi128ELb0ELi2EEvPfPyiih",
+      "commands": 2,
+      "clocks": [
+        [
+          "0x2af0",
+          "CS2R R8, SR_CLOCKLO"
+        ],
+        [
+          "0x2b00",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x2b60",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x2c80",
+          "CS2R R12, SR_CLOCKLO"
+        ],
+        [
+          "0x2de0",
+          "CS2R R10, SR_CLOCKLO"
+        ]
+      ],
+      "mma": [
+        [
+          "0x2c20",
+          "UTCQMMA.2CTA gdesc[UR16], gdesc[UR12], tmem[UR24], tmem[UR4], idesc[UR5], tmem[UR20], UPT"
+        ],
+        [
+          "0x2c50",
+          "UTCQMMA.2CTA gdesc[UR14], gdesc[UR10], tmem[UR24], tmem[UR6], idesc[UR7], tmem[UR22], UPT"
+        ]
+      ]
+    },
+    {
+      "name": "_Z9mma_probeILi128ELb0ELi1EEvPfPyiih",
+      "commands": 1,
+      "clocks": [
+        [
+          "0x2a50",
+          "CS2R R8, SR_CLOCKLO"
+        ],
+        [
+          "0x2a60",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x2ac0",
+          "CS2R R10, SR_CLOCKLO"
+        ],
+        [
+          "0x2ba0",
+          "CS2R R12, SR_CLOCKLO"
+        ],
+        [
+          "0x2d00",
+          "CS2R R10, SR_CLOCKLO"
+        ]
+      ],
+      "mma": [
+        [
+          "0x2b70",
+          "UTCQMMA.2CTA gdesc[UR10], gdesc[UR8], tmem[UR16], tmem[UR4], idesc[UR5], tmem[UR14], UPT"
+        ]
+      ]
+    }
+  ]
+}

@@ -451,6 +451,8 @@ __device__ unsigned long long g_tl_pv[64][8];
 __device__ unsigned long long g_tl_sm[2][64][8];
 #endif
 
+#include "../role_delay_probe.hpp"
+
 namespace cutlass::fmha::collective {
 
 using namespace cute;
@@ -1861,6 +1863,9 @@ struct Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8 {
       pipeline_kv.consumer_wait(pipeline_kv_consumer_state);
 #endif
       MXFP8_TL_QK(k, 1);
+#if defined(MXFP8_ROLE_DELAY_PROBE)
+      mxfp8_role_delay(1);  // MMA controller, after K is ready
+#endif
       ++pipeline_kv_consumer_state;
 
 #if defined(MXFP8_2SM_N128SINGLE)
@@ -2266,6 +2271,9 @@ struct Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8 {
     MXFP8_TL_SM(stage, timeline_tile, 0);  // S-ready wait begin
     pipeline_s.consumer_wait(pipeline_s_consumer_state);
     MXFP8_TL_SM(stage, timeline_tile, 1);  // S-ready wait end
+#if defined(MXFP8_ROLE_DELAY_PROBE)
+    mxfp8_role_delay(2);  // both softmax groups, after S is ready
+#endif
 #endif
 
     // read all of S from tmem into reg mem
@@ -4647,6 +4655,9 @@ struct Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8 {
           ? uint32_t(TmemAllocation::O1) : uint32_t(TmemAllocation::O0);
 #endif
       pipeline_o.consumer_wait(pipeline_o_consumer_state);
+#if defined(MXFP8_ROLE_DELAY_PROBE)
+      mxfp8_role_delay(3);  // correction, after O is ready
+#endif
 #if defined(MXFP8_2SM_BEACON)
       if (cute::elect_one_sync()) { unsigned _r=cute::block_rank_in_cluster(); if(_r<4){ atomicMax(&g_bcn[_r*16+7], 3u); __threadfence_system(); } }   // [2SM] corr: past loop PipelineO wait
 #endif

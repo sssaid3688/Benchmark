@@ -292,6 +292,16 @@ if(NOT WIN32 AND (NOT (CMAKE_CXX_COMPILER_ID MATCHES "Clang")) AND (CUTLASS_NVCC
       target_compile_options(${LDRED_TARGET} PRIVATE $<$<COMPILE_LANGUAGE:CUDA>:-lineinfo>)
     endforeach()
 
+    cutlass_add_executable(b300_fa_role_delay b200_blackwell_fmha.cu)
+    target_link_libraries(b300_fa_role_delay PRIVATE CUTLASS cutlass_tools_util_includes cuda nvidia-ml)
+    target_include_directories(b300_fa_role_delay PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
+    target_compile_definitions(b300_fa_role_delay PRIVATE
+      ${OP6_FA4_MUFU_NO_E2RSF_DEFS}
+      MXFP8_FA4_MUFU_SPLIT MXFP8_FA4_MUFU_BEGIN_PAIR=4
+      MXFP8_FA4_MUFU_END_PAIR=28 MXFP8_FA4_MUFU_PERIOD=4 MXFP8_FA4_MUFU_SLOT=0
+      MXFP8_NVML_ENERGY MXFP8_AB_OUTPUT_DIGEST MXFP8_ROLE_DELAY_PROBE)
+    target_compile_options(b300_fa_role_delay PRIVATE $<$<COMPILE_LANGUAGE:CUDA>:-lineinfo>)
+
     # WITH-EXP (full softmax, exp kept) + stage each SF to TMEM ONCE then reuse.
     # Isolates the pure per-tile UTCCP staging cost on the real (exp-present) baseline.
     set(WITHEXP_SFINCE_TARGET op6static2sm_no_e2rsf_fa4mufu_sfonce_b200_blackwell_fmha_${PREC})

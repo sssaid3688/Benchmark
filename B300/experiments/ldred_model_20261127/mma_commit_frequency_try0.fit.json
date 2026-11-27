@@ -1,0 +1,1514 @@
+[
+  {
+    "slope": 672.0,
+    "intercept": 100.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      672.0,
+      672.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "commits_per_tile": 0,
+    "batch": 1,
+    "input_points": [
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 8,
+        "min_cycles": 5476,
+        "median_cycles": 5476
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 32,
+        "min_cycles": 21604,
+        "median_cycles": 21604
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 128,
+        "min_cycles": 86116,
+        "median_cycles": 86116
+      }
+    ],
+    "cycles_per_k128_tile": 672.0,
+    "median_fit": {
+      "slope": 672.0,
+      "intercept": 100.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        672.0,
+        672.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 1440.0,
+    "intercept": 100.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      1440.0,
+      1440.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "commits_per_tile": 0,
+    "batch": 4,
+    "input_points": [
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 8,
+        "min_cycles": 11620,
+        "median_cycles": 11620
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 32,
+        "min_cycles": 46180,
+        "median_cycles": 46180
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 128,
+        "min_cycles": 184420,
+        "median_cycles": 184420
+      }
+    ],
+    "cycles_per_k128_tile": 360.0,
+    "median_fit": {
+      "slope": 1440.0,
+      "intercept": 100.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        1440.0,
+        1440.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 4512.0,
+    "intercept": 100.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      4512.0,
+      4512.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "commits_per_tile": 0,
+    "batch": 16,
+    "input_points": [
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 8,
+        "min_cycles": 36196,
+        "median_cycles": 36196
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 32,
+        "min_cycles": 144484,
+        "median_cycles": 144484
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 128,
+        "min_cycles": 577636,
+        "median_cycles": 577636
+      }
+    ],
+    "cycles_per_k128_tile": 282.0,
+    "median_fit": {
+      "slope": 4512.0,
+      "intercept": 100.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        4512.0,
+        4512.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 16800.0,
+    "intercept": 100.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      16800.0,
+      16800.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "commits_per_tile": 0,
+    "batch": 64,
+    "input_points": [
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 8,
+        "min_cycles": 134500,
+        "median_cycles": 134500
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 32,
+        "min_cycles": 537700,
+        "median_cycles": 537700
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 128,
+        "min_cycles": 2150500,
+        "median_cycles": 2150500
+      }
+    ],
+    "cycles_per_k128_tile": 262.5,
+    "median_fit": {
+      "slope": 16800.0,
+      "intercept": 100.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        16800.0,
+        16800.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 685.0,
+    "intercept": 32.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      685.0,
+      685.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "commits_per_tile": 1,
+    "batch": 1,
+    "input_points": [
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 8,
+        "min_cycles": 5512,
+        "median_cycles": 5512
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 32,
+        "min_cycles": 21952,
+        "median_cycles": 21952
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 128,
+        "min_cycles": 87712,
+        "median_cycles": 87712
+      }
+    ],
+    "cycles_per_k128_tile": 685.0,
+    "median_fit": {
+      "slope": 685.0,
+      "intercept": 32.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        685.0,
+        685.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 1453.0,
+    "intercept": 32.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      1453.0,
+      1453.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "commits_per_tile": 1,
+    "batch": 4,
+    "input_points": [
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 8,
+        "min_cycles": 11656,
+        "median_cycles": 11656
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 32,
+        "min_cycles": 46528,
+        "median_cycles": 46528
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 128,
+        "min_cycles": 186016,
+        "median_cycles": 186016
+      }
+    ],
+    "cycles_per_k128_tile": 363.25,
+    "median_fit": {
+      "slope": 1453.0,
+      "intercept": 32.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        1453.0,
+        1453.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 4525.0,
+    "intercept": 32.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      4525.0,
+      4525.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "commits_per_tile": 1,
+    "batch": 16,
+    "input_points": [
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 8,
+        "min_cycles": 36232,
+        "median_cycles": 36232
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 32,
+        "min_cycles": 144832,
+        "median_cycles": 144832
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 128,
+        "min_cycles": 579232,
+        "median_cycles": 579232
+      }
+    ],
+    "cycles_per_k128_tile": 282.8125,
+    "median_fit": {
+      "slope": 4525.0,
+      "intercept": 32.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        4525.0,
+        4525.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 16813.0,
+    "intercept": 32.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      16813.0,
+      16813.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "commits_per_tile": 1,
+    "batch": 64,
+    "input_points": [
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 8,
+        "min_cycles": 134536,
+        "median_cycles": 134536
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 32,
+        "min_cycles": 538048,
+        "median_cycles": 538048
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 128,
+        "min_cycles": 2152096,
+        "median_cycles": 2152096
+      }
+    ],
+    "cycles_per_k128_tile": 262.703125,
+    "median_fit": {
+      "slope": 16813.0,
+      "intercept": 32.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        16813.0,
+        16813.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 689.0,
+    "intercept": 46.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      689.0,
+      689.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "commits_per_tile": 3,
+    "batch": 1,
+    "input_points": [
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 8,
+        "min_cycles": 5558,
+        "median_cycles": 5558
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 32,
+        "min_cycles": 22094,
+        "median_cycles": 22094
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 128,
+        "min_cycles": 88238,
+        "median_cycles": 88238
+      }
+    ],
+    "cycles_per_k128_tile": 689.0,
+    "median_fit": {
+      "slope": 689.0,
+      "intercept": 46.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        689.0,
+        689.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 1457.0,
+    "intercept": 32.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      1457.0,
+      1457.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "commits_per_tile": 3,
+    "batch": 4,
+    "input_points": [
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 8,
+        "min_cycles": 11688,
+        "median_cycles": 11688
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 32,
+        "min_cycles": 46656,
+        "median_cycles": 46656
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 128,
+        "min_cycles": 186528,
+        "median_cycles": 186528
+      }
+    ],
+    "cycles_per_k128_tile": 364.25,
+    "median_fit": {
+      "slope": 1457.0,
+      "intercept": 32.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        1457.0,
+        1457.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 4529.0,
+    "intercept": 32.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      4529.0,
+      4529.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "commits_per_tile": 3,
+    "batch": 16,
+    "input_points": [
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 8,
+        "min_cycles": 36264,
+        "median_cycles": 36264
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 32,
+        "min_cycles": 144960,
+        "median_cycles": 144960
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 128,
+        "min_cycles": 579744,
+        "median_cycles": 579744
+      }
+    ],
+    "cycles_per_k128_tile": 283.0625,
+    "median_fit": {
+      "slope": 4529.0,
+      "intercept": 32.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        4529.0,
+        4529.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 16817.0,
+    "intercept": 32.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      16817.0,
+      16817.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "commits_per_tile": 3,
+    "batch": 64,
+    "input_points": [
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 8,
+        "min_cycles": 134568,
+        "median_cycles": 134568
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 32,
+        "min_cycles": 538176,
+        "median_cycles": 538176
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 128,
+        "min_cycles": 2152608,
+        "median_cycles": 2152608
+      }
+    ],
+    "cycles_per_k128_tile": 262.765625,
+    "median_fit": {
+      "slope": 16817.0,
+      "intercept": 32.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        16817.0,
+        16817.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 641.0,
+    "intercept": 87.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      641.0,
+      641.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "commits_per_tile": 0,
+    "batch": 1,
+    "input_points": [
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 8,
+        "min_cycles": 5215,
+        "median_cycles": 5215
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 32,
+        "min_cycles": 20599,
+        "median_cycles": 20599
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 128,
+        "min_cycles": 82135,
+        "median_cycles": 82135
+      }
+    ],
+    "cycles_per_k128_tile": 641.0,
+    "median_fit": {
+      "slope": 641.0,
+      "intercept": 87.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        641.0,
+        641.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 1409.0,
+    "intercept": 74.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      1409.0,
+      1409.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "commits_per_tile": 0,
+    "batch": 4,
+    "input_points": [
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 8,
+        "min_cycles": 11346,
+        "median_cycles": 11346
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 32,
+        "min_cycles": 45162,
+        "median_cycles": 45162
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 128,
+        "min_cycles": 180426,
+        "median_cycles": 180426
+      }
+    ],
+    "cycles_per_k128_tile": 352.25,
+    "median_fit": {
+      "slope": 1409.0,
+      "intercept": 74.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        1409.0,
+        1409.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 4481.0,
+    "intercept": 74.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      4481.0,
+      4481.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "commits_per_tile": 0,
+    "batch": 16,
+    "input_points": [
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 8,
+        "min_cycles": 35922,
+        "median_cycles": 35922
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 32,
+        "min_cycles": 143466,
+        "median_cycles": 143466
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 128,
+        "min_cycles": 573642,
+        "median_cycles": 573642
+      }
+    ],
+    "cycles_per_k128_tile": 280.0625,
+    "median_fit": {
+      "slope": 4481.0,
+      "intercept": 74.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        4481.0,
+        4481.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 16769.0,
+    "intercept": 74.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      16769.0,
+      16769.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "commits_per_tile": 0,
+    "batch": 64,
+    "input_points": [
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 8,
+        "min_cycles": 134226,
+        "median_cycles": 134226
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 32,
+        "min_cycles": 536682,
+        "median_cycles": 536682
+      },
+      {
+        "commits_per_tile": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 128,
+        "min_cycles": 2146506,
+        "median_cycles": 2146506
+      }
+    ],
+    "cycles_per_k128_tile": 262.015625,
+    "median_fit": {
+      "slope": 16769.0,
+      "intercept": 74.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        16769.0,
+        16769.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 658.0,
+    "intercept": 39.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      658.0,
+      658.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "commits_per_tile": 1,
+    "batch": 1,
+    "input_points": [
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 8,
+        "min_cycles": 5303,
+        "median_cycles": 5303
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 32,
+        "min_cycles": 21095,
+        "median_cycles": 21095
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 128,
+        "min_cycles": 84263,
+        "median_cycles": 84263
+      }
+    ],
+    "cycles_per_k128_tile": 658.0,
+    "median_fit": {
+      "slope": 658.0,
+      "intercept": 39.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        658.0,
+        658.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 1426.0,
+    "intercept": 10.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      1426.0,
+      1426.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "commits_per_tile": 1,
+    "batch": 4,
+    "input_points": [
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 8,
+        "min_cycles": 11418,
+        "median_cycles": 11418
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 32,
+        "min_cycles": 45642,
+        "median_cycles": 45642
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 128,
+        "min_cycles": 182538,
+        "median_cycles": 182538
+      }
+    ],
+    "cycles_per_k128_tile": 356.5,
+    "median_fit": {
+      "slope": 1426.0,
+      "intercept": 10.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        1426.0,
+        1426.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 4498.0,
+    "intercept": 10.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      4498.0,
+      4498.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "commits_per_tile": 1,
+    "batch": 16,
+    "input_points": [
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 8,
+        "min_cycles": 35994,
+        "median_cycles": 35994
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 32,
+        "min_cycles": 143946,
+        "median_cycles": 143946
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 128,
+        "min_cycles": 575754,
+        "median_cycles": 575754
+      }
+    ],
+    "cycles_per_k128_tile": 281.125,
+    "median_fit": {
+      "slope": 4498.0,
+      "intercept": 10.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        4498.0,
+        4498.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 16786.0,
+    "intercept": 10.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      16786.0,
+      16786.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "commits_per_tile": 1,
+    "batch": 64,
+    "input_points": [
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 8,
+        "min_cycles": 134298,
+        "median_cycles": 134298
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 32,
+        "min_cycles": 537162,
+        "median_cycles": 537162
+      },
+      {
+        "commits_per_tile": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 128,
+        "min_cycles": 2148618,
+        "median_cycles": 2148618
+      }
+    ],
+    "cycles_per_k128_tile": 262.28125,
+    "median_fit": {
+      "slope": 16786.0,
+      "intercept": 10.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        16786.0,
+        16786.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 661.0,
+    "intercept": 47.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      661.0,
+      661.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "commits_per_tile": 3,
+    "batch": 1,
+    "input_points": [
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 8,
+        "min_cycles": 5335,
+        "median_cycles": 5335
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 32,
+        "min_cycles": 21199,
+        "median_cycles": 21199
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 128,
+        "min_cycles": 84655,
+        "median_cycles": 84655
+      }
+    ],
+    "cycles_per_k128_tile": 661.0,
+    "median_fit": {
+      "slope": 661.0,
+      "intercept": 47.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        661.0,
+        661.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 1429.0,
+    "intercept": 10.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      1429.0,
+      1429.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "commits_per_tile": 3,
+    "batch": 4,
+    "input_points": [
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 8,
+        "min_cycles": 11442,
+        "median_cycles": 11442
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 32,
+        "min_cycles": 45738,
+        "median_cycles": 45738
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 128,
+        "min_cycles": 182922,
+        "median_cycles": 182922
+      }
+    ],
+    "cycles_per_k128_tile": 357.25,
+    "median_fit": {
+      "slope": 1429.0,
+      "intercept": 10.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        1429.0,
+        1429.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 4501.0,
+    "intercept": 10.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      4501.0,
+      4501.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "commits_per_tile": 3,
+    "batch": 16,
+    "input_points": [
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 8,
+        "min_cycles": 36018,
+        "median_cycles": 36018
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 32,
+        "min_cycles": 144042,
+        "median_cycles": 144042
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 128,
+        "min_cycles": 576138,
+        "median_cycles": 576138
+      }
+    ],
+    "cycles_per_k128_tile": 281.3125,
+    "median_fit": {
+      "slope": 4501.0,
+      "intercept": 10.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        4501.0,
+        4501.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  },
+  {
+    "slope": 16789.0,
+    "intercept": 10.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      16789.0,
+      16789.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "commits_per_tile": 3,
+    "batch": 64,
+    "input_points": [
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 8,
+        "min_cycles": 134322,
+        "median_cycles": 134322
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 32,
+        "min_cycles": 537258,
+        "median_cycles": 537258
+      },
+      {
+        "commits_per_tile": 3,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 128,
+        "min_cycles": 2149002,
+        "median_cycles": 2149002
+      }
+    ],
+    "cycles_per_k128_tile": 262.328125,
+    "median_fit": {
+      "slope": 16789.0,
+      "intercept": 10.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        16789.0,
+        16789.0
+      ]
+    },
+    "interpretation": "batch MMA + commit/complete wait/control; throughput asymptote is batch-slope, not FA cycles"
+  }
+]
