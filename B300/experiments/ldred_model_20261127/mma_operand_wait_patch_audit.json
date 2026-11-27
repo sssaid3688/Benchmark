@@ -1,0 +1,102 @@
+{
+  "early_sha256": "982e69e1a31f721cd21e5fdaf6212b0fef1d13920140fb99b7d62062a8828691",
+  "wait_sha256": "37357d245fb87ea0d1066033a6924aba520ade59055b52d4903f2c3a92e790d4",
+  "changed_bytes": 8,
+  "changes": [
+    {
+      "function": "_Z17mma_operand_probeILi128ELb1ELi8EEvPfPyPjiiih",
+      "first_mma_pc": "0x2f00",
+      "last_mma_pc": "0x2f70",
+      "clock_pc": "0x2f90",
+      "read_tag": 1,
+      "wait_mask_before": 0,
+      "wait_mask_after": 2,
+      "file_offset": 1067056,
+      "first_clock_to_mma_encoded": 1
+    },
+    {
+      "function": "_Z17mma_operand_probeILi128ELb1ELi4EEvPfPyPjiiih",
+      "first_mma_pc": "0x2ee0",
+      "last_mma_pc": "0x2f30",
+      "clock_pc": "0x2f50",
+      "read_tag": 1,
+      "wait_mask_before": 0,
+      "wait_mask_after": 2,
+      "file_offset": 1093360,
+      "first_clock_to_mma_encoded": 1
+    },
+    {
+      "function": "_Z17mma_operand_probeILi128ELb1ELi2EEvPfPyPjiiih",
+      "first_mma_pc": "0x2d80",
+      "last_mma_pc": "0x2d90",
+      "clock_pc": "0x2db0",
+      "read_tag": 1,
+      "wait_mask_before": 0,
+      "wait_mask_after": 2,
+      "file_offset": 1119312,
+      "first_clock_to_mma_encoded": 1
+    },
+    {
+      "function": "_Z17mma_operand_probeILi128ELb1ELi1EEvPfPyPjiiih",
+      "first_mma_pc": "0x2cc0",
+      "last_mma_pc": "0x2cc0",
+      "clock_pc": "0x2ce0",
+      "read_tag": 0,
+      "wait_mask_before": 0,
+      "wait_mask_after": 1,
+      "file_offset": 1144960,
+      "first_clock_to_mma_encoded": 1
+    },
+    {
+      "function": "_Z17mma_operand_probeILi128ELb0ELi8EEvPfPyPjiiih",
+      "first_mma_pc": "0x3220",
+      "last_mma_pc": "0x32a0",
+      "clock_pc": "0x32c0",
+      "read_tag": 1,
+      "wait_mask_before": 0,
+      "wait_mask_after": 2,
+      "file_offset": 1172192,
+      "first_clock_to_mma_encoded": 1
+    },
+    {
+      "function": "_Z17mma_operand_probeILi128ELb0ELi4EEvPfPyPjiiih",
+      "first_mma_pc": "0x3180",
+      "last_mma_pc": "0x3250",
+      "clock_pc": "0x3270",
+      "read_tag": 0,
+      "wait_mask_before": 0,
+      "wait_mask_after": 1,
+      "file_offset": 1199376,
+      "first_clock_to_mma_encoded": 1
+    },
+    {
+      "function": "_Z17mma_operand_probeILi128ELb0ELi2EEvPfPyPjiiih",
+      "first_mma_pc": "0x3040",
+      "last_mma_pc": "0x3050",
+      "clock_pc": "0x3070",
+      "read_tag": 0,
+      "wait_mask_before": 0,
+      "wait_mask_after": 1,
+      "file_offset": 1226128,
+      "first_clock_to_mma_encoded": 1
+    },
+    {
+      "function": "_Z17mma_operand_probeILi128ELb0ELi1EEvPfPyPjiiih",
+      "first_mma_pc": "0x2f70",
+      "last_mma_pc": "0x2f70",
+      "clock_pc": "0x2f90",
+      "read_tag": 0,
+      "wait_mask_before": 0,
+      "wait_mask_after": 1,
+      "file_offset": 1252528,
+      "first_clock_to_mma_encoded": 1
+    }
+  ],
+  "interpretation": "Read-scoreboard release of the last MMA in the group. Not accumulator completion; early control and full-output validation are required.",
+  "limits": [
+    "Earlier untagged MMAs are not assigned new scoreboard controls",
+    "A tag can aggregate multiple prior MMA reads as in native code",
+    "No claim of a universal issue-relative read latency before command-count comparison",
+    "Actual loaded native boundary must still be checked"
+  ]
+}

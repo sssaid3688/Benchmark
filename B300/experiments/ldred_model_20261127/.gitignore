@@ -43,3 +43,15 @@ barrier_handoff_boundary
 ncu_tmem_boundary_*.source.csv
 ncu_handoff_boundary_*.source.csv
 ncu_model_instruction_source.csv
+
+mma_return_probe
+mma_return_boundary
+mma_operand_probe
+mma_operand_boundary
+mma_operand_wait
+cp_operand_probe
+cp_operand_boundary
+cp_operand_wait
+ncu_mma_return_*.source.csv
+ncu_mma_operand_*.source.csv
+ncu_cp_operand_*.source.csv

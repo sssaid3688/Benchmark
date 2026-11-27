@@ -77,6 +77,17 @@ def build(parameters):
                                    else parameters['tmem_load_result'])
                     elif origin['asm'].startswith('FENCE.VIEW.ASYNC.T'):
                         latency = parameters['store_wait_result']
+                elif kind == 'rdbar':
+                    if 'UTCQMMA' in origin['asm']:
+                        latency = parameters.get('mma_operand_read', 0)
+                    elif 'UTCCP' in origin['asm']:
+                        latency = parameters.get('cp_operand_read', 0)
+                        # Each pair has mutually exclusive UP predicates.
+                        # Use the EARLIER possible issuer as an optimistic
+                        # bound, not the last syntactic scoreboard setter.
+                        earlier = {0x29b0: 0x29a0, 0x2f20: 0x2f10}.get(origin['pc'])
+                        if earlier is not None:
+                            origin = next(i for i in path if i['pc'] == earlier)
                 # A zero-latency edge adds no information beyond program order.
                 if latency:
                     add(node(role, origin['pc']), node(role, ins['pc']),
@@ -278,6 +289,8 @@ if __name__ == '__main__':
     ap.add_argument('--stats-load-result', type=int, default=0)
     ap.add_argument('--score-pair-result', type=int, default=0)
     ap.add_argument('--store-wait-result', type=int, default=0)
+    ap.add_argument('--mma-operand-read', type=int, default=0)
+    ap.add_argument('--cp-operand-read', type=int, default=0)
     ap.add_argument('--output', default='pipeline_cycle_bound.json')
     args = ap.parse_args()
     parameters = dict(ready_check=61, shuffle=26, k32_service=64,
@@ -285,6 +298,8 @@ if __name__ == '__main__':
                       cross_role_handoff=args.handoff, named_barrier_tail=args.named_tail,
                       tmem_load_result=args.load_result, stats_load_result=args.stats_load_result,
                       score_pair_result=args.score_pair_result,
+                      mma_operand_read=args.mma_operand_read,
+                      cp_operand_read=args.cp_operand_read,
                       store_wait_result=args.store_wait_result)
     if args.local_handoff is not None:
         parameters['local_role_handoff'] = args.local_handoff

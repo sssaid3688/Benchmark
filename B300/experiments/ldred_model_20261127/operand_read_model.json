@@ -1,0 +1,173 @@
+{
+  "mma": {
+    "status": "isolated single-command read-scoreboard completion verified",
+    "conditional_single_command_read_release_cycles": 15,
+    "source_sha256": "8646192ce3a042035c3db4f2cbb2fc1fa34417309ce24ba7d047ee70643e17ea",
+    "patched_binary_sha256": "37357d245fb87ea0d1066033a6924aba520ade59055b52d4903f2c3a92e790d4",
+    "loaded_kernels": [
+      {
+        "ts": 1,
+        "commands": 8,
+        "loaded_region_matches": true,
+        "each_target_executions": 128,
+        "first_clock_to_target_encoded": 1
+      },
+      {
+        "ts": 1,
+        "commands": 4,
+        "loaded_region_matches": true,
+        "each_target_executions": 128,
+        "first_clock_to_target_encoded": 1
+      },
+      {
+        "ts": 1,
+        "commands": 2,
+        "loaded_region_matches": true,
+        "each_target_executions": 128,
+        "first_clock_to_target_encoded": 1
+      },
+      {
+        "ts": 1,
+        "commands": 1,
+        "loaded_region_matches": true,
+        "each_target_executions": 128,
+        "first_clock_to_target_encoded": 1
+      },
+      {
+        "ts": 0,
+        "commands": 8,
+        "loaded_region_matches": true,
+        "each_target_executions": 128,
+        "first_clock_to_target_encoded": 1
+      },
+      {
+        "ts": 0,
+        "commands": 4,
+        "loaded_region_matches": true,
+        "each_target_executions": 128,
+        "first_clock_to_target_encoded": 1
+      },
+      {
+        "ts": 0,
+        "commands": 2,
+        "loaded_region_matches": true,
+        "each_target_executions": 128,
+        "first_clock_to_target_encoded": 1
+      },
+      {
+        "ts": 0,
+        "commands": 1,
+        "loaded_region_matches": true,
+        "each_target_executions": 128,
+        "first_clock_to_target_encoded": 1
+      }
+    ],
+    "values": [
+      {
+        "ts": 0,
+        "commands": 1,
+        "early_span": 3,
+        "wait_span": 16,
+        "wait_median": 16,
+        "wait_p90": 16
+      },
+      {
+        "ts": 0,
+        "commands": 2,
+        "early_span": 4,
+        "wait_span": 23,
+        "wait_median": 23,
+        "wait_p90": 23
+      },
+      {
+        "ts": 0,
+        "commands": 4,
+        "early_span": 38,
+        "wait_span": 51,
+        "wait_median": 51,
+        "wait_p90": 51
+      },
+      {
+        "ts": 0,
+        "commands": 8,
+        "early_span": 42,
+        "wait_span": 70,
+        "wait_median": 70,
+        "wait_p90": 70
+      },
+      {
+        "ts": 1,
+        "commands": 1,
+        "early_span": 3,
+        "wait_span": 16,
+        "wait_median": 16,
+        "wait_p90": 16
+      },
+      {
+        "ts": 1,
+        "commands": 2,
+        "early_span": 4,
+        "wait_span": 23,
+        "wait_median": 23,
+        "wait_p90": 23
+      },
+      {
+        "ts": 1,
+        "commands": 4,
+        "early_span": 8,
+        "wait_span": 37,
+        "wait_median": 37,
+        "wait_p90": 37
+      },
+      {
+        "ts": 1,
+        "commands": 8,
+        "early_span": 41,
+        "wait_span": 69,
+        "wait_median": 69,
+        "wait_p90": 69
+      }
+    ],
+    "limits": [
+      "Same-SM timestamp offset cancellation and start-to-command encoded1 are assumed",
+      "Only the single-command value is transferred as an optimistic latency",
+      "Burst commands exhibit queueing; fixed15/12 is not a complete burst model",
+      "For MMA: n2/n4 TS suggests a7-cycle frontend interval, but n8 has extra4 cycles; do not promote a universal7-cycle model",
+      "The full TC completion and return wait lies after the measured second timestamp",
+      "No profiling time and no FA elapsed cycles were used"
+    ]
+  },
+  "cp": {
+    "status": "isolated single-command read-scoreboard completion verified",
+    "conditional_single_command_read_release_cycles": 12,
+    "source_sha256": "b9e48ffad927ff5b556ce5fc7d6c78c30070f2f37798beb8c4d0dd6b76f19a24",
+    "patched_binary_sha256": "182320ec47b599848bff38e81a24345c8c655f504a924ee7a704018011f9b56e",
+    "loaded_kernels": [
+      {
+        "ts": 0,
+        "commands": 1,
+        "loaded_region_matches": true,
+        "each_target_executions": 128,
+        "first_clock_to_target_encoded": 1
+      }
+    ],
+    "values": [
+      {
+        "ts": 0,
+        "commands": 1,
+        "early_span": 3,
+        "wait_span": 13,
+        "wait_median": 13,
+        "wait_p90": 13
+      }
+    ],
+    "limits": [
+      "Same-SM timestamp offset cancellation and start-to-command encoded1 are assumed",
+      "Only the single-command value is transferred as an optimistic latency",
+      "Burst commands exhibit queueing; fixed15/12 is not a complete burst model",
+      "For MMA: n2/n4 TS suggests a7-cycle frontend interval, but n8 has extra4 cycles; do not promote a universal7-cycle model",
+      "The full TC completion and return wait lies after the measured second timestamp",
+      "No profiling time and no FA elapsed cycles were used"
+    ]
+  }
+}

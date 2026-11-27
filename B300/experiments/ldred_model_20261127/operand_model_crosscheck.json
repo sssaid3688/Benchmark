@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "independent_linear_controller": 767,
+  "max_cycle_graph": 767,
+  "encoded": 470,
+  "ready_wait_extra": 234,
+  "mma_read_extra": 49,
+  "cp_read_extra": 14,
+  "mutually_exclusive_copy_bound": "earliest possible issuer"
+}

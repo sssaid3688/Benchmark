@@ -5,7 +5,7 @@
     "flops_per_sm_tile": 8388608,
     "tensor_resource_cycles": 512.0,
     "score_ex2_resource_cycles": 416.0,
-    "controller_recurrence_bound_cycles": 704.0,
+    "controller_recurrence_bound_cycles": 767.0,
     "independent_recurrence_parameters": {
       "ready_check": 61,
       "shuffle": 26,
@@ -17,6 +17,8 @@
       "tmem_load_result": 28,
       "stats_load_result": 11,
       "score_pair_result": 46,
+      "mma_operand_read": 15,
+      "cp_operand_read": 12,
       "store_wait_result": 0,
       "local_role_handoff": 38
     },

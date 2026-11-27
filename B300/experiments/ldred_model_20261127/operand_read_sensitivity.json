@@ -1,0 +1,2051 @@
+{
+  "status": "UNVALIDATED sensitivity; read latencies are hypotheses, not measurements",
+  "rows": [
+    {
+      "mma_read_hypothesis": 0,
+      "cp_read_hypothesis": 0,
+      "controller_cycles": 704,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 0,
+      "cp_read_hypothesis": 8,
+      "controller_cycles": 714,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 0,
+      "cp_read_hypothesis": 16,
+      "controller_cycles": 730,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 0,
+      "cp_read_hypothesis": 32,
+      "controller_cycles": 762,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 4,
+      "cp_read_hypothesis": 0,
+      "controller_cycles": 709,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 1
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 2
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 2
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 4,
+      "cp_read_hypothesis": 8,
+      "controller_cycles": 719,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 1
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 2
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 2
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 4,
+      "cp_read_hypothesis": 16,
+      "controller_cycles": 735,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 1
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 2
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 2
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 4,
+      "cp_read_hypothesis": 32,
+      "controller_cycles": 767,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 1
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 2
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 2
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 8,
+      "cp_read_hypothesis": 0,
+      "controller_cycles": 725,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 6
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 6
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 4
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 8,
+      "cp_read_hypothesis": 8,
+      "controller_cycles": 735,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 6
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 6
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 4
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 8,
+      "cp_read_hypothesis": 16,
+      "controller_cycles": 751,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 6
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 6
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 4
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 8,
+      "cp_read_hypothesis": 32,
+      "controller_cycles": 783,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 6
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 6
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 4
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 16,
+      "cp_read_hypothesis": 0,
+      "controller_cycles": 757,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 14
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 14
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 12
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 16,
+      "cp_read_hypothesis": 8,
+      "controller_cycles": 767,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 14
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 14
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 12
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 16,
+      "cp_read_hypothesis": 16,
+      "controller_cycles": 783,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 14
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 14
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 12
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 16,
+      "cp_read_hypothesis": 32,
+      "controller_cycles": 815,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 14
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 14
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 12
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 32,
+      "cp_read_hypothesis": 0,
+      "controller_cycles": 821,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 30
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 30
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 28
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 32,
+      "cp_read_hypothesis": 8,
+      "controller_cycles": 831,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 30
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 30
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 28
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 32,
+      "cp_read_hypothesis": 16,
+      "controller_cycles": 847,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 30
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 30
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 28
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 32,
+      "cp_read_hypothesis": 32,
+      "controller_cycles": 879,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 30
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 30
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 28
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 64,
+      "cp_read_hypothesis": 0,
+      "controller_cycles": 949,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 61
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 62
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 62
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 60
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 64,
+      "cp_read_hypothesis": 8,
+      "controller_cycles": 959,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 5
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 61
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 62
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 62
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 60
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 64,
+      "cp_read_hypothesis": 16,
+      "controller_cycles": 975,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 13
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 61
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 62
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 62
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 60
+        }
+      ]
+    },
+    {
+      "mma_read_hypothesis": 64,
+      "cp_read_hypothesis": 32,
+      "controller_cycles": 1007,
+      "gaps": [
+        {
+          "wait_pc": "0x2880",
+          "origin": {
+            "pc": "0x2870",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x29d0",
+          "origin": {
+            "pc": "0x29b0",
+            "kind": "read",
+            "asm": "@UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1a0], gdesc[UR18]"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x2e20",
+          "origin": {
+            "pc": "0x2e00",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12"
+          },
+          "extra": 57
+        },
+        {
+          "wait_pc": "0x2f40",
+          "origin": {
+            "pc": "0x2f20",
+            "kind": "read",
+            "asm": "@!UP1 UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR14]"
+          },
+          "extra": 29
+        },
+        {
+          "wait_pc": "0x2f70",
+          "origin": {
+            "pc": "0x2f60",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x2fb0",
+          "origin": {
+            "pc": "0x2fa0",
+            "kind": "write",
+            "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8"
+          },
+          "extra": 59
+        },
+        {
+          "wait_pc": "0x3410",
+          "origin": {
+            "pc": "0x33f0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR46], gdesc[UR74], tmem[UR11], tmem[UR60], idesc[UR61], tmem[UR12], UP4"
+          },
+          "extra": 61
+        },
+        {
+          "wait_pc": "0x3440",
+          "origin": {
+            "pc": "0x3430",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR59], gdesc[UR68], tmem[UR9], tmem[UR12], idesc[UR13], tmem[UR18], UPT"
+          },
+          "extra": 62
+        },
+        {
+          "wait_pc": "0x3480",
+          "origin": {
+            "pc": "0x3470",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR56], gdesc[UR70], tmem[UR7], tmem[UR12], idesc[UR13], tmem[UR16], UPT"
+          },
+          "extra": 62
+        },
+        {
+          "wait_pc": "0x3500",
+          "origin": {
+            "pc": "0x34c0",
+            "kind": "read",
+            "asm": "UTCQMMA.2CTA tmem[UR53], gdesc[UR72], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR14], UPT"
+          },
+          "extra": 60
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "No FA timing is used to select a parameter",
+    "MMA operand-read release may depend on backend queue state; a fixed issue-relative latency may be inadequate",
+    "UTCCP throughput does not identify its operand-read completion latency",
+    "Original model sets these read scoreboards to zero; this audit identifies which missing mechanism to calibrate next"
+  ]
+}

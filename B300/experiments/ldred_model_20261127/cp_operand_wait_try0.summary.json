@@ -1,0 +1,16 @@
+[
+  {
+    "ts": 0,
+    "commands": 1,
+    "consumers": 1,
+    "mode": 2,
+    "samples": 472,
+    "min": 13,
+    "median": 13,
+    "p90": 13,
+    "max": 13,
+    "registers": 24,
+    "static_smem": 16412,
+    "dynamic_smem": 163220
+  }
+]

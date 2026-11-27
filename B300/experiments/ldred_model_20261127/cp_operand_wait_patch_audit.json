@@ -1,0 +1,25 @@
+{
+  "early_sha256": "b1cfbb73f963306ca2338c5a08fb5eb9ba0fd624bf4f1499beadbef6b6994e15",
+  "wait_sha256": "182320ec47b599848bff38e81a24345c8c655f504a924ee7a704018011f9b56e",
+  "changed_bytes": 1,
+  "changes": [
+    {
+      "function": "_Z16cp_operand_probeILi128ELb0ELi1EEvPfPyPjiiih",
+      "first_mma_pc": "0x2c10",
+      "last_mma_pc": "0x2c10",
+      "clock_pc": "0x2c30",
+      "read_tag": 0,
+      "wait_mask_before": 0,
+      "wait_mask_after": 1,
+      "file_offset": 663056,
+      "first_clock_to_mma_encoded": 1
+    }
+  ],
+  "interpretation": "Read-scoreboard release of the last MMA in the group. Not accumulator completion; early control and full-output validation are required.",
+  "limits": [
+    "Earlier untagged MMAs are not assigned new scoreboard controls",
+    "A tag can aggregate multiple prior MMA reads as in native code",
+    "No claim of a universal issue-relative read latency before command-count comparison",
+    "Actual loaded native boundary must still be checked"
+  ]
+}

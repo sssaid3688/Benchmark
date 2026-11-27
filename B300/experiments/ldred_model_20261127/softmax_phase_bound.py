@@ -11,13 +11,16 @@ import json
 import ortools
 from ortools.sat.python import cp_model
 from pipeline_cycle_bound import ROOT, build
-from pipeline_issue_solver import port_interval
+from pipeline_modulo_solver import reservations
 
 
-def phase_graph():
+def phase_graph(extra_parameters=None):
     parameters=dict(ready_check=61,shuffle=26,k32_service=64,
         qk_completion_tail=0,pv_completion_tail=0,cross_role_handoff=0,
         named_barrier_tail=0,tmem_load_result=0,stats_load_result=0,store_wait_result=0)
+    if extra_parameters:
+        assert set(extra_parameters)<= {"tmem_load_result","score_pair_result","local_role_handoff","named_barrier_tail"}
+        parameters.update(extra_parameters)
     all_nodes,all_edges=build(parameters)
     nodes={n:v for n,v in all_nodes.items() if v['role'] in ('g0','g1')}
     # The phase starts after BAR(k). Instructions after BAR belong to k;
@@ -28,7 +31,7 @@ def phase_graph():
     return parameters,nodes,edges
 
 
-def greedy(nodes,edges,ports):
+def greedy(nodes,edges,ports,coupled=False):
     outgoing=defaultdict(list);degree={n:0 for n in nodes};earliest={n:0 for n in nodes}
     for e in edges:
         outgoing[e.src].append(e);degree[e.dst]+=1
@@ -36,13 +39,12 @@ def greedy(nodes,edges,ports):
     while ready:
         candidates=[]
         for n in ready:
-            port,width=port_interval(nodes[n]['asm'])
-            at=max(earliest[n],resources['issue'])
-            if ports and port:at=max(at,resources[port])
-            candidates.append((at,n,port,width))
-        at,n,port,width=min(candidates);ready.remove(n);times[n]=at
+            req=reservations(nodes[n]['asm'],coupled) if ports else []
+            at=max([earliest[n],resources['issue']]+[resources[port] for port,width in req])
+            candidates.append((at,n,req))
+        at,n,req=min(candidates);ready.remove(n);times[n]=at
         resources['issue']=at+1
-        if ports and port:resources[port]=at+width
+        for port,width in req:resources[port]=at+width
         for e in outgoing[n]:
             earliest[e.dst]=max(earliest[e.dst],at+e.cycles);degree[e.dst]-=1
             if not degree[e.dst]:ready.add(e.dst)
@@ -50,16 +52,16 @@ def greedy(nodes,edges,ports):
     return times
 
 
-def solve(seconds,ports):
-    params,nodes,edges=phase_graph();model=cp_model.CpModel()
-    hint=greedy(nodes,edges,ports)
+def solve(seconds,ports,coupled=False,extra_parameters=None):
+    params,nodes,edges=phase_graph(extra_parameters);model=cp_model.CpModel()
+    hint=greedy(nodes,edges,ports,coupled)
     hint_finish=max(hint['g0:9c20'],hint['g1:9c20'])+1
     times={n:model.new_int_var(0,hint_finish,n) for n in nodes}
     resources=defaultdict(list)
     for n,t in times.items():
         resources['issue'].append(model.new_fixed_size_interval_var(t,1,'issue/'+n))
-        port,width=port_interval(nodes[n]['asm'])
-        if ports and port:resources[port].append(model.new_fixed_size_interval_var(t,width,port+'/'+n))
+        for port,width in reservations(nodes[n]['asm'],coupled) if ports else []:
+            resources[port].append(model.new_fixed_size_interval_var(t,width,port+'/'+n))
     for e in edges:model.add(times[e.dst]>=times[e.src]+e.cycles)
     for intervals in resources.values():model.add_no_overlap(intervals)
     finish=model.new_int_var(0,hint_finish,'finish')
@@ -71,7 +73,7 @@ def solve(seconds,ports):
     solver.parameters.num_search_workers=4;solver.parameters.random_seed=1963
     status=solver.solve(model);feasible=status in (cp_model.OPTIMAL,cp_model.FEASIBLE)
     result=dict(status=solver.status_name(status),ortools_version=ortools.__version__,
-        parameters=params,ports=ports,phase_instructions=len(nodes),phase_edges=len(edges),
+        parameters=params,ports=ports,coupled_packed_max=coupled,phase_instructions=len(nodes),phase_edges=len(edges),
         conditional_lower_bound=solver.best_objective_bound,
         feasible_phase_cycles=solver.objective_value if feasible else None,
         initial_hint=hint_finish,wall_seconds=solver.wall_time,response=solver.response_stats(),
@@ -86,8 +88,9 @@ def solve(seconds,ports):
         for e in edges:assert got[e.dst]>=got[e.src]+e.cycles
         check=defaultdict(list)
         for n,at in got.items():
-            check['issue'].append((at,at+1));port,width=port_interval(nodes[n]['asm'])
-            if ports and port:check[port].append((at,at+width))
+            check['issue'].append((at,at+1))
+            for port,width in reservations(nodes[n]['asm'],coupled) if ports else []:
+                check[port].append((at,at+width))
         for vals in check.values():
             vals.sort();assert all(a[1]<=b[0] for a,b in zip(vals,vals[1:]))
         result['timeline']=got
@@ -97,6 +100,12 @@ def solve(seconds,ports):
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('--seconds',type=float,default=45)
     ap.add_argument('--ports',action='store_true');ap.add_argument('--output',default='softmax_phase_bound.json')
-    args=ap.parse_args();result=solve(args.seconds,args.ports)
+    ap.add_argument('--load-result',type=int,default=0)
+    ap.add_argument('--score-pair-result',type=int,default=0)
+    ap.add_argument('--local-handoff',type=int,default=0)
+    ap.add_argument('--coupled-packed-max',action='store_true')
+    args=ap.parse_args()
+    extra=dict(tmem_load_result=args.load_result,score_pair_result=args.score_pair_result,local_role_handoff=args.local_handoff)
+    result=solve(args.seconds,args.ports,args.coupled_packed_max,extra)
     (ROOT/args.output).write_text(json.dumps(result,indent=2))
     print(json.dumps({k:v for k,v in result.items() if k not in ('timeline','response')},indent=2))

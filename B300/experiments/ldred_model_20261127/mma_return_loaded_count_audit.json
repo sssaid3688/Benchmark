@@ -1,0 +1,82 @@
+{
+  "status": "loaded SASS and exact deterministic dynamic-count audit passed",
+  "profile_mode": 2,
+  "profile_consumers_per_cta": 1,
+  "rounds": 128,
+  "kernels": [
+    {
+      "ts": 0,
+      "commands": 1,
+      "mma_count": 1,
+      "each_mma_executions": 128,
+      "return_pc": "0x31d0",
+      "return_warp_executions": 256,
+      "return_predicated_threads": 8192
+    },
+    {
+      "ts": 0,
+      "commands": 2,
+      "mma_count": 2,
+      "each_mma_executions": 128,
+      "return_pc": "0x32b0",
+      "return_warp_executions": 256,
+      "return_predicated_threads": 8192
+    },
+    {
+      "ts": 0,
+      "commands": 4,
+      "mma_count": 4,
+      "each_mma_executions": 128,
+      "return_pc": "0x3510",
+      "return_warp_executions": 256,
+      "return_predicated_threads": 8192
+    },
+    {
+      "ts": 0,
+      "commands": 8,
+      "mma_count": 8,
+      "each_mma_executions": 128,
+      "return_pc": "0x3550",
+      "return_warp_executions": 256,
+      "return_predicated_threads": 8192
+    },
+    {
+      "ts": 1,
+      "commands": 1,
+      "mma_count": 1,
+      "each_mma_executions": 128,
+      "return_pc": "0x2f20",
+      "return_warp_executions": 256,
+      "return_predicated_threads": 8192
+    },
+    {
+      "ts": 1,
+      "commands": 2,
+      "mma_count": 2,
+      "each_mma_executions": 128,
+      "return_pc": "0x2ff0",
+      "return_warp_executions": 256,
+      "return_predicated_threads": 8192
+    },
+    {
+      "ts": 1,
+      "commands": 4,
+      "mma_count": 4,
+      "each_mma_executions": 128,
+      "return_pc": "0x3240",
+      "return_warp_executions": 256,
+      "return_predicated_threads": 8192
+    },
+    {
+      "ts": 1,
+      "commands": 8,
+      "mma_count": 8,
+      "each_mma_executions": 128,
+      "return_pc": "0x3250",
+      "return_warp_executions": 256,
+      "return_predicated_threads": 8192
+    }
+  ],
+  "source_sha256": "e357405dcb83fa1b32ecaa5d7886b74f820e72df615fdbbde2090fdd454a9af3",
+  "timing_used": false
+}

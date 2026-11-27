@@ -1,0 +1,69 @@
+{
+  "original_sha256": "de4734dd90f82a1b84fd705b30a64d814ff3d4c7cf5a42725ba8f22a2495bd47",
+  "patched_sha256": "b1cfbb73f963306ca2338c5a08fb5eb9ba0fd624bf4f1499beadbef6b6994e15",
+  "operation": "Rotate one original CS2R clock behind straight-line setup, immediately before first MMA",
+  "changed_functions": [
+    {
+      "function": "_Z16cp_operand_probeILi128ELb0ELi1EEvPfPyPjiiih",
+      "old_clock_pc": "0x2bf0",
+      "new_clock_pc": "0x2c00",
+      "first_mma_pc": "0x2c10",
+      "file_offset": 662992,
+      "bytes": 32,
+      "region_before": [
+        {
+          "pc": "0x2bf0",
+          "asm": "CS2R R4, SR_CLOCKLO"
+        },
+        {
+          "pc": "0x2c00",
+          "asm": "UMOV UR5, 0x4008"
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0xca0",
+        "0x5540",
+        "0x5560",
+        "0x5590",
+        "0x680",
+        "0xbd0",
+        "0x2770",
+        "0x2a50",
+        "0x2fd0",
+        "0x52d0",
+        "0x5410",
+        "0x5650",
+        "0x5930",
+        "0x5d00",
+        "0x5fa0",
+        "0x400",
+        "0x620",
+        "0x8c0",
+        "0x8e0",
+        "0xa70",
+        "0xa90",
+        "0xb50",
+        "0x2d10",
+        "0x2e80",
+        "0x2eb0",
+        "0x5670",
+        "0x5750",
+        "0x5b40",
+        "0x5b90",
+        "0x53a0",
+        "0x5660"
+      ]
+    }
+  ],
+  "computational_instruction_order_preserved": true,
+  "all_other_file_bytes_unchanged": true,
+  "text_relocations_empty": true,
+  "runtime_metadata_offsets_unmoved": true,
+  "limitations": [
+    "Debug line mappings for moved setup instructions are stale; use raw PC/SASS only",
+    "Independent calibration binary only, production FA untouched",
+    "Actual loaded SASS and output checks still required before interpreting numbers",
+    "Embedded Mercury IR is not changed; must confirm driver executes patched native SASS",
+    "Result still includes MMA initiation/service, completion, commit and consumer exit"
+  ]
+}

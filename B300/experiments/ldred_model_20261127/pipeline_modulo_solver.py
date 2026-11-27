@@ -26,7 +26,7 @@ def solve(period,seconds,ports,qk_tail=0,pv_tail=0,coupled=False,extra_parameter
         tmem_load_result=0,stats_load_result=0,store_wait_result=0)
     params['qk_completion_tail']=qk_tail;params['pv_completion_tail']=pv_tail
     if extra_parameters:
-        assert set(extra_parameters)<= {'tmem_load_result','stats_load_result','score_pair_result','local_role_handoff','cluster_return_handoff','named_barrier_tail','store_wait_result'}
+        assert set(extra_parameters)<= {'tmem_load_result','stats_load_result','score_pair_result','local_role_handoff','cluster_return_handoff','named_barrier_tail','store_wait_result','mma_operand_read','cp_operand_read'}
         assert all(isinstance(v,int) and v>=0 for v in extra_parameters.values())
         params.update(extra_parameters)
     nodes,edges=build(params)
@@ -82,9 +82,12 @@ if __name__=='__main__':
     ap.add_argument('--stats-load-result',type=int,default=0)
     ap.add_argument('--score-pair-result',type=int,default=0)
     ap.add_argument('--local-handoff',type=int,default=0)
+    ap.add_argument('--mma-operand-read',type=int,default=0)
+    ap.add_argument('--cp-operand-read',type=int,default=0)
     ap.add_argument('--output',default='pipeline_modulo_solver.json');args=ap.parse_args()
     extra=dict(tmem_load_result=args.load_result,stats_load_result=args.stats_load_result,
-               score_pair_result=args.score_pair_result,local_role_handoff=args.local_handoff)
+               score_pair_result=args.score_pair_result,local_role_handoff=args.local_handoff,
+               mma_operand_read=args.mma_operand_read,cp_operand_read=args.cp_operand_read)
     r=solve(args.period,args.seconds,args.ports,args.qk_tail,args.pv_tail,args.coupled_packed_max,extra)
     (ROOT/args.output).write_text(json.dumps(r,indent=2))
     print(json.dumps({k:v for k,v in r.items() if k not in ('timeline','response')},indent=2))

@@ -1,0 +1,13 @@
+[
+  "/usr/local/cuda-13.0/bin/nvcc",
+  "-O3",
+  "-gencode",
+  "arch=compute_103a,code=sm_103a",
+  "-std=c++17",
+  "--expt-relaxed-constexpr",
+  "-lineinfo",
+  "-I/workspace/oyhj/Bench/Benchmark_b300_ldred_model/cutlass/include",
+  "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_return_probe.cu",
+  "-o",
+  "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_return_probe"
+]

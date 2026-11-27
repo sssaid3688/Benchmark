@@ -1,0 +1,770 @@
+{
+  "original_sha256": "ba2a0669c51f8b8fc6a68a592a3707dc169f32a7461727631f5733b16926a8f6",
+  "patched_sha256": "7aee90e92b94812b5a97cd0c275391a6c9ec86d389e0a36118930200591f3575",
+  "operation": "Rotate one original CS2R clock behind straight-line setup, immediately before first MMA",
+  "changed_functions": [
+    {
+      "function": "_Z16mma_return_probeILi128ELb1ELi8EEvPfPyPjiiih",
+      "old_clock_pc": "0x2e30",
+      "new_clock_pc": "0x2f10",
+      "first_mma_pc": "0x2f20",
+      "file_offset": 1066800,
+      "bytes": 240,
+      "region_before": [
+        {
+          "pc": "0x2e30",
+          "asm": "CS2R R4, SR_CLOCKLO"
+        },
+        {
+          "pc": "0x2e40",
+          "asm": "S2UR UR31, SR_CgaCtaId"
+        },
+        {
+          "pc": "0x2e50",
+          "asm": "UIADD3 UR33, UPT, UPT, UR32, 0x180, URZ"
+        },
+        {
+          "pc": "0x2e60",
+          "asm": "UIADD3 UR34, UPT, UPT, UR32, 0x188, URZ"
+        },
+        {
+          "pc": "0x2e70",
+          "asm": "UIADD3 UR24, UPT, UPT, UR32, 0x40000140, URZ"
+        },
+        {
+          "pc": "0x2e80",
+          "asm": "UIADD3 UR35, UPT, UPT, UR32, 0x190, URZ"
+        },
+        {
+          "pc": "0x2e90",
+          "asm": "UMOV UR8, 0x400"
+        },
+        {
+          "pc": "0x2ea0",
+          "asm": "UIADD3 UR26, UPT, UPT, UR32, -0x7ffffec0, URZ"
+        },
+        {
+          "pc": "0x2eb0",
+          "asm": "UIADD3 UR36, UPT, UPT, UR32, 0x198, URZ"
+        },
+        {
+          "pc": "0x2ec0",
+          "asm": "UIADD3 UR29, UPT, UPT, UR32, -0x3ffffeb0, URZ"
+        },
+        {
+          "pc": "0x2ed0",
+          "asm": "UIADD3 UR30, UPT, UPT, UR8, 0x2000, URZ"
+        },
+        {
+          "pc": "0x2ee0",
+          "asm": "UIADD3 UR37, UPT, UPT, UR32, 0x190, URZ"
+        },
+        {
+          "pc": "0x2ef0",
+          "asm": "UMOV UR4, URZ"
+        },
+        {
+          "pc": "0x2f00",
+          "asm": "UMOV UR6, URZ"
+        },
+        {
+          "pc": "0x2f10",
+          "asm": "UMOV UR8, URZ"
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0xca0",
+        "0x58e0",
+        "0x5900",
+        "0x5930",
+        "0x680",
+        "0xbd0",
+        "0x2770",
+        "0x2ca0",
+        "0x3370",
+        "0x5670",
+        "0x57b0",
+        "0x59f0",
+        "0x5cd0",
+        "0x60a0",
+        "0x6340",
+        "0x400",
+        "0x620",
+        "0x8c0",
+        "0x8e0",
+        "0xa70",
+        "0xa90",
+        "0xb50",
+        "0x3080",
+        "0x3210",
+        "0x3250",
+        "0x5a10",
+        "0x5af0",
+        "0x5ee0",
+        "0x5f30",
+        "0x5740",
+        "0x5a00"
+      ]
+    },
+    {
+      "function": "_Z16mma_return_probeILi128ELb1ELi4EEvPfPyPjiiih",
+      "old_clock_pc": "0x2df0",
+      "new_clock_pc": "0x2f00",
+      "first_mma_pc": "0x2f10",
+      "file_offset": 1093232,
+      "bytes": 288,
+      "region_before": [
+        {
+          "pc": "0x2df0",
+          "asm": "CS2R R4, SR_CLOCKLO"
+        },
+        {
+          "pc": "0x2e00",
+          "asm": "S2UR UR23, SR_CgaCtaId"
+        },
+        {
+          "pc": "0x2e10",
+          "asm": "UMOV UR20, 0x400"
+        },
+        {
+          "pc": "0x2e20",
+          "asm": "UIADD3 UR32, UPT, UPT, UR10, 0x180, URZ"
+        },
+        {
+          "pc": "0x2e30",
+          "asm": "UIADD3 UR33, UPT, UPT, UR10, 0x188, URZ"
+        },
+        {
+          "pc": "0x2e40",
+          "asm": "UIADD3 UR35, UPT, UPT, UR10, 0x40000150, URZ"
+        },
+        {
+          "pc": "0x2e50",
+          "asm": "UIADD3 UR34, UPT, UPT, UR10, 0x40000140, URZ"
+        },
+        {
+          "pc": "0x2e60",
+          "asm": "UIADD3 UR22, UPT, UPT, UR20, 0x2000, URZ"
+        },
+        {
+          "pc": "0x2e70",
+          "asm": "UIADD3 UR38, UPT, UPT, UR10, 0x190, URZ"
+        },
+        {
+          "pc": "0x2e80",
+          "asm": "UIADD3 UR29, UPT, UPT, UR10, -0x7ffffeb0, URZ"
+        },
+        {
+          "pc": "0x2e90",
+          "asm": "UIADD3 UR39, UPT, UPT, UR10, 0x198, URZ"
+        },
+        {
+          "pc": "0x2ea0",
+          "asm": "UMOV UR4, URZ"
+        },
+        {
+          "pc": "0x2eb0",
+          "asm": "UMOV UR5, UR17"
+        },
+        {
+          "pc": "0x2ec0",
+          "asm": "UMOV UR19, 0x40004040"
+        },
+        {
+          "pc": "0x2ed0",
+          "asm": "UMOV UR6, URZ"
+        },
+        {
+          "pc": "0x2ee0",
+          "asm": "UMOV UR7, UR15"
+        },
+        {
+          "pc": "0x2ef0",
+          "asm": "UMOV UR20, UR16"
+        },
+        {
+          "pc": "0x2f00",
+          "asm": "ULEA UR36, UR23, UR22, 0x18"
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0xca0",
+        "0x58d0",
+        "0x58f0",
+        "0x5920",
+        "0x680",
+        "0xbd0",
+        "0x2770",
+        "0x2c60",
+        "0x3360",
+        "0x5660",
+        "0x57a0",
+        "0x59e0",
+        "0x5cc0",
+        "0x6090",
+        "0x6330",
+        "0x400",
+        "0x620",
+        "0x8c0",
+        "0x8e0",
+        "0xa70",
+        "0xa90",
+        "0xb50",
+        "0x3080",
+        "0x3200",
+        "0x3240",
+        "0x5a00",
+        "0x5ae0",
+        "0x5ed0",
+        "0x5f20",
+        "0x5730",
+        "0x59f0"
+      ]
+    },
+    {
+      "function": "_Z16mma_return_probeILi128ELb1ELi2EEvPfPyPjiiih",
+      "old_clock_pc": "0x2d20",
+      "new_clock_pc": "0x2dd0",
+      "first_mma_pc": "0x2de0",
+      "file_offset": 1119392,
+      "bytes": 192,
+      "region_before": [
+        {
+          "pc": "0x2d20",
+          "asm": "CS2R R4, SR_CLOCKLO"
+        },
+        {
+          "pc": "0x2d30",
+          "asm": "S2UR UR4, SR_CgaCtaId"
+        },
+        {
+          "pc": "0x2d40",
+          "asm": "UMOV UR11, 0x40004040"
+        },
+        {
+          "pc": "0x2d50",
+          "asm": "UMOV UR6, URZ"
+        },
+        {
+          "pc": "0x2d60",
+          "asm": "UMOV UR9, 0x40004040"
+        },
+        {
+          "pc": "0x2d70",
+          "asm": "UMOV UR22, 0x3"
+        },
+        {
+          "pc": "0x2d80",
+          "asm": "IMAD.U32 R3, RZ, RZ, UR4"
+        },
+        {
+          "pc": "0x2d90",
+          "asm": "UMOV UR4, 0x400"
+        },
+        {
+          "pc": "0x2da0",
+          "asm": "UIADD3 UR4, UPT, UPT, UR4, 0x2000, URZ"
+        },
+        {
+          "pc": "0x2db0",
+          "asm": "R2UR UR12, R3"
+        },
+        {
+          "pc": "0x2dc0",
+          "asm": "ULEA UR12, UR12, UR4, 0x18"
+        },
+        {
+          "pc": "0x2dd0",
+          "asm": "UMOV UR4, URZ"
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0xca0",
+        "0x5680",
+        "0x56a0",
+        "0x56d0",
+        "0x680",
+        "0xbd0",
+        "0x2770",
+        "0x2b90",
+        "0x3110",
+        "0x5410",
+        "0x5550",
+        "0x5790",
+        "0x5a70",
+        "0x5e40",
+        "0x60e0",
+        "0x400",
+        "0x620",
+        "0x8c0",
+        "0x8e0",
+        "0xa70",
+        "0xa90",
+        "0xb50",
+        "0x2e60",
+        "0x2fc0",
+        "0x2ff0",
+        "0x57b0",
+        "0x5890",
+        "0x5c80",
+        "0x5cd0",
+        "0x54e0",
+        "0x57a0"
+      ]
+    },
+    {
+      "function": "_Z16mma_return_probeILi128ELb1ELi1EEvPfPyPjiiih",
+      "old_clock_pc": "0x2c80",
+      "new_clock_pc": "0x2d10",
+      "first_mma_pc": "0x2d20",
+      "file_offset": 1145088,
+      "bytes": 160,
+      "region_before": [
+        {
+          "pc": "0x2c80",
+          "asm": "CS2R R4, SR_CLOCKLO"
+        },
+        {
+          "pc": "0x2c90",
+          "asm": "S2UR UR4, SR_CgaCtaId"
+        },
+        {
+          "pc": "0x2ca0",
+          "asm": "UMOV UR7, 0x40004040"
+        },
+        {
+          "pc": "0x2cb0",
+          "asm": "UMOV UR15, 0x3"
+        },
+        {
+          "pc": "0x2cc0",
+          "asm": "IMAD.U32 R3, RZ, RZ, UR4"
+        },
+        {
+          "pc": "0x2cd0",
+          "asm": "UMOV UR4, 0x400"
+        },
+        {
+          "pc": "0x2ce0",
+          "asm": "UIADD3 UR4, UPT, UPT, UR4, 0x2000, URZ"
+        },
+        {
+          "pc": "0x2cf0",
+          "asm": "R2UR UR8, R3"
+        },
+        {
+          "pc": "0x2d00",
+          "asm": "ULEA UR8, UR8, UR4, 0x18"
+        },
+        {
+          "pc": "0x2d10",
+          "asm": "UMOV UR4, URZ"
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0xca0",
+        "0x55b0",
+        "0x55d0",
+        "0x5600",
+        "0x680",
+        "0xbd0",
+        "0x2770",
+        "0x2af0",
+        "0x3040",
+        "0x5340",
+        "0x5480",
+        "0x56c0",
+        "0x59a0",
+        "0x5d70",
+        "0x6010",
+        "0x400",
+        "0x620",
+        "0x8c0",
+        "0x8e0",
+        "0xa70",
+        "0xa90",
+        "0xb50",
+        "0x2d90",
+        "0x2ef0",
+        "0x2f20",
+        "0x56e0",
+        "0x57c0",
+        "0x5bb0",
+        "0x5c00",
+        "0x5410",
+        "0x56d0"
+      ]
+    },
+    {
+      "function": "_Z16mma_return_probeILi128ELb0ELi8EEvPfPyPjiiih",
+      "old_clock_pc": "0x3190",
+      "new_clock_pc": "0x3210",
+      "first_mma_pc": "0x3220",
+      "file_offset": 1171984,
+      "bytes": 144,
+      "region_before": [
+        {
+          "pc": "0x3190",
+          "asm": "CS2R R4, SR_CLOCKLO"
+        },
+        {
+          "pc": "0x31a0",
+          "asm": "S2UR UR39, SR_CgaCtaId"
+        },
+        {
+          "pc": "0x31b0",
+          "asm": "UIADD3 UR25, UPT, UPT, UR40, 0x150, URZ"
+        },
+        {
+          "pc": "0x31c0",
+          "asm": "UMOV UR8, 0x400"
+        },
+        {
+          "pc": "0x31d0",
+          "asm": "UIADD3 UR28, UPT, UPT, UR40, -0x7ffffec0, URZ"
+        },
+        {
+          "pc": "0x31e0",
+          "asm": "UIADD3 UR38, UPT, UPT, UR8, 0x6000, URZ"
+        },
+        {
+          "pc": "0x31f0",
+          "asm": "UMOV UR4, URZ"
+        },
+        {
+          "pc": "0x3200",
+          "asm": "UMOV UR6, URZ"
+        },
+        {
+          "pc": "0x3210",
+          "asm": "UMOV UR8, URZ"
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0xf20",
+        "0x5be0",
+        "0x5c00",
+        "0x5c30",
+        "0x900",
+        "0xe50",
+        "0x29f0",
+        "0x3000",
+        "0x3670",
+        "0x5970",
+        "0x5ab0",
+        "0x5cf0",
+        "0x5fd0",
+        "0x63a0",
+        "0x6640",
+        "0x680",
+        "0x8a0",
+        "0xb40",
+        "0xb60",
+        "0xcf0",
+        "0xd10",
+        "0xdd0",
+        "0x3380",
+        "0x3510",
+        "0x3550",
+        "0x5d10",
+        "0x5df0",
+        "0x61e0",
+        "0x6230",
+        "0x5a40",
+        "0x5d00"
+      ]
+    },
+    {
+      "function": "_Z16mma_return_probeILi128ELb0ELi4EEvPfPyPjiiih",
+      "old_clock_pc": "0x3110",
+      "new_clock_pc": "0x31f0",
+      "first_mma_pc": "0x3200",
+      "file_offset": 1199120,
+      "bytes": 240,
+      "region_before": [
+        {
+          "pc": "0x3110",
+          "asm": "CS2R R4, SR_CLOCKLO"
+        },
+        {
+          "pc": "0x3120",
+          "asm": "S2UR UR17, SR_CgaCtaId"
+        },
+        {
+          "pc": "0x3130",
+          "asm": "UMOV UR8, 0x400"
+        },
+        {
+          "pc": "0x3140",
+          "asm": "UIADD3 UR30, UPT, UPT, UR38, 0x140, URZ"
+        },
+        {
+          "pc": "0x3150",
+          "asm": "UIADD3 UR10, UPT, UPT, UR8, 0x6000, URZ"
+        },
+        {
+          "pc": "0x3160",
+          "asm": "UIADD3 UR33, UPT, UPT, UR38, 0x40000150, URZ"
+        },
+        {
+          "pc": "0x3170",
+          "asm": "UMOV UR4, URZ"
+        },
+        {
+          "pc": "0x3180",
+          "asm": "UMOV UR19, 0x40004040"
+        },
+        {
+          "pc": "0x3190",
+          "asm": "UMOV UR27, 0x40004040"
+        },
+        {
+          "pc": "0x31a0",
+          "asm": "UMOV UR6, URZ"
+        },
+        {
+          "pc": "0x31b0",
+          "asm": "UMOV UR13, 0x40004040"
+        },
+        {
+          "pc": "0x31c0",
+          "asm": "UMOV UR25, 0x40004040"
+        },
+        {
+          "pc": "0x31d0",
+          "asm": "UMOV UR8, URZ"
+        },
+        {
+          "pc": "0x31e0",
+          "asm": "UMOV UR15, 0x40004040"
+        },
+        {
+          "pc": "0x31f0",
+          "asm": "UMOV UR23, 0x40004040"
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0xf10",
+        "0x5ba0",
+        "0x5bc0",
+        "0x5bf0",
+        "0x8f0",
+        "0xe40",
+        "0x29e0",
+        "0x2f80",
+        "0x3630",
+        "0x5930",
+        "0x5a70",
+        "0x5cb0",
+        "0x5f90",
+        "0x6360",
+        "0x6600",
+        "0x670",
+        "0x890",
+        "0xb30",
+        "0xb50",
+        "0xce0",
+        "0xd00",
+        "0xdc0",
+        "0x3340",
+        "0x34d0",
+        "0x3510",
+        "0x5cd0",
+        "0x5db0",
+        "0x61a0",
+        "0x61f0",
+        "0x5a00",
+        "0x5cc0"
+      ]
+    },
+    {
+      "function": "_Z16mma_return_probeILi128ELb0ELi2EEvPfPyPjiiih",
+      "old_clock_pc": "0x2fc0",
+      "new_clock_pc": "0x3070",
+      "first_mma_pc": "0x3080",
+      "file_offset": 1225920,
+      "bytes": 192,
+      "region_before": [
+        {
+          "pc": "0x2fc0",
+          "asm": "CS2R R4, SR_CLOCKLO"
+        },
+        {
+          "pc": "0x2fd0",
+          "asm": "S2UR UR4, SR_CgaCtaId"
+        },
+        {
+          "pc": "0x2fe0",
+          "asm": "UMOV UR15, 0x40004040"
+        },
+        {
+          "pc": "0x2ff0",
+          "asm": "UMOV UR11, 0x40004040"
+        },
+        {
+          "pc": "0x3000",
+          "asm": "UMOV UR13, 0x40004040"
+        },
+        {
+          "pc": "0x3010",
+          "asm": "UMOV UR9, 0x40004040"
+        },
+        {
+          "pc": "0x3020",
+          "asm": "UMOV UR24, 0x3"
+        },
+        {
+          "pc": "0x3030",
+          "asm": "IMAD.U32 R3, RZ, RZ, UR4"
+        },
+        {
+          "pc": "0x3040",
+          "asm": "UMOV UR4, 0x400"
+        },
+        {
+          "pc": "0x3050",
+          "asm": "UIADD3 UR6, UPT, UPT, UR4, 0x6000, URZ"
+        },
+        {
+          "pc": "0x3060",
+          "asm": "R2UR UR16, R3"
+        },
+        {
+          "pc": "0x3070",
+          "asm": "UMOV UR4, URZ"
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0xf20",
+        "0x5940",
+        "0x5960",
+        "0x5990",
+        "0x900",
+        "0xe50",
+        "0x29f0",
+        "0x2e30",
+        "0x33d0",
+        "0x56d0",
+        "0x5810",
+        "0x5a50",
+        "0x5d30",
+        "0x6100",
+        "0x63a0",
+        "0x680",
+        "0x8a0",
+        "0xb40",
+        "0xb60",
+        "0xcf0",
+        "0xd10",
+        "0xdd0",
+        "0x3120",
+        "0x3280",
+        "0x32b0",
+        "0x5a70",
+        "0x5b50",
+        "0x5f40",
+        "0x5f90",
+        "0x57a0",
+        "0x5a60"
+      ]
+    },
+    {
+      "function": "_Z16mma_return_probeILi128ELb0ELi1EEvPfPyPjiiih",
+      "old_clock_pc": "0x2f20",
+      "new_clock_pc": "0x2fc0",
+      "first_mma_pc": "0x2fd0",
+      "file_offset": 1252256,
+      "bytes": 176,
+      "region_before": [
+        {
+          "pc": "0x2f20",
+          "asm": "CS2R R4, SR_CLOCKLO"
+        },
+        {
+          "pc": "0x2f30",
+          "asm": "S2UR UR4, SR_CgaCtaId"
+        },
+        {
+          "pc": "0x2f40",
+          "asm": "UMOV UR9, 0x40004040"
+        },
+        {
+          "pc": "0x2f50",
+          "asm": "UMOV UR7, 0x40004040"
+        },
+        {
+          "pc": "0x2f60",
+          "asm": "UMOV UR16, 0x3"
+        },
+        {
+          "pc": "0x2f70",
+          "asm": "IMAD.U32 R3, RZ, RZ, UR4"
+        },
+        {
+          "pc": "0x2f80",
+          "asm": "UMOV UR4, 0x400"
+        },
+        {
+          "pc": "0x2f90",
+          "asm": "UIADD3 UR4, UPT, UPT, UR4, 0x6000, URZ"
+        },
+        {
+          "pc": "0x2fa0",
+          "asm": "R2UR UR10, R3"
+        },
+        {
+          "pc": "0x2fb0",
+          "asm": "ULEA UR10, UR10, UR4, 0x18"
+        },
+        {
+          "pc": "0x2fc0",
+          "asm": "UMOV UR4, URZ"
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0xf20",
+        "0x5860",
+        "0x5880",
+        "0x58b0",
+        "0x900",
+        "0xe50",
+        "0x29f0",
+        "0x2d90",
+        "0x32f0",
+        "0x55f0",
+        "0x5730",
+        "0x5970",
+        "0x5c50",
+        "0x6020",
+        "0x62c0",
+        "0x680",
+        "0x8a0",
+        "0xb40",
+        "0xb60",
+        "0xcf0",
+        "0xd10",
+        "0xdd0",
+        "0x3040",
+        "0x31a0",
+        "0x31d0",
+        "0x5990",
+        "0x5a70",
+        "0x5e60",
+        "0x5eb0",
+        "0x56c0",
+        "0x5980"
+      ]
+    }
+  ],
+  "computational_instruction_order_preserved": true,
+  "all_other_file_bytes_unchanged": true,
+  "text_relocations_empty": true,
+  "runtime_metadata_offsets_unmoved": true,
+  "limitations": [
+    "Debug line mappings for moved setup instructions are stale; use raw PC/SASS only",
+    "Independent calibration binary only, production FA untouched",
+    "Actual loaded SASS and output checks still required before interpreting numbers",
+    "Embedded Mercury IR is not changed; must confirm driver executes patched native SASS",
+    "Result still includes MMA initiation/service, completion, commit and consumer exit"
+  ]
+}

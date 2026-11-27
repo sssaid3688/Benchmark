@@ -1,0 +1,1539 @@
+{
+  "status": "loaded SASS verified; full-feedback composite fit, check each holdout flag",
+  "loaded_report": "ncu_mma_return_try0.source.csv",
+  "loaded_source_sha256": "e357405dcb83fa1b32ecaa5d7886b74f820e72df615fdbbde2090fdd454a9af3",
+  "patched_binary_sha256": "7aee90e92b94812b5a97cd0c275391a6c9ec86d389e0a36118930200591f3575",
+  "loaded_kernels": [
+    {
+      "ts": 1,
+      "commands": 8,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x2f10",
+      "first_mma_pc": "0x2f20",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x3090",
+          "asm": "@!P5 BRA 0x5ee0"
+        },
+        {
+          "pc": "0x30a0",
+          "asm": "BSYNC B2"
+        }
+      ]
+    },
+    {
+      "ts": 1,
+      "commands": 4,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x2f00",
+      "first_mma_pc": "0x2f10",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x3090",
+          "asm": "@!P5 BRA 0x5ed0"
+        },
+        {
+          "pc": "0x30a0",
+          "asm": "BSYNC B2"
+        }
+      ]
+    },
+    {
+      "ts": 1,
+      "commands": 2,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x2dd0",
+      "first_mma_pc": "0x2de0",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x2e70",
+          "asm": "@!P5 BRA 0x5c80"
+        },
+        {
+          "pc": "0x2e80",
+          "asm": "BSYNC B2"
+        }
+      ]
+    },
+    {
+      "ts": 1,
+      "commands": 1,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x2d10",
+      "first_mma_pc": "0x2d20",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x2da0",
+          "asm": "@!P5 BRA 0x5bb0"
+        },
+        {
+          "pc": "0x2db0",
+          "asm": "BSYNC B2"
+        }
+      ]
+    },
+    {
+      "ts": 0,
+      "commands": 8,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x3210",
+      "first_mma_pc": "0x3220",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x3390",
+          "asm": "@!P5 BRA 0x61e0"
+        },
+        {
+          "pc": "0x33a0",
+          "asm": "BSYNC B2"
+        }
+      ]
+    },
+    {
+      "ts": 0,
+      "commands": 4,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x31f0",
+      "first_mma_pc": "0x3200",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x3350",
+          "asm": "@!P5 BRA 0x61a0"
+        },
+        {
+          "pc": "0x3360",
+          "asm": "BSYNC B2"
+        }
+      ]
+    },
+    {
+      "ts": 0,
+      "commands": 2,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x3070",
+      "first_mma_pc": "0x3080",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x3130",
+          "asm": "@!P5 BRA 0x5f40"
+        },
+        {
+          "pc": "0x3140",
+          "asm": "BSYNC B2"
+        }
+      ]
+    },
+    {
+      "ts": 0,
+      "commands": 1,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x2fc0",
+      "first_mma_pc": "0x2fd0",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x3050",
+          "asm": "@!P5 BRA 0x5e60"
+        },
+        {
+          "pc": "0x3060",
+          "asm": "BSYNC B2"
+        }
+      ]
+    }
+  ],
+  "fits": [
+    {
+      "ts": 0,
+      "consumers": 1,
+      "mode": 0,
+      "k32_service_cycles": 64.14285714285714,
+      "timed_composite_intercept": 200.85714285714286,
+      "conditional_complete_feedback_tail": 189.85714285714286,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.14285714285711038,
+        "4": 0.5714285714285552
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 0,
+          "commands": 1,
+          "consumers": 1,
+          "mode": 0,
+          "samples": 472,
+          "min": 265,
+          "median": 265,
+          "p90": 265,
+          "max": 265,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 2,
+          "consumers": 1,
+          "mode": 0,
+          "samples": 472,
+          "min": 329,
+          "median": 329,
+          "p90": 329,
+          "max": 329,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 4,
+          "consumers": 1,
+          "mode": 0,
+          "samples": 472,
+          "min": 458,
+          "median": 458,
+          "p90": 458,
+          "max": 458,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 8,
+          "consumers": 1,
+          "mode": 0,
+          "samples": 472,
+          "min": 714,
+          "median": 714,
+          "p90": 714,
+          "max": 714,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 0,
+      "consumers": 1,
+      "mode": 1,
+      "k32_service_cycles": 64.14285714285714,
+      "timed_composite_intercept": 221.85714285714286,
+      "conditional_complete_feedback_tail": 210.85714285714286,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.14285714285711038,
+        "4": 0.5714285714285552
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 0,
+          "commands": 1,
+          "consumers": 1,
+          "mode": 1,
+          "samples": 472,
+          "min": 286,
+          "median": 286,
+          "p90": 286,
+          "max": 286,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 2,
+          "consumers": 1,
+          "mode": 1,
+          "samples": 472,
+          "min": 350,
+          "median": 350,
+          "p90": 350,
+          "max": 350,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 4,
+          "consumers": 1,
+          "mode": 1,
+          "samples": 472,
+          "min": 479,
+          "median": 479,
+          "p90": 479,
+          "max": 479,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 8,
+          "consumers": 1,
+          "mode": 1,
+          "samples": 472,
+          "min": 735,
+          "median": 735,
+          "p90": 735,
+          "max": 735,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 0,
+      "consumers": 1,
+      "mode": 2,
+      "k32_service_cycles": 64.14285714285714,
+      "timed_composite_intercept": 221.85714285714286,
+      "conditional_complete_feedback_tail": 210.85714285714286,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.14285714285711038,
+        "4": 0.5714285714285552
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 0,
+          "commands": 1,
+          "consumers": 1,
+          "mode": 2,
+          "samples": 472,
+          "min": 286,
+          "median": 286,
+          "p90": 286,
+          "max": 286,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 2,
+          "consumers": 1,
+          "mode": 2,
+          "samples": 472,
+          "min": 350,
+          "median": 350,
+          "p90": 350,
+          "max": 350,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 4,
+          "consumers": 1,
+          "mode": 2,
+          "samples": 472,
+          "min": 479,
+          "median": 479,
+          "p90": 479,
+          "max": 479,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 8,
+          "consumers": 1,
+          "mode": 2,
+          "samples": 472,
+          "min": 735,
+          "median": 735,
+          "p90": 735,
+          "max": 735,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 0,
+      "consumers": 4,
+      "mode": 0,
+      "k32_service_cycles": 64.14285714285714,
+      "timed_composite_intercept": 206.85714285714286,
+      "conditional_complete_feedback_tail": 195.85714285714286,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.14285714285711038,
+        "4": 0.5714285714285552
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 0,
+          "commands": 1,
+          "consumers": 4,
+          "mode": 0,
+          "samples": 472,
+          "min": 271,
+          "median": 271,
+          "p90": 271,
+          "max": 271,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 2,
+          "consumers": 4,
+          "mode": 0,
+          "samples": 472,
+          "min": 335,
+          "median": 335,
+          "p90": 335,
+          "max": 335,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 4,
+          "consumers": 4,
+          "mode": 0,
+          "samples": 472,
+          "min": 464,
+          "median": 464,
+          "p90": 464,
+          "max": 464,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 8,
+          "consumers": 4,
+          "mode": 0,
+          "samples": 472,
+          "min": 720,
+          "median": 720,
+          "p90": 720,
+          "max": 720,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 0,
+      "consumers": 4,
+      "mode": 1,
+      "k32_service_cycles": 64.14285714285714,
+      "timed_composite_intercept": 226.85714285714286,
+      "conditional_complete_feedback_tail": 215.85714285714286,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.14285714285711038,
+        "4": 0.5714285714285552
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 0,
+          "commands": 1,
+          "consumers": 4,
+          "mode": 1,
+          "samples": 472,
+          "min": 291,
+          "median": 291,
+          "p90": 291,
+          "max": 291,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 2,
+          "consumers": 4,
+          "mode": 1,
+          "samples": 472,
+          "min": 355,
+          "median": 355,
+          "p90": 355,
+          "max": 355,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 4,
+          "consumers": 4,
+          "mode": 1,
+          "samples": 472,
+          "min": 484,
+          "median": 484,
+          "p90": 484,
+          "max": 484,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 8,
+          "consumers": 4,
+          "mode": 1,
+          "samples": 472,
+          "min": 740,
+          "median": 740,
+          "p90": 740,
+          "max": 740,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 0,
+      "consumers": 4,
+      "mode": 2,
+      "k32_service_cycles": 64.14285714285714,
+      "timed_composite_intercept": 226.85714285714286,
+      "conditional_complete_feedback_tail": 215.85714285714286,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.14285714285711038,
+        "4": 0.5714285714285552
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 0,
+          "commands": 1,
+          "consumers": 4,
+          "mode": 2,
+          "samples": 472,
+          "min": 291,
+          "median": 291,
+          "p90": 291,
+          "max": 291,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 2,
+          "consumers": 4,
+          "mode": 2,
+          "samples": 472,
+          "min": 355,
+          "median": 355,
+          "p90": 356,
+          "max": 356,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 4,
+          "consumers": 4,
+          "mode": 2,
+          "samples": 472,
+          "min": 484,
+          "median": 484,
+          "p90": 484,
+          "max": 484,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 8,
+          "consumers": 4,
+          "mode": 2,
+          "samples": 472,
+          "min": 740,
+          "median": 740,
+          "p90": 740,
+          "max": 740,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 0,
+      "consumers": 8,
+      "mode": 0,
+      "k32_service_cycles": 64.57142857142857,
+      "timed_composite_intercept": 215.42857142857144,
+      "conditional_complete_feedback_tail": 204.42857142857144,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.5714285714285552,
+        "4": -0.7142857142857224
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 0,
+          "commands": 1,
+          "consumers": 8,
+          "mode": 0,
+          "samples": 472,
+          "min": 280,
+          "median": 280,
+          "p90": 280,
+          "max": 280,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 2,
+          "consumers": 8,
+          "mode": 0,
+          "samples": 472,
+          "min": 344,
+          "median": 344,
+          "p90": 347,
+          "max": 347,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 4,
+          "consumers": 8,
+          "mode": 0,
+          "samples": 472,
+          "min": 473,
+          "median": 476,
+          "p90": 476,
+          "max": 476,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 8,
+          "consumers": 8,
+          "mode": 0,
+          "samples": 472,
+          "min": 732,
+          "median": 732,
+          "p90": 732,
+          "max": 732,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 0,
+      "consumers": 8,
+      "mode": 1,
+      "k32_service_cycles": 64.14285714285714,
+      "timed_composite_intercept": 236.85714285714286,
+      "conditional_complete_feedback_tail": 225.85714285714286,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.14285714285711038,
+        "4": 0.5714285714285552
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 0,
+          "commands": 1,
+          "consumers": 8,
+          "mode": 1,
+          "samples": 472,
+          "min": 301,
+          "median": 301,
+          "p90": 301,
+          "max": 301,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 2,
+          "consumers": 8,
+          "mode": 1,
+          "samples": 472,
+          "min": 365,
+          "median": 365,
+          "p90": 365,
+          "max": 365,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 4,
+          "consumers": 8,
+          "mode": 1,
+          "samples": 472,
+          "min": 494,
+          "median": 494,
+          "p90": 494,
+          "max": 494,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 8,
+          "consumers": 8,
+          "mode": 1,
+          "samples": 472,
+          "min": 750,
+          "median": 750,
+          "p90": 750,
+          "max": 750,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 0,
+      "consumers": 8,
+      "mode": 2,
+      "k32_service_cycles": 64.14285714285714,
+      "timed_composite_intercept": 236.85714285714286,
+      "conditional_complete_feedback_tail": 225.85714285714286,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.14285714285711038,
+        "4": 0.5714285714285552
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 0,
+          "commands": 1,
+          "consumers": 8,
+          "mode": 2,
+          "samples": 472,
+          "min": 301,
+          "median": 301,
+          "p90": 301,
+          "max": 301,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 2,
+          "consumers": 8,
+          "mode": 2,
+          "samples": 472,
+          "min": 365,
+          "median": 365,
+          "p90": 365,
+          "max": 365,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 4,
+          "consumers": 8,
+          "mode": 2,
+          "samples": 472,
+          "min": 494,
+          "median": 494,
+          "p90": 494,
+          "max": 494,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        },
+        {
+          "ts": 0,
+          "commands": 8,
+          "consumers": 8,
+          "mode": 2,
+          "samples": 472,
+          "min": 750,
+          "median": 750,
+          "p90": 750,
+          "max": 750,
+          "registers": 24,
+          "static_smem": 24604,
+          "dynamic_smem": 155028
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 1,
+      "consumers": 1,
+      "mode": 0,
+      "k32_service_cycles": 64.28571428571429,
+      "timed_composite_intercept": 168.71428571428572,
+      "conditional_complete_feedback_tail": 157.71428571428572,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.28571428571433444,
+        "4": 0.14285714285711038
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 1,
+          "commands": 1,
+          "consumers": 1,
+          "mode": 0,
+          "samples": 472,
+          "min": 233,
+          "median": 233,
+          "p90": 233,
+          "max": 233,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 2,
+          "consumers": 1,
+          "mode": 0,
+          "samples": 472,
+          "min": 297,
+          "median": 297,
+          "p90": 297,
+          "max": 297,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 4,
+          "consumers": 1,
+          "mode": 0,
+          "samples": 472,
+          "min": 426,
+          "median": 426,
+          "p90": 426,
+          "max": 426,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 8,
+          "consumers": 1,
+          "mode": 0,
+          "samples": 472,
+          "min": 683,
+          "median": 683,
+          "p90": 683,
+          "max": 683,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 1,
+      "consumers": 1,
+      "mode": 1,
+      "k32_service_cycles": 64.28571428571429,
+      "timed_composite_intercept": 189.71428571428572,
+      "conditional_complete_feedback_tail": 178.71428571428572,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.28571428571433444,
+        "4": 0.14285714285711038
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 1,
+          "commands": 1,
+          "consumers": 1,
+          "mode": 1,
+          "samples": 472,
+          "min": 254,
+          "median": 254,
+          "p90": 254,
+          "max": 254,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 2,
+          "consumers": 1,
+          "mode": 1,
+          "samples": 472,
+          "min": 318,
+          "median": 318,
+          "p90": 318,
+          "max": 318,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 4,
+          "consumers": 1,
+          "mode": 1,
+          "samples": 472,
+          "min": 447,
+          "median": 447,
+          "p90": 447,
+          "max": 447,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 8,
+          "consumers": 1,
+          "mode": 1,
+          "samples": 472,
+          "min": 704,
+          "median": 704,
+          "p90": 704,
+          "max": 704,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 1,
+      "consumers": 1,
+      "mode": 2,
+      "k32_service_cycles": 64.28571428571429,
+      "timed_composite_intercept": 189.71428571428572,
+      "conditional_complete_feedback_tail": 178.71428571428572,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.28571428571433444,
+        "4": 0.14285714285711038
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 1,
+          "commands": 1,
+          "consumers": 1,
+          "mode": 2,
+          "samples": 472,
+          "min": 254,
+          "median": 254,
+          "p90": 254,
+          "max": 254,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 2,
+          "consumers": 1,
+          "mode": 2,
+          "samples": 472,
+          "min": 318,
+          "median": 318,
+          "p90": 318,
+          "max": 318,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 4,
+          "consumers": 1,
+          "mode": 2,
+          "samples": 472,
+          "min": 447,
+          "median": 447,
+          "p90": 447,
+          "max": 447,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 8,
+          "consumers": 1,
+          "mode": 2,
+          "samples": 472,
+          "min": 704,
+          "median": 704,
+          "p90": 704,
+          "max": 704,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 1,
+      "consumers": 4,
+      "mode": 0,
+      "k32_service_cycles": 64.28571428571429,
+      "timed_composite_intercept": 174.71428571428572,
+      "conditional_complete_feedback_tail": 163.71428571428572,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.28571428571433444,
+        "4": 0.14285714285711038
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 1,
+          "commands": 1,
+          "consumers": 4,
+          "mode": 0,
+          "samples": 472,
+          "min": 239,
+          "median": 239,
+          "p90": 239,
+          "max": 239,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 2,
+          "consumers": 4,
+          "mode": 0,
+          "samples": 472,
+          "min": 303,
+          "median": 303,
+          "p90": 303,
+          "max": 303,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 4,
+          "consumers": 4,
+          "mode": 0,
+          "samples": 472,
+          "min": 432,
+          "median": 432,
+          "p90": 432,
+          "max": 432,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 8,
+          "consumers": 4,
+          "mode": 0,
+          "samples": 472,
+          "min": 689,
+          "median": 689,
+          "p90": 689,
+          "max": 689,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 1,
+      "consumers": 4,
+      "mode": 1,
+      "k32_service_cycles": 64.28571428571429,
+      "timed_composite_intercept": 194.71428571428572,
+      "conditional_complete_feedback_tail": 183.71428571428572,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.28571428571433444,
+        "4": 0.14285714285711038
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 1,
+          "commands": 1,
+          "consumers": 4,
+          "mode": 1,
+          "samples": 472,
+          "min": 259,
+          "median": 259,
+          "p90": 259,
+          "max": 259,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 2,
+          "consumers": 4,
+          "mode": 1,
+          "samples": 472,
+          "min": 323,
+          "median": 323,
+          "p90": 323,
+          "max": 323,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 4,
+          "consumers": 4,
+          "mode": 1,
+          "samples": 472,
+          "min": 452,
+          "median": 452,
+          "p90": 452,
+          "max": 452,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 8,
+          "consumers": 4,
+          "mode": 1,
+          "samples": 472,
+          "min": 709,
+          "median": 709,
+          "p90": 709,
+          "max": 709,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 1,
+      "consumers": 4,
+      "mode": 2,
+      "k32_service_cycles": 64.28571428571429,
+      "timed_composite_intercept": 194.71428571428572,
+      "conditional_complete_feedback_tail": 183.71428571428572,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.28571428571433444,
+        "4": 0.14285714285711038
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 1,
+          "commands": 1,
+          "consumers": 4,
+          "mode": 2,
+          "samples": 472,
+          "min": 259,
+          "median": 259,
+          "p90": 259,
+          "max": 259,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 2,
+          "consumers": 4,
+          "mode": 2,
+          "samples": 472,
+          "min": 323,
+          "median": 323,
+          "p90": 323,
+          "max": 323,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 4,
+          "consumers": 4,
+          "mode": 2,
+          "samples": 472,
+          "min": 452,
+          "median": 452,
+          "p90": 452,
+          "max": 452,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 8,
+          "consumers": 4,
+          "mode": 2,
+          "samples": 472,
+          "min": 709,
+          "median": 709,
+          "p90": 709,
+          "max": 709,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 1,
+      "consumers": 8,
+      "mode": 0,
+      "k32_service_cycles": 64.71428571428571,
+      "timed_composite_intercept": 183.28571428571428,
+      "conditional_complete_feedback_tail": 172.28571428571428,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": 0.28571428571433444,
+        "4": -1.1428571428571104
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 1,
+          "commands": 1,
+          "consumers": 8,
+          "mode": 0,
+          "samples": 472,
+          "min": 248,
+          "median": 249,
+          "p90": 249,
+          "max": 249,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 2,
+          "consumers": 8,
+          "mode": 0,
+          "samples": 472,
+          "min": 313,
+          "median": 313,
+          "p90": 313,
+          "max": 313,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 4,
+          "consumers": 8,
+          "mode": 0,
+          "samples": 472,
+          "min": 441,
+          "median": 441,
+          "p90": 441,
+          "max": 441,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 8,
+          "consumers": 8,
+          "mode": 0,
+          "samples": 472,
+          "min": 701,
+          "median": 701,
+          "p90": 701,
+          "max": 701,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 1,
+      "consumers": 8,
+      "mode": 1,
+      "k32_service_cycles": 64.28571428571429,
+      "timed_composite_intercept": 204.71428571428572,
+      "conditional_complete_feedback_tail": 193.71428571428572,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.28571428571433444,
+        "4": 0.14285714285711038
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 1,
+          "commands": 1,
+          "consumers": 8,
+          "mode": 1,
+          "samples": 472,
+          "min": 269,
+          "median": 269,
+          "p90": 269,
+          "max": 269,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 2,
+          "consumers": 8,
+          "mode": 1,
+          "samples": 472,
+          "min": 333,
+          "median": 333,
+          "p90": 333,
+          "max": 333,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 4,
+          "consumers": 8,
+          "mode": 1,
+          "samples": 472,
+          "min": 462,
+          "median": 462,
+          "p90": 462,
+          "max": 462,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 8,
+          "consumers": 8,
+          "mode": 1,
+          "samples": 472,
+          "min": 719,
+          "median": 719,
+          "p90": 719,
+          "max": 719,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    },
+    {
+      "ts": 1,
+      "consumers": 8,
+      "mode": 2,
+      "k32_service_cycles": 64.28571428571429,
+      "timed_composite_intercept": 204.71428571428572,
+      "conditional_complete_feedback_tail": 193.71428571428572,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": -0.28571428571433444,
+        "4": 0.14285714285711038
+      },
+      "exact_linear_holdout_pass": false,
+      "input_points": [
+        {
+          "ts": 1,
+          "commands": 1,
+          "consumers": 8,
+          "mode": 2,
+          "samples": 472,
+          "min": 269,
+          "median": 269,
+          "p90": 269,
+          "max": 269,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 2,
+          "consumers": 8,
+          "mode": 2,
+          "samples": 472,
+          "min": 333,
+          "median": 333,
+          "p90": 333,
+          "max": 333,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 4,
+          "consumers": 8,
+          "mode": 2,
+          "samples": 472,
+          "min": 462,
+          "median": 462,
+          "p90": 462,
+          "max": 462,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        },
+        {
+          "ts": 1,
+          "commands": 8,
+          "consumers": 8,
+          "mode": 2,
+          "samples": 472,
+          "min": 719,
+          "median": 719,
+          "p90": 719,
+          "max": 719,
+          "registers": 24,
+          "static_smem": 8220,
+          "dynamic_smem": 171412
+        }
+      ],
+      "interpretation": "Full TC initiation/completion/multicast -> consumer wait -> local/peer/both return -> leader-ready chain, after removing 1+10 audited clock-boundary cycles. NOT a one-way barrier latency."
+    }
+  ],
+  "limitations": [
+    "Complete independent feedback chain only; no softmax math/TMEM reads in consumer",
+    "Subtraction assumes equal same-SM CS2R timestamp offset and encoded exit delays under idle conditions",
+    "Source counters are used for code/count audit only, never as timing samples",
+    "Consumer mode changes both participating CTA and required return quorum as one logical configuration",
+    "Do not subtract previous different-kernel tail to label a pure remote arrival latency",
+    "A complete feedback parameter must not be added to constituent tails again",
+    "No complete FA measured cycles or FLOPS are model inputs"
+  ]
+}

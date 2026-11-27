@@ -1,0 +1,6 @@
+{
+  "status": "rejected before GPU execution",
+  "source_sha256": "72b8261824914b5e5c92ddd03e4c70e3537e7d3d885a2ac6a00b42aa571c3d6e",
+  "reason": "lane==0 source selection caused ptxas ELECT/backedge before each MMA. A branch target lay inside proposed clock rotation. Audit rejected before writing/running patched binary.",
+  "resolution": "Use CUTE elect_one_sync and retain elected predicate through full-warp wait and output. Rebuild and re-audit."
+}
