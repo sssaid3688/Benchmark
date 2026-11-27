@@ -1,0 +1,84 @@
+{
+  "model": {
+    "status": "conditional optimistic bound; complete bottleneck and tightness remain unproved",
+    "scope": "native A ResidualMask steady unmasked body, D=128, equal heads, 2-SM",
+    "flops_per_sm_tile": 8388608,
+    "tensor_resource_cycles": 512.0,
+    "score_ex2_resource_cycles": 416.0,
+    "controller_recurrence_bound_cycles": 704,
+    "conditional_issue_bound_cycles": 786,
+    "same_clock_dense_peak_fraction_at_most": 0.6513994910941476,
+    "nominal_4_5_pflops_normalized_ceiling": 2.9312977099236646,
+    "ceiling_at_2032_mhz_pflops": 3.20961376016285,
+    "measured_fa_inputs_used_for_model": false,
+    "assumptions": [
+      "ResidualMask steady unmasked native A path, same audited binary",
+      "All listed predicated instructions consume one issue slot",
+      "Four warp schedulers, at most one issued warp instruction each/cycle",
+      "786-cycle bound additionally assumes static warp_index modulo 4 mapping",
+      "Independent same-binary warp-mask probe supports modulo-4 resource-sharing classes",
+      "The arithmetic probe does not separately identify issue and FP32 execution ports",
+      "Load-warp work, polling, correction rescale, tails and other delays omitted",
+      "Bounds constrain throughput; a scheduler simulation is not a proof of tightness",
+      "No equation here asserts issue capacity is the actual maximum bottleneck"
+    ],
+    "finite_shape_note": "Asymptotic steady-state ceiling. Prologue, epilogue, padding, waves and extra waits can lower achieved throughput. Not applied to aligned NoMask kernel."
+  },
+  "main_performance_comparison": [
+    {
+      "h": 16,
+      "s": 170100,
+      "observed_pflops": 1.7422650460486944,
+      "fraction_of_nominal_dense_peak": 0.3871700102330432,
+      "ratio_to_nominal_normalized_bound": 0.5943664610218201,
+      "ratio_to_2032_mhz_bound": 0.5428270116714277,
+      "clock_warning": "Main benchmark clocks vary. These ratios use explicitly named reference clocks, not measured same-clock utilization."
+    },
+    {
+      "h": 16,
+      "s": 510300,
+      "observed_pflops": 1.748664392966889,
+      "fraction_of_nominal_dense_peak": 0.38859208732597533,
+      "ratio_to_nominal_normalized_bound": 0.5965495715590168,
+      "ratio_to_2032_mhz_bound": 0.5448208175921345,
+      "clock_warning": "Main benchmark clocks vary. These ratios use explicitly named reference clocks, not measured same-clock utilization."
+    },
+    {
+      "h": 40,
+      "s": 170100,
+      "observed_pflops": 1.737318044529023,
+      "fraction_of_nominal_dense_peak": 0.3860706765620051,
+      "ratio_to_nominal_normalized_bound": 0.5926788120658906,
+      "ratio_to_2032_mhz_bound": 0.5412857042465056,
+      "clock_warning": "Main benchmark clocks vary. These ratios use explicitly named reference clocks, not measured same-clock utilization."
+    },
+    {
+      "h": 40,
+      "s": 510300,
+      "observed_pflops": 1.7165860099619394,
+      "fraction_of_nominal_dense_peak": 0.3814635577693199,
+      "ratio_to_nominal_normalized_bound": 0.5856061648568074,
+      "ratio_to_2032_mhz_bound": 0.5348263492847323,
+      "clock_warning": "Main benchmark clocks vary. These ratios use explicitly named reference clocks, not measured same-clock utilization."
+    }
+  ],
+  "base_clock_diagnostic": {
+    "h": 16,
+    "s": 170100,
+    "observed_best_ms": 225.951104,
+    "observed_pflops": 1.0490208090330908,
+    "observed_mhz_range": [
+      1079.9881497200001,
+      1083.7944273800001
+    ],
+    "conditional_ceiling_pflops_range": [
+      1.705878359327819,
+      1.7118905055643034
+    ],
+    "ratio_range": [
+      0.6127849915770718,
+      0.6149446725184116
+    ],
+    "interpretation": "Separate NCU base-clock diagnostic. Frequency range covers all accepted runs; no unpaired best-cycle/best-time combination. Full-FA timing is comparison-only."
+  }
+}

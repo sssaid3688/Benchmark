@@ -1,0 +1,738 @@
+[
+  {
+    "sweep": 0,
+    "grouping": 1,
+    "cycles_per_ss_ts_pair": 512.0,
+    "composite_intercept_per_round": 509.125,
+    "holdout_residual_cycles_per_round": [
+      0.0,
+      -0.375
+    ],
+    "input_points": [
+      {
+        "sweep": 0,
+        "grouping": 1,
+        "tiles": 64,
+        "rounds": 8,
+        "min_cycles": 266217,
+        "median_cycles": 266217.0,
+        "samples": [
+          266217,
+          266217,
+          266217,
+          266229,
+          266217,
+          266217,
+          266217,
+          266217,
+          266217,
+          266228
+        ]
+      },
+      {
+        "sweep": 0,
+        "grouping": 1,
+        "tiles": 128,
+        "rounds": 8,
+        "min_cycles": 528361,
+        "median_cycles": 528361.0,
+        "samples": [
+          528361,
+          528372,
+          528361,
+          528361,
+          528361,
+          528361,
+          528361,
+          528373,
+          528361,
+          528361
+        ]
+      },
+      {
+        "sweep": 0,
+        "grouping": 1,
+        "tiles": 256,
+        "rounds": 8,
+        "min_cycles": 1052646,
+        "median_cycles": 1052649.0,
+        "samples": [
+          1052649,
+          1052649,
+          1052649,
+          1052646,
+          1052649,
+          1052661,
+          1052649,
+          1052649,
+          1052649,
+          1052649
+        ]
+      },
+      {
+        "sweep": 0,
+        "grouping": 1,
+        "tiles": 512,
+        "rounds": 8,
+        "min_cycles": 2101225,
+        "median_cycles": 2101225.0,
+        "samples": [
+          2101225,
+          2101225,
+          2101225,
+          2101236,
+          2101225,
+          2101225,
+          2101225,
+          2101225,
+          2101225,
+          2101236
+        ]
+      }
+    ]
+  },
+  {
+    "sweep": 0,
+    "grouping": 4,
+    "cycles_per_ss_ts_pair": 512.0,
+    "composite_intercept_per_round": 509.125,
+    "holdout_residual_cycles_per_round": [
+      0.0,
+      0.0
+    ],
+    "input_points": [
+      {
+        "sweep": 0,
+        "grouping": 4,
+        "tiles": 64,
+        "rounds": 8,
+        "min_cycles": 266217,
+        "median_cycles": 266217.0,
+        "samples": [
+          266217,
+          266229,
+          266217,
+          266217,
+          266217,
+          266217,
+          266217,
+          266228,
+          266217,
+          266217
+        ]
+      },
+      {
+        "sweep": 0,
+        "grouping": 4,
+        "tiles": 128,
+        "rounds": 8,
+        "min_cycles": 528361,
+        "median_cycles": 528361.0,
+        "samples": [
+          528361,
+          528361,
+          528361,
+          528361,
+          528361,
+          528372,
+          528361,
+          528361,
+          528361,
+          528361
+        ]
+      },
+      {
+        "sweep": 0,
+        "grouping": 4,
+        "tiles": 256,
+        "rounds": 8,
+        "min_cycles": 1052649,
+        "median_cycles": 1052649.0,
+        "samples": [
+          1052649,
+          1052649,
+          1052649,
+          1052660,
+          1052649,
+          1052649,
+          1052649,
+          1052649,
+          1052649,
+          1052660
+        ]
+      },
+      {
+        "sweep": 0,
+        "grouping": 4,
+        "tiles": 512,
+        "rounds": 8,
+        "min_cycles": 2101225,
+        "median_cycles": 2101225.0,
+        "samples": [
+          2101225,
+          2101236,
+          2101225,
+          2101225,
+          2101225,
+          2101225,
+          2101225,
+          2101236,
+          2101225,
+          2101225
+        ]
+      }
+    ]
+  },
+  {
+    "sweep": 0,
+    "grouping": 16,
+    "cycles_per_ss_ts_pair": 512.0,
+    "composite_intercept_per_round": 509.125,
+    "holdout_residual_cycles_per_round": [
+      0.0,
+      -0.375
+    ],
+    "input_points": [
+      {
+        "sweep": 0,
+        "grouping": 16,
+        "tiles": 64,
+        "rounds": 8,
+        "min_cycles": 266217,
+        "median_cycles": 266217.0,
+        "samples": [
+          266217,
+          266217,
+          266217,
+          266217,
+          266217,
+          266229,
+          266217,
+          266217,
+          266217,
+          266217
+        ]
+      },
+      {
+        "sweep": 0,
+        "grouping": 16,
+        "tiles": 128,
+        "rounds": 8,
+        "min_cycles": 528361,
+        "median_cycles": 528361.0,
+        "samples": [
+          528361,
+          528361,
+          528361,
+          528372,
+          528361,
+          528361,
+          528361,
+          528361,
+          528361,
+          528372
+        ]
+      },
+      {
+        "sweep": 0,
+        "grouping": 16,
+        "tiles": 256,
+        "rounds": 8,
+        "min_cycles": 1052646,
+        "median_cycles": 1052649.0,
+        "samples": [
+          1052649,
+          1052661,
+          1052649,
+          1052646,
+          1052649,
+          1052649,
+          1052649,
+          1052661,
+          1052649,
+          1052649
+        ]
+      },
+      {
+        "sweep": 0,
+        "grouping": 16,
+        "tiles": 512,
+        "rounds": 8,
+        "min_cycles": 2101225,
+        "median_cycles": 2101225.0,
+        "samples": [
+          2101225,
+          2101225,
+          2101225,
+          2101225,
+          2101225,
+          2101236,
+          2101225,
+          2101225,
+          2101225,
+          2101225
+        ]
+      }
+    ]
+  },
+  {
+    "sweep": 0,
+    "grouping": 64,
+    "cycles_per_ss_ts_pair": 511.99916294642856,
+    "composite_intercept_per_round": 509.17857142857247,
+    "holdout_residual_cycles_per_round": [
+      0.05357142857974395,
+      0.16071428571012802
+    ],
+    "input_points": [
+      {
+        "sweep": 0,
+        "grouping": 64,
+        "tiles": 64,
+        "rounds": 8,
+        "min_cycles": 266217,
+        "median_cycles": 266217.0,
+        "samples": [
+          266217,
+          266217,
+          266217,
+          266228,
+          266217,
+          266217,
+          266217,
+          266217,
+          266217,
+          266228
+        ]
+      },
+      {
+        "sweep": 0,
+        "grouping": 64,
+        "tiles": 128,
+        "rounds": 8,
+        "min_cycles": 528361,
+        "median_cycles": 528361.0,
+        "samples": [
+          528361,
+          528373,
+          528361,
+          528361,
+          528361,
+          528361,
+          528361,
+          528372,
+          528361,
+          528361
+        ]
+      },
+      {
+        "sweep": 0,
+        "grouping": 64,
+        "tiles": 256,
+        "rounds": 8,
+        "min_cycles": 1052649,
+        "median_cycles": 1052649.0,
+        "samples": [
+          1052649,
+          1052649,
+          1052649,
+          1052649,
+          1052649,
+          1052660,
+          1052649,
+          1052649,
+          1052649,
+          1052649
+        ]
+      },
+      {
+        "sweep": 0,
+        "grouping": 64,
+        "tiles": 512,
+        "rounds": 8,
+        "min_cycles": 2101222,
+        "median_cycles": 2101225.0,
+        "samples": [
+          2101225,
+          2101225,
+          2101225,
+          2101237,
+          2101225,
+          2101225,
+          2101225,
+          2101222,
+          2101225,
+          2101236
+        ]
+      }
+    ]
+  },
+  {
+    "sweep": 1,
+    "grouping": 1,
+    "cycles_per_ss_ts_pair": 512.0,
+    "composite_intercept_per_round": 509.125,
+    "holdout_residual_cycles_per_round": [
+      0.0,
+      0.0
+    ],
+    "input_points": [
+      {
+        "sweep": 1,
+        "grouping": 1,
+        "tiles": 64,
+        "rounds": 8,
+        "min_cycles": 266217,
+        "median_cycles": 266217.0,
+        "samples": [
+          266217,
+          266228,
+          266217,
+          266217,
+          266217,
+          266217,
+          266217,
+          266229,
+          266217,
+          266217
+        ]
+      },
+      {
+        "sweep": 1,
+        "grouping": 1,
+        "tiles": 128,
+        "rounds": 8,
+        "min_cycles": 528361,
+        "median_cycles": 528361.0,
+        "samples": [
+          528361,
+          528361,
+          528361,
+          528361,
+          528361,
+          528373,
+          528361,
+          528361,
+          528361,
+          528361
+        ]
+      },
+      {
+        "sweep": 1,
+        "grouping": 1,
+        "tiles": 256,
+        "rounds": 8,
+        "min_cycles": 1052649,
+        "median_cycles": 1052649.0,
+        "samples": [
+          1052649,
+          1052649,
+          1052649,
+          1052655,
+          1052649,
+          1052649,
+          1052649,
+          1052649,
+          1052649,
+          1052660
+        ]
+      },
+      {
+        "sweep": 1,
+        "grouping": 1,
+        "tiles": 512,
+        "rounds": 8,
+        "min_cycles": 2101225,
+        "median_cycles": 2101225.0,
+        "samples": [
+          2101225,
+          2101237,
+          2101225,
+          2101225,
+          2101225,
+          2101225,
+          2101225,
+          2101236,
+          2101225,
+          2101225
+        ]
+      }
+    ]
+  },
+  {
+    "sweep": 1,
+    "grouping": 4,
+    "cycles_per_ss_ts_pair": 511.998046875,
+    "composite_intercept_per_round": 509.25,
+    "holdout_residual_cycles_per_round": [
+      0.125,
+      0.375
+    ],
+    "input_points": [
+      {
+        "sweep": 1,
+        "grouping": 4,
+        "tiles": 64,
+        "rounds": 8,
+        "min_cycles": 266217,
+        "median_cycles": 266217.0,
+        "samples": [
+          266217,
+          266217,
+          266217,
+          266227,
+          266217,
+          266217,
+          266217,
+          266217,
+          266217,
+          266229
+        ]
+      },
+      {
+        "sweep": 1,
+        "grouping": 4,
+        "tiles": 128,
+        "rounds": 8,
+        "min_cycles": 528361,
+        "median_cycles": 528361.0,
+        "samples": [
+          528361,
+          528378,
+          528361,
+          528361,
+          528361,
+          528361,
+          528361,
+          528372,
+          528361,
+          528361
+        ]
+      },
+      {
+        "sweep": 1,
+        "grouping": 4,
+        "tiles": 256,
+        "rounds": 8,
+        "min_cycles": 1052649,
+        "median_cycles": 1052649.0,
+        "samples": [
+          1052649,
+          1052649,
+          1052649,
+          1052649,
+          1052649,
+          1052661,
+          1052649,
+          1052649,
+          1052649,
+          1052649
+        ]
+      },
+      {
+        "sweep": 1,
+        "grouping": 4,
+        "tiles": 512,
+        "rounds": 8,
+        "min_cycles": 2101218,
+        "median_cycles": 2101225.0,
+        "samples": [
+          2101225,
+          2101225,
+          2101225,
+          2101237,
+          2101225,
+          2101225,
+          2101225,
+          2101225,
+          2101218,
+          2101236
+        ]
+      }
+    ]
+  },
+  {
+    "sweep": 1,
+    "grouping": 16,
+    "cycles_per_ss_ts_pair": 512.0,
+    "composite_intercept_per_round": 509.125,
+    "holdout_residual_cycles_per_round": [
+      0.0,
+      0.0
+    ],
+    "input_points": [
+      {
+        "sweep": 1,
+        "grouping": 16,
+        "tiles": 64,
+        "rounds": 8,
+        "min_cycles": 266217,
+        "median_cycles": 266217.0,
+        "samples": [
+          266217,
+          266217,
+          266217,
+          266231,
+          266217,
+          266229,
+          266217,
+          266217,
+          266217,
+          266217
+        ]
+      },
+      {
+        "sweep": 1,
+        "grouping": 16,
+        "tiles": 128,
+        "rounds": 8,
+        "min_cycles": 528361,
+        "median_cycles": 528361.0,
+        "samples": [
+          528361,
+          528361,
+          528361,
+          528372,
+          528361,
+          528361,
+          528361,
+          528375,
+          528361,
+          528372
+        ]
+      },
+      {
+        "sweep": 1,
+        "grouping": 16,
+        "tiles": 256,
+        "rounds": 8,
+        "min_cycles": 1052649,
+        "median_cycles": 1052649.0,
+        "samples": [
+          1052649,
+          1052660,
+          1052649,
+          1052663,
+          1052649,
+          1052649,
+          1052649,
+          1052661,
+          1052649,
+          1052649
+        ]
+      },
+      {
+        "sweep": 1,
+        "grouping": 16,
+        "tiles": 512,
+        "rounds": 8,
+        "min_cycles": 2101225,
+        "median_cycles": 2101225.0,
+        "samples": [
+          2101225,
+          2101225,
+          2101225,
+          2101225,
+          2101225,
+          2101237,
+          2101225,
+          2101225,
+          2101225,
+          2101225
+        ]
+      }
+    ]
+  },
+  {
+    "sweep": 1,
+    "grouping": 64,
+    "cycles_per_ss_ts_pair": 512.0,
+    "composite_intercept_per_round": 509.125,
+    "holdout_residual_cycles_per_round": [
+      0.0,
+      0.0
+    ],
+    "input_points": [
+      {
+        "sweep": 1,
+        "grouping": 64,
+        "tiles": 64,
+        "rounds": 8,
+        "min_cycles": 266217,
+        "median_cycles": 266217.0,
+        "samples": [
+          266217,
+          266229,
+          266217,
+          266231,
+          266217,
+          266217,
+          266217,
+          266229,
+          266217,
+          266217
+        ]
+      },
+      {
+        "sweep": 1,
+        "grouping": 64,
+        "tiles": 128,
+        "rounds": 8,
+        "min_cycles": 528361,
+        "median_cycles": 528361.0,
+        "samples": [
+          528361,
+          528361,
+          528361,
+          528361,
+          528361,
+          528373,
+          528361,
+          528361,
+          528361,
+          528361
+        ]
+      },
+      {
+        "sweep": 1,
+        "grouping": 64,
+        "tiles": 256,
+        "rounds": 8,
+        "min_cycles": 1052649,
+        "median_cycles": 1052649.0,
+        "samples": [
+          1052649,
+          1052649,
+          1052649,
+          1052656,
+          1052649,
+          1052649,
+          1052649,
+          1052649,
+          1052649,
+          1052660
+        ]
+      },
+      {
+        "sweep": 1,
+        "grouping": 64,
+        "tiles": 512,
+        "rounds": 8,
+        "min_cycles": 2101225,
+        "median_cycles": 2101225.0,
+        "samples": [
+          2101225,
+          2101237,
+          2101225,
+          2101225,
+          2101225,
+          2101225,
+          2101225,
+          2101237,
+          2101225,
+          2101225
+        ]
+      }
+    ]
+  }
+]

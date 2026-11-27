@@ -1,6 +1,6 @@
 # B300 MXFP8 FA：ld.red 消融与理论模型工作记录
 
-状态（2026-11-27 更新）：六个 shape 的三变体消融全部完成，每组 20 个有效主 kernel 样本；21 次计划内 golden 检查全部通过。完整消融汇总已保存到本地 ablation_summary.json。独立 arithmetic、TMEM、同步微基准以及 NCU 管线归属验证已经完成。MMA SS/TS 的独立服务周期与完成延迟标定、完整流水依赖模型仍在进行；下文原始模型笔记尚不能视为最终瓶颈结论。详见 ABLATION_RESULTS.md。
+状态（2026-11-28 更新）：六个 shape 的三变体消融、21 次 golden、独立 arithmetic/MMA/同步标定与混合 SS/TS 验证均已完成。最新周期推导、条件上限和实测比例见 `THEORETICAL_CEILING.md`；详细参数有效性见 `PIPELINE_MODEL_PROGRESS.md`。目前得到 786 cycles 的条件 issue 下界，完整紧上限和实际最大瓶颈仍未证明。下文保留早期推导过程，状态与数值应以上述新报告及审计 JSON 为准。消融结论见 `ABLATION_RESULTS.md`。
 
 ## 研究边界
 

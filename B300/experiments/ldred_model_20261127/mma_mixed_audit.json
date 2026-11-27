@@ -1,0 +1,96 @@
+{
+  "sha256": "ce97ca4d839956f858d7360cecc86ea67ef40b7b9162d78d39d1faf910aeeb37",
+  "kernel": "_Z9mma_mixedPfPyiiih",
+  "clocks": [
+    "0x3880",
+    "0x4190"
+  ],
+  "mmas": [
+    [
+      "0x3ef0",
+      "UTCQMMA.2CTA gdesc[UR24], gdesc[UR16], tmem[UR5], tmem[UR6], idesc[UR7], tmem[UR30], UPT"
+    ],
+    [
+      "0x3f40",
+      "UTCQMMA.2CTA gdesc[UR26], gdesc[UR18], tmem[UR5], tmem[UR8], idesc[UR9], tmem[UR32], UPT"
+    ],
+    [
+      "0x3f80",
+      "UTCQMMA.2CTA gdesc[UR40], gdesc[UR20], tmem[UR5], tmem[UR10], idesc[UR11], tmem[UR34], UPT"
+    ],
+    [
+      "0x3f90",
+      "UTCQMMA.2CTA gdesc[UR42], gdesc[UR22], tmem[UR5], tmem[UR12], idesc[UR13], tmem[UR36], UPT"
+    ],
+    [
+      "0x4030",
+      "UTCQMMA.2CTA tmem[UR25], gdesc[UR16], tmem[UR24], tmem[UR6], idesc[UR7], tmem[UR30], UPT"
+    ],
+    [
+      "0x4040",
+      "UTCQMMA.2CTA tmem[UR26], gdesc[UR18], tmem[UR24], tmem[UR8], idesc[UR9], tmem[UR32], UPT"
+    ],
+    [
+      "0x4050",
+      "UTCQMMA.2CTA tmem[UR27], gdesc[UR20], tmem[UR24], tmem[UR10], idesc[UR11], tmem[UR34], UPT"
+    ],
+    [
+      "0x4060",
+      "UTCQMMA.2CTA tmem[UR28], gdesc[UR22], tmem[UR24], tmem[UR12], idesc[UR13], tmem[UR36], UPT"
+    ]
+  ],
+  "backedges": [
+    {
+      "from": "0x3fa0",
+      "to": "0x3e40",
+      "body_mmas": 4
+    },
+    {
+      "from": "0x4090",
+      "to": "0x4030",
+      "body_mmas": 4
+    },
+    {
+      "from": "0x40a0",
+      "to": "0x3c80",
+      "body_mmas": 8
+    },
+    {
+      "from": "0x4180",
+      "to": "0x3c10",
+      "body_mmas": 8
+    }
+  ],
+  "timed_opcode_counts": {
+    "LDCU": 4,
+    "UISETP.GE.AND": 4,
+    "BRA.U": 5,
+    "LDS": 3,
+    "SHF.R.U32.HI": 9,
+    "IMAD.MOV.U32": 8,
+    "LOP3.LUT": 19,
+    "IMAD": 1,
+    "VIADD": 11,
+    "PRMT": 4,
+    "IADD3": 2,
+    "IMAD.X": 2,
+    "YIELD": 1,
+    "LDCU.64": 1,
+    "ISETP.NE.AND": 2,
+    "UMOV": 12,
+    "UIADD3": 7,
+    "S2R": 1,
+    "MOV": 1,
+    "R2UR": 27,
+    "LEA": 2,
+    "UTCQMMA.2CTA": 8,
+    "BRA": 3,
+    "UISETP.NE.AND": 1,
+    "S2UR": 1,
+    "IMAD.U32": 2,
+    "SHF.L.U32": 1,
+    "UTCBAR.2CTA.MULTICAST": 1,
+    "SYNCS.PHASECHK.TRANS64.TRYWAIT": 1
+  },
+  "interpretation": "Same binary; grouping changes runtime SS/TS order and loop-control frequency. Disjoint outputs/immutable TS source. Not an alias or full-FA experiment."
+}

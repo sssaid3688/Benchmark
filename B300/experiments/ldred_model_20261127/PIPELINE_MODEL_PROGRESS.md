@@ -208,3 +208,19 @@ t(dst, k + iteration_distance) >= t(src, k) + cycles
 采用 SS tail=134、TS tail=102 后，纯依赖图的最大循环均值仍为 704；增加 mixed packed/max 资源后，T=1024 仍找到逐边和周期资源检查通过的可行调度。这不能把 1024 变成已证明的最小周期或实际性能上限，但已排除两种不当处理：不能把 MMA 准备开销重复算进 tail，也不能把 packed FMA 与 max 当成完全独立资源。
 
 完整模型仍未收敛。下一项值得检查的是实际交替 SS/TS 与 S/P 物理地址复用产生的硬件读写依赖；目前的 MMA 服务和 tail 测试均为同类 MMA 序列，尚未验证这种交替与复用条件。其余未识别的 TMEM result 与单向交接成本继续明确保留，不能用 FA 时间拟合。
+
+## SS/TS 交替验证与当前上限比较
+
+已完成 `mma_mixed_probe.cu`：同一个二进制以运行时 grouping=1/4/16/64 改变 SS/TS 分组，两个独立 accumulator、只读 TS 输入，不复用冲突地址。每种 grouping 的总 SS 和 TS 工作量相同；分组同时改变循环控制与描述符准备频率，因此它验证可见的服务吞吐，不能单独命名为纯模式切换 latency。512 threads、总 shared 179632 B（24588 static＋155044 dynamic）、39 registers；寄存器配置不等同 native FA。
+
+每次 8 rounds，每 round 64/128/256/512 个 SS+TS K128 对，正反 grouping 顺序。每配置预热 10 次、保留 10 样本；32 配置共 320 个保留样本。所有启动都逐元素检查两个 accumulator 的全部 65536 个输出，期望值 rounds×tiles×128，全部通过。用 64、512 两端推算服务斜率，128、256 留作检验。
+
+八个斜率为 **511.9980–512.0000 cycles/SS+TS 对**；留出残差不超过 0.375 cycles/round。grouping=1 的正反顺序斜率均精确为 512。这排除了在本独立、无地址冲突配置下，逐 tile 切换 SS/TS 本身产生显著可见吞吐损失；不能据此排除真实 FA 的同步与复用约束。
+
+NCU SourceCounters 核验实际加载代码：grouping=1 和 64、rounds=8、tiles=64 均有 4 条 SS 和 4 条 TS，每条实际执行 512 次，每类合计 2048 warp instructions，和请求的工作量完全一致。profile 时间不参与斜率。SASS 两条目标循环回边均保留，无计时段 local spill；初次 parser 未识别 `BRA.U UPx, target`，审计在 GPU 启动前拒绝，修正 parser 后二进制未重编译。
+
+最初编译遇到全局别名 `C` 与 cute::C 同名，随后非模板 kernel 的默认架构组合还生成了不支持目标指令的 sm_103 路径；均在 GPU 启动前失败。最终使用明确的 `-gencode arch=compute_103a,code=sm_103a` 和 `--expt-relaxed-constexpr`，构建命令与日志保留。
+
+此前拟议的无等待 S/P alias 微基准没有启动。[PTX 9.0 §9.7.16.6.2](https://docs.nvidia.com/cuda/archive/13.0.0/parallel-thread-execution/index.html#tcgen05-pipelined-instructions) 对自动流水顺序要求同 CTA group、accumulator 和 shape；拟议的不同 accumulator 读写复用不能直接套用该保证。缺少完整同步证明时，即使恒定输入检查通过，也不能据此接受该微基准。这是对实验设计的拒绝，不是宣称生产 FA 已发现精度错误。
+
+新增 `THEORETICAL_CEILING.md` 和 `ceiling_comparison.py/json` 集中列出 512/416/704/786 的来源和当前性能比例。条件 786 上限仍为同频 dense 的 65.14%；主性能相对标称口径 2.931 PF 上限为 58.56%–59.65%。更受控的 base-clock 交叉比较为 61.28%–61.49%。这些比值只衡量当前宽松上限，不能将尚未解释的差距自动视为可优化空间。完整紧模型仍未收敛。

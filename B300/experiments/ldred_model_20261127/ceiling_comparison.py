@@ -1,0 +1,61 @@
+"""Keep theory construction separate from measured-performance comparison.
+
+This is the current conditional, loose bound, not a fitted full-FA prediction.
+The timing/throughput datasets are opened ONLY after the model is constructed.
+"""
+from pathlib import Path
+import json
+p=Path(__file__).resolve().parent
+issue=json.loads((p/'issue_resource_bound.json').read_text())
+sm_count=148
+flops_per_sm_tile=4*128*128*128
+dense_flops_per_sm_cycle=16384
+tensor_cycles=flops_per_sm_tile/dense_flops_per_sm_cycle
+period=issue['conditional_mod4_mapping_issue_cycles_at_least']
+fraction=tensor_cycles/period
+nominal=4.5*fraction
+def peak_at_mhz(mhz):return sm_count*flops_per_sm_tile/period*mhz*1e6/1e15
+model={
+    'status':'conditional optimistic bound; complete bottleneck and tightness remain unproved',
+    'scope':'native A ResidualMask steady unmasked body, D=128, equal heads, 2-SM',
+    'flops_per_sm_tile':flops_per_sm_tile,
+    'tensor_resource_cycles':tensor_cycles,
+    'score_ex2_resource_cycles':128*128*(26/32)/32,
+    'controller_recurrence_bound_cycles':704,
+    'conditional_issue_bound_cycles':period,
+    'same_clock_dense_peak_fraction_at_most':fraction,
+    'nominal_4_5_pflops_normalized_ceiling':nominal,
+    'ceiling_at_2032_mhz_pflops':peak_at_mhz(2032),
+    'measured_fa_inputs_used_for_model':False,
+    'assumptions':issue['assumptions'],
+    'finite_shape_note':'Asymptotic steady-state ceiling. Prologue, epilogue, padding, waves and extra waits can lower achieved throughput. Not applied to aligned NoMask kernel.'
+}
+# All numbers above are fixed before consulting observed FA performance.
+observed=json.loads((p/'ablation_summary.json').read_text())
+comparison=[]
+for r in observed:
+    if r['q'] not in (170100,510300):continue
+    actual=r['ldred_tflops']/1000
+    comparison.append({
+        'h':r['h'],'s':r['q'],'observed_pflops':actual,
+        'fraction_of_nominal_dense_peak':actual/4.5,
+        'ratio_to_nominal_normalized_bound':actual/nominal,
+        'ratio_to_2032_mhz_bound':actual/peak_at_mhz(2032),
+        'clock_warning':'Main benchmark clocks vary. These ratios use explicitly named reference clocks, not measured same-clock utilization.'
+    })
+fixed=json.loads((p/'fixed_clock_summary.json').read_text())
+fixed=[r for r in fixed if r['q']==170100 and r['arm']=='ldred32']
+assert len(fixed)==1
+r=fixed[0]
+actual=4*16*170100**2*128/(r['best_ms']*1e-3)/1e15
+lo,hi=r['mhz_range']
+diagnostic={
+    'h':16,'s':170100,'observed_best_ms':r['best_ms'],'observed_pflops':actual,
+    'observed_mhz_range':[lo,hi],
+    'conditional_ceiling_pflops_range':[peak_at_mhz(lo),peak_at_mhz(hi)],
+    'ratio_range':[actual/peak_at_mhz(hi),actual/peak_at_mhz(lo)],
+    'interpretation':'Separate NCU base-clock diagnostic. Frequency range covers all accepted runs; no unpaired best-cycle/best-time combination. Full-FA timing is comparison-only.'
+}
+result={'model':model,'main_performance_comparison':comparison,'base_clock_diagnostic':diagnostic}
+(p/'ceiling_comparison.json').write_text(json.dumps(result,indent=2),newline='\n')
+print(json.dumps(result,indent=2))

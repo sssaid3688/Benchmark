@@ -35,3 +35,5 @@ port_overlap_probe_driver
 ncu_mma_boundary_*.source.csv
 ncu_port_overlap_*.source.csv
 *.zip
+mma_mixed_probe
+ncu_mma_mixed_*.source.csv

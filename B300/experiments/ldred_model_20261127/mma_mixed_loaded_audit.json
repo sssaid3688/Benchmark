@@ -1,0 +1,112 @@
+{
+  "results": [
+    {
+      "grouping": 1,
+      "invocation": 1,
+      "rounds": 8,
+      "tiles": 64,
+      "ss_instructions": 2048,
+      "ts_instructions": 2048,
+      "expected_each": 2048,
+      "pass_check": true,
+      "loaded_mmas": [
+        [
+          127694064508144,
+          "UTCQMMA.2CTA gdesc[UR24], gdesc[UR16], tmem[UR5], tmem[UR6], idesc[UR7], tmem, [UR30], UPT",
+          512
+        ],
+        [
+          127694064508224,
+          "UTCQMMA.2CTA gdesc[UR26], gdesc[UR18], tmem[UR5], tmem[UR8], idesc[UR9], tmem, [UR32], UPT",
+          512
+        ],
+        [
+          127694064508288,
+          "UTCQMMA.2CTA gdesc[UR40], gdesc[UR20], tmem[UR5], tmem[UR10], idesc[UR11], tmem, [UR34], UPT",
+          512
+        ],
+        [
+          127694064508304,
+          "UTCQMMA.2CTA gdesc[UR42], gdesc[UR22], tmem[UR5], tmem[UR12], idesc[UR13], tmem, [UR36], UPT",
+          512
+        ],
+        [
+          127694064508464,
+          "UTCQMMA.2CTA tmem[UR25], gdesc[UR16], tmem[UR24], tmem[UR6], idesc[UR7], tmem, [UR30], UPT",
+          512
+        ],
+        [
+          127694064508480,
+          "UTCQMMA.2CTA tmem[UR26], gdesc[UR18], tmem[UR24], tmem[UR8], idesc[UR9], tmem, [UR32], UPT",
+          512
+        ],
+        [
+          127694064508496,
+          "UTCQMMA.2CTA tmem[UR27], gdesc[UR20], tmem[UR24], tmem[UR10], idesc[UR11], tmem, [UR34], UPT",
+          512
+        ],
+        [
+          127694064508512,
+          "UTCQMMA.2CTA tmem[UR28], gdesc[UR22], tmem[UR24], tmem[UR12], idesc[UR13], tmem, [UR36], UPT",
+          512
+        ]
+      ],
+      "source_sha256": "d546a3a064cf494248a3d31895c2a056540e6e67cc9fc81237c2930d719b70e9"
+    },
+    {
+      "grouping": 64,
+      "invocation": 241,
+      "rounds": 8,
+      "tiles": 64,
+      "ss_instructions": 2048,
+      "ts_instructions": 2048,
+      "expected_each": 2048,
+      "pass_check": true,
+      "loaded_mmas": [
+        [
+          130941630209264,
+          "UTCQMMA.2CTA gdesc[UR24], gdesc[UR16], tmem[UR5], tmem[UR6], idesc[UR7], tmem, [UR30], UPT",
+          512
+        ],
+        [
+          130941630209344,
+          "UTCQMMA.2CTA gdesc[UR26], gdesc[UR18], tmem[UR5], tmem[UR8], idesc[UR9], tmem, [UR32], UPT",
+          512
+        ],
+        [
+          130941630209408,
+          "UTCQMMA.2CTA gdesc[UR40], gdesc[UR20], tmem[UR5], tmem[UR10], idesc[UR11], tmem, [UR34], UPT",
+          512
+        ],
+        [
+          130941630209424,
+          "UTCQMMA.2CTA gdesc[UR42], gdesc[UR22], tmem[UR5], tmem[UR12], idesc[UR13], tmem, [UR36], UPT",
+          512
+        ],
+        [
+          130941630209584,
+          "UTCQMMA.2CTA tmem[UR25], gdesc[UR16], tmem[UR24], tmem[UR6], idesc[UR7], tmem, [UR30], UPT",
+          512
+        ],
+        [
+          130941630209600,
+          "UTCQMMA.2CTA tmem[UR26], gdesc[UR18], tmem[UR24], tmem[UR8], idesc[UR9], tmem, [UR32], UPT",
+          512
+        ],
+        [
+          130941630209616,
+          "UTCQMMA.2CTA tmem[UR27], gdesc[UR20], tmem[UR24], tmem[UR10], idesc[UR11], tmem, [UR34], UPT",
+          512
+        ],
+        [
+          130941630209632,
+          "UTCQMMA.2CTA tmem[UR28], gdesc[UR22], tmem[UR24], tmem[UR12], idesc[UR13], tmem, [UR36], UPT",
+          512
+        ]
+      ],
+      "source_sha256": "65ed256832a042a99a0d17c5990f2fe6039272b4227c5cd7189b2d9d2d4ca418"
+    }
+  ],
+  "performance_from_profile_used": false,
+  "executable_sha256": "ce97ca4d839956f858d7360cecc86ea67ef40b7b9162d78d39d1faf910aeeb37"
+}
