@@ -1,0 +1,127 @@
+[
+  {
+    "file": "mma_commit_capacity_audit.json",
+    "raw_sha256": "994a2a6b000d69388a455ce2afe8b9a1981e2609f5e4d0b65cfa22b1bea22bf7",
+    "normalized_sha256": "4b5d723d8ffd3df332e5f674f417138b9aaf8e0cce8c39ae2475348efd64c647"
+  },
+  {
+    "file": "mma_commit_first_path_diagnostic.json",
+    "raw_sha256": "808ea50fa80a4efc3c090574fec9df4dbd7263ce0ce309b8675b2cdba9ca4b83",
+    "normalized_sha256": "bc5941046252ba3a0e3921065c9bae6c16861e3e549affb547b55f86cc2b1c12"
+  },
+  {
+    "file": "mma_commit_marker.sass",
+    "raw_sha256": "6255d2358c3be4f32d5d0157d430f1db8d64cf2fda216251332b1076685bff0c",
+    "normalized_sha256": "27b444477a30c0f2bdefb57d8077f422d13dfe3eafa47aec3c08d17b1501983e"
+  },
+  {
+    "file": "mma_commit_marker_build.log",
+    "raw_sha256": "6fbb11212d327de11501b102e7c0f4726e3c842b8c1d0cb1c6e034fde1c0923f",
+    "normalized_sha256": "c6c3542bcf12492cd59e0bf10d5b93a538253c3889e0ff26ba33580a7e8c7d2c"
+  },
+  {
+    "file": "mma_commit_marker_build_command.json",
+    "raw_sha256": "a4b075ea5b98420dbb8fd2967a67c6e19b110f82133535f9e41d923fedaf0749",
+    "normalized_sha256": "86710f3d7d92ae81998e5c419333d6f74e1e4b025ba501585df41f25223df4e8"
+  },
+  {
+    "file": "mma_commit_marker_matched.sass",
+    "raw_sha256": "331ed4a974e2b5580e22f8ea9867a2382be38e8acec2d90cd801f042edac81b9",
+    "normalized_sha256": "399f5179686eafe75a45e2db83e3ba8fef3de2619b13dd3580fca94eda9613e9"
+  },
+  {
+    "file": "mma_commit_marker_native.sass",
+    "raw_sha256": "b96ffe38eab16260732af45678e278181767f10de5beef901383d97fa4e2b91e",
+    "normalized_sha256": "c6664990e8553394245c686c784ba31bed7e1b86b2cc606730a83fceb64ce506"
+  },
+  {
+    "file": "mma_commit_marker_native_audit.json",
+    "raw_sha256": "d27b0f1a60e3acaac38d1626fe1c56052893b91e8194cda73896d08a4dbbb0a1",
+    "normalized_sha256": "efbf3cd231d551fa12bec76d2a41332fb9b977d45d3a46ca95a0b8cda22dfed9"
+  },
+  {
+    "file": "mma_commit_marker_patch_audit.json",
+    "raw_sha256": "694e164f5c6bc61eb81fc8eb18f0114d89e4a1b427db01d4690e345e43d33b9e",
+    "normalized_sha256": "1bb55671d1cb3fbfd857537be66b4b2ecb926b22993caefe582e46f5f903484b"
+  },
+  {
+    "file": "mma_commit_marker_static_failed0.json",
+    "raw_sha256": "9a61e5ac9f116851d3b53e2593bb77d98567981af0f5e5f626265db80c4230ae",
+    "normalized_sha256": "af077bd245ebcaca385b1c23c1f3771fc7c78ca53f0c700a36291bc25ec44953"
+  },
+  {
+    "file": "mma_commit_marker_try0.results.json",
+    "raw_sha256": "d083faa4b18a40a10e3a4d0aa62850841eb9f6ad5a152da2260289178922106d",
+    "normalized_sha256": "76c687592b4535ea61c9c2b855f41c121ba969bc82df5e9be49a9656972066c0"
+  },
+  {
+    "file": "mma_commit_stream.sass",
+    "raw_sha256": "8e97e9755ab3452e3309adf9d6b44f34d471d917d442c00c8ffbab34643136f7",
+    "normalized_sha256": "c71913ca8c85588475dd06cbd0f96574e9c39504a3f744b5c93cb73f581aebd6"
+  },
+  {
+    "file": "mma_commit_stream_build.log",
+    "raw_sha256": "b6512bf1c1ec76dda0f8ce48bb6d7cedc6c3eceda7f00559030e43d84ed903c6",
+    "normalized_sha256": "a43b49bd5d7b552e77bfe67f39ba5a3dbce5d5becc3aac4c989fe2bc5b078cf3"
+  },
+  {
+    "file": "mma_commit_stream_build_command.json",
+    "raw_sha256": "1e4902459e2648b3b19174630ea415c85a154a091ba7454caccf22b4d7759e0f",
+    "normalized_sha256": "f3cadee9da792c049ffbc6c39b09453802cd6f140b1632634731d435f974a30c"
+  },
+  {
+    "file": "mma_commit_stream_matched.sass",
+    "raw_sha256": "b08bd00ac5d8ef19ec5f491b1885c2839f58964448b6501b88f63e8d98080c5c",
+    "normalized_sha256": "efae6d8841de9c101d76c382b0b35ad831211febf32ac754641afc60115f5032"
+  },
+  {
+    "file": "mma_commit_stream_patch_audit.json",
+    "raw_sha256": "d140a9a935cb9352983ebf270d8a853297d045968441d87476505658ce3de3f4",
+    "normalized_sha256": "b4c97e7aa9f8a1358c4fc18cc29ad4d0e58f81229dbf7c6647c5133cad1601f4"
+  },
+  {
+    "file": "mma_commit_stream_try0.fit.json",
+    "raw_sha256": "6c4d9533e5d3012f393173687d677c0502087a30dd2152d78dbf0611cf63f258",
+    "normalized_sha256": "1fc275e2b44a217f3075a926e65343f5d7836bc8741cd04827ded657f6511372"
+  },
+  {
+    "file": "mma_commit_stream_try0.results.json",
+    "raw_sha256": "f04bbebd802112b31d74f4abb7b1421affc0f75e7396bd8415fbef51080cdaf8",
+    "normalized_sha256": "47c067b73db99bf0c7a07c786299f73648a52541bbaaade56b72dfa0ab14ceae"
+  },
+  {
+    "file": "mma_commit_window.sass",
+    "raw_sha256": "7dcae2a3b025d9489f3f57b4170e07b19698be122a976d808cd51c4bc3fff24c",
+    "normalized_sha256": "5296e3ae9680a81dc51d81dd8b1088eca75eef5b7d2510f11f886c7a5e9b5ffb"
+  },
+  {
+    "file": "mma_commit_window_build.log",
+    "raw_sha256": "8f877e104dbaa292d4a081217b652839aaa3c04f0e77626abd067e53d291ad18",
+    "normalized_sha256": "baed542d415163bd391987e156df28b1b4bedd6959d4524512105e86c8a95462"
+  },
+  {
+    "file": "mma_commit_window_build_command.json",
+    "raw_sha256": "da86b2d460afb531c02f2839a69f3eba5c576b6266fc15002b37b5c2284364f4",
+    "normalized_sha256": "a0405457b3bb01c0ae0c6c7ea75dd5da6dc4e296575431a4948372eb8008d3e9"
+  },
+  {
+    "file": "mma_commit_window_matched.sass",
+    "raw_sha256": "76ee0a613d2e4102f660cca3dfbed9b8ae9ee86cbd3caf89e3b36f779a025d71",
+    "normalized_sha256": "f5c7a58e7af9cacddf875e2d3ce5f7a07be00e67bdb8303555421b6930aedcfa"
+  },
+  {
+    "file": "mma_commit_window_patch_audit.json",
+    "raw_sha256": "75389120e5c43ca8065feea43e258966e6fa6ae7353fd503ae699f04b805aa27",
+    "normalized_sha256": "712835e867360bf60eb6a1110c5961434e9f2c7f424479b030ae283ae854b70d"
+  },
+  {
+    "file": "mma_commit_window_try0.results.json",
+    "raw_sha256": "43cbba558772d33678e7a2d5a5511e3e0e1b677a33398370944567a2689e6a90",
+    "normalized_sha256": "89478f14aa7dd16cd5f0c2b0d01de0022aec2c1381e01c656c9c8e4305a6ebb5"
+  },
+  {
+    "file": "commit_capacity_raw_manifest.json",
+    "raw_sha256": "8ec3b72abadaa170c24f06f8499d21dabfc74efa3d814e7bc4837511233aa4a9",
+    "normalized_sha256": "5e1b22d27bebdbd2fcd19e7d1205d4051baae47b10ff2dfc9ea85a38d37e62de"
+  }
+]

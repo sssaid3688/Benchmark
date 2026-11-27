@@ -1,0 +1,63 @@
+{
+  "status": "PASS; stream capacity established, short-window intercept rejected as pure latency",
+  "artifacts": [
+    {
+      "name": "mma_commit_stream",
+      "artifact": "mma_commit_stream_matched",
+      "sha256": "9744b50b08b4e490bd722285a362815d36d16fe7b68f4a4bf4fa41252ad7d70a",
+      "configs": 96,
+      "output_values_checked_per_launch": 65536,
+      "notification_phase_checks_per_launch": 16,
+      "runtime_copy_matches": true,
+      "no_ptx_fallback": true,
+      "all_golden_checks_pass": true,
+      "no_foreign_gpu_apps_sampled": true
+    },
+    {
+      "name": "mma_commit_window",
+      "artifact": "mma_commit_window_matched",
+      "sha256": "7a25404cb4fa5b123c70b0da4c2eb7a595948617af20a7930c3f5a543fdece7d",
+      "configs": 144,
+      "output_values_checked_per_launch": 65536,
+      "notification_phase_checks_per_launch": 16,
+      "runtime_copy_matches": true,
+      "no_ptx_fallback": true,
+      "all_golden_checks_pass": true,
+      "no_foreign_gpu_apps_sampled": true
+    },
+    {
+      "name": "mma_commit_marker",
+      "artifact": "mma_commit_marker_native",
+      "sha256": "86c13e2e4df2df09fcb398f4acf40c1f8d63dab1bf89ee14931301f454ccd8aa",
+      "configs": 144,
+      "output_values_checked_per_launch": 65536,
+      "notification_phase_checks_per_launch": 16,
+      "runtime_copy_matches": true,
+      "no_ptx_fallback": true,
+      "all_golden_checks_pass": true,
+      "no_foreign_gpu_apps_sampled": true
+    }
+  ],
+  "all_384_configs_correct": true,
+  "host_only_length_and_marker_decoding_changes_preserve_original_device_instructions": true,
+  "long_stream_cycles_per_ss_ts_pair": 512,
+  "steady_service_model_changed": false,
+  "notifications_per_pair_tested": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "multicast_masks_tested": [
+    1,
+    3
+  ],
+  "native_marker_diagnostic": "First false branch in all 144 configs; injected failed-path work changes some minima by a negative amount, demonstrating timing sensitivity",
+  "limitations": [
+    "One elected lane performs the timed final wait; native FA control waits normally involve the full warp",
+    "One phase accumulates tiles arrivals for each notification barrier; native phase reuse is not reproduced",
+    "No softmax or loader present; fixed disjoint accumulators and scale operands",
+    "No NCU source instrumentation; actual device-memory SASS and dynamic counts not claimed",
+    "Long-stream slope is transferable only under stated capacity assumptions; short-window costs are not model inputs"
+  ]
+}

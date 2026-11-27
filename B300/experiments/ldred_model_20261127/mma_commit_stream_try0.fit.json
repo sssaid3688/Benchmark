@@ -1,0 +1,421 @@
+{
+  "status": "PASS for long-stream slope; intercept not accepted as a latency",
+  "fit_lengths": [
+    128,
+    512
+  ],
+  "held_out_lengths": [
+    64,
+    256
+  ],
+  "results": [
+    {
+      "sweep": 0,
+      "flags": 0,
+      "multicast": 1,
+      "slope": 512.0,
+      "intercept": 416.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33184,
+        "128": 65952,
+        "256": 131488,
+        "512": 262560
+      }
+    },
+    {
+      "sweep": 0,
+      "flags": 0,
+      "multicast": 3,
+      "slope": 512.0,
+      "intercept": 416.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33184,
+        "128": 65952,
+        "256": 131488,
+        "512": 262560
+      }
+    },
+    {
+      "sweep": 0,
+      "flags": 1,
+      "multicast": 1,
+      "slope": 512.0,
+      "intercept": 1028.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33796,
+        "128": 66564,
+        "256": 132100,
+        "512": 263172
+      }
+    },
+    {
+      "sweep": 0,
+      "flags": 1,
+      "multicast": 3,
+      "slope": 512.0,
+      "intercept": 1028.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33796,
+        "128": 66564,
+        "256": 132100,
+        "512": 263172
+      }
+    },
+    {
+      "sweep": 0,
+      "flags": 2,
+      "multicast": 1,
+      "slope": 512.0,
+      "intercept": 413.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33181,
+        "128": 65949,
+        "256": 131485,
+        "512": 262557
+      }
+    },
+    {
+      "sweep": 0,
+      "flags": 2,
+      "multicast": 3,
+      "slope": 512.0,
+      "intercept": 413.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33181,
+        "128": 65949,
+        "256": 131485,
+        "512": 262557
+      }
+    },
+    {
+      "sweep": 0,
+      "flags": 3,
+      "multicast": 1,
+      "slope": 512.0,
+      "intercept": 1066.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33834,
+        "128": 66602,
+        "256": 132138,
+        "512": 263210
+      }
+    },
+    {
+      "sweep": 0,
+      "flags": 3,
+      "multicast": 3,
+      "slope": 512.0,
+      "intercept": 1066.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33834,
+        "128": 66602,
+        "256": 132138,
+        "512": 263210
+      }
+    },
+    {
+      "sweep": 0,
+      "flags": 4,
+      "multicast": 1,
+      "slope": 512.0,
+      "intercept": 414.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33182,
+        "128": 65950,
+        "256": 131486,
+        "512": 262558
+      }
+    },
+    {
+      "sweep": 0,
+      "flags": 4,
+      "multicast": 3,
+      "slope": 512.0,
+      "intercept": 414.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33182,
+        "128": 65950,
+        "256": 131486,
+        "512": 262558
+      }
+    },
+    {
+      "sweep": 0,
+      "flags": 7,
+      "multicast": 1,
+      "slope": 512.0,
+      "intercept": 1142.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33910,
+        "128": 66678,
+        "256": 132214,
+        "512": 263286
+      }
+    },
+    {
+      "sweep": 0,
+      "flags": 7,
+      "multicast": 3,
+      "slope": 512.0,
+      "intercept": 1142.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33910,
+        "128": 66678,
+        "256": 132214,
+        "512": 263286
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 0,
+      "multicast": 1,
+      "slope": 512.0,
+      "intercept": 416.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33184,
+        "128": 65952,
+        "256": 131488,
+        "512": 262560
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 0,
+      "multicast": 3,
+      "slope": 512.0,
+      "intercept": 416.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33184,
+        "128": 65952,
+        "256": 131488,
+        "512": 262560
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 1,
+      "multicast": 1,
+      "slope": 512.0,
+      "intercept": 1028.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33796,
+        "128": 66564,
+        "256": 132100,
+        "512": 263172
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 1,
+      "multicast": 3,
+      "slope": 512.0,
+      "intercept": 1028.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33796,
+        "128": 66564,
+        "256": 132100,
+        "512": 263172
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 2,
+      "multicast": 1,
+      "slope": 512.0,
+      "intercept": 413.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33181,
+        "128": 65949,
+        "256": 131485,
+        "512": 262557
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 2,
+      "multicast": 3,
+      "slope": 512.0,
+      "intercept": 413.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33181,
+        "128": 65949,
+        "256": 131485,
+        "512": 262557
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 3,
+      "multicast": 1,
+      "slope": 512.0,
+      "intercept": 1066.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33834,
+        "128": 66602,
+        "256": 132138,
+        "512": 263210
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 3,
+      "multicast": 3,
+      "slope": 512.0,
+      "intercept": 1066.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33834,
+        "128": 66602,
+        "256": 132138,
+        "512": 263210
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 4,
+      "multicast": 1,
+      "slope": 512.0,
+      "intercept": 414.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33182,
+        "128": 65950,
+        "256": 131486,
+        "512": 262558
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 4,
+      "multicast": 3,
+      "slope": 512.0,
+      "intercept": 414.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33182,
+        "128": 65950,
+        "256": 131486,
+        "512": 262558
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 7,
+      "multicast": 1,
+      "slope": 512.0,
+      "intercept": 1142.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33910,
+        "128": 66678,
+        "256": 132214,
+        "512": 263286
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 7,
+      "multicast": 3,
+      "slope": 512.0,
+      "intercept": 1142.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "min_points": {
+        "64": 33910,
+        "128": 66678,
+        "256": 132214,
+        "512": 263286
+      }
+    }
+  ]
+}

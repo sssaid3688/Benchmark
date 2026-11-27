@@ -1,0 +1,14 @@
+{
+  "status": "STATIC PASS; runtime marker and data checks required",
+  "marker_sha256": "86c13e2e4df2df09fcb398f4acf40c1f8d63dab1bf89ee14931301f454ccd8aa",
+  "base_sha256": "4f27ab8287e603e3b3bc58e0a1027dec93bf7cfc5b1c286d9bd62c08c543a31f",
+  "changed_pcs": [
+    "0x4780",
+    "0x6e60",
+    "0x6e70"
+  ],
+  "saved_start_upper_register": "R5",
+  "marker": "elapsed bit63",
+  "direct_success_path_unchanged": true,
+  "marker_timing_is_not_latency_data": true
+}

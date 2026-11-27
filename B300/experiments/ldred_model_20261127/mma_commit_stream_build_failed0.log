@@ -1,0 +1,23 @@
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_commit_stream.cu(104): error: no instance of overloaded function "cutlass::arch::ClusterBarrier::test_wait" matches the argument list
+            argument types are: (uint64_t *, int)
+       bool complete=cutlass::arch::ClusterBarrier::test_wait(&bar[i],0);
+                     ^
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/cutlass/include/cutlass/arch/barrier.h(435): note #3322-D: number of parameters of function "cutlass::arch::ClusterBarrier::test_wait(const cutlass::arch::ClusterBarrier::ValueType *, uint32_t, uint32_t)" does not match the call
+    static bool test_wait(ValueType const* smem_ptr, uint32_t phase, uint32_t pred) {
+                ^
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/cutlass/include/cutlass/arch/barrier.h(361): note #3326-D: function "cutlass::arch::ClusterBarrier::test_wait(uint32_t, uint32_t) const" does not match because argument #1 does not match parameter
+    bool test_wait(uint32_t phase, uint32_t pred=true) const {
+         ^
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_commit_stream.cu(105): error: no instance of overloaded function "cutlass::arch::ClusterBarrier::test_wait" matches the argument list
+            argument types are: (uint64_t *, int)
+       bool next_complete=cutlass::arch::ClusterBarrier::test_wait(&bar[i],1);
+                          ^
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/cutlass/include/cutlass/arch/barrier.h(435): note #3322-D: number of parameters of function "cutlass::arch::ClusterBarrier::test_wait(const cutlass::arch::ClusterBarrier::ValueType *, uint32_t, uint32_t)" does not match the call
+    static bool test_wait(ValueType const* smem_ptr, uint32_t phase, uint32_t pred) {
+                ^
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/cutlass/include/cutlass/arch/barrier.h(361): note #3326-D: function "cutlass::arch::ClusterBarrier::test_wait(uint32_t, uint32_t) const" does not match because argument #1 does not match parameter
+    bool test_wait(uint32_t phase, uint32_t pred=true) const {
+         ^
+
+2 errors detected in the compilation of "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_commit_stream.cu".

@@ -8,6 +8,8 @@
 
 新增写回发布链实验：54 个有效配置全部数据正确，原生首次失败分支计数为 0。单 producer 的局部 `STTM.x16 → wait::st → arrival → consumer wait branch` 组合值为 75 cycles，不能当作纯 store 延迟或多 CTA 通用参数。敏感性扫描中，加入这个量级的假设边仍未超过 772-cycle 控制循环；整体 786 条件界保持不变。详见 `TMEM_PUBLICATION_CHAIN.md`。
 
+新增通知频率对照：每个 QK/PV 对附带 4 次 UTCBAR 时，24 组独立斜率均为 512 cycles/对，64/256 对留出点误差为 0。短流时延非单调，失败分支标记会改变其时序，因此截距未作为理论参数。该实验采用单 phase 累计通知和单 elected lane 最终等待，不能替代原生逐 tile、整 warp 的闭环。详见 `MMA_COMMIT_CAPACITY.md`。
+
 ## 1. 统计单位与适用代码
 
 参考 FAG 文档的“指令工作量除以资源吞吐”方法，再加入循环依赖。FAG 原文提取在 `reference_extract/BenchMark性能分析报告_二阶段.txt` 第 604 行起。旧 FA 文档从性能反推的 1428 cycles **没有作为参数使用**。

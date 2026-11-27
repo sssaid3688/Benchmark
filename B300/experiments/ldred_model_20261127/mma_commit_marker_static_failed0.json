@@ -1,0 +1,5 @@
+{
+  "status": "Rejected before any GPU launch",
+  "reason": "Backwards branch encoding must sign-extend the upper immediate field; disassembly gate caught erroneous 0x10000006570 target",
+  "correct_target": "0x6570"
+}
