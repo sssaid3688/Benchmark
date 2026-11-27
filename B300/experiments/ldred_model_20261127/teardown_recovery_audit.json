@@ -1,0 +1,17 @@
+[
+  {
+    "trace": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/perf_h40_q510300_sweep0_load64_max_try0",
+    "owned_pids": [
+      2943325
+    ],
+    "teardown_observations": [
+      {
+        "time": 1795790206.4878578,
+        "pid": 2943325
+      }
+    ],
+    "main_kernel_count": 20,
+    "measured_samples": 10,
+    "chosen_attempt": 0
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "assumptions": {
+    "ex2": 14.0,
+    "shfl": 26.0,
+    "mbarrier_ready": 61.0,
+    "r2ur": 13.0,
+    "ldred32": 30,
+    "load32": 28,
+    "load64": 44,
+    "lds": 0.0,
+    "named_barrier": 40.0
+  },
+  "inferred": [
+    {
+      "mode": 3,
+      "parameter": "ldred32",
+      "independent_measured_slope": 82,
+      "compatible_latencies": [
+        30
+      ]
+    },
+    {
+      "mode": 4,
+      "parameter": "load32",
+      "independent_measured_slope": 120,
+      "compatible_latencies": [
+        28
+      ]
+    },
+    {
+      "mode": 2,
+      "parameter": "load64",
+      "independent_measured_slope": 168,
+      "compatible_latencies": [
+        44
+      ]
+    }
+  ],
+  "held_out_independent_controls": [
+    {
+      "mode": 0,
+      "predicted": 87.0,
+      "measured": 103
+    },
+    {
+      "mode": 1,
+      "predicted": 152.0,
+      "measured": 160
+    }
+  ],
+  "interval_candidates": [
+    {
+      "mode": 0,
+      "parameter": "tmem_interval_red32",
+      "compatible_intervals": [
+        18
+      ]
+    },
+    {
+      "mode": 1,
+      "parameter": "tmem_interval_plain32",
+      "compatible_intervals": [
+        24
+      ]
+    }
+  ],
+  "note": "All measurements here are independent TMEM probes. No FA elapsed cycles are read. Agreement does not validate a full-GPU model."
+}

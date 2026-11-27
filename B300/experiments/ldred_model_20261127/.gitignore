@@ -10,6 +10,10 @@ __pycache__/
 *.ncu-rep
 primitive_microbench
 tmem_microbench
+latency_microbench
+mma_microbench
+remote_snapshot/
+*.tar.gz
 ncu_metric_catalog.txt
 experiment.patch
 unmasked_schedule.txt

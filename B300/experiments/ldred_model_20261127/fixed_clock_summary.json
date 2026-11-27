@@ -1,0 +1,80 @@
+[
+  {
+    "q": 8192,
+    "arm": "ldred32",
+    "samples": 20,
+    "best_ms": 0.635808,
+    "median_ms": 0.644656,
+    "best_cycles": 687813.41,
+    "median_cycles": 691741.635,
+    "mhz_range": [
+      1065.75321187,
+      1084.6397418699999
+    ]
+  },
+  {
+    "q": 8192,
+    "arm": "load32_max",
+    "samples": 20,
+    "best_ms": 0.645984,
+    "median_ms": 0.6552,
+    "best_cycles": 697022.16,
+    "median_cycles": 701694.44,
+    "mhz_range": [
+      1064.17996863,
+      1080.41751288
+    ]
+  },
+  {
+    "q": 8192,
+    "arm": "load64_max",
+    "samples": 20,
+    "best_ms": 0.652992,
+    "median_ms": 0.661168,
+    "best_cycles": 706444.27,
+    "median_cycles": 710448.825,
+    "mhz_range": [
+      1064.6081261,
+      1082.50043645
+    ]
+  },
+  {
+    "q": 170100,
+    "arm": "ldred32",
+    "samples": 20,
+    "best_ms": 225.951104,
+    "median_ms": 226.428432,
+    "best_cycles": 244830308.55,
+    "median_cycles": 245109445.55,
+    "mhz_range": [
+      1079.9881497200001,
+      1083.7944273800001
+    ]
+  },
+  {
+    "q": 170100,
+    "arm": "load32_max",
+    "samples": 20,
+    "best_ms": 228.816512,
+    "median_ms": 229.33328,
+    "best_cycles": 247905332.92,
+    "median_cycles": 248086984.58,
+    "mhz_range": [
+      1080.23797726,
+      1084.05730898
+    ]
+  },
+  {
+    "q": 170100,
+    "arm": "load64_max",
+    "samples": 20,
+    "best_ms": 234.90832,
+    "median_ms": 235.58704,
+    "best_cycles": 254334269.5,
+    "median_cycles": 254649881.83499998,
+    "mhz_range": [
+      1079.3748144400001,
+      1082.7714842999999
+    ]
+  }
+]

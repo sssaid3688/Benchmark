@@ -1,0 +1,38 @@
+[
+  {
+    "type": "independent_calibration",
+    "binary": "/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_primitive_microbench",
+    "sha256": "d251203b04ffd609a8947d44ddaeaf1b2352c87e6481747cd48d0fa7585f7fc6",
+    "log": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/primitive_microbench_try0.log"
+  },
+  {
+    "type": "independent_calibration",
+    "binary": "/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_tmem_microbench",
+    "sha256": "2a5b83454745f540b5b5e70e5b21ecf1beacd5d79c4ea03cf654b17b75016464",
+    "log": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/tmem_microbench_try0.log",
+    "cubin_sha256": "5db3c3d33fbe33eb5b500dca216360df0c78bc2d5a0d30a0fb3be5872130fff6"
+  },
+  {
+    "type": "ncu_diagnostics",
+    "arm": "ldred32",
+    "log": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ncu_h16_q8192_ldred32_try0.log",
+    "report": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ncu_h16_q8192_ldred32.ncu-rep"
+  },
+  {
+    "type": "ncu_diagnostics",
+    "arm": "load32_max",
+    "log": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ncu_h16_q8192_load32_max_try0.log",
+    "report": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ncu_h16_q8192_load32_max.ncu-rep"
+  },
+  {
+    "type": "ncu_diagnostics",
+    "arm": "load64_max",
+    "log": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ncu_h16_q8192_load64_max_try0.log",
+    "report": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ncu_h16_q8192_load64_max.ncu-rep"
+  },
+  {
+    "type": "independent_pipe_routing",
+    "log": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ncu_primitive_pipes_try0.log",
+    "report": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ncu_primitive_pipes.ncu-rep"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "q": 8192,
+    "h": 16,
+    "arm": "ldred32",
+    "sweep": 0,
+    "prefix": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fixed_clock_q8192_sweep0_ldred32_try0",
+    "requested_clock_control": "base",
+    "requested_tensor_boost": "stable",
+    "timing_role": "supplementary profiler controlled-clock comparison; verify measured rates before accepting"
+  },
+  {
+    "q": 8192,
+    "h": 16,
+    "arm": "load32_max",
+    "sweep": 0,
+    "prefix": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fixed_clock_q8192_sweep0_load32_max_try0",
+    "requested_clock_control": "base",
+    "requested_tensor_boost": "stable",
+    "timing_role": "supplementary profiler controlled-clock comparison; verify measured rates before accepting"
+  },
+  {
+    "q": 8192,
+    "h": 16,
+    "arm": "load64_max",
+    "sweep": 0,
+    "prefix": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fixed_clock_q8192_sweep0_load64_max_try0",
+    "requested_clock_control": "base",
+    "requested_tensor_boost": "stable",
+    "timing_role": "supplementary profiler controlled-clock comparison; verify measured rates before accepting"
+  },
+  {
+    "q": 8192,
+    "h": 16,
+    "arm": "load64_max",
+    "sweep": 1,
+    "prefix": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fixed_clock_q8192_sweep1_load64_max_try0",
+    "requested_clock_control": "base",
+    "requested_tensor_boost": "stable",
+    "timing_role": "supplementary profiler controlled-clock comparison; verify measured rates before accepting"
+  },
+  {
+    "q": 8192,
+    "h": 16,
+    "arm": "load32_max",
+    "sweep": 1,
+    "prefix": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fixed_clock_q8192_sweep1_load32_max_try0",
+    "requested_clock_control": "base",
+    "requested_tensor_boost": "stable",
+    "timing_role": "supplementary profiler controlled-clock comparison; verify measured rates before accepting"
+  },
+  {
+    "q": 8192,
+    "h": 16,
+    "arm": "ldred32",
+    "sweep": 1,
+    "prefix": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fixed_clock_q8192_sweep1_ldred32_try0",
+    "requested_clock_control": "base",
+    "requested_tensor_boost": "stable",
+    "timing_role": "supplementary profiler controlled-clock comparison; verify measured rates before accepting"
+  },
+  {
+    "q": 170100,
+    "h": 16,
+    "arm": "ldred32",
+    "sweep": 0,
+    "prefix": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fixed_clock_q170100_sweep0_ldred32_try0",
+    "requested_clock_control": "base",
+    "requested_tensor_boost": "stable",
+    "timing_role": "supplementary profiler controlled-clock comparison; verify measured rates before accepting"
+  },
+  {
+    "q": 170100,
+    "h": 16,
+    "arm": "load32_max",
+    "sweep": 0,
+    "prefix": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fixed_clock_q170100_sweep0_load32_max_try0",
+    "requested_clock_control": "base",
+    "requested_tensor_boost": "stable",
+    "timing_role": "supplementary profiler controlled-clock comparison; verify measured rates before accepting"
+  },
+  {
+    "q": 170100,
+    "h": 16,
+    "arm": "load64_max",
+    "sweep": 0,
+    "prefix": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fixed_clock_q170100_sweep0_load64_max_try0",
+    "requested_clock_control": "base",
+    "requested_tensor_boost": "stable",
+    "timing_role": "supplementary profiler controlled-clock comparison; verify measured rates before accepting"
+  },
+  {
+    "q": 170100,
+    "h": 16,
+    "arm": "load64_max",
+    "sweep": 1,
+    "prefix": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fixed_clock_q170100_sweep1_load64_max_try0",
+    "requested_clock_control": "base",
+    "requested_tensor_boost": "stable",
+    "timing_role": "supplementary profiler controlled-clock comparison; verify measured rates before accepting"
+  },
+  {
+    "q": 170100,
+    "h": 16,
+    "arm": "load32_max",
+    "sweep": 1,
+    "prefix": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fixed_clock_q170100_sweep1_load32_max_try0",
+    "requested_clock_control": "base",
+    "requested_tensor_boost": "stable",
+    "timing_role": "supplementary profiler controlled-clock comparison; verify measured rates before accepting"
+  },
+  {
+    "q": 170100,
+    "h": 16,
+    "arm": "ldred32",
+    "sweep": 1,
+    "prefix": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fixed_clock_q170100_sweep1_ldred32_try0",
+    "requested_clock_control": "base",
+    "requested_tensor_boost": "stable",
+    "timing_role": "supplementary profiler controlled-clock comparison; verify measured rates before accepting"
+  }
+]

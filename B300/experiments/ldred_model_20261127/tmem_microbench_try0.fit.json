@@ -1,0 +1,842 @@
+[
+  {
+    "slope": 103.0,
+    "intercept": 188.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      103.0,
+      103.0
+    ],
+    "op": "0",
+    "ilp": 1,
+    "warps": 1,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 103.0,
+    "input_points": [
+      {
+        "mode": 0,
+        "warps": 1,
+        "iterations": 64,
+        "min_cycles": 6780,
+        "median_cycles": 6780
+      },
+      {
+        "mode": 0,
+        "warps": 1,
+        "iterations": 256,
+        "min_cycles": 26556,
+        "median_cycles": 26556
+      },
+      {
+        "mode": 0,
+        "warps": 1,
+        "iterations": 1024,
+        "min_cycles": 105660,
+        "median_cycles": 105660
+      }
+    ],
+    "median_fit": {
+      "slope": 103.0,
+      "intercept": 188.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        103.0,
+        103.0
+      ]
+    }
+  },
+  {
+    "slope": 103.0,
+    "intercept": 199.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      103.0,
+      103.0
+    ],
+    "op": "0",
+    "ilp": 1,
+    "warps": 4,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 103.0,
+    "input_points": [
+      {
+        "mode": 0,
+        "warps": 4,
+        "iterations": 64,
+        "min_cycles": 6791,
+        "median_cycles": 6799
+      },
+      {
+        "mode": 0,
+        "warps": 4,
+        "iterations": 256,
+        "min_cycles": 26567,
+        "median_cycles": 26569
+      },
+      {
+        "mode": 0,
+        "warps": 4,
+        "iterations": 1024,
+        "min_cycles": 105671,
+        "median_cycles": 105673
+      }
+    ],
+    "median_fit": {
+      "slope": 102.99553571428571,
+      "intercept": 205.0,
+      "r_squared": 0.9999999974950106,
+      "residual_cycles": [
+        2.2857142857146755,
+        -2.857142857141298,
+        0.571428571434808
+      ],
+      "adjacent_slopes": [
+        102.96875,
+        103.0
+      ]
+    }
+  },
+  {
+    "slope": 118.0,
+    "intercept": 254.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      118.0,
+      118.0
+    ],
+    "op": "0",
+    "ilp": 1,
+    "warps": 8,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 118.0,
+    "input_points": [
+      {
+        "mode": 0,
+        "warps": 8,
+        "iterations": 64,
+        "min_cycles": 7806,
+        "median_cycles": 7806
+      },
+      {
+        "mode": 0,
+        "warps": 8,
+        "iterations": 256,
+        "min_cycles": 30462,
+        "median_cycles": 30480
+      },
+      {
+        "mode": 0,
+        "warps": 8,
+        "iterations": 1024,
+        "min_cycles": 121086,
+        "median_cycles": 121086
+      }
+    ],
+    "median_fit": {
+      "slope": 117.99330357142857,
+      "intercept": 263.0,
+      "r_squared": 0.9999999731595062,
+      "residual_cycles": [
+        -8.571428571428442,
+        10.714285714286234,
+        -2.142857142855064
+      ],
+      "adjacent_slopes": [
+        118.09375,
+        117.9765625
+      ]
+    }
+  },
+  {
+    "slope": 160.0,
+    "intercept": 195.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      160.0,
+      160.0
+    ],
+    "op": "1",
+    "ilp": 1,
+    "warps": 1,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 160.0,
+    "input_points": [
+      {
+        "mode": 1,
+        "warps": 1,
+        "iterations": 64,
+        "min_cycles": 10435,
+        "median_cycles": 10435
+      },
+      {
+        "mode": 1,
+        "warps": 1,
+        "iterations": 256,
+        "min_cycles": 41155,
+        "median_cycles": 41155
+      },
+      {
+        "mode": 1,
+        "warps": 1,
+        "iterations": 1024,
+        "min_cycles": 164035,
+        "median_cycles": 164035
+      }
+    ],
+    "median_fit": {
+      "slope": 160.0,
+      "intercept": 195.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        160.0,
+        160.0
+      ]
+    }
+  },
+  {
+    "slope": 160.0,
+    "intercept": 202.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      160.0,
+      160.0
+    ],
+    "op": "1",
+    "ilp": 1,
+    "warps": 4,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 160.0,
+    "input_points": [
+      {
+        "mode": 1,
+        "warps": 4,
+        "iterations": 64,
+        "min_cycles": 10442,
+        "median_cycles": 10442
+      },
+      {
+        "mode": 1,
+        "warps": 4,
+        "iterations": 256,
+        "min_cycles": 41162,
+        "median_cycles": 41162
+      },
+      {
+        "mode": 1,
+        "warps": 4,
+        "iterations": 1024,
+        "min_cycles": 164042,
+        "median_cycles": 164042
+      }
+    ],
+    "median_fit": {
+      "slope": 160.0,
+      "intercept": 202.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        160.0,
+        160.0
+      ]
+    }
+  },
+  {
+    "slope": 216.0,
+    "intercept": 275.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      216.0,
+      216.0
+    ],
+    "op": "1",
+    "ilp": 1,
+    "warps": 8,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 216.0,
+    "input_points": [
+      {
+        "mode": 1,
+        "warps": 8,
+        "iterations": 64,
+        "min_cycles": 14099,
+        "median_cycles": 14099
+      },
+      {
+        "mode": 1,
+        "warps": 8,
+        "iterations": 256,
+        "min_cycles": 55571,
+        "median_cycles": 55593
+      },
+      {
+        "mode": 1,
+        "warps": 8,
+        "iterations": 1024,
+        "min_cycles": 221459,
+        "median_cycles": 221459
+      }
+    ],
+    "median_fit": {
+      "slope": 215.99181547619048,
+      "intercept": 285.99999999998545,
+      "r_squared": 0.9999999880344961,
+      "residual_cycles": [
+        -10.47619047617627,
+        13.095238095251261,
+        -2.6190476190531626
+      ],
+      "adjacent_slopes": [
+        216.11458333333334,
+        215.97135416666666
+      ]
+    }
+  },
+  {
+    "slope": 168.0,
+    "intercept": 195.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      168.0,
+      168.0
+    ],
+    "op": "2",
+    "ilp": 1,
+    "warps": 1,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 168.0,
+    "input_points": [
+      {
+        "mode": 2,
+        "warps": 1,
+        "iterations": 64,
+        "min_cycles": 10947,
+        "median_cycles": 10947
+      },
+      {
+        "mode": 2,
+        "warps": 1,
+        "iterations": 256,
+        "min_cycles": 43203,
+        "median_cycles": 43203
+      },
+      {
+        "mode": 2,
+        "warps": 1,
+        "iterations": 1024,
+        "min_cycles": 172227,
+        "median_cycles": 172227
+      }
+    ],
+    "median_fit": {
+      "slope": 168.0,
+      "intercept": 195.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        168.0,
+        168.0
+      ]
+    }
+  },
+  {
+    "slope": 168.0,
+    "intercept": 202.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      168.0,
+      168.0
+    ],
+    "op": "2",
+    "ilp": 1,
+    "warps": 4,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 168.0,
+    "input_points": [
+      {
+        "mode": 2,
+        "warps": 4,
+        "iterations": 64,
+        "min_cycles": 10954,
+        "median_cycles": 10954
+      },
+      {
+        "mode": 2,
+        "warps": 4,
+        "iterations": 256,
+        "min_cycles": 43210,
+        "median_cycles": 43210
+      },
+      {
+        "mode": 2,
+        "warps": 4,
+        "iterations": 1024,
+        "min_cycles": 172234,
+        "median_cycles": 172234
+      }
+    ],
+    "median_fit": {
+      "slope": 168.0,
+      "intercept": 202.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        168.0,
+        168.0
+      ]
+    }
+  },
+  {
+    "slope": 218.0,
+    "intercept": 275.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      218.0,
+      218.0
+    ],
+    "op": "2",
+    "ilp": 1,
+    "warps": 8,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 218.0,
+    "input_points": [
+      {
+        "mode": 2,
+        "warps": 8,
+        "iterations": 64,
+        "min_cycles": 14227,
+        "median_cycles": 14227
+      },
+      {
+        "mode": 2,
+        "warps": 8,
+        "iterations": 256,
+        "min_cycles": 56083,
+        "median_cycles": 56105
+      },
+      {
+        "mode": 2,
+        "warps": 8,
+        "iterations": 1024,
+        "min_cycles": 223507,
+        "median_cycles": 223507
+      }
+    ],
+    "median_fit": {
+      "slope": 217.99181547619048,
+      "intercept": 285.99999999998545,
+      "r_squared": 0.9999999882530477,
+      "residual_cycles": [
+        -10.47619047617627,
+        13.095238095251261,
+        -2.6190476190531626
+      ],
+      "adjacent_slopes": [
+        218.11458333333334,
+        217.97135416666666
+      ]
+    }
+  },
+  {
+    "slope": 82.0,
+    "intercept": 187.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      82.0,
+      82.0
+    ],
+    "op": "3",
+    "ilp": 1,
+    "warps": 1,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 82.0,
+    "input_points": [
+      {
+        "mode": 3,
+        "warps": 1,
+        "iterations": 64,
+        "min_cycles": 5435,
+        "median_cycles": 5435
+      },
+      {
+        "mode": 3,
+        "warps": 1,
+        "iterations": 256,
+        "min_cycles": 21179,
+        "median_cycles": 21179
+      },
+      {
+        "mode": 3,
+        "warps": 1,
+        "iterations": 1024,
+        "min_cycles": 84155,
+        "median_cycles": 84155
+      }
+    ],
+    "median_fit": {
+      "slope": 82.0,
+      "intercept": 187.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        82.0,
+        82.0
+      ]
+    }
+  },
+  {
+    "slope": 82.0,
+    "intercept": 200.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      82.0,
+      82.0
+    ],
+    "op": "3",
+    "ilp": 1,
+    "warps": 4,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 82.0,
+    "input_points": [
+      {
+        "mode": 3,
+        "warps": 4,
+        "iterations": 64,
+        "min_cycles": 5448,
+        "median_cycles": 5448
+      },
+      {
+        "mode": 3,
+        "warps": 4,
+        "iterations": 256,
+        "min_cycles": 21192,
+        "median_cycles": 21192
+      },
+      {
+        "mode": 3,
+        "warps": 4,
+        "iterations": 1024,
+        "min_cycles": 84168,
+        "median_cycles": 84168
+      }
+    ],
+    "median_fit": {
+      "slope": 82.0,
+      "intercept": 200.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        82.0,
+        82.0
+      ]
+    }
+  },
+  {
+    "slope": 83.0,
+    "intercept": 265.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      83.0,
+      83.0
+    ],
+    "op": "3",
+    "ilp": 1,
+    "warps": 8,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 83.0,
+    "input_points": [
+      {
+        "mode": 3,
+        "warps": 8,
+        "iterations": 64,
+        "min_cycles": 5577,
+        "median_cycles": 5577
+      },
+      {
+        "mode": 3,
+        "warps": 8,
+        "iterations": 256,
+        "min_cycles": 21513,
+        "median_cycles": 21513
+      },
+      {
+        "mode": 3,
+        "warps": 8,
+        "iterations": 1024,
+        "min_cycles": 85257,
+        "median_cycles": 85257
+      }
+    ],
+    "median_fit": {
+      "slope": 83.0,
+      "intercept": 265.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        83.0,
+        83.0
+      ]
+    }
+  },
+  {
+    "slope": 120.0,
+    "intercept": 194.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      120.0,
+      120.0
+    ],
+    "op": "4",
+    "ilp": 1,
+    "warps": 1,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 120.0,
+    "input_points": [
+      {
+        "mode": 4,
+        "warps": 1,
+        "iterations": 64,
+        "min_cycles": 7874,
+        "median_cycles": 7874
+      },
+      {
+        "mode": 4,
+        "warps": 1,
+        "iterations": 256,
+        "min_cycles": 30914,
+        "median_cycles": 30914
+      },
+      {
+        "mode": 4,
+        "warps": 1,
+        "iterations": 1024,
+        "min_cycles": 123074,
+        "median_cycles": 123074
+      }
+    ],
+    "median_fit": {
+      "slope": 120.0,
+      "intercept": 194.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        120.0,
+        120.0
+      ]
+    }
+  },
+  {
+    "slope": 120.0,
+    "intercept": 207.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      120.0,
+      120.0
+    ],
+    "op": "4",
+    "ilp": 1,
+    "warps": 4,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 120.0,
+    "input_points": [
+      {
+        "mode": 4,
+        "warps": 4,
+        "iterations": 64,
+        "min_cycles": 7887,
+        "median_cycles": 7887
+      },
+      {
+        "mode": 4,
+        "warps": 4,
+        "iterations": 256,
+        "min_cycles": 30927,
+        "median_cycles": 30927
+      },
+      {
+        "mode": 4,
+        "warps": 4,
+        "iterations": 1024,
+        "min_cycles": 123087,
+        "median_cycles": 123087
+      }
+    ],
+    "median_fit": {
+      "slope": 120.0,
+      "intercept": 207.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        120.0,
+        120.0
+      ]
+    }
+  },
+  {
+    "slope": 150.0,
+    "intercept": 275.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      150.0,
+      150.0
+    ],
+    "op": "4",
+    "ilp": 1,
+    "warps": 8,
+    "interpretation": "TMEM load + optional max + SHFL/address/control chain; not isolated load latency",
+    "cycles_per_load_max_address_iteration": 150.0,
+    "input_points": [
+      {
+        "mode": 4,
+        "warps": 8,
+        "iterations": 64,
+        "min_cycles": 9875,
+        "median_cycles": 9875
+      },
+      {
+        "mode": 4,
+        "warps": 8,
+        "iterations": 256,
+        "min_cycles": 38675,
+        "median_cycles": 38675
+      },
+      {
+        "mode": 4,
+        "warps": 8,
+        "iterations": 1024,
+        "min_cycles": 153875,
+        "median_cycles": 153875
+      }
+    ],
+    "median_fit": {
+      "slope": 150.0,
+      "intercept": 275.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        150.0,
+        150.0
+      ]
+    }
+  }
+]

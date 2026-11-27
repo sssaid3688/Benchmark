@@ -37,6 +37,10 @@ if __name__=='__main__':
             r['cycles_per_target_instruction_aggregate']=r['slope']/ilp
             r['interpretation']='serial dependency chain' if ilp==1 else 'ILP issue interval; not dependency latency'
             if op=='CVT2':r['interpretation']+='; includes two LOP3 feedback operations per conversion'
+            if op=='CVT_WITH_PRMT_NORMAL':r['interpretation']+='; includes PRMT normal-domain feedback; not pure CVT latency'
+            if op=='CVT_RAW_SUBNORMAL_FEEDBACK':r['interpretation']+='; feedback FP32 becomes subnormal; applies to this input domain only'
+            if op=='READY_MBAR_WITH_SELP':r['interpretation']+='; ready barrier plus predicated wait instructions and SELP address feedback'
+            if op=='NAMED_BAR':r['interpretation']='CTA rendezvous service and release chain, not an arithmetic instruction'
         r['input_points']=data
         r['median_fit']=fit(x,[v['median_cycles'] for v in data])
         results.append(r)
