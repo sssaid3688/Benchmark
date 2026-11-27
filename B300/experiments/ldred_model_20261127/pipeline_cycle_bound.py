@@ -110,17 +110,20 @@ def build(parameters):
             add(node(src, 0x9c20), node(dst, 0x9c30), 0,
                 parameters['named_barrier_tail'], 'both_score_load_groups_join')
 
-    def handoff(src_role, src_pc, dst_role, dst_pc, lag, reason):
+    def handoff(src_role, src_pc, dst_role, dst_pc, lag, reason, cluster=False):
+        # C/max are CTA-local; P/O returns aggregate both CTAs onto SM0.
+        # A measured go->return roundtrip is NOT a one-way value for either.
+        parameter = 'cluster_return_handoff' if cluster else 'local_role_handoff'
         add(node(src_role, src_pc), node(dst_role, dst_pc), lag,
-            parameters['cross_role_handoff'], reason)
+            parameters.get(parameter, parameters['cross_role_handoff']), reason)
 
     handoff('g0', 0xa440, 'corr', 0x7c90, 0, 'stats_C_ready')
     handoff('corr', 0x7d10, 'g0', 0xad30, 0, 'stats_C_slot_returned')
     handoff('g0', 0x9c90, 'g1', 0xacb0, 0, 'max_w_k_published_for_next_tile')
     handoff('g1', 0xacd0, 'g0', 0x9c70, 1, 'previous_max_read_allows_next_publish')
     for group in ('g0', 'g1'):
-        handoff(group, 0xac00, 'mma', 0x2fb0, 1, 'P_k_ready_for_PV_k_in_mma_loop_k_plus_1')
-    handoff('corr', 0x82f0, 'mma', 0x2f70, 1, 'single_O_buffer_returned')
+        handoff(group, 0xac00, 'mma', 0x2fb0, 1, 'P_k_ready_for_PV_k_in_mma_loop_k_plus_1', cluster=True)
+    handoff('corr', 0x82f0, 'mma', 0x2f70, 1, 'single_O_buffer_returned', cluster=True)
     for edge in edges:
         assert edge.src in nodes and edge.dst in nodes, edge
     return nodes, edges
@@ -259,6 +262,8 @@ if __name__ == '__main__':
     ap.add_argument('--qk-tail', type=int, default=0)
     ap.add_argument('--pv-tail', type=int, default=0)
     ap.add_argument('--handoff', type=int, default=0)
+    ap.add_argument('--local-handoff', type=int, default=None)
+    ap.add_argument('--cluster-return', type=int, default=None)
     ap.add_argument('--named-tail', type=int, default=0)
     ap.add_argument('--load-result', type=int, default=0)
     ap.add_argument('--stats-load-result', type=int, default=0)
@@ -270,6 +275,10 @@ if __name__ == '__main__':
                       cross_role_handoff=args.handoff, named_barrier_tail=args.named_tail,
                       tmem_load_result=args.load_result, stats_load_result=args.stats_load_result,
                       store_wait_result=args.store_wait_result)
+    if args.local_handoff is not None:
+        parameters['local_role_handoff'] = args.local_handoff
+    if args.cluster_return is not None:
+        parameters['cluster_return_handoff'] = args.cluster_return
     self_test()
     _, _, result = evaluate(parameters)
     (ROOT / args.output).write_text(json.dumps(result, indent=2))

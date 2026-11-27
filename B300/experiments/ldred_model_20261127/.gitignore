@@ -25,3 +25,4 @@ tmem_store_probe
 .model_env/
 predicated_issue_probe
 predicated_uniform_probe
+cluster_return_probe

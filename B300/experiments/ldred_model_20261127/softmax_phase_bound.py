@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Lower bound between adjacent score-load barriers, using native SASS.
+
+The two groups cannot cross the next barrier until both have executed the
+selected paths. All other roles and unknown latencies are optimistic/free.
+This avoids treating an arbitrary feasible schedule as a performance ceiling.
+"""
+from collections import defaultdict
+import argparse
+import json
+import ortools
+from ortools.sat.python import cp_model
+from pipeline_cycle_bound import ROOT, build
+from pipeline_issue_solver import port_interval
+
+
+def phase_graph():
+    parameters=dict(ready_check=61,shuffle=26,k32_service=64,
+        qk_completion_tail=0,pv_completion_tail=0,cross_role_handoff=0,
+        named_barrier_tail=0,tmem_load_result=0,stats_load_result=0,store_wait_result=0)
+    all_nodes,all_edges=build(parameters)
+    nodes={n:v for n,v in all_nodes.items() if v['role'] in ('g0','g1')}
+    # The phase starts after BAR(k). Instructions after BAR belong to k;
+    # the load prefix ending at BAR belongs to k+1.
+    offset={n:int(v['pc']<0x9c30) for n,v in nodes.items()}
+    edges=[e for e in all_edges if e.src in nodes and e.dst in nodes
+           and offset[e.dst]-offset[e.src]==e.lag]
+    return parameters,nodes,edges
+
+
+def greedy(nodes,edges,ports):
+    outgoing=defaultdict(list);degree={n:0 for n in nodes};earliest={n:0 for n in nodes}
+    for e in edges:
+        outgoing[e.src].append(e);degree[e.dst]+=1
+    ready={n for n in nodes if not degree[n]};resources=defaultdict(int);times={}
+    while ready:
+        candidates=[]
+        for n in ready:
+            port,width=port_interval(nodes[n]['asm'])
+            at=max(earliest[n],resources['issue'])
+            if ports and port:at=max(at,resources[port])
+            candidates.append((at,n,port,width))
+        at,n,port,width=min(candidates);ready.remove(n);times[n]=at
+        resources['issue']=at+1
+        if ports and port:resources[port]=at+width
+        for e in outgoing[n]:
+            earliest[e.dst]=max(earliest[e.dst],at+e.cycles);degree[e.dst]-=1
+            if not degree[e.dst]:ready.add(e.dst)
+    assert len(times)==len(nodes),'Invalid phase DAG'
+    return times
+
+
+def solve(seconds,ports):
+    params,nodes,edges=phase_graph();model=cp_model.CpModel()
+    hint=greedy(nodes,edges,ports)
+    hint_finish=max(hint['g0:9c20'],hint['g1:9c20'])+1
+    times={n:model.new_int_var(0,hint_finish,n) for n in nodes}
+    resources=defaultdict(list)
+    for n,t in times.items():
+        resources['issue'].append(model.new_fixed_size_interval_var(t,1,'issue/'+n))
+        port,width=port_interval(nodes[n]['asm'])
+        if ports and port:resources[port].append(model.new_fixed_size_interval_var(t,width,port+'/'+n))
+    for e in edges:model.add(times[e.dst]>=times[e.src]+e.cycles)
+    for intervals in resources.values():model.add_no_overlap(intervals)
+    finish=model.new_int_var(0,hint_finish,'finish')
+    model.add_max_equality(finish,[times['g0:9c20']+1,times['g1:9c20']+1])
+    model.minimize(finish)
+    for n,t in times.items():model.add_hint(t,hint[n])
+    model.add_hint(finish,hint_finish)
+    solver=cp_model.CpSolver();solver.parameters.max_time_in_seconds=seconds
+    solver.parameters.num_search_workers=4;solver.parameters.random_seed=1963
+    status=solver.solve(model);feasible=status in (cp_model.OPTIMAL,cp_model.FEASIBLE)
+    result=dict(status=solver.status_name(status),ortools_version=ortools.__version__,
+        parameters=params,ports=ports,phase_instructions=len(nodes),phase_edges=len(edges),
+        conditional_lower_bound=solver.best_objective_bound,
+        feasible_phase_cycles=solver.objective_value if feasible else None,
+        initial_hint=hint_finish,wall_seconds=solver.wall_time,response=solver.response_stats(),
+        scope='One complete interval between adjacent score-load barriers; other roles omitted',
+        limitations=['Assumes one G0 and one G1 warp share an SMSP',
+            'Unknown TMEM, shared-memory, barrier-transfer and release costs omitted',
+            'Port model assumes non-bursting initiation intervals inferred from independent throughput',
+            'P-predicate encoded waits have an independent check; UP remains conditional',
+            'Only the solver LOWER BOUND can be used as an optimistic phase bound'])
+    if feasible:
+        got={n:solver.value(t) for n,t in times.items()}
+        for e in edges:assert got[e.dst]>=got[e.src]+e.cycles
+        check=defaultdict(list)
+        for n,at in got.items():
+            check['issue'].append((at,at+1));port,width=port_interval(nodes[n]['asm'])
+            if ports and port:check[port].append((at,at+width))
+        for vals in check.values():
+            vals.sort();assert all(a[1]<=b[0] for a,b in zip(vals,vals[1:]))
+        result['timeline']=got
+    return result
+
+
+if __name__=='__main__':
+    ap=argparse.ArgumentParser();ap.add_argument('--seconds',type=float,default=45)
+    ap.add_argument('--ports',action='store_true');ap.add_argument('--output',default='softmax_phase_bound.json')
+    args=ap.parse_args();result=solve(args.seconds,args.ports)
+    (ROOT/args.output).write_text(json.dumps(result,indent=2))
+    print(json.dumps({k:v for k,v in result.items() if k not in ('timeline','response')},indent=2))

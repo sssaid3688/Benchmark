@@ -1,0 +1,8 @@
+{
+  "rejected": "Initial audit used startswith on predicated SASS lines; zero arrivals was parser error",
+  "gpu_launched_on_rejected_audit": false,
+  "change": "Only parser strips predicate prefix; expected exact counts 4 clocks, 3 arrivals, 4 waits",
+  "binary_rebuilt": false,
+  "accepted": "cluster_return_try0",
+  "sha256": "5f55a13211d8bd824ddf1ea3bf85e179458686825e7ae301c765ccd3f76c63d7"
+}

@@ -101,3 +101,26 @@ t(dst, k + iteration_distance) >= t(src, k) + cycles
 64 条目标指令的编码 stall 是 61×4 + 3×1，整轮编码间隔合计 259；实测 263 表明还有未纳入的 4 cycles，而谓词全关没有把该链变成每条 1 cycle。这支持把编码间隔作为**普通 P 谓词**路径的条件下界；不证明编码求和就是精确周期。
 
 另尝试生成 uniform UP 谓词的整数控制，但编译器生成了普通 `@P0 IADD3`。审计按预期拒绝了它，未运行 GPU 测量；不能把这个失败构建当成 UP 验证。相应假设继续明确保留。
+
+
+## 双 CTA 返回 leader 的独立检查
+
+真实 PipelineS/P-ready 的 quorum 是 512 次线程到达（两侧各 8 warp），PipelineO/O-empty 为 256 次（两侧各 4 warp）。两者通过 `umma_arrive_2x1SM_sm0` 汇总至 leader；C/max 交接在 CTA 内。现在模型分别提供 local-role 与 cluster-return 参数，未分离的单向成本仍默认为 0。
+
+新增 `cluster_return_probe.cu` 使用同一个二进制、运行时切换本地 / 远端 / 双侧 producer。leader warp 12 发 go，producer 收到后执行与 FA 相同的 SM0 到达操作，leader 等待完成后读 clock；始末都在 leader SM。每个配置检查全部 1024 个线程的到达次数，并保留 354 个样本，共 27 配置。SASS 审计保留 4 个时钟读取、2 个 go arrival、1 个 return arrival、4 个 wait 指令。首次审计因谓词前缀识别错误而退出，未启动 GPU；修正解析后原二进制未重编译，try0 有效。
+
+预等待 512 和 2048 cycles 得到相同的 min/median/P90：
+
+| 每侧 producer warp 数 | 仅本地往返 cycles | 仅远端往返 cycles | 双侧往返 cycles |
+|---:|---:|---:|---:|
+| 1 | 232 | 256 | 256 |
+| 4 | 237 | 262 | 262 |
+| 8 | 249 | 273 | 273 |
+
+远端相对本地增加 24–25 cycles；双侧相对远端单侧没有额外增加。这只约束本实验的完整 go→producer→leader 往返及差值，**不能除以二得到单向延迟，也不能将 273 当成 FA 的 P-ready 延迟**。短预等待 128 的原始分布同样保留，未挑选删除。实验不支持把“远端比本地多出的成本”解释为主要差距；完整交接仍需与本地控制、等待和调度分离。
+
+## score-load barrier 相邻阶段的约束求解
+
+`softmax_phase_bound.py` 单独取 BAR(k) 返回到 BAR(k+1) 到齐之间的两个 softmax 组：557 条指令、570 条边，其他角色和未识别延迟均乐观省略。45 秒资源约束求解证明下界 **716 cycles**，并找到经逐边 / 资源非重叠检查的 **762 cycles 可行调度**；初始贪心调度为 855。
+
+762 仍不是已证明的最小周期。它小于现有整体 issue 下界 786，因此即使将这个零未知成本的子问题求到最优，也不能进一步抬高当前整体下界。后续应处理尚未校准的完整依赖与交接，而不是拿 855 或 762 当成理论串行瓶颈。当前仍没有证据证明实测已接近完整理论上限。

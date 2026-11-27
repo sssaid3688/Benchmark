@@ -1,0 +1,110 @@
+{
+  "sha256": "5f55a13211d8bd824ddf1ea3bf85e179458686825e7ae301c765ccd3f76c63d7",
+  "clock_reads": [
+    {
+      "pc": 2032,
+      "asm": "CS2R R4, SR_CLOCKLO",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 2080,
+      "asm": "CS2R R8, SR_CLOCKLO",
+      "stall": 6,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 2176,
+      "asm": "CS2R R4, SR_CLOCKLO",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 2512,
+      "asm": "CS2R R8, SR_CLOCKLO",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    }
+  ],
+  "return_arrivals": [
+    {
+      "pc": 2352,
+      "asm": "@P0 SYNCS.ARRIVE.TRANS64.RED.A1T0 RZ, [R9+URZ], RZ",
+      "stall": 2,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 2368,
+      "asm": "@P0 SYNCS.ARRIVE.TRANS64.RED.A1T0 RZ, [R7+URZ], RZ",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 1,
+      "wait": 0
+    },
+    {
+      "pc": 2912,
+      "asm": "@P2 SYNCS.ARRIVE.TRANS64.RED.A1T0 RZ, [R18+URZ], RZ",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 2,
+      "wait": 0
+    }
+  ],
+  "waits": [
+    {
+      "pc": 2432,
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P3, [R2+URZ], R7",
+      "stall": 2,
+      "yield": 1,
+      "wrbar": 2,
+      "rdbar": 1,
+      "wait": 2
+    },
+    {
+      "pc": 2464,
+      "asm": "@!P3 SYNCS.PHASECHK.TRANS64 P3, [R2+URZ], R7",
+      "stall": 2,
+      "yield": 1,
+      "wrbar": 2,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 2832,
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [R5+URZ], R4",
+      "stall": 2,
+      "yield": 1,
+      "wrbar": 2,
+      "rdbar": 1,
+      "wait": 2
+    },
+    {
+      "pc": 2864,
+      "asm": "@!P0 SYNCS.PHASECHK.TRANS64 P0, [R5+URZ], R4",
+      "stall": 2,
+      "yield": 1,
+      "wrbar": 2,
+      "rdbar": 7,
+      "wait": 0
+    }
+  ],
+  "interpretation": "Full same-SM timed roundtrip; local vs remote producer origin is runtime-only",
+  "limitation": "Do not divide by two or treat as pure one-way hardware latency"
+}
