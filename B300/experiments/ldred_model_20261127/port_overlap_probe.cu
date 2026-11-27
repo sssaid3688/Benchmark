@@ -1,0 +1,111 @@
+// Pairwise overlap, same binary/runtime group mask. One warp/group/SMSP.
+// EX2:64 ops/loop; packed FMA and MAX3:128 ops/loop, equal isolated service.
+#include <cuda_runtime.h>
+#include <algorithm>
+#include <cmath>
+#include <cstdint>
+#include <cstdio>
+#include <cstdlib>
+#include <vector>
+#ifdef PORT_DRIVER
+#include <cuda.h>
+static CUmodule module;
+static void dk(CUresult e){if(e!=CUDA_SUCCESS){const char* s;cuGetErrorString(e,&s);fprintf(stderr,"Driver: %s\n",s);exit(1);}}
+#endif
+static void ck(cudaError_t e){if(e!=cudaSuccess){fprintf(stderr,"%s\n",cudaGetErrorString(e));exit(1);}}
+union Bits{uint64_t u;float2 f;};
+template<int O> __device__ __forceinline__ uint64_t step(uint64_t bits,float mul,float add,float ma,float mb){
+ Bits a{bits},b=a;
+ if constexpr(O==0)asm volatile("{.reg .f32 n;neg.f32 n,%1;ex2.approx.ftz.f32 %0,n;}" :"=f"(b.f.x):"f"(a.f.x));
+ if constexpr(O==1){Bits m,d;m.f=make_float2(mul,mul);d.f=make_float2(add,add);
+  asm volatile("fma.rn.ftz.f32x2 %0,%1,%2,%3;":"=l"(b.u):"l"(a.u),"l"(m.u),"l"(d.u));}
+ if constexpr(O==2)asm volatile("max.ftz.f32 %0,%1,%2,%3;":"=f"(b.f.x):"f"(a.f.x),"f"(ma),"f"(mb));
+ return b.u;
+}
+template<int O> __device__ __forceinline__ void body(uint64_t(&x)[8],int iterations,float mul,float add,float ma,float mb){
+ #pragma unroll 1
+ for(int it=0;it<iterations;it++){
+  #pragma unroll
+  for(int k=0;k<(O==0?64:128);k++)x[k%8]=step<O>(x[k%8],mul,add,ma,mb);
+ }
+}
+template<int A,int B> __global__ void port_overlap(const uint64_t* in,uint64_t* out,uint64_t* clocks,
+                                                 int iterations,int mask,float mul,float add,float ma,float mb){
+ int warp=threadIdx.x/32,group=warp/4;
+ uint64_t x[8];
+ #pragma unroll
+ for(int j=0;j<8;j++)x[j]=in[threadIdx.x*8+j];
+ if(threadIdx.x%32==0){clocks[warp*2]=0;clocks[warp*2+1]=0;}
+ __syncthreads();
+ if(group<2 && (mask&(1<<group))){
+  uint64_t begin,end;asm volatile("mov.u64 %0,%%clock64;":"=l"(begin)::"memory");
+  if(group==0)body<A>(x,iterations,mul,add,ma,mb);else body<B>(x,iterations,mul,add,ma,mb);
+  #pragma unroll
+  for(int j=0;j<8;j++)asm volatile("st.global.u64 [%0],%1;"::"l"(out+threadIdx.x*8+j),"l"(x[j]):"memory");
+  asm volatile("mov.u64 %0,%%clock64;":"=l"(end)::"memory");
+  if(threadIdx.x%32==0){clocks[warp*2]=begin;clocks[warp*2+1]=end;}
+ }else{
+  #pragma unroll
+  for(int j=0;j<8;j++)out[threadIdx.x*8+j]=x[j];
+ }
+}
+template<int A,int B> void run(uint64_t* in,uint64_t* out,uint64_t* clocks){
+#ifdef PORT_DRIVER
+ char name[128];snprintf(name,sizeof(name),"_Z12port_overlapILi%dELi%dEEvPKmPmS2_iiffff",A,B);
+ CUfunction fn;dk(cuModuleGetFunction(&fn,module,name));dk(cuFuncSetAttribute(fn,CU_FUNC_ATTRIBUTE_MAX_DYNAMIC_SHARED_SIZE_BYTES,179632));
+#else
+ ck(cudaFuncSetAttribute(port_overlap<A,B>,cudaFuncAttributeMaxDynamicSharedMemorySize,179632));
+#endif
+ for(int sweep=0;sweep<2;sweep++)for(int m=0;m<3;m++){
+  int mask=sweep?3-m:m+1;
+  for(int iterations:{128,512,2048}){
+   Bits expected[3][8];
+   for(int op=0;op<3;op++)for(int j=0;j<8;j++){
+    expected[op][j].f=make_float2(j+1,j+2);
+    if(op==0)for(int k=0;k<iterations*8;k++)expected[op][j].f.x=exp2f(-expected[op][j].f.x);
+    if(op==1){expected[op][j].f.x+=iterations*16;expected[op][j].f.y+=iterations*16;}
+   }
+   std::vector<uint64_t> spans,group_spans[2];float max_error=0;
+   for(int rep=0;rep<5;rep++){
+#ifdef PORT_DRIVER
+    float mul=1,add=1,ma=0,mb=-1;void* args[]={&in,&out,&clocks,&iterations,&mask,&mul,&add,&ma,&mb};
+    dk(cuLaunchKernel(fn,1,1,1,512,1,1,179632,nullptr,args,nullptr));
+#else
+    port_overlap<A,B><<<1,512,179632>>>(in,out,clocks,iterations,mask,1,1,0,-1);
+#endif
+    ck(cudaDeviceSynchronize());
+    std::vector<uint64_t> got(512*8),times(32);ck(cudaMemcpy(got.data(),out,got.size()*8,cudaMemcpyDeviceToHost));ck(cudaMemcpy(times.data(),clocks,32*8,cudaMemcpyDeviceToHost));
+    for(int t=0;t<512;t++)for(int j=0;j<8;j++){
+     int g=t/128;Bits want;want.f=make_float2(j+1,j+2);
+     if(g<2&&(mask&(1<<g)))want=expected[g==0?A:B][j];
+     Bits value{got[t*8+j]};float err=fmaxf(fabsf(value.f.x-want.f.x),fabsf(value.f.y-want.f.y));max_error=fmaxf(max_error,err);
+     if(!std::isfinite(value.f.x)||!std::isfinite(value.f.y)||err>1e-6f){fprintf(stderr,"Incorrect A%d B%d mask%d thread%d j%d err%g\n",A,B,mask,t,j,err);exit(2);}
+    }
+    uint64_t start=~uint64_t(0),end=0;
+    for(int g=0;g<2;g++)if(mask&(1<<g)){
+     uint64_t gs=~uint64_t(0),ge=0;
+     for(int w=g*4;w<(g+1)*4;w++){
+      if(!times[w*2]||times[w*2+1]<=times[w*2]){fprintf(stderr,"Invalid active timestamps\n");exit(3);}
+      gs=std::min(gs,times[w*2]);ge=std::max(ge,times[w*2+1]);
+     }
+     start=std::min(start,gs);end=std::max(end,ge);if(rep>=2)group_spans[g].push_back(ge-gs);
+    }
+    for(int w=0;w<16;w++)if(w/4>=2||!(mask&(1<<(w/4))))if(times[w*2]||times[w*2+1]){fprintf(stderr,"Inactive timer\n");exit(4);}
+    if(rep>=2)spans.push_back(end-start);
+   }
+   std::sort(spans.begin(),spans.end());auto minimum=[](std::vector<uint64_t> v){return v.empty()?uint64_t(0):*std::min_element(v.begin(),v.end());};
+   printf("{\"a\":%d,\"b\":%d,\"sweep\":%d,\"mask\":%d,\"iterations\":%d,\"min_cycles\":%llu,\"median_cycles\":%llu,\"a_min\":%llu,\"b_min\":%llu,\"max_abs_error\":%.9g}\n",A,B,sweep,mask,iterations,(unsigned long long)spans[0],(unsigned long long)spans[1],(unsigned long long)minimum(group_spans[0]),(unsigned long long)minimum(group_spans[1]),max_error);fflush(stdout);
+  }
+ }
+}
+int main(int argc,char** argv){uint64_t *in,*out,*clocks;ck(cudaMalloc(&in,512*8*8));ck(cudaMalloc(&out,512*8*8));ck(cudaMalloc(&clocks,32*8));
+#ifdef PORT_DRIVER
+ if(argc!=2){fprintf(stderr,"Expected audited cubin path\n");return 1;}dk(cuModuleLoad(&module,argv[1]));
+#endif
+ std::vector<uint64_t> h(512*8);for(int t=0;t<512;t++)for(int j=0;j<8;j++){Bits x;x.f=make_float2(j+1,j+2);h[t*8+j]=x.u;}ck(cudaMemcpy(in,h.data(),h.size()*8,cudaMemcpyHostToDevice));
+ run<0,1>(in,out,clocks);run<0,2>(in,out,clocks);run<1,2>(in,out,clocks);
+ ck(cudaFree(in));ck(cudaFree(out));ck(cudaFree(clocks));
+#ifdef PORT_DRIVER
+ dk(cuModuleUnload(module));
+#endif
+}

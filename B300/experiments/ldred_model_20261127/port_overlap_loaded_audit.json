@@ -1,0 +1,59 @@
+{
+  "status": "all three loaded kernels retain exact requested target counts",
+  "results": [
+    {
+      "a": 0,
+      "b": 1,
+      "active_warps_per_group": 4,
+      "iterations": 128,
+      "dynamic_target_warp_instructions": {
+        "0": 32768,
+        "1": 65536,
+        "2": 0
+      },
+      "expected": {
+        "0": 32768,
+        "1": 65536,
+        "2": 0
+      },
+      "pass_check": true
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "active_warps_per_group": 4,
+      "iterations": 128,
+      "dynamic_target_warp_instructions": {
+        "0": 32768,
+        "1": 0,
+        "2": 65536
+      },
+      "expected": {
+        "0": 32768,
+        "1": 0,
+        "2": 65536
+      },
+      "pass_check": true
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "active_warps_per_group": 4,
+      "iterations": 128,
+      "dynamic_target_warp_instructions": {
+        "0": 0,
+        "1": 65536,
+        "2": 65536
+      },
+      "expected": {
+        "0": 0,
+        "1": 65536,
+        "2": 65536
+      },
+      "pass_check": true
+    }
+  ],
+  "source_sha256": "f9ebe163a31ffeabc21be5109e83022726b8cfd692a3fc1efed34bf70c009e1c",
+  "cubin_sha256": "6935a7b7c95f509f246b8de7ea6152b0a4ff1b2919ffa9340ad8e1e60976c8de",
+  "performance_from_this_profile_used": false
+}

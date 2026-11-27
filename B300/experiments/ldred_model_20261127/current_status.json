@@ -1,5 +1,5 @@
 {
-  "updated_unix": 1795803640.9374015,
+  "updated_unix": 1795805575.0434847,
   "priority_ablation": "complete",
   "accepted_runs": 36,
   "measured_samples": 360,
@@ -10,7 +10,7 @@
   "mma_calibration": "complete_try3",
   "full_fa_diagnostics": "complete_base_clock",
   "theoretical_model": "full_validated_tight_model_unfinished_partial_bounds_and_constraint_graph_complete",
-  "checkpoint_commit": "b38511f61",
+  "checkpoint_commit": "fc94705e9",
   "barrier_handoff": "complete_try0",
   "mma_operand_feedback": "complete_try0_not_pure_1factor_ablation",
   "utccp_calibration": "complete_try0_composite",
@@ -35,5 +35,10 @@
   "handoff_model": "separate_local_and_cluster_optional_parameters_default_unchanged",
   "warp_partition": "complete_try0_mod4_resource_sharing_supported_44_fits_all_outputs_checked",
   "gate_retry": "complete_try0_first_check_blocks_for_short_waits_no_fixed_retry_each_tile",
-  "modulo_model": "1024_feasible_786_and900_UNKNOWN_not_minimum_or_ceiling"
+  "modulo_model": "1024_feasible_786_and900_UNKNOWN_not_minimum_or_ceiling",
+  "mma_boundary": "complete_try0_24_configs_allCchecked_loadedSASS8_verified_heldout_zero",
+  "mma_tail_inference": "conditional_composite_SS134_TS102_not_pure_TC_latency",
+  "port_overlap": "complete_try0_outputs_checked_samebinary_masks_FMA_MAX_shared_capacity",
+  "port_overlap_dynamic_audit": "three_loaded_kernels_exact_target_work_counts",
+  "modulo_with_mma_tail_and_packed_max": "1024_feasible_not_proven_minimum"
 }

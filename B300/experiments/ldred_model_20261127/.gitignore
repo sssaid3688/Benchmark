@@ -28,3 +28,10 @@ predicated_uniform_probe
 cluster_return_probe
 warp_partition_probe
 gate_retry_probe
+mma_ready_handoff_boundary
+port_overlap_probe
+port_overlap_probe_driver
+*.elf.txt
+ncu_mma_boundary_*.source.csv
+ncu_port_overlap_*.source.csv
+*.zip

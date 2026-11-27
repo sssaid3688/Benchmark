@@ -1,0 +1,265 @@
+{
+  "status": "loaded SASS verified; exact held-out service/composite-tail fit",
+  "loaded_report": "ncu_mma_boundary_try0.source.csv",
+  "loaded_source_sha256": "52e1cbe56576524c001a13bc7b8bf480c64882e1ba06365fc9a2a00a860ad473",
+  "patched_binary_sha256": "a29dfaa2c4cc14e830feabf1652bec0f88637297442a44240b669f46aa1bb6b5",
+  "loaded_kernels": [
+    {
+      "ts": 1,
+      "commands": 8,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x2aa0",
+      "first_mma_pc": "0x2ab0",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x2cb0",
+          "asm": "@!P4 BRA 0x5880"
+        },
+        {
+          "pc": "0x2cc0",
+          "asm": "BSYNC B2"
+        }
+      ]
+    },
+    {
+      "ts": 1,
+      "commands": 4,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x2a90",
+      "first_mma_pc": "0x2aa0",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x2c70",
+          "asm": "@!P4 BRA 0x5840"
+        },
+        {
+          "pc": "0x2c80",
+          "asm": "BSYNC B2"
+        }
+      ]
+    },
+    {
+      "ts": 1,
+      "commands": 2,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x2940",
+      "first_mma_pc": "0x2950",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x2ad0",
+          "asm": "@!P4 BRA 0x56a0"
+        },
+        {
+          "pc": "0x2ae0",
+          "asm": "BSYNC B2"
+        }
+      ]
+    },
+    {
+      "ts": 1,
+      "commands": 1,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x2880",
+      "first_mma_pc": "0x2890",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x2a00",
+          "asm": "@!P4 BRA 0x55d0"
+        },
+        {
+          "pc": "0x2a10",
+          "asm": "BSYNC B2"
+        }
+      ]
+    },
+    {
+      "ts": 0,
+      "commands": 8,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x2e00",
+      "first_mma_pc": "0x2e10",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x3010",
+          "asm": "@!P4 BRA 0x5be0"
+        },
+        {
+          "pc": "0x3020",
+          "asm": "BSYNC B2"
+        }
+      ]
+    },
+    {
+      "ts": 0,
+      "commands": 4,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x2de0",
+      "first_mma_pc": "0x2df0",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x2fd0",
+          "asm": "@!P4 BRA 0x5bb0"
+        },
+        {
+          "pc": "0x2fe0",
+          "asm": "BSYNC B2"
+        }
+      ]
+    },
+    {
+      "ts": 0,
+      "commands": 2,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x2c10",
+      "first_mma_pc": "0x2c20",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x2dc0",
+          "asm": "@!P4 BRA 0x5990"
+        },
+        {
+          "pc": "0x2dd0",
+          "asm": "BSYNC B2"
+        }
+      ]
+    },
+    {
+      "ts": 0,
+      "commands": 1,
+      "loaded_region_matches": true,
+      "start_clock_pc": "0x2b60",
+      "first_mma_pc": "0x2b70",
+      "clock_to_mma_encoded_delay": 1,
+      "consumer_ready_branch_to_clock_encoded_delay": 10,
+      "consumer_exit": [
+        {
+          "pc": "0x2ce0",
+          "asm": "@!P4 BRA 0x58b0"
+        },
+        {
+          "pc": "0x2cf0",
+          "asm": "BSYNC B2"
+        }
+      ]
+    }
+  ],
+  "fits": [
+    {
+      "ts": 0,
+      "consumers": 1,
+      "k32_service_cycles": 64.0,
+      "timed_composite_intercept": 145.0,
+      "conditional_service_to_ready_branch_tail": 134.0,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": 0.0,
+        "4": 0.0
+      },
+      "interpretation": "Composite intrinsic initiation/completion/commit/notification tail after removing 1+10 encoded clock-boundary cycles, not pure TC latency"
+    },
+    {
+      "ts": 0,
+      "consumers": 4,
+      "k32_service_cycles": 64.0,
+      "timed_composite_intercept": 150.0,
+      "conditional_service_to_ready_branch_tail": 139.0,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": 0.0,
+        "4": 0.0
+      },
+      "interpretation": "Composite intrinsic initiation/completion/commit/notification tail after removing 1+10 encoded clock-boundary cycles, not pure TC latency"
+    },
+    {
+      "ts": 0,
+      "consumers": 8,
+      "k32_service_cycles": 64.0,
+      "timed_composite_intercept": 159.0,
+      "conditional_service_to_ready_branch_tail": 148.0,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": 0.0,
+        "4": 0.0
+      },
+      "interpretation": "Composite intrinsic initiation/completion/commit/notification tail after removing 1+10 encoded clock-boundary cycles, not pure TC latency"
+    },
+    {
+      "ts": 1,
+      "consumers": 1,
+      "k32_service_cycles": 64.0,
+      "timed_composite_intercept": 113.0,
+      "conditional_service_to_ready_branch_tail": 102.0,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": 0.0,
+        "4": 0.0
+      },
+      "interpretation": "Composite intrinsic initiation/completion/commit/notification tail after removing 1+10 encoded clock-boundary cycles, not pure TC latency"
+    },
+    {
+      "ts": 1,
+      "consumers": 4,
+      "k32_service_cycles": 64.0,
+      "timed_composite_intercept": 118.0,
+      "conditional_service_to_ready_branch_tail": 107.0,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": 0.0,
+        "4": 0.0
+      },
+      "interpretation": "Composite intrinsic initiation/completion/commit/notification tail after removing 1+10 encoded clock-boundary cycles, not pure TC latency"
+    },
+    {
+      "ts": 1,
+      "consumers": 8,
+      "k32_service_cycles": 64.0,
+      "timed_composite_intercept": 127.0,
+      "conditional_service_to_ready_branch_tail": 116.0,
+      "fit_commands": [
+        1,
+        8
+      ],
+      "held_out_residuals": {
+        "2": 0.0,
+        "4": 0.0
+      },
+      "interpretation": "Composite intrinsic initiation/completion/commit/notification tail after removing 1+10 encoded clock-boundary cycles, not pure TC latency"
+    }
+  ],
+  "limitations": [
+    "Moving start clock removes setup from bracket; computational instructions unchanged",
+    "Subtraction assumes equal same-SM CS2R timestamp offset and encoded exit delays under idle test conditions",
+    "Use 1-consumer tail for an optimistic transfer; 4/8 consumers add measured fanout/issue delay",
+    "Native FA mixed SS/TS sequence and contended pipeline still need validation",
+    "No complete FA measured cycles or FLOPS are model inputs"
+  ]
+}

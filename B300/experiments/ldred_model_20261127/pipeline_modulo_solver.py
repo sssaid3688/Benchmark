@@ -5,17 +5,26 @@ Exact modulo resource reservations close the finite-window boundary loophole.
 Infeasibility applies ONLY to period-one schedules of this declared model.
 Feasibility is NOT a performance ceiling and does not identify real latency.
 """
-import argparse,json
+import argparse,json,re
 from collections import defaultdict
 import ortools
 from ortools.sat.python import cp_model
 from pipeline_cycle_bound import ROOT,build
 from pipeline_issue_solver import port_interval
 
-def solve(period,seconds,ports):
+def reservations(asm,coupled):
+    port,width=port_interval(asm)
+    result=[(port,width)] if port else []
+    op=re.sub(r'^@!?[A-Z0-9]+\s+','',asm).split()[0]
+    if coupled and op.startswith(('FFMA2','FADD2','FMUL2','FMNMX')):
+        result.append(('packed_max_shared',2))
+    return result
+
+def solve(period,seconds,ports,qk_tail=0,pv_tail=0,coupled=False):
     params=dict(ready_check=61,shuffle=26,k32_service=64,qk_completion_tail=0,
         pv_completion_tail=0,cross_role_handoff=0,named_barrier_tail=0,
         tmem_load_result=0,stats_load_result=0,store_wait_result=0)
+    params['qk_completion_tail']=qk_tail;params['pv_completion_tail']=pv_tail
     nodes,edges=build(params)
     model=cp_model.CpModel()
     times={n:model.new_int_var(-2*period,3*period,n) for n in nodes}
@@ -26,8 +35,7 @@ def solve(period,seconds,ports):
         if i['role']=='tc':continue
         p=model.new_int_var(0,period-1,'phase/'+n);phases[n]=p
         model.add_modulo_equality(p,times[n]+2*period,period)
-        port,width=port_interval(i['asm'])
-        if ports and port:
+        for port,width in reservations(i['asm'],coupled) if ports else []:
             # Two neighboring copies enforce reservations across period wrap.
             for k in range(2):
                 resources[port].append(model.new_fixed_size_interval_var(p+k*period,width,f'{port}/{k}/{n}'))
@@ -36,7 +44,7 @@ def solve(period,seconds,ports):
     solver=cp_model.CpSolver();solver.parameters.max_time_in_seconds=seconds
     solver.parameters.num_search_workers=4;solver.parameters.random_seed=1963
     status=solver.solve(model);feasible=status in (cp_model.FEASIBLE,cp_model.OPTIMAL)
-    result=dict(period=period,status=solver.status_name(status),ports=ports,
+    result=dict(period=period,status=solver.status_name(status),ports=ports,coupled_packed_max=coupled,
         solve_kind='feasibility_only_no_period_optimization',
         ortools_version=ortools.__version__,parameters=params,
         issue_instructions=len(phases),wall_seconds=solver.wall_time,
@@ -46,6 +54,7 @@ def solve(period,seconds,ports):
             'A feasible schedule is not a proven minimum or a hardware prediction',
             'Infeasibility is conditional on period-one and time-window assumptions',
             'Hardware delays not identified independently remain zero',
+            'Coupled packed/max resource extrapolates tested FFMA2+FMNMX3 interference to their same-pipe operation families; FP8 conversion not added to this shared resource',
             'Throughput-based port initiation intervals are an additional assumption'])
     if feasible:
         got={n:solver.value(t) for n,t in times.items()}
@@ -53,8 +62,7 @@ def solve(period,seconds,ports):
         assert len({got[n]%period for n in phases})==len(phases)
         checks=defaultdict(list)
         for n in phases:
-            port,width=port_interval(nodes[n]['asm'])
-            if ports and port:
+            for port,width in reservations(nodes[n]['asm'],coupled) if ports else []:
                 for k in range(3):checks[port].append((got[n]%period+k*period,got[n]%period+k*period+width))
         for vals in checks.values():
             vals.sort();assert all(a[1]<=b[0] for a,b in zip(vals,vals[1:]))
@@ -64,7 +72,9 @@ def solve(period,seconds,ports):
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('--period',type=int,default=1024)
     ap.add_argument('--seconds',type=float,default=50);ap.add_argument('--ports',action='store_true')
+    ap.add_argument('--qk-tail',type=int,default=0);ap.add_argument('--pv-tail',type=int,default=0)
+    ap.add_argument('--coupled-packed-max',action='store_true')
     ap.add_argument('--output',default='pipeline_modulo_solver.json');args=ap.parse_args()
-    r=solve(args.period,args.seconds,args.ports)
+    r=solve(args.period,args.seconds,args.ports,args.qk_tail,args.pv_tail,args.coupled_packed_max)
     (ROOT/args.output).write_text(json.dumps(r,indent=2))
     print(json.dumps({k:v for k,v in r.items() if k not in ('timeline','response')},indent=2))

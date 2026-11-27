@@ -1,0 +1,1010 @@
+[
+  {
+    "slope": 266.0072544642857,
+    "intercept": 885.833333333343,
+    "r_squared": 0.9999999999724539,
+    "residual_cycles": [
+      1.2380952380844974,
+      -1.5476190476329066,
+      0.30952380946837366
+    ],
+    "adjacent_slopes": [
+      266.0,
+      266.0084635416667
+    ],
+    "a": 0,
+    "b": 1,
+    "sweep": 0,
+    "mask": 1,
+    "input_points": [
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 0,
+        "mask": 1,
+        "iterations": 128,
+        "min_cycles": 34936,
+        "median_cycles": 34958,
+        "a_min": 34936,
+        "b_min": 0,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 0,
+        "mask": 1,
+        "iterations": 512,
+        "min_cycles": 137080,
+        "median_cycles": 137226,
+        "a_min": 137080,
+        "b_min": 0,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 0,
+        "mask": 1,
+        "iterations": 2048,
+        "min_cycles": 545669,
+        "median_cycles": 545711,
+        "a_min": 545669,
+        "b_min": 0,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 265.03106398809524,
+    "intercept": 2522.166666666657,
+    "r_squared": 0.9999999494230531,
+    "residual_cycles": [
+      52.85714285715221,
+      -66.07142857142026,
+      13.214285714318976
+    ],
+    "adjacent_slopes": [
+      264.7213541666667,
+      265.0826822916667
+    ],
+    "a": 0,
+    "b": 1,
+    "sweep": 0,
+    "mask": 2,
+    "input_points": [
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 0,
+        "mask": 2,
+        "iterations": 128,
+        "min_cycles": 36499,
+        "median_cycles": 36533,
+        "a_min": 0,
+        "b_min": 36499,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 0,
+        "mask": 2,
+        "iterations": 512,
+        "min_cycles": 138152,
+        "median_cycles": 138278,
+        "a_min": 0,
+        "b_min": 138152,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 0,
+        "mask": 2,
+        "iterations": 2048,
+        "min_cycles": 545319,
+        "median_cycles": 545387,
+        "a_min": 0,
+        "b_min": 545319,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 270.8950892857143,
+    "intercept": 2466.666666666657,
+    "r_squared": 0.9999999971779314,
+    "residual_cycles": [
+      12.761904761915503,
+      -15.952380952367093,
+      3.1904761905316263
+    ],
+    "adjacent_slopes": [
+      270.8203125,
+      270.9075520833333
+    ],
+    "a": 0,
+    "b": 1,
+    "sweep": 0,
+    "mask": 3,
+    "input_points": [
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 0,
+        "mask": 3,
+        "iterations": 128,
+        "min_cycles": 37154,
+        "median_cycles": 37258,
+        "a_min": 36357,
+        "b_min": 37141,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 0,
+        "mask": 3,
+        "iterations": 512,
+        "min_cycles": 141149,
+        "median_cycles": 141274,
+        "a_min": 139939,
+        "b_min": 141145,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 0,
+        "mask": 3,
+        "iterations": 2048,
+        "min_cycles": 557263,
+        "median_cycles": 557810,
+        "a_min": 556001,
+        "b_min": 557259,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 265.98828125,
+    "intercept": 936.166666666657,
+    "r_squared": 0.999999999033467,
+    "residual_cycles": [
+      7.333333333343035,
+      -9.166666666656965,
+      1.8333333333721384
+    ],
+    "adjacent_slopes": [
+      265.9453125,
+      265.9954427083333
+    ],
+    "a": 0,
+    "b": 1,
+    "sweep": 1,
+    "mask": 1,
+    "input_points": [
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 1,
+        "mask": 1,
+        "iterations": 128,
+        "min_cycles": 34990,
+        "median_cycles": 34994,
+        "a_min": 34990,
+        "b_min": 0,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 1,
+        "mask": 1,
+        "iterations": 512,
+        "min_cycles": 137113,
+        "median_cycles": 137127,
+        "a_min": 137113,
+        "b_min": 0,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 1,
+        "mask": 1,
+        "iterations": 2048,
+        "min_cycles": 545682,
+        "median_cycles": 545702,
+        "a_min": 545682,
+        "b_min": 0,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 265.06138392857144,
+    "intercept": 2531.666666666657,
+    "r_squared": 0.99999998731306,
+    "residual_cycles": [
+      26.4761904761981,
+      -33.09523809523671,
+      6.619047619053163
+    ],
+    "adjacent_slopes": [
+      264.90625,
+      265.0872395833333
+    ],
+    "a": 0,
+    "b": 1,
+    "sweep": 1,
+    "mask": 2,
+    "input_points": [
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 1,
+        "mask": 2,
+        "iterations": 128,
+        "min_cycles": 36486,
+        "median_cycles": 36551,
+        "a_min": 0,
+        "b_min": 36486,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 1,
+        "mask": 2,
+        "iterations": 512,
+        "min_cycles": 138210,
+        "median_cycles": 138294,
+        "a_min": 0,
+        "b_min": 138210,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 1,
+        "mask": 2,
+        "iterations": 2048,
+        "min_cycles": 545384,
+        "median_cycles": 545393,
+        "a_min": 0,
+        "b_min": 545384,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 271.2881324404762,
+    "intercept": 2137.833333333314,
+    "r_squared": 0.9999999527672424,
+    "residual_cycles": [
+      52.285714285731956,
+      -65.35714285713038,
+      13.071428571362048
+    ],
+    "adjacent_slopes": [
+      270.9817708333333,
+      271.3391927083333
+    ],
+    "a": 0,
+    "b": 1,
+    "sweep": 1,
+    "mask": 3,
+    "input_points": [
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 1,
+        "mask": 3,
+        "iterations": 128,
+        "min_cycles": 36915,
+        "median_cycles": 37198,
+        "a_min": 35934,
+        "b_min": 36882,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 1,
+        "mask": 3,
+        "iterations": 512,
+        "min_cycles": 140972,
+        "median_cycles": 141161,
+        "a_min": 140160,
+        "b_min": 140968,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 1,
+        "sweep": 1,
+        "mask": 3,
+        "iterations": 2048,
+        "min_cycles": 557749,
+        "median_cycles": 557915,
+        "a_min": 557365,
+        "b_min": 557748,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 266.00799851190476,
+    "intercept": 613.833333333343,
+    "r_squared": 0.9999999970294398,
+    "residual_cycles": [
+      -12.857142857152212,
+      16.071428571420256,
+      -3.214285714318976
+    ],
+    "adjacent_slopes": [
+      266.0833333333333,
+      265.9954427083333
+    ],
+    "a": 0,
+    "b": 2,
+    "sweep": 0,
+    "mask": 1,
+    "input_points": [
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 0,
+        "mask": 1,
+        "iterations": 128,
+        "min_cycles": 34650,
+        "median_cycles": 34675,
+        "a_min": 34650,
+        "b_min": 0,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 0,
+        "mask": 1,
+        "iterations": 512,
+        "min_cycles": 136826,
+        "median_cycles": 136828,
+        "a_min": 136826,
+        "b_min": 0,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 0,
+        "mask": 1,
+        "iterations": 2048,
+        "min_cycles": 545395,
+        "median_cycles": 545410,
+        "a_min": 545395,
+        "b_min": 0,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 289.9466145833333,
+    "intercept": 1678.5,
+    "r_squared": 0.9999999796649338,
+    "residual_cycles": [
+      -36.66666666666424,
+      45.833333333343035,
+      -9.166666666627862
+    ],
+    "adjacent_slopes": [
+      290.1614583333333,
+      289.9108072916667
+    ],
+    "a": 0,
+    "b": 2,
+    "sweep": 0,
+    "mask": 2,
+    "input_points": [
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 0,
+        "mask": 2,
+        "iterations": 128,
+        "min_cycles": 38755,
+        "median_cycles": 39094,
+        "a_min": 0,
+        "b_min": 38755,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 0,
+        "mask": 2,
+        "iterations": 512,
+        "min_cycles": 150177,
+        "median_cycles": 150408,
+        "a_min": 0,
+        "b_min": 150177,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 0,
+        "mask": 2,
+        "iterations": 2048,
+        "min_cycles": 595480,
+        "median_cycles": 595592,
+        "a_min": 0,
+        "b_min": 595480,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 293.2379092261905,
+    "intercept": 1421.1666666666279,
+    "r_squared": 0.9999999574855302,
+    "residual_cycles": [
+      -53.61904761900951,
+      67.02380952384556,
+      -13.404761904734187
+    ],
+    "adjacent_slopes": [
+      293.5520833333333,
+      293.185546875
+    ],
+    "a": 0,
+    "b": 2,
+    "sweep": 0,
+    "mask": 3,
+    "input_points": [
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 0,
+        "mask": 3,
+        "iterations": 128,
+        "min_cycles": 38902,
+        "median_cycles": 38956,
+        "a_min": 35595,
+        "b_min": 38597,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 0,
+        "mask": 3,
+        "iterations": 512,
+        "min_cycles": 151626,
+        "median_cycles": 151902,
+        "a_min": 139940,
+        "b_min": 151304,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 0,
+        "mask": 3,
+        "iterations": 2048,
+        "min_cycles": 601959,
+        "median_cycles": 602708,
+        "a_min": 558774,
+        "b_min": 601633,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 265.9925595238095,
+    "intercept": 624.333333333343,
+    "r_squared": 0.9999999999973918,
+    "residual_cycles": [
+      -0.3809523809613893,
+      0.4761904761835467,
+      -0.09523809526581317
+    ],
+    "adjacent_slopes": [
+      265.9947916666667,
+      265.9921875
+    ],
+    "a": 0,
+    "b": 2,
+    "sweep": 1,
+    "mask": 1,
+    "input_points": [
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 1,
+        "mask": 1,
+        "iterations": 128,
+        "min_cycles": 34671,
+        "median_cycles": 34672,
+        "a_min": 34671,
+        "b_min": 0,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 1,
+        "mask": 1,
+        "iterations": 512,
+        "min_cycles": 136813,
+        "median_cycles": 136819,
+        "a_min": 136813,
+        "b_min": 0,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 1,
+        "mask": 1,
+        "iterations": 2048,
+        "min_cycles": 545377,
+        "median_cycles": 545390,
+        "a_min": 545377,
+        "b_min": 0,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 289.96261160714283,
+    "intercept": 1751.8333333333721,
+    "r_squared": 0.9999999996146743,
+    "residual_cycles": [
+      -5.0476190476547345,
+      6.3095238094974775,
+      -1.2619047618936747
+    ],
+    "adjacent_slopes": [
+      289.9921875,
+      289.9576822916667
+    ],
+    "a": 0,
+    "b": 2,
+    "sweep": 1,
+    "mask": 2,
+    "input_points": [
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 1,
+        "mask": 2,
+        "iterations": 128,
+        "min_cycles": 38862,
+        "median_cycles": 39178,
+        "a_min": 0,
+        "b_min": 38862,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 1,
+        "mask": 2,
+        "iterations": 512,
+        "min_cycles": 150219,
+        "median_cycles": 150529,
+        "a_min": 0,
+        "b_min": 150219,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 1,
+        "mask": 2,
+        "iterations": 2048,
+        "min_cycles": 595594,
+        "median_cycles": 595888,
+        "a_min": 0,
+        "b_min": 595594,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 292.9161086309524,
+    "intercept": 1585.1666666666279,
+    "r_squared": 0.9999999792384963,
+    "residual_cycles": [
+      -37.42857142853609,
+      46.78571428573923,
+      -9.357142857159488
+    ],
+    "adjacent_slopes": [
+      293.1354166666667,
+      292.8795572916667
+    ],
+    "a": 0,
+    "b": 2,
+    "sweep": 1,
+    "mask": 3,
+    "input_points": [
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 1,
+        "mask": 3,
+        "iterations": 128,
+        "min_cycles": 39041,
+        "median_cycles": 39184,
+        "a_min": 35625,
+        "b_min": 38733,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 1,
+        "mask": 3,
+        "iterations": 512,
+        "min_cycles": 151605,
+        "median_cycles": 151627,
+        "a_min": 139910,
+        "b_min": 151285,
+        "max_abs_error": 0
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "sweep": 1,
+        "mask": 3,
+        "iterations": 2048,
+        "min_cycles": 601468,
+        "median_cycles": 601962,
+        "a_min": 558268,
+        "b_min": 601162,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 290.0213913690476,
+    "intercept": 818.1666666667152,
+    "r_squared": 0.999999965031025,
+    "residual_cycles": [
+      48.095238095193054,
+      -60.11904761908227,
+      12.02380952378735
+    ],
+    "adjacent_slopes": [
+      289.7395833333333,
+      290.068359375
+    ],
+    "a": 1,
+    "b": 2,
+    "sweep": 0,
+    "mask": 1,
+    "input_points": [
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 0,
+        "mask": 1,
+        "iterations": 128,
+        "min_cycles": 37989,
+        "median_cycles": 38121,
+        "a_min": 37989,
+        "b_min": 0,
+        "max_abs_error": 0
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 0,
+        "mask": 1,
+        "iterations": 512,
+        "min_cycles": 149249,
+        "median_cycles": 149374,
+        "a_min": 149249,
+        "b_min": 0,
+        "max_abs_error": 0
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 0,
+        "mask": 1,
+        "iterations": 2048,
+        "min_cycles": 594794,
+        "median_cycles": 594898,
+        "a_min": 594794,
+        "b_min": 0,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 290.0658482142857,
+    "intercept": 1993.666666666657,
+    "r_squared": 0.9999999994385295,
+    "residual_cycles": [
+      -6.095238095229433,
+      7.619047619053163,
+      -1.5238095237873495
+    ],
+    "adjacent_slopes": [
+      290.1015625,
+      290.0598958333333
+    ],
+    "a": 1,
+    "b": 2,
+    "sweep": 0,
+    "mask": 2,
+    "input_points": [
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 0,
+        "mask": 2,
+        "iterations": 128,
+        "min_cycles": 39116,
+        "median_cycles": 39269,
+        "a_min": 0,
+        "b_min": 39116,
+        "max_abs_error": 0
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 0,
+        "mask": 2,
+        "iterations": 512,
+        "min_cycles": 150515,
+        "median_cycles": 150556,
+        "a_min": 0,
+        "b_min": 150515,
+        "max_abs_error": 0
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 0,
+        "mask": 2,
+        "iterations": 2048,
+        "min_cycles": 596047,
+        "median_cycles": 596202,
+        "a_min": 0,
+        "b_min": 596047,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 512.8965773809524,
+    "intercept": 1310.9999999999418,
+    "r_squared": 0.9999999979164036,
+    "residual_cycles": [
+      -20.76190476185002,
+      25.9523809524253,
+      -5.190476190531626
+    ],
+    "adjacent_slopes": [
+      513.0182291666666,
+      512.8763020833334
+    ],
+    "a": 1,
+    "b": 2,
+    "sweep": 0,
+    "mask": 3,
+    "input_points": [
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 0,
+        "mask": 3,
+        "iterations": 128,
+        "min_cycles": 66941,
+        "median_cycles": 67027,
+        "a_min": 65984,
+        "b_min": 66684,
+        "max_abs_error": 0
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 0,
+        "mask": 3,
+        "iterations": 512,
+        "min_cycles": 263940,
+        "median_cycles": 264561,
+        "a_min": 263008,
+        "b_min": 263692,
+        "max_abs_error": 0
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 0,
+        "mask": 3,
+        "iterations": 2048,
+        "min_cycles": 1051718,
+        "median_cycles": 1051927,
+        "a_min": 1050857,
+        "b_min": 1051479,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 289.9817708333333,
+    "intercept": 866.0,
+    "r_squared": 0.9999999569874822,
+    "residual_cycles": [
+      53.33333333333576,
+      -66.66666666665697,
+      13.333333333372138
+    ],
+    "adjacent_slopes": [
+      289.6692708333333,
+      290.0338541666667
+    ],
+    "a": 1,
+    "b": 2,
+    "sweep": 1,
+    "mask": 1,
+    "input_points": [
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 1,
+        "mask": 1,
+        "iterations": 128,
+        "min_cycles": 38037,
+        "median_cycles": 38123,
+        "a_min": 38037,
+        "b_min": 0,
+        "max_abs_error": 0
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 1,
+        "mask": 1,
+        "iterations": 512,
+        "min_cycles": 149270,
+        "median_cycles": 149457,
+        "a_min": 149270,
+        "b_min": 0,
+        "max_abs_error": 0
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 1,
+        "mask": 1,
+        "iterations": 2048,
+        "min_cycles": 594762,
+        "median_cycles": 594926,
+        "a_min": 594762,
+        "b_min": 0,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 289.9867931547619,
+    "intercept": 2064.499999999971,
+    "r_squared": 0.9999999999274464,
+    "residual_cycles": [
+      2.1904761905025225,
+      -2.7380952380772214,
+      0.5476190475746989
+    ],
+    "adjacent_slopes": [
+      289.9739583333333,
+      289.9889322916667
+    ],
+    "a": 1,
+    "b": 2,
+    "sweep": 1,
+    "mask": 2,
+    "input_points": [
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 1,
+        "mask": 2,
+        "iterations": 128,
+        "min_cycles": 39185,
+        "median_cycles": 39205,
+        "a_min": 0,
+        "b_min": 39185,
+        "max_abs_error": 0
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 1,
+        "mask": 2,
+        "iterations": 512,
+        "min_cycles": 150535,
+        "median_cycles": 150585,
+        "a_min": 0,
+        "b_min": 150535,
+        "max_abs_error": 0
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 1,
+        "mask": 2,
+        "iterations": 2048,
+        "min_cycles": 595958,
+        "median_cycles": 596034,
+        "a_min": 0,
+        "b_min": 595958,
+        "max_abs_error": 0
+      }
+    ]
+  },
+  {
+    "slope": 513.2752976190476,
+    "intercept": 1018.3333333333721,
+    "r_squared": 0.9999999908969028,
+    "residual_cycles": [
+      43.42857142853609,
+      -54.28571428573923,
+      10.857142857275903
+    ],
+    "adjacent_slopes": [
+      513.0208333333334,
+      513.3177083333334
+    ],
+    "a": 1,
+    "b": 2,
+    "sweep": 1,
+    "mask": 3,
+    "input_points": [
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 1,
+        "mask": 3,
+        "iterations": 128,
+        "min_cycles": 66761,
+        "median_cycles": 66803,
+        "a_min": 65877,
+        "b_min": 66523,
+        "max_abs_error": 0
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 1,
+        "mask": 3,
+        "iterations": 512,
+        "min_cycles": 263761,
+        "median_cycles": 264075,
+        "a_min": 263014,
+        "b_min": 263507,
+        "max_abs_error": 0
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "sweep": 1,
+        "mask": 3,
+        "iterations": 2048,
+        "min_cycles": 1052217,
+        "median_cycles": 1054009,
+        "a_min": 1051291,
+        "b_min": 1051977,
+        "max_abs_error": 0
+      }
+    ]
+  }
+]

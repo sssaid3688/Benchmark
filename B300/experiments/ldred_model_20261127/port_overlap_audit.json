@@ -1,0 +1,119 @@
+{
+  "sha256": "f95ecf9efac343ff4a6061efe315b18e707b368f5fdaed82da931c408ec0fc5a",
+  "cubin_sha256": "6935a7b7c95f509f246b8de7ea6152b0a4ff1b2919ffa9340ad8e1e60976c8de",
+  "kernels": [
+    {
+      "function": "_Z12port_overlapILi1ELi2EEvPKmPmS2_iiffff",
+      "a": 1,
+      "b": 2,
+      "target_counts": {
+        "0": 0,
+        "1": 128,
+        "2": 128
+      },
+      "backedges": [
+        [
+          592,
+          2688
+        ],
+        [
+          2784,
+          4880
+        ]
+      ],
+      "loop_target_counts": [
+        {
+          "0": 0,
+          "1": 0,
+          "2": 128
+        },
+        {
+          "0": 0,
+          "1": 128,
+          "2": 0
+        }
+      ],
+      "peeled_first_iteration_targets": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      }
+    },
+    {
+      "function": "_Z12port_overlapILi0ELi2EEvPKmPmS2_iiffff",
+      "a": 0,
+      "b": 2,
+      "target_counts": {
+        "0": 64,
+        "1": 0,
+        "2": 128
+      },
+      "backedges": [
+        [
+          624,
+          2720
+        ],
+        [
+          2848,
+          3904
+        ]
+      ],
+      "loop_target_counts": [
+        {
+          "0": 0,
+          "1": 0,
+          "2": 128
+        },
+        {
+          "0": 64,
+          "1": 0,
+          "2": 0
+        }
+      ],
+      "peeled_first_iteration_targets": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      }
+    },
+    {
+      "function": "_Z12port_overlapILi0ELi1EEvPKmPmS2_iiffff",
+      "a": 0,
+      "b": 1,
+      "target_counts": {
+        "0": 64,
+        "1": 256,
+        "2": 0
+      },
+      "backedges": [
+        [
+          2688,
+          4768
+        ],
+        [
+          4864,
+          5920
+        ]
+      ],
+      "loop_target_counts": [
+        {
+          "0": 0,
+          "1": 128,
+          "2": 0
+        },
+        {
+          "0": 64,
+          "1": 0,
+          "2": 0
+        }
+      ],
+      "peeled_first_iteration_targets": {
+        "0": 0,
+        "1": 128,
+        "2": 0
+      }
+    }
+  ],
+  "interpretation": "Runtime mask only changes participating group; equal-service workloads, outputs checked",
+  "limitation": "Tests XU/packedFP32/ALU-max overlap with independent chains, not full native RF or instruction mix. EX2/FMA has one peeled FMA iteration; loaded dynamic counts must validate total N*128."
+}

@@ -165,3 +165,46 @@ t(dst, k + iteration_distance) >= t(src, k) + cycles
 新增 `pipeline_modulo_solver.py` 将同一周期内所有指令的 issue 相位设为互异，并对 ALU/FP32/XU 端口建立跨周期边界的资源占用约束，避免有限窗口末端自由状态造成的解释歧义。它仍使用未知延迟为 0 的乐观参数，没有读取 FA 时间。
 
 在 T=1024 cycles 时找到逐边及跨周期资源检查通过的可行调度。求解器返回 `OPTIMAL` 是因为本次只求固定 T 的可行性，**不表示 1024 是最小周期**。T=786 的 50 秒和 T=900 的 40 秒均返回 UNKNOWN，不能解释为不可行，也不能用来抬高下界。当前只能说这个乐观周期模型有已证 786 的 issue 下界和 1024 的可行调度；这不是实际 GPU 的性能上下界。
+
+
+## MMA 计时边界的单项修改与已加载指令核对
+
+原 `mma_ready_handoff` 的起始 clock 后还执行 CTA ID、barrier 地址和描述符准备；不能把组合截距直接当成 completion tail。新增 `prepare_mma_boundary.py` 对**独立微基准副本**移动这一条原始 clock：将它放到第一条 MMA 紧前，其他计算指令的相对顺序、位编码、MMA 的 PC、函数大小及文件其他字节保持不变。没有修改生产 FA 或 A/B/C 消融二进制。
+
+审计逐项确认：移动区间不使用 clock 的目标寄存器；没有进入区间内部的分支；native text relocation 为空；运行时 instruction-offset 元数据没有指向移动区间。debug 行号映射不再用于解释这段代码。CUDA 文件中的 Mercury IR 未修改，因此进一步用 NCU 核对了 **8 个实际加载内核**的移动区间与第一条 MMA，全部匹配，排除了驱动走另一份代码的可能。主测量使用未被 NCU profile 的 try0；NCU 的 5-pass 数据仅用于已加载指令核对。
+
+24 个配置、每个 354 样本，全部 C 逐元素正确。每个配置均用 1 和 8 条 K32 MMA 拟合，再以 2 和 4 条作为未参与拟合的尺寸；所有 held-out 最小跨度残差为 0 cycles。
+
+| 等待 consumer warp 数 | SS：起点到最后 consumer clock | TS：起点到最后 consumer clock |
+|---:|---|---|
+| 1 | 64 × K32条数 + 145 | 64 × K32条数 + 113 |
+| 4 | 64 × K32条数 + 150 | 64 × K32条数 + 118 |
+| 8 | 64 × K32条数 + 159 | 64 × K32条数 + 127 |
+
+每条 MMA 的服务周期再次得到 64。新起始 clock 到首条 MMA 的编码间隔为 1；consumer wait 返回的分支到末尾 clock 为 branch 5 + BSYNC 5。在同 SM clock 偏移相消、独立测试中的编码间隔可迁移的条件下，1-consumer 的**服务完成到 wait 返回组合 tail**为 SS **134**、TS **102 cycles**；它们包含启动、完成、commit/通知等，**不是纯 Tensor Core latency**。4/8 consumers 的额外 fanout/issue 延迟不纳入乐观的单 consumer 参数。
+
+数据和证书：`mma_boundary_patch_audit.json`、`mma_boundary_try0.summary.json`、`mma_boundary_model.json`。首次准备审计误把 Mercury relocation 一起匹配，修正为精确 native section 名后通过；未在失败审计后启动 GPU。NCU source CSV 的重复 metric-page header 和 tmem 操作数显示格式也单独处理，没有重测或挑选样本。
+
+## packed FMA 与 max 的混合执行容量
+
+原模型把 XU、FP32、ALU 分别约束，尚未证明三者的吞吐可同时达到。`port_overlap_probe.cu` 每个 SMSP 放一个 A-group warp 和一个 B-group warp；同一二进制、同一显式加载 cubin，运行时 mask 控制只运行 A、只运行 B 或两者一起。EX2 每轮 64 条，FFMA2/MAX3 每轮 128 条，均为 8 条独立链；各自理想服务需求约 256 cycles。512 threads、179632 动态 shared，128/512/2048 轮，正反顺序，所有线程的最终值检查通过，本次最大数值误差为 0。
+
+| 指令组合 | A 单独 cycles/轮 | B 单独 cycles/轮 | 同时 cycles/轮 |
+|---|---:|---:|---:|
+| EX2 + FFMA2 | 265.99–266.01 | 265.03–265.06 | 270.90–271.29 |
+| EX2 + MAX3 | 265.99–266.01 | 289.95–289.96 | 292.92–293.24 |
+| FFMA2 + MAX3 | 289.98–290.02 | 289.99–290.07 | **512.90–513.28** |
+
+同一指令在不同 pair 内的编码调度不同，所以不跨 pair 比较其单独数字。每行的 mask 三种情况共享同一个已编译 kernel，才能作为混合执行对照。单组的 266/290 包含循环与编码等待；两组并行时可隐藏部分这些开销，不能简单把两个单组数字相加。
+
+结果支持 EX2 与另外两类的明显重叠，但否定 FFMA2/MAX3 完全独立的假设：联合服务接近 256+256=512，而不是约 290。它支持共享的执行/派发容量约束，尚不单凭这个实验命名具体物理端口。
+
+编译器对 EX2/FFMA2 的 FMA 路径进行首轮 peeling：128 条在首轮块、128 条在 N−1 循环中。最初严格静态条数检查因此拒绝，未启动 GPU。随后保留 rolled PTX/cubin，审核首轮及回边，并用 NCU 在 128 轮、两组均启用时逐项汇总**实际执行**目标指令：EX2=32768 warp instructions，FFMA2/MAX3 各为 65536，三种组合全部与理论工作量相符。profile 时间不参与拟合。证据见 `port_overlap_audit.json`、`port_overlap_loaded_audit.json`、`port_overlap_try0.fit.json`。
+
+## 模型纳入这些结果后的边界
+
+周期模型增加可选 packed/max 共用容量约束，并保留原 FP32/ALU 各自约束；从 FFMA2/MAX3 外推至同类 packed 运算与 max 是明确的迁移假设，**没有顺带假定 FP8 conversion 也与 packed FMA 共用这一容量**。
+
+采用 SS tail=134、TS tail=102 后，纯依赖图的最大循环均值仍为 704；增加 mixed packed/max 资源后，T=1024 仍找到逐边和周期资源检查通过的可行调度。这不能把 1024 变成已证明的最小周期或实际性能上限，但已排除两种不当处理：不能把 MMA 准备开销重复算进 tail，也不能把 packed FMA 与 max 当成完全独立资源。
+
+完整模型仍未收敛。下一项值得检查的是实际交替 SS/TS 与 S/P 物理地址复用产生的硬件读写依赖；目前的 MMA 服务和 tail 测试均为同类 MMA 序列，尚未验证这种交替与复用条件。其余未识别的 TMEM result 与单向交接成本继续明确保留，不能用 FA 时间拟合。
