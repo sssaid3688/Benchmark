@@ -1,0 +1,42 @@
+{
+  "status": "conditional optimistic bound, not a complete model",
+  "unit": "one M256 N128 D128 cooperative iteration, two SMs",
+  "instructions": 206,
+  "encoded_issue_cycles": 470,
+  "ready_barrier_latency": 61,
+  "extra_waits": [
+    {
+      "pc": "0x2880",
+      "extra_cycles": 59,
+      "instruction": "@!P0 BRA 0x11fb0"
+    },
+    {
+      "pc": "0x2e20",
+      "extra_cycles": 57,
+      "instruction": "@!P0 BRA 0x12010"
+    },
+    {
+      "pc": "0x2f70",
+      "extra_cycles": 59,
+      "instruction": "@!P0 BRA 0x12070"
+    },
+    {
+      "pc": "0x2fb0",
+      "extra_cycles": 59,
+      "instruction": "@!P0 BRA 0x120d0"
+    }
+  ],
+  "controller_cycles": 704,
+  "tensor_core_resource_cycles": 512,
+  "same_clock_dense_peak_fraction_ceiling": 0.7272727272727273,
+  "ceiling_at_2032_MHz_PFLOPS": 3.5834608174545455,
+  "ceiling_using_nominal_4_5_PFLOPS": 3.272727272727273,
+  "assumptions": [
+    "ResidualMask steady unmasked SASS path and decoded stall bits",
+    "ready-mbarrier latency inferred from independent probe and SASS",
+    "predicated instructions retain encoded issue delays",
+    "all other scoreboard, operand-read, memory and queue delays are zero",
+    "no inter-role waiting, finite-wave loss, or prologue/epilogue",
+    "not applicable to a recompiled/restructured controller without re-audit"
+  ]
+}

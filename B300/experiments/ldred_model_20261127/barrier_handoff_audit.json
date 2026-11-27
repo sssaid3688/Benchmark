@@ -1,0 +1,45 @@
+{
+  "sha256": "ed8ad1eda27cc914742e9eaa419b2b9109ea999f67f00473aee39b6c98b0e721",
+  "clocks": [
+    [
+      1952,
+      "CS2R R2, SR_CLOCKLO"
+    ],
+    [
+      2272,
+      "CS2R R2, SR_CLOCKLO"
+    ],
+    [
+      2320,
+      "CS2R R4, SR_CLOCKLO"
+    ],
+    [
+      2416,
+      "CS2R R2, SR_CLOCKLO"
+    ],
+    [
+      2496,
+      "CS2R R4, SR_CLOCKLO"
+    ]
+  ],
+  "arrive": [
+    [
+      2480,
+      "SYNCS.ARRIVE.TRANS64.A1T0 RZ, [UR4], RZ"
+    ]
+  ],
+  "wait": [
+    [
+      1920,
+      "SYNCS.PHASECHK.TRANS64.TRYWAIT P5, [R3+URZ], R2"
+    ],
+    [
+      2704,
+      "SYNCS.PHASECHK.TRANS64.TRYWAIT P5, [R3+URZ], R2"
+    ],
+    [
+      2736,
+      "@!P5 SYNCS.PHASECHK.TRANS64 P5, [R3+URZ], R2"
+    ]
+  ]
+}

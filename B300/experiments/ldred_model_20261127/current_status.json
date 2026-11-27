@@ -1,5 +1,5 @@
 {
-  "updated_unix": 1795794866.6071243,
+  "updated_unix": 1795796729.729075,
   "priority_ablation": "complete",
   "accepted_runs": 36,
   "measured_samples": 360,
@@ -7,8 +7,12 @@
   "nomask_sass_audit": "complete",
   "fixed_clock_control": "complete",
   "primitive_tmem_latency_calibration": "complete",
-  "mma_calibration": "waiting_for_gpu_idle",
-  "full_fa_diagnostics": "queued_after_mma_calibration",
-  "theoretical_model": "unfinished_do_not_treat_experimental_scheduler_as_upper_bound",
-  "checkpoint_commit": "0f35630d0"
+  "mma_calibration": "complete_try3",
+  "full_fa_diagnostics": "complete_base_clock",
+  "theoretical_model": "conditional_controller_704cycle_bound_only_full_recurrence_unfinished",
+  "checkpoint_commit": "0f35630d0",
+  "barrier_handoff": "complete_try0",
+  "mma_operand_feedback": "complete_try0_not_pure_1factor_ablation",
+  "utccp_calibration": "complete_try0_composite",
+  "active_gpu_job": null
 }

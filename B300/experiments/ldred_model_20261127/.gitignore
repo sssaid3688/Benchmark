@@ -17,3 +17,5 @@ remote_snapshot/
 ncu_metric_catalog.txt
 experiment.patch
 unmasked_schedule.txt
+mma_read_feedback
+utccp_microbench

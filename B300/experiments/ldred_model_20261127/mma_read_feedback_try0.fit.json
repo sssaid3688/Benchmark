@@ -1,0 +1,1010 @@
+[
+  {
+    "slope": 499.0,
+    "intercept": 141.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      499.0,
+      499.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "dependent": 0,
+    "batch": 1,
+    "input_points": [
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 8,
+        "min_cycles": 4133,
+        "median_cycles": 4133
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 32,
+        "min_cycles": 16109,
+        "median_cycles": 16109
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 128,
+        "min_cycles": 64013,
+        "median_cycles": 64013
+      }
+    ],
+    "cycles_per_k32_tile": 499.0,
+    "median_fit": {
+      "slope": 499.0,
+      "intercept": 141.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        499.0,
+        499.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 659.0,
+    "intercept": 77.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      659.0,
+      659.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "dependent": 0,
+    "batch": 4,
+    "input_points": [
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 8,
+        "min_cycles": 5349,
+        "median_cycles": 5349
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 32,
+        "min_cycles": 21165,
+        "median_cycles": 21165
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 128,
+        "min_cycles": 84429,
+        "median_cycles": 84429
+      }
+    ],
+    "cycles_per_k32_tile": 164.75,
+    "median_fit": {
+      "slope": 659.0,
+      "intercept": 77.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        659.0,
+        659.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 1427.0,
+    "intercept": 21.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      1427.0,
+      1427.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "dependent": 0,
+    "batch": 16,
+    "input_points": [
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 8,
+        "min_cycles": 11437,
+        "median_cycles": 11437
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 32,
+        "min_cycles": 45685,
+        "median_cycles": 45685
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 128,
+        "min_cycles": 182677,
+        "median_cycles": 182677
+      }
+    ],
+    "cycles_per_k32_tile": 89.1875,
+    "median_fit": {
+      "slope": 1427.0,
+      "intercept": 21.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        1427.0,
+        1427.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 4499.0,
+    "intercept": 21.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      4499.0,
+      4499.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "dependent": 0,
+    "batch": 64,
+    "input_points": [
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 8,
+        "min_cycles": 36013,
+        "median_cycles": 36013
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 32,
+        "min_cycles": 143989,
+        "median_cycles": 143989
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 128,
+        "min_cycles": 575893,
+        "median_cycles": 575893
+      }
+    ],
+    "cycles_per_k32_tile": 70.296875,
+    "median_fit": {
+      "slope": 4499.0,
+      "intercept": 21.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        4499.0,
+        4499.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 501.0,
+    "intercept": 141.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      501.0,
+      501.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "dependent": 1,
+    "batch": 1,
+    "input_points": [
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 8,
+        "min_cycles": 4149,
+        "median_cycles": 4149
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 32,
+        "min_cycles": 16173,
+        "median_cycles": 16173
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 1,
+        "iterations": 128,
+        "min_cycles": 64269,
+        "median_cycles": 64269
+      }
+    ],
+    "cycles_per_k32_tile": 501.0,
+    "median_fit": {
+      "slope": 501.0,
+      "intercept": 141.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        501.0,
+        501.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 661.0,
+    "intercept": 83.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      661.0,
+      661.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "dependent": 1,
+    "batch": 4,
+    "input_points": [
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 8,
+        "min_cycles": 5371,
+        "median_cycles": 5371
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 32,
+        "min_cycles": 21235,
+        "median_cycles": 21235
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 4,
+        "iterations": 128,
+        "min_cycles": 84691,
+        "median_cycles": 84691
+      }
+    ],
+    "cycles_per_k32_tile": 165.25,
+    "median_fit": {
+      "slope": 661.0,
+      "intercept": 83.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        661.0,
+        661.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 1429.0,
+    "intercept": 22.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      1429.0,
+      1429.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "dependent": 1,
+    "batch": 16,
+    "input_points": [
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 8,
+        "min_cycles": 11454,
+        "median_cycles": 11454
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 32,
+        "min_cycles": 45750,
+        "median_cycles": 45750
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 16,
+        "iterations": 128,
+        "min_cycles": 182934,
+        "median_cycles": 182934
+      }
+    ],
+    "cycles_per_k32_tile": 89.3125,
+    "median_fit": {
+      "slope": 1429.0,
+      "intercept": 22.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        1429.0,
+        1429.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 4501.0,
+    "intercept": 22.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      4501.0,
+      4501.0
+    ],
+    "n": 128,
+    "ts": 0,
+    "dependent": 1,
+    "batch": 64,
+    "input_points": [
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 8,
+        "min_cycles": 36030,
+        "median_cycles": 36030
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 32,
+        "min_cycles": 144054,
+        "median_cycles": 144054
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 0,
+        "batch": 64,
+        "iterations": 128,
+        "min_cycles": 576150,
+        "median_cycles": 576150
+      }
+    ],
+    "cycles_per_k32_tile": 70.328125,
+    "median_fit": {
+      "slope": 4501.0,
+      "intercept": 22.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        4501.0,
+        4501.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 389.0,
+    "intercept": 140.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      389.0,
+      389.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "dependent": 0,
+    "batch": 1,
+    "input_points": [
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 8,
+        "min_cycles": 3252,
+        "median_cycles": 3252
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 32,
+        "min_cycles": 12588,
+        "median_cycles": 12588
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 128,
+        "min_cycles": 49932,
+        "median_cycles": 49932
+      }
+    ],
+    "cycles_per_k32_tile": 389.0,
+    "median_fit": {
+      "slope": 389.0,
+      "intercept": 140.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        389.0,
+        389.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 627.0,
+    "intercept": 114.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      627.0,
+      627.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "dependent": 0,
+    "batch": 4,
+    "input_points": [
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 8,
+        "min_cycles": 5130,
+        "median_cycles": 5130
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 32,
+        "min_cycles": 20178,
+        "median_cycles": 20178
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 128,
+        "min_cycles": 80370,
+        "median_cycles": 80370
+      }
+    ],
+    "cycles_per_k32_tile": 156.75,
+    "median_fit": {
+      "slope": 627.0,
+      "intercept": 114.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        627.0,
+        627.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 1395.0,
+    "intercept": 18.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      1395.0,
+      1395.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "dependent": 0,
+    "batch": 16,
+    "input_points": [
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 8,
+        "min_cycles": 11178,
+        "median_cycles": 11178
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 32,
+        "min_cycles": 44658,
+        "median_cycles": 44658
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 128,
+        "min_cycles": 178578,
+        "median_cycles": 178578
+      }
+    ],
+    "cycles_per_k32_tile": 87.1875,
+    "median_fit": {
+      "slope": 1395.0,
+      "intercept": 18.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        1395.0,
+        1395.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 4467.0,
+    "intercept": 18.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      4467.0,
+      4467.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "dependent": 0,
+    "batch": 64,
+    "input_points": [
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 8,
+        "min_cycles": 35754,
+        "median_cycles": 35754
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 32,
+        "min_cycles": 142962,
+        "median_cycles": 142962
+      },
+      {
+        "dependent": 0,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 128,
+        "min_cycles": 571794,
+        "median_cycles": 571794
+      }
+    ],
+    "cycles_per_k32_tile": 69.796875,
+    "median_fit": {
+      "slope": 4467.0,
+      "intercept": 18.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        4467.0,
+        4467.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 389.0,
+    "intercept": 148.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      389.0,
+      389.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "dependent": 1,
+    "batch": 1,
+    "input_points": [
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 8,
+        "min_cycles": 3260,
+        "median_cycles": 3260
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 32,
+        "min_cycles": 12596,
+        "median_cycles": 12596
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 1,
+        "iterations": 128,
+        "min_cycles": 49940,
+        "median_cycles": 49940
+      }
+    ],
+    "cycles_per_k32_tile": 389.0,
+    "median_fit": {
+      "slope": 389.0,
+      "intercept": 148.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        389.0,
+        389.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 627.0,
+    "intercept": 98.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      627.0,
+      627.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "dependent": 1,
+    "batch": 4,
+    "input_points": [
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 8,
+        "min_cycles": 5114,
+        "median_cycles": 5114
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 32,
+        "min_cycles": 20162,
+        "median_cycles": 20162
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 4,
+        "iterations": 128,
+        "min_cycles": 80354,
+        "median_cycles": 80354
+      }
+    ],
+    "cycles_per_k32_tile": 156.75,
+    "median_fit": {
+      "slope": 627.0,
+      "intercept": 98.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        627.0,
+        627.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 1395.0,
+    "intercept": 18.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      1395.0,
+      1395.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "dependent": 1,
+    "batch": 16,
+    "input_points": [
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 8,
+        "min_cycles": 11178,
+        "median_cycles": 11178
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 32,
+        "min_cycles": 44658,
+        "median_cycles": 44658
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 16,
+        "iterations": 128,
+        "min_cycles": 178578,
+        "median_cycles": 178578
+      }
+    ],
+    "cycles_per_k32_tile": 87.1875,
+    "median_fit": {
+      "slope": 1395.0,
+      "intercept": 18.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        1395.0,
+        1395.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  },
+  {
+    "slope": 4467.0,
+    "intercept": 18.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      4467.0,
+      4467.0
+    ],
+    "n": 128,
+    "ts": 1,
+    "dependent": 1,
+    "batch": 64,
+    "input_points": [
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 8,
+        "min_cycles": 35754,
+        "median_cycles": 35754
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 32,
+        "min_cycles": 142962,
+        "median_cycles": 142962
+      },
+      {
+        "dependent": 1,
+        "n": 128,
+        "ts": 1,
+        "batch": 64,
+        "iterations": 128,
+        "min_cycles": 571794,
+        "median_cycles": 571794
+      }
+    ],
+    "cycles_per_k32_tile": 69.796875,
+    "median_fit": {
+      "slope": 4467.0,
+      "intercept": 18.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        4467.0,
+        4467.0
+      ]
+    },
+    "interpretation": "K32 MMA + operand refresh + feedback + control; both compiled arms contain operand read barriers, not a pure descriptor latency ablation"
+  }
+]

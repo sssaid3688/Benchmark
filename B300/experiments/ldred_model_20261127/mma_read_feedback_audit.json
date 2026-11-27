@@ -1,0 +1,155 @@
+{
+  "sha256": "01da8e7299450fb551e8f144a750ebf3d04bab444615ed681d687b36dee5a62e",
+  "kernels": [
+    {
+      "kernel": "_Z9mma_probeILi128ELb1ELb1EEvPfPyiihj",
+      "clocks": [
+        "0x24c0",
+        "0x27b0"
+      ],
+      "mmas": [
+        [
+          9888,
+          "UTCQMMA.2CTA tmem[UR11], gdesc[UR8], tmem[UR12], tmem[UR4], idesc[UR5], tmem[UR14], UPT"
+        ]
+      ],
+      "loop_opcode_counts": {
+        "LDCU": 3,
+        "UISETP.GE.AND": 2,
+        "BRA.U": 2,
+        "SHF.R.U32.HI": 1,
+        "VIADD": 4,
+        "CS2R": 1,
+        "LOP3.LUT": 4,
+        "IMAD": 1,
+        "YIELD": 1,
+        "LDCU.64": 1,
+        "ISETP.NE.AND": 3,
+        "R2UR": 7,
+        "IMAD.MOV.U32": 1,
+        "UMOV": 4,
+        "UTCQMMA.2CTA": 1,
+        "BRA": 3,
+        "S2UR": 1,
+        "IMAD.U32": 2,
+        "LEA": 1,
+        "SHF.L.U32": 1,
+        "UTCBAR.2CTA.MULTICAST": 1,
+        "SYNCS.PHASECHK.TRANS64.TRYWAIT": 1
+      }
+    },
+    {
+      "kernel": "_Z9mma_probeILi128ELb1ELb0EEvPfPyiihj",
+      "clocks": [
+        "0x24c0",
+        "0x27e0"
+      ],
+      "mmas": [
+        [
+          9936,
+          "UTCQMMA.2CTA tmem[UR11], gdesc[UR8], tmem[UR12], tmem[UR4], idesc[UR5], tmem[UR14], UPT"
+        ]
+      ],
+      "loop_opcode_counts": {
+        "LDCU": 3,
+        "IMAD.MOV.U32": 5,
+        "UISETP.GE.AND": 2,
+        "BRA.U": 2,
+        "SHF.R.U32.HI": 1,
+        "VIADD": 4,
+        "LOP3.LUT": 4,
+        "IMAD": 1,
+        "YIELD": 1,
+        "LDCU.64": 1,
+        "ISETP.NE.AND": 3,
+        "R2UR": 7,
+        "UMOV": 4,
+        "UTCQMMA.2CTA": 1,
+        "BRA": 3,
+        "S2UR": 1,
+        "IMAD.U32": 2,
+        "LEA": 1,
+        "SHF.L.U32": 1,
+        "UTCBAR.2CTA.MULTICAST": 1,
+        "SYNCS.PHASECHK.TRANS64.TRYWAIT": 1
+      }
+    },
+    {
+      "kernel": "_Z9mma_probeILi128ELb0ELb1EEvPfPyiihj",
+      "clocks": [
+        "0x2770",
+        "0x2aa0"
+      ],
+      "mmas": [
+        [
+          10640,
+          "UTCQMMA.2CTA gdesc[UR10], gdesc[UR12], tmem[UR14], tmem[UR4], idesc[UR5], tmem[UR16], UPT"
+        ]
+      ],
+      "loop_opcode_counts": {
+        "LDCU": 3,
+        "UISETP.GE.AND": 2,
+        "BRA.U": 2,
+        "SHF.R.U32.HI": 1,
+        "CS2R": 1,
+        "USHF.R.U32.HI": 1,
+        "LOP3.LUT": 5,
+        "ULOP3.LUT": 1,
+        "IMAD.U32": 3,
+        "IMAD": 1,
+        "YIELD": 1,
+        "LDCU.64": 1,
+        "VIADD": 3,
+        "ISETP.NE.AND": 3,
+        "R2UR": 7,
+        "IMAD.MOV.U32": 1,
+        "UMOV": 5,
+        "UTCQMMA.2CTA": 1,
+        "BRA": 3,
+        "S2UR": 1,
+        "LEA": 1,
+        "SHF.L.U32": 1,
+        "UTCBAR.2CTA.MULTICAST": 1,
+        "SYNCS.PHASECHK.TRANS64.TRYWAIT": 1
+      }
+    },
+    {
+      "kernel": "_Z9mma_probeILi128ELb0ELb0EEvPfPyiihj",
+      "clocks": [
+        "0x2770",
+        "0x2ad0"
+      ],
+      "mmas": [
+        [
+          10688,
+          "UTCQMMA.2CTA gdesc[UR10], gdesc[UR12], tmem[UR14], tmem[UR4], idesc[UR5], tmem[UR16], UPT"
+        ]
+      ],
+      "loop_opcode_counts": {
+        "LDCU": 3,
+        "IMAD.MOV.U32": 5,
+        "UISETP.GE.AND": 2,
+        "BRA.U": 2,
+        "SHF.R.U32.HI": 1,
+        "USHF.R.U32.HI": 1,
+        "LOP3.LUT": 5,
+        "ULOP3.LUT": 1,
+        "IMAD.U32": 3,
+        "IMAD": 1,
+        "YIELD": 1,
+        "LDCU.64": 1,
+        "VIADD": 3,
+        "ISETP.NE.AND": 3,
+        "R2UR": 7,
+        "UMOV": 5,
+        "UTCQMMA.2CTA": 1,
+        "BRA": 3,
+        "S2UR": 1,
+        "LEA": 1,
+        "SHF.L.U32": 1,
+        "UTCBAR.2CTA.MULTICAST": 1,
+        "SYNCS.PHASECHK.TRANS64.TRYWAIT": 1
+      }
+    }
+  ]
+}

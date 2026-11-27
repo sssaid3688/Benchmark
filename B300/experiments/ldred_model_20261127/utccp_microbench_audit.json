@@ -1,0 +1,79 @@
+{
+  "sha256": "595b201b57875502a07584d4ce94308a4eac02a57042e38cda738114633e6053",
+  "kernels": [
+    {
+      "kernel": "_Z9mma_probeILi128ELb0ELb1EEvPfPyiihj",
+      "clocks": [
+        "0x2450",
+        "0x26e0"
+      ],
+      "mmas": [
+        [
+          9664,
+          "UTCCP.T.S.2CTA.4x32dp128bit tmem[UR9], gdesc[UR6]"
+        ]
+      ],
+      "loop_opcode_counts": {
+        "LDCU": 3,
+        "UISETP.GE.AND": 2,
+        "BRA.U": 2,
+        "LDS": 1,
+        "CS2R": 1,
+        "IMAD": 1,
+        "YIELD": 1,
+        "LDCU.64": 1,
+        "VIADD": 3,
+        "ISETP.NE.AND": 3,
+        "IMAD.MOV.U32": 2,
+        "NOP": 1,
+        "R2UR": 3,
+        "UMOV": 3,
+        "LOP3.LUT": 2,
+        "UTCCP.T.S.2CTA.4x32dp128bit": 1,
+        "BRA": 3,
+        "S2UR": 1,
+        "IMAD.U32": 2,
+        "LEA": 1,
+        "SHF.L.U32": 1,
+        "UTCBAR.2CTA.MULTICAST": 1,
+        "SYNCS.PHASECHK.TRANS64.TRYWAIT": 1
+      }
+    },
+    {
+      "kernel": "_Z9mma_probeILi128ELb0ELb0EEvPfPyiihj",
+      "clocks": [
+        "0x2450",
+        "0x2710"
+      ],
+      "mmas": [
+        [
+          9728,
+          "UTCCP.T.S.2CTA.4x32dp128bit tmem[UR9], gdesc[UR6]"
+        ]
+      ],
+      "loop_opcode_counts": {
+        "LDCU": 3,
+        "IMAD.MOV.U32": 7,
+        "UISETP.GE.AND": 2,
+        "BRA.U": 2,
+        "LDS": 1,
+        "IMAD": 1,
+        "YIELD": 1,
+        "LDCU.64": 1,
+        "VIADD": 3,
+        "ISETP.NE.AND": 3,
+        "R2UR": 3,
+        "UMOV": 3,
+        "LOP3.LUT": 2,
+        "UTCCP.T.S.2CTA.4x32dp128bit": 1,
+        "BRA": 3,
+        "S2UR": 1,
+        "SHF.L.U32": 1,
+        "IMAD.U32": 2,
+        "LEA": 1,
+        "UTCBAR.2CTA.MULTICAST": 1,
+        "SYNCS.PHASECHK.TRANS64.TRYWAIT": 1
+      }
+    }
+  ]
+}
