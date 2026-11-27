@@ -6,6 +6,9 @@
     "tensor_resource_cycles": 512.0,
     "score_ex2_resource_cycles": 416.0,
     "controller_recurrence_bound_cycles": 767.0,
+    "forward_branch_conditional_recurrence_cycles": 772.0,
+    "post_branch_phase_conditional_lower_bound": 779.0,
+    "branch_transfer_note": "10-cycle forward-uniform lower constraint extrapolates local measured targets; backward/P branches unchanged",
     "independent_recurrence_parameters": {
       "ready_check": 61,
       "shuffle": 26,
@@ -21,6 +24,7 @@
       "cp_operand_read": 12,
       "store_wait_result": 0,
       "assume_immediate_named_join": false,
+      "named_branch_gate": true,
       "local_role_handoff": 38
     },
     "mapping_independent_issue_cycles": 653.25,

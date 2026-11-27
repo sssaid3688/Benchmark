@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "kernels": [
+    {
+      "variant": "fallthrough",
+      "nominal_pairs": 16,
+      "branches": 15,
+      "branch_executions_each": 64,
+      "nop_executions_each": 64,
+      "all_loaded_body_instructions_match": true
+    },
+    {
+      "variant": "fallthrough",
+      "nominal_pairs": 32,
+      "branches": 31,
+      "branch_executions_each": 64,
+      "nop_executions_each": 64,
+      "all_loaded_body_instructions_match": true
+    },
+    {
+      "variant": "fallthrough",
+      "nominal_pairs": 64,
+      "branches": 63,
+      "branch_executions_each": 64,
+      "nop_executions_each": 64,
+      "all_loaded_body_instructions_match": true
+    },
+    {
+      "variant": "taken_next",
+      "nominal_pairs": 16,
+      "branches": 15,
+      "branch_executions_each": 64,
+      "nop_executions_each": 64,
+      "all_loaded_body_instructions_match": true
+    },
+    {
+      "variant": "taken_next",
+      "nominal_pairs": 32,
+      "branches": 31,
+      "branch_executions_each": 64,
+      "nop_executions_each": 64,
+      "all_loaded_body_instructions_match": true
+    },
+    {
+      "variant": "taken_next",
+      "nominal_pairs": 64,
+      "branches": 63,
+      "branch_executions_each": 64,
+      "nop_executions_each": 64,
+      "all_loaded_body_instructions_match": true
+    },
+    {
+      "variant": "taken_skip",
+      "nominal_pairs": 16,
+      "branches": 15,
+      "branch_executions_each": 64,
+      "nop_executions_each": 0,
+      "all_loaded_body_instructions_match": true
+    },
+    {
+      "variant": "taken_skip",
+      "nominal_pairs": 32,
+      "branches": 31,
+      "branch_executions_each": 64,
+      "nop_executions_each": 0,
+      "all_loaded_body_instructions_match": true
+    },
+    {
+      "variant": "taken_skip",
+      "nominal_pairs": 64,
+      "branches": 63,
+      "branch_executions_each": 64,
+      "nop_executions_each": 0,
+      "all_loaded_body_instructions_match": true
+    },
+    {
+      "variant": "taken_dynamic",
+      "nominal_pairs": 16,
+      "branches": 15,
+      "branch_executions_each": 64,
+      "nop_executions_each": 1,
+      "all_loaded_body_instructions_match": true
+    },
+    {
+      "variant": "taken_dynamic",
+      "nominal_pairs": 32,
+      "branches": 31,
+      "branch_executions_each": 64,
+      "nop_executions_each": 1,
+      "all_loaded_body_instructions_match": true
+    },
+    {
+      "variant": "taken_dynamic",
+      "nominal_pairs": 64,
+      "branches": 63,
+      "branch_executions_each": 64,
+      "nop_executions_each": 1,
+      "all_loaded_body_instructions_match": true
+    }
+  ],
+  "source_hashes": {
+    "ncu_uniform_branch_fallthrough_try0.source.csv": "59b0117dd9ff973eb38016a716b1d387a04941d9752b4abc4d97691f0c64b2f7",
+    "ncu_uniform_branch_taken_next_try0.source.csv": "1b6e77c320f514091d23aa96fb40d93803fe47cd6708ef1a5897e6621a0221bf",
+    "ncu_uniform_branch_taken_skip_try0.source.csv": "443a0fd571e5db7b517061e6de9bc501a5c0e74612dfdb50aba275ca7cd0d94c",
+    "ncu_uniform_branch_taken_dynamic_try0.source.csv": "3ce6619321022ca07f114253d052c240521c52fec7787bcceab0dc3f8ccd8f4e"
+  },
+  "profiling_time_used": false,
+  "full_fa_time_used": false,
+  "all_108_runtime_configs_correct": true,
+  "limitations": [
+    "Forward local targets only",
+    "Whole-loop slopes include unchanged loop control",
+    "Four same-SMSP warps are not used to infer single-warp latency"
+  ]
+}

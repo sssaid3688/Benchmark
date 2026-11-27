@@ -1,0 +1,36 @@
+COMMAND ["/opt/nvidia/nsight-compute/2025.3.1/ncu", "--clock-control", "none", "--cache-control", "none", "--target-processes", "all", "--kernel-name-base", "mangled", "--kernel-id", "::regex:^_Z14uniform_branch:1", "--launch-count", "3", "--section", "SourceCounters", "--export", "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ncu_uniform_branch_taken_dynamic_try0", "/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_uniform_branch", "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/uniform_branch_taken_dynamic.cubin"]
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 1913548 (/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_uniform_branch)
+==PROF== Profiling "1:7:_Z14uniform_branchILi16EEvPjPmijjj:1": 0%....50%....100% - 5 passes
+{"pairs":16,"mask":1,"iterations":64,"samples":10,"min":10826,"median":10826,"max":10826,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":16,"mask":1,"iterations":256,"samples":10,"min":43082,"median":43082,"max":43082,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":16,"mask":1,"iterations":1024,"samples":10,"min":172106,"median":172106,"max":172106,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":16,"mask":15,"iterations":64,"samples":10,"min":10820,"median":10820,"max":10820,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":16,"mask":15,"iterations":256,"samples":10,"min":43076,"median":43076,"max":43076,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":16,"mask":15,"iterations":1024,"samples":10,"min":172100,"median":172100,"max":172100,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":16,"mask":4369,"iterations":64,"samples":10,"min":15339,"median":15339,"max":15339,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":16,"mask":4369,"iterations":256,"samples":10,"min":61259,"median":61259,"max":61259,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":16,"mask":4369,"iterations":1024,"samples":10,"min":244926,"median":244926,"max":244926,"registers":14,"static_shared":0,"dynamic_shared":179632}
+==PROF== Profiling "1:7:_Z14uniform_branchILi32EEvPjPmijjj:1": 0%....50%....100% - 5 passes
+{"pairs":32,"mask":1,"iterations":64,"samples":10,"min":21002,"median":21002,"max":21002,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":32,"mask":1,"iterations":256,"samples":10,"min":83978,"median":83978,"max":83978,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":32,"mask":1,"iterations":1024,"samples":10,"min":335882,"median":335882,"max":335882,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":32,"mask":15,"iterations":64,"samples":10,"min":20996,"median":20996,"max":20996,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":32,"mask":15,"iterations":256,"samples":10,"min":83972,"median":83972,"max":83972,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":32,"mask":15,"iterations":1024,"samples":10,"min":335876,"median":335876,"max":335876,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":32,"mask":4369,"iterations":64,"samples":10,"min":29598,"median":29598,"max":29598,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":32,"mask":4369,"iterations":256,"samples":10,"min":118596,"median":118596,"max":118596,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":32,"mask":4369,"iterations":1024,"samples":10,"min":474526,"median":474526,"max":474526,"registers":14,"static_shared":0,"dynamic_shared":179632}
+==PROF== Profiling "1:7:_Z14uniform_branchILi64EEvPjPmijjj:1": 0%....50%....100% - 5 passes
+{"pairs":64,"mask":1,"iterations":64,"samples":10,"min":41354,"median":41354,"max":41354,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":64,"mask":1,"iterations":256,"samples":10,"min":165770,"median":165770,"max":165770,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":64,"mask":1,"iterations":1024,"samples":10,"min":663434,"median":663434,"max":663434,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":64,"mask":15,"iterations":64,"samples":10,"min":41348,"median":41348,"max":41348,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":64,"mask":15,"iterations":256,"samples":10,"min":165764,"median":165764,"max":165764,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":64,"mask":15,"iterations":1024,"samples":10,"min":663428,"median":663428,"max":663428,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":64,"mask":4369,"iterations":64,"samples":10,"min":58110,"median":58110,"max":58110,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":64,"mask":4369,"iterations":256,"samples":10,"min":233214,"median":233214,"max":233214,"registers":14,"static_shared":0,"dynamic_shared":179632}
+{"pairs":64,"mask":4369,"iterations":1024,"samples":10,"min":933630,"median":933630,"max":933630,"registers":14,"static_shared":0,"dynamic_shared":179632}
+==PROF== Disconnected from process 1913548
+==PROF== Report: /workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ncu_uniform_branch_taken_dynamic_try0.ncu-rep

@@ -1,0 +1,113 @@
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(35): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sa[cosize_v<LA>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=false, COMMANDS=1]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=false, COMMANDS=1]" at line 175
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(36): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sb[cosize_v<LB>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=false, COMMANDS=1]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=false, COMMANDS=1]" at line 175
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(35): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sa[cosize_v<LA>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=false, COMMANDS=2]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=false, COMMANDS=2]" at line 175
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(36): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sb[cosize_v<LB>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=false, COMMANDS=2]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=false, COMMANDS=2]" at line 175
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(35): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sa[cosize_v<LA>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=false, COMMANDS=4]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=false, COMMANDS=4]" at line 175
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(36): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sb[cosize_v<LB>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=false, COMMANDS=4]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=false, COMMANDS=4]" at line 175
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(35): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sa[cosize_v<LA>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=false, COMMANDS=8]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=false, COMMANDS=8]" at line 175
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(36): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sb[cosize_v<LB>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=false, COMMANDS=8]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=false, COMMANDS=8]" at line 175
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(35): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sa[cosize_v<LA>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=true, COMMANDS=1]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=true, COMMANDS=1]" at line 176
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(36): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sb[cosize_v<LB>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=true, COMMANDS=1]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=true, COMMANDS=1]" at line 176
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(35): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sa[cosize_v<LA>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=true, COMMANDS=2]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=true, COMMANDS=2]" at line 176
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(36): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sb[cosize_v<LB>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=true, COMMANDS=2]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=true, COMMANDS=2]" at line 176
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(35): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sa[cosize_v<LA>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=true, COMMANDS=4]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=true, COMMANDS=4]" at line 176
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(36): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sb[cosize_v<LB>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=true, COMMANDS=4]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=true, COMMANDS=4]" at line 176
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(35): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sa[cosize_v<LA>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=true, COMMANDS=8]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=true, COMMANDS=8]" at line 176
+
+/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/copy_mma_probe.cu(36): warning #20054-D: dynamic initialization is not supported for a function-scope static __shared__ variable within a __device__/__global__ function
+   __attribute__((shared)) __attribute__((aligned(128))) cutlass::float_e4m3_t sb[cosize_v<LB>];
+                                                                               ^
+          detected during:
+            instantiation of "void copy_mma_probe<N,TS,COMMANDS>(float *, unsigned long long *, unsigned int *, int, int, int, int, unsigned char) [with N=128, TS=true, COMMANDS=8]" at line 142
+            instantiation of "void run<TS,COMMANDS>(float *, unsigned long long *, unsigned int *) [with TS=true, COMMANDS=8]" at line 176

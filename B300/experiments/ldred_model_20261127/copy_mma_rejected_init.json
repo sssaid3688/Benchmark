@@ -1,0 +1,8 @@
+{
+  "status": "REJECTED",
+  "attempt": "copy_mma_try0",
+  "cause": "Initializer typo0x007f7f7f instead of0x7f7f7f7f; fourth K32 scale was zero-byte encoding",
+  "observed": "SS4 mode0 output12288 instead of16384; baseline correctness failed",
+  "all_timings_discarded": true,
+  "backup": "copy_mma_rejected_init.tar.gz"
+}

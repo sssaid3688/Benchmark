@@ -1,0 +1,33 @@
+[
+  [
+    "/usr/local/cuda-13.0/bin/nvcc",
+    "-O3",
+    "-std=c++17",
+    "-gencode",
+    "arch=compute_103a,code=sm_103a",
+    "--ptx",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/named_uniform_probe.cu",
+    "-o",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/named_uniform.raw.ptx"
+  ],
+  [
+    "/usr/local/cuda-13.0/bin/ptxas",
+    "-O3",
+    "-arch=sm_103a",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/named_uniform.uni.ptx",
+    "-o",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/named_uniform.uni.cubin"
+  ],
+  [
+    "/usr/local/cuda-13.0/bin/nvcc",
+    "-O3",
+    "-std=c++17",
+    "-gencode",
+    "arch=compute_103a,code=sm_103a",
+    "-DNAMED_UNIFORM_DRIVER",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/named_uniform_probe.cu",
+    "-lcuda",
+    "-o",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/named_uniform_driver"
+  ]
+]

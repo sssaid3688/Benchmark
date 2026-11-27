@@ -12,6 +12,7 @@ from fractions import Fraction
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 from dependency_model import get_path
 
@@ -50,8 +51,13 @@ def build(parameters):
             nodes[node(role, ins['pc'])] = dict(role=role, **ins)
         for i, ins in enumerate(path):
             nxt = path[(i + 1) % len(path)]
+            delay=max(1, ins['stall']);reason='encoded_issue_delay'
+            if parameters.get('forward_uniform_branch_issue',0) and ins['asm'].startswith('BRA.U '):
+                target=int(re.search(r'0x([0-9a-f]+)',ins['asm'])[1],16)
+                if target==nxt['pc'] and target>ins['pc'] and delay<parameters['forward_uniform_branch_issue']:
+                    delay=parameters['forward_uniform_branch_issue'];reason='forward_uniform_taken_branch'
             add(node(role, ins['pc']), node(role, nxt['pc']),
-                int(i + 1 == len(path)), max(1, ins['stall']), 'encoded_issue_delay')
+                int(i + 1 == len(path)), delay, reason)
 
         # Register/read scoreboard tags are reused. Resolve the last setter
         # on the selected steady path, including the preceding iteration.
@@ -116,10 +122,21 @@ def build(parameters):
 
     # DEFER_BLOCKING does not gate all later instructions. An independent
     # clock immediately after BAR demonstrably executes before last arrival.
-    # The native next instruction is BRA.U, whose precise gating is not yet
-    # independently checked. Omit these edges by default (optimistic), rather
-    # than assume an immediate all-instruction join. Legacy reproduction only.
-    if parameters.get('assume_immediate_named_join', False):
+    # Independent native BRA.U tests validate gating of the FOLLOWING
+    # instruction for both outcomes, not the branch issue itself. Keep legacy
+    # immediate joins available only for reproduction. New zero-tail edges
+    # target G0 fallthrough / G1 taken-path successors explicitly.
+    assert not (parameters.get('assume_immediate_named_join', False) and
+                parameters.get('named_branch_gate', False))
+    if parameters.get('named_branch_gate', False):
+        audit = json.loads((ROOT / 'named_uniform_loaded_audit.json').read_text())
+        assert audit['status'] == 'PASS' and audit['all_60_runtime_configs_correct']
+        assert parameters['named_barrier_tail'] == 0
+        for src in ('g0', 'g1'):
+            for dst, pc in (('g0', 0x9c40), ('g1', 0x9ce0)):
+                add(node(src, 0x9c20), node(dst, pc), 0, 0,
+                    'named_barrier_gates_post_uniform_branch')
+    elif parameters.get('assume_immediate_named_join', False):
         for src in ('g0', 'g1'):
             for dst in ('g0', 'g1'):
                 add(node(src, 0x9c20), node(dst, 0x9c30), 0,
@@ -277,7 +294,8 @@ def evaluate(parameters):
             'Tensor backend initiation service is 64 cycles/K32',
             'Unmeasured completion and handoff delays are zero by default',
             'Other SMSPs and peer CTA never arrive later (optimistic)',
-            'Immediate named-barrier join omitted unless explicitly requested as an unvalidated legacy assumption',
+            'Optional forward uniform-branch delay extrapolates independently tested local targets; backward/P branches unchanged',
+            'Named branch gating is opt-in: only post-BRA.U successors receive zero-tail cross-warp edges; immediate join remains legacy',
             'Issue/ALU/XU port competition is NOT in the recurrence-only graph',
             'A max-cycle certificate proves the modeled lower bound, not model completeness',
         ])
@@ -293,6 +311,8 @@ if __name__ == '__main__':
     ap.add_argument('--cluster-return', type=int, default=None)
     ap.add_argument('--named-tail', type=int, default=0)
     ap.add_argument('--legacy-immediate-named-join', action='store_true')
+    ap.add_argument('--named-branch-gate', action='store_true')
+    ap.add_argument('--forward-uniform-branch-issue', type=int, default=0)
     ap.add_argument('--load-result', type=int, default=0)
     ap.add_argument('--stats-load-result', type=int, default=0)
     ap.add_argument('--score-pair-result', type=int, default=0)
@@ -309,7 +329,9 @@ if __name__ == '__main__':
                       mma_operand_read=args.mma_operand_read,
                       cp_operand_read=args.cp_operand_read,
                       store_wait_result=args.store_wait_result,
-                      assume_immediate_named_join=args.legacy_immediate_named_join)
+                      assume_immediate_named_join=args.legacy_immediate_named_join,
+                      named_branch_gate=args.named_branch_gate,
+                      forward_uniform_branch_issue=args.forward_uniform_branch_issue)
     if args.local_handoff is not None:
         parameters['local_role_handoff'] = args.local_handoff
     if args.cluster_return is not None:

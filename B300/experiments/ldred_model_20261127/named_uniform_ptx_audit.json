@@ -1,0 +1,7 @@
+{
+  "raw_sha256": "447a829cce7fc2d459e0a11143226984f20d27c35c27b95df6576fdba028a151",
+  "uniform_sha256": "c079e007078b3f418432c783bc5e4d9dbeb78e6551e207ddb609b48225f9f994",
+  "changed_branches": 1,
+  "semantic_basis": "The branch depends only on the gate kernel argument, identical across all lanes",
+  "gpu_run": false
+}

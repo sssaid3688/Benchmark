@@ -1,0 +1,24 @@
+[
+  [
+    "/usr/local/cuda-13.0/bin/nvcc",
+    "-O3",
+    "-std=c++17",
+    "-gencode",
+    "arch=compute_103a,code=sm_103a",
+    "--cubin",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/uniform_branch_probe.cu",
+    "-o",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/uniform_branch.raw.cubin"
+  ],
+  [
+    "/usr/local/cuda-13.0/bin/nvcc",
+    "-O3",
+    "-std=c++17",
+    "-gencode",
+    "arch=compute_103a,code=sm_103a",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/uniform_branch_probe.cu",
+    "-lcuda",
+    "-o",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/uniform_branch_driver"
+  ]
+]

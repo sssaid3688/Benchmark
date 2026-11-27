@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "kernels": [
+    {
+      "variant": "p_control",
+      "gate": 1,
+      "loaded_region_matches": true,
+      "branch": "@!P0 BRA 0x660",
+      "barrier_executions": 1024,
+      "branch_executions": 1024,
+      "live_end_clock_executions": 1024,
+      "dead_end_clock_executions": 0,
+      "static_shared_bytes": 64,
+      "dynamic_shared_bytes": 179568,
+      "registers": 20
+    },
+    {
+      "variant": "p_control",
+      "gate": 0,
+      "loaded_region_matches": true,
+      "branch": "@!P0 BRA 0x660",
+      "barrier_executions": 1024,
+      "branch_executions": 1024,
+      "live_end_clock_executions": 1024,
+      "dead_end_clock_executions": 0,
+      "static_shared_bytes": 64,
+      "dynamic_shared_bytes": 179568,
+      "registers": 20
+    },
+    {
+      "variant": "u_not_taken",
+      "gate": 1,
+      "loaded_region_matches": true,
+      "branch": "BRA.U !UPT, 0x660",
+      "barrier_executions": 1024,
+      "branch_executions": 1024,
+      "live_end_clock_executions": 1024,
+      "dead_end_clock_executions": 0,
+      "static_shared_bytes": 64,
+      "dynamic_shared_bytes": 179568,
+      "registers": 20
+    },
+    {
+      "variant": "u_taken",
+      "gate": 0,
+      "loaded_region_matches": true,
+      "branch": "BRA.U UPT, 0x660",
+      "barrier_executions": 1024,
+      "branch_executions": 1024,
+      "live_end_clock_executions": 1024,
+      "dead_end_clock_executions": 0,
+      "static_shared_bytes": 64,
+      "dynamic_shared_bytes": 179568,
+      "registers": 20
+    }
+  ],
+  "source_hashes": {
+    "ncu_named_uniform_p_control_gate1_try0.source.csv": "f2734cbdad39aebdb785b427f1b8eed604306baf2a921f96c9bc33207ffc0f60",
+    "ncu_named_uniform_p_control_gate0_try0.source.csv": "84b3b8fc8d7499509f16d8bb4db78bd68873ae8ee500654f990b5cce30fe84cc",
+    "ncu_named_uniform_u_not_taken_gate1_try0.source.csv": "3ab5937bfd09d1645ca8cfda36036a4e080681c1d3bfde0ee85e9d6081d0a526",
+    "ncu_named_uniform_u_taken_gate0_try0.source.csv": "fe58b855b1e23d6113ffb02d0c6a55237d9d39c32ae03322375aa78786891438"
+  },
+  "profiling_time_used": false,
+  "full_fa_time_used": false,
+  "all_60_runtime_configs_correct": true,
+  "conclusion": "Both fixed-uniform branch outcomes gate the subsequent instruction until all participating warps arrive",
+  "limits": [
+    "Does not identify the issue cycle of BRA.U itself",
+    "Fixed UP predicates; no claim about variable-UP predicate latency",
+    "Native FA mapping is a declared transfer assumption; only zero-delay BAR-to-post-BRA edges justified"
+  ]
+}

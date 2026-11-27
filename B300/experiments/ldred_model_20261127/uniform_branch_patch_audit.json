@@ -1,0 +1,71 @@
+{
+  "status": "static audit PASS; runtime/loaded validation required",
+  "variants": {
+    "fallthrough": {
+      "sha256": "683b88ae96a595c6b63c56a0527880d3ba00550cbea468183342c7e0953942c5",
+      "body_branch_stall": 5,
+      "body_nop_stall": 1
+    },
+    "taken_next": {
+      "sha256": "37fcb8079fe568549458ef0b68e73dc41f9681331668f089dc0e4016b14a0dfd",
+      "body_branch_stall": 5,
+      "body_nop_stall": 1
+    },
+    "taken_skip": {
+      "sha256": "43e66df22faa2af22d913e34901d551993b0ee872ca7310ffc84556c34d65d47",
+      "body_branch_stall": 5,
+      "body_nop_stall": 1
+    },
+    "taken_dynamic": {
+      "sha256": "bd948b1e4cd6df8176c9c245d0b5440c5c1f356cb668eecb694565f8b5a41686",
+      "body_branch_stall": 5,
+      "body_nop_stall": 1
+    }
+  },
+  "functions": [
+    {
+      "name": "_Z14uniform_branchILi64EEvPjPmijjj",
+      "nominal_pairs": 64,
+      "branch_pairs": 63,
+      "body_start": "0x180",
+      "body_end_exclusive": "0x960",
+      "protected_offsets": [
+        "0x9d0",
+        "0xa30"
+      ],
+      "loop_control_unchanged": true
+    },
+    {
+      "name": "_Z14uniform_branchILi32EEvPjPmijjj",
+      "nominal_pairs": 32,
+      "branch_pairs": 31,
+      "body_start": "0x180",
+      "body_end_exclusive": "0x560",
+      "protected_offsets": [
+        "0x5d0",
+        "0x630"
+      ],
+      "loop_control_unchanged": true
+    },
+    {
+      "name": "_Z14uniform_branchILi16EEvPjPmijjj",
+      "nominal_pairs": 16,
+      "branch_pairs": 15,
+      "body_start": "0x180",
+      "body_end_exclusive": "0x360",
+      "protected_offsets": [
+        "0x3d0",
+        "0x430"
+      ],
+      "loop_control_unchanged": true
+    }
+  ],
+  "encoding_examples": 23,
+  "raw_sha256": "5a9135b479576cab8c1f11a83d11e6d2f48f50445d41886b7d2f55ad30339703",
+  "intended_output": "All IMAD scaffold instructions replaced; output remains threadIdx.x+1",
+  "limitations": [
+    "UPT/!UPT and ready runtime UP0; dynamic arm falls through on final loop",
+    "Forward branch targets one/two instructions ahead",
+    "No backwards branch claim"
+  ]
+}

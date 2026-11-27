@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "post_branch_gate_edges": 4,
+  "gating_recurrence": 767,
+  "forward_branch_changed_edges": [
+    {
+      "src": "g0:ac80",
+      "dst": "g0:ad00",
+      "old_cycles": 6,
+      "new_cycles": 10
+    },
+    {
+      "src": "g0:ad50",
+      "dst": "g0:ae20",
+      "old_cycles": 5,
+      "new_cycles": 10
+    },
+    {
+      "src": "g1:9c30",
+      "dst": "g1:9ce0",
+      "old_cycles": 5,
+      "new_cycles": 10
+    },
+    {
+      "src": "g1:a3e0",
+      "dst": "g1:a450",
+      "old_cycles": 6,
+      "new_cycles": 10
+    },
+    {
+      "src": "g1:ad50",
+      "dst": "g1:ae20",
+      "old_cycles": 5,
+      "new_cycles": 10
+    },
+    {
+      "src": "mma:2fc0",
+      "dst": "mma:3000",
+      "old_cycles": 5,
+      "new_cycles": 10
+    }
+  ],
+  "forward_branch_recurrence": 772,
+  "full_fa_time_used": false,
+  "caveat": "Forward-branch target-distance transfer is explicit and conditional; no P/backward latency added"
+}

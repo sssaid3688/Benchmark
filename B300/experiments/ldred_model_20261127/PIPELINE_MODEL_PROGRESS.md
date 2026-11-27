@@ -259,3 +259,8 @@ NCU SourceCounters 核验实际加载代码：grouping=1 和 64、rounds=8、til
 直接在 deferred BAR 后取 clock 的测法被否决：实际加载 SASS 已确认，早到 warp 的结束 clock 可早于 leader 到达；read-scoreboard wait、LDC issue 边界未通过完成校验，LDS 改版未通过数据校验。原生 BAR 后的 BRA.U gating 仍未验证。
 
 当前模型默认删除四条即时 barrier 汇合边，854→850 edges，recurrence 仍为 767，issue 条件界仍为 786。旧 softmax phase 的 776-cycle 界暂时撤出已接受结果；旧 T1024 可行调度在新图上逐边复核仍成立，没有重新求解。四个数学测试通过。生产 FA 未改。完整瓶颈与紧上限尚未收敛，目标保持 active。
+
+
+## 2026-11-28：scale copy 与 native branch 验证
+
+详见 `COPY_BRANCH_EVIDENCE.md`。CP 目的地从未使用位置改成 SFB，主要配置增加 9–10 cycles；没有出现数百 cycles 的额外等待。已验证 BRA.U 两条路径都阻塞后继指令，模型用 BAR→后继的零延迟边替代未经验证的 BAR→branch 假设。独立原生前向分支序列给出短距离跳转 10 cycles/branch；将其条件外推到 native 前向 BRA.U 后，控制链 772 cycles、phase 已证下界 779 cycles，仍未超过整体 issue 条件下界 786。完整理论模型仍未收敛，不能认定当前性能已接近紧上限。

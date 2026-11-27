@@ -1,0 +1,38 @@
+COMMAND ["/opt/nvidia/nsight-compute/2025.3.1/ncu", "--clock-control", "none", "--cache-control", "none", "--target-processes", "all", "--kernel-name-base", "mangled", "--kernel-id", "::regex:^_Z14copy_mma_probe:41", "--launch-count", "8", "--section", "SourceCounters", "--export", "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ncu_copy_mma_mode2_try0", "/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_copy_mma"]
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 1697814 (/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_copy_mma)
+{"ts":0,"commands":1,"consumers":1,"mode":2,"cp_mode":0,"samples":1180,"min":299,"median":299,"p90":299,"max":299,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+{"ts":0,"commands":1,"consumers":1,"mode":2,"cp_mode":1,"samples":1180,"min":297,"median":297,"p90":297,"max":297,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+==PROF== Profiling "1:7:_Z14copy_mma_probeILi128ELb0ELi1EEvPfPyPjiiiih:41": 0%....50%....100% - 5 passes
+{"ts":0,"commands":1,"consumers":1,"mode":2,"cp_mode":2,"samples":1180,"min":298,"median":298,"p90":298,"max":298,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+{"ts":0,"commands":2,"consumers":1,"mode":2,"cp_mode":0,"samples":1180,"min":355,"median":355,"p90":355,"max":355,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+{"ts":0,"commands":2,"consumers":1,"mode":2,"cp_mode":1,"samples":1180,"min":353,"median":353,"p90":353,"max":353,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+==PROF== Profiling "1:7:_Z14copy_mma_probeILi128ELb0ELi2EEvPfPyPjiiiih:41": 0%....50%....100% - 5 passes
+{"ts":0,"commands":2,"consumers":1,"mode":2,"cp_mode":2,"samples":1180,"min":363,"median":363,"p90":363,"max":363,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+{"ts":0,"commands":4,"consumers":1,"mode":2,"cp_mode":0,"samples":1180,"min":484,"median":484,"p90":484,"max":484,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+{"ts":0,"commands":4,"consumers":1,"mode":2,"cp_mode":1,"samples":1180,"min":482,"median":482,"p90":482,"max":482,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+==PROF== Profiling "1:7:_Z14copy_mma_probeILi128ELb0ELi4EEvPfPyPjiiiih:41": 0%....50%....100% - 5 passes
+{"ts":0,"commands":4,"consumers":1,"mode":2,"cp_mode":2,"samples":1180,"min":492,"median":492,"p90":492,"max":492,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+{"ts":0,"commands":8,"consumers":1,"mode":2,"cp_mode":0,"samples":1180,"min":740,"median":740,"p90":740,"max":740,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+{"ts":0,"commands":8,"consumers":1,"mode":2,"cp_mode":1,"samples":1180,"min":738,"median":738,"p90":738,"max":738,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+==PROF== Profiling "1:7:_Z14copy_mma_probeILi128ELb0ELi8EEvPfPyPjiiiih:41": 0%....50%....100% - 5 passes
+{"ts":0,"commands":8,"consumers":1,"mode":2,"cp_mode":2,"samples":1180,"min":747,"median":747,"p90":747,"max":747,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+{"ts":1,"commands":1,"consumers":1,"mode":2,"cp_mode":0,"samples":1180,"min":267,"median":267,"p90":267,"max":267,"registers":26,"static_smem":10268,"dynamic_smem":169364}
+{"ts":1,"commands":1,"consumers":1,"mode":2,"cp_mode":1,"samples":1180,"min":265,"median":265,"p90":265,"max":265,"registers":26,"static_smem":10268,"dynamic_smem":169364}
+==PROF== Profiling "1:7:_Z14copy_mma_probeILi128ELb1ELi1EEvPfPyPjiiiih:41": 0%....50%....100% - 5 passes
+{"ts":1,"commands":1,"consumers":1,"mode":2,"cp_mode":2,"samples":1180,"min":266,"median":266,"p90":266,"max":266,"registers":26,"static_smem":10268,"dynamic_smem":169364}
+{"ts":1,"commands":2,"consumers":1,"mode":2,"cp_mode":0,"samples":1180,"min":322,"median":322,"p90":322,"max":322,"registers":26,"static_smem":10268,"dynamic_smem":169364}
+{"ts":1,"commands":2,"consumers":1,"mode":2,"cp_mode":1,"samples":1180,"min":320,"median":320,"p90":320,"max":320,"registers":26,"static_smem":10268,"dynamic_smem":169364}
+==PROF== Profiling "1:7:_Z14copy_mma_probeILi128ELb1ELi2EEvPfPyPjiiiih:41": 0%....50%....100% - 5 passes
+{"ts":1,"commands":2,"consumers":1,"mode":2,"cp_mode":2,"samples":1180,"min":330,"median":330,"p90":330,"max":330,"registers":26,"static_smem":10268,"dynamic_smem":169364}
+{"ts":1,"commands":4,"consumers":1,"mode":2,"cp_mode":0,"samples":1180,"min":451,"median":451,"p90":451,"max":451,"registers":26,"static_smem":10268,"dynamic_smem":169364}
+{"ts":1,"commands":4,"consumers":1,"mode":2,"cp_mode":1,"samples":1180,"min":449,"median":449,"p90":449,"max":449,"registers":26,"static_smem":10268,"dynamic_smem":169364}
+==PROF== Profiling "1:7:_Z14copy_mma_probeILi128ELb1ELi4EEvPfPyPjiiiih:41": 0%....50%....100% - 5 passes
+{"ts":1,"commands":4,"consumers":1,"mode":2,"cp_mode":2,"samples":1180,"min":458,"median":458,"p90":458,"max":458,"registers":26,"static_smem":10268,"dynamic_smem":169364}
+{"ts":1,"commands":8,"consumers":1,"mode":2,"cp_mode":0,"samples":1180,"min":707,"median":707,"p90":707,"max":707,"registers":26,"static_smem":10268,"dynamic_smem":169364}
+{"ts":1,"commands":8,"consumers":1,"mode":2,"cp_mode":1,"samples":1180,"min":705,"median":705,"p90":705,"max":705,"registers":26,"static_smem":10268,"dynamic_smem":169364}
+==PROF== Profiling "1:7:_Z14copy_mma_probeILi128ELb1ELi8EEvPfPyPjiiiih:41": 0%....50%....100% - 5 passes
+{"ts":1,"commands":8,"consumers":1,"mode":2,"cp_mode":2,"samples":1180,"min":714,"median":714,"p90":714,"max":714,"registers":26,"static_smem":10268,"dynamic_smem":169364}
+==PROF== Disconnected from process 1697814
+==PROF== Report: /workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ncu_copy_mma_mode2_try0.ncu-rep

@@ -1,0 +1,110 @@
+[
+  {
+    "name": "copy_mma_boundary.sass",
+    "before_sha256": "0bae22143aea1e10e4b7d7fbba57ec2afae49343d0b485efadfafc2c28f2749b",
+    "after_sha256": "8cde718556ae33564d8090c14ca7c5173d8c48101063b7b488c39ac3fb7dd613",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "copy_mma_probe.sass",
+    "before_sha256": "e868f60e38ae686fb8fd19f6ecc0c010db7ac0618af46ecf29e6c243c6a516d7",
+    "after_sha256": "d016a2acb4dd276f3cb34c07e14c8744817f219d20bb8147cfeb05a1087648f3",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "named_branch_model_check.json",
+    "before_sha256": "e5da257468cdc633cfafd2680b92d6aa971d21943f41ed048f0f8b5d74ec7270",
+    "after_sha256": "749bc35f845645541ab272d2ccf4dd54263ee6b592413673e66bdfa24c815ed2",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "named_uniform.uni.sass",
+    "before_sha256": "7bedfab07807831ccf78b71a1cb7736cf8abb38e7d37e33729a2d5cf2d6e3375",
+    "after_sha256": "981371c4f084790b47e525803cf9683c72f88f4d25770c0ea01bfa3a3c884bcf",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "named_uniform_p_control.sass",
+    "before_sha256": "2ea8954c9086537534bc096c7b7acc3e5c15c9cf8d936ef9c25f26b4b1ff988b",
+    "after_sha256": "cd504ffa4745fa06cafe43b2ef3eed0eaaf4b562c019c39eccd25f56051b2f95",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "named_uniform_probe.sass",
+    "before_sha256": "3c7686cd406bad402ef3c40509231bfa485788fb879f2c2003d0600e511a0b0b",
+    "after_sha256": "805d9028386b60943708b1061bb3278344bef0c268c08ffe4b5f2ea067299303",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "named_uniform_u_not_taken.sass",
+    "before_sha256": "87476683a83280ce7bec8faa5905e27fc32914252aa569a9cb758989b4c010fe",
+    "after_sha256": "567f791d80ec9d5e2dce56a8a7b714d56dea9e6d0c43c35e36aa18aadd7a9c41",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "named_uniform_u_taken.sass",
+    "before_sha256": "c3c84c3b9b14fabe147e73d64d7db5e46a871e02f2816b05cec0a2525100c763",
+    "after_sha256": "b6c0d30b65d9849e3de7650235d1f45d5aab646c21d6956c4c0f74a06b279660",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "pipeline_cycle_forward_branch.json",
+    "before_sha256": "46091a730ffb2347ee29762dfecfe2729f42c5468bf36163ac649b1d9e87abd7",
+    "after_sha256": "b1f5edb04f04b7fc82c0c6d504ee9d8ccac897dba94abebce6fb1a786efde924",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "pipeline_cycle_named_branch.json",
+    "before_sha256": "82ad088c1d0b09c5ffca3e0eead1199fda0d57daca0e864cce3a6c7289be001e",
+    "after_sha256": "1a1a02ab4ae8c737106a283b817d22350071774e0f257bfe680f9aabcf83f767",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "softmax_phase_forward_branch.json",
+    "before_sha256": "bb33f31cdf1ccfda21df4c2ac087a4abfffdf45d3b26616c4d782734cd1802df",
+    "after_sha256": "96fbc83be46078398840ae5a03bad6dc9b9f7c9bdf98dbe132fb4cd1010c3f4f",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "softmax_phase_named_branch.json",
+    "before_sha256": "b446d8fff8cff0633d659e6aa9eb857571a1b271b53726c2d1fccb72345df4ed",
+    "after_sha256": "80467373a23c60216a31e2c414242485222f175260116214f3e3d9468a21635d",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "uniform_branch.raw.sass",
+    "before_sha256": "e930c9f5326ae2fd76dea03e5e07d9ba3c3cc4158a3149d9b70ea0e5d7ab6e0c",
+    "after_sha256": "e1de3e6347f2ba9e6b35353377b734321c9ae9dbedd8d0d66fd8daeb480adeed",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "uniform_branch_fallthrough.sass",
+    "before_sha256": "27b9585ff09da51244a20b0e37b76c409f31a4e57f2a7fe4622645e47f47f0ae",
+    "after_sha256": "7d43630df94d73f59753fd61d563f13122f369b13c936c36e3c5db31b8b4e8f8",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "uniform_branch_taken_dynamic.sass",
+    "before_sha256": "83d5355f68da8733786ed4f015dde1161702cd769a59ff116de4240193ff3d35",
+    "after_sha256": "dd03ad22a2d8707d6b195ff4ef7986b02dfc4984907aea79a168a1fcdcf2eb42",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "uniform_branch_taken_next.sass",
+    "before_sha256": "c0b6426ed00e2029a0042329429eea50f05ee47f4d65a59fb4cf978b9d316d4f",
+    "after_sha256": "5233e7c07b0799b6af65eb0e2a114b7dbb1a9e2c6feef6bc03483c8933540888",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "uniform_branch_taken_skip.sass",
+    "before_sha256": "52298f796804a76aef8b6444c9b45566f8ee3b70fce0dd1484a0db0e70cb9f88",
+    "after_sha256": "a96f9c4f404cab0bdab156fc54cd8f225ccfe0767cdc8a2a2dc327fde7b16672",
+    "change": "LF and/or SASS whitespace only"
+  },
+  {
+    "name": "copy_mma_build.log",
+    "before_sha256": "2524b037ec286462e4d9a261198703e951ee46c3ff0c7388057e1eb480ea3cf1",
+    "after_sha256": "06162e9860820d88029ebd9edae498a0a0fa79295755a3a4c648c32b57a1889a",
+    "change": "LF and/or trailing blank log lines only"
+  }
+]

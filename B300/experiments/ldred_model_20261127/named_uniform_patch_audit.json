@@ -1,0 +1,39 @@
+{
+  "status": "static audit passed; runtime data and loaded-code checks still required",
+  "original_sha256": "363f1cba3f078951ea06517772ff4024cb03bb8d1c0a7776780b646c1bf9f801",
+  "variants": {
+    "p_control": {
+      "sha256": "82c6b50e76e2d7b8230008d94625d3d9138dd126303308b7f1b37ff3a2936f3c",
+      "gate_filter": null,
+      "branch": "@!P0 BRA 0x660"
+    },
+    "u_not_taken": {
+      "sha256": "85635a6cd5ed844ad7e915722b44aa4ee537963c74475be76fb5e9554406c80b",
+      "gate_filter": 1,
+      "branch": "BRA.U !UPT, 0x660"
+    },
+    "u_taken": {
+      "sha256": "ae9e0223223c836de189a98cef6862b1319cc3cdd3f4bd99c6f82f21f597251c",
+      "gate_filter": 0,
+      "branch": "BRA.U UPT, 0x660"
+    }
+  },
+  "start_pc": "0x400",
+  "bar_pc": "0x410",
+  "branch_pc": "0x420",
+  "true_clock_pc": "0x430",
+  "false_clock_pc": "0x660",
+  "native_positive_branch_encoding_examples": 34,
+  "protected_runtime_offsets": [
+    "0x80",
+    "0xaa0"
+  ],
+  "text_relocations_empty": true,
+  "changes": "All variants rotate start clock past WARPSYNC and false-path clock before independent R14 complement. U variants additionally replace only the branch instruction, preserving target/stall/yield.",
+  "limits": [
+    "Fixed UPT/!UPT tests native uniform-branch opcode but not a variable-UP dependency",
+    "Host must filter gate1 for u_not_taken and gate0 for u_taken",
+    "Default original P branch tested as a control",
+    "No production FA modified; no model parameter accepted before checks"
+  ]
+}

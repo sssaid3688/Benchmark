@@ -1,0 +1,10 @@
+{"time": 1795815105.3818045, "foreign": [], "gpu": "0, 120, 3996, 127.89, 26, 0", "apps": [], "owned_process_start_ticks": {"1904930": 42578601}}
+{"time": 1795815105.6788268, "foreign": [], "gpu": "0, 120, 3996, 127.89, 26, 0", "apps": [], "owned_process_start_ticks": {"1904930": 42578601}}
+{"time": 1795815105.9845488, "foreign": [], "gpu": "0, 120, 3996, 127.90, 26, 14", "apps": [], "owned_process_start_ticks": {"1904930": 42578601}}
+{"time": 1795815106.3102124, "foreign": [], "gpu": "0, 2032, 3996, 141.58, 27, 778", "apps": ["1905175, /tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_uniform_branch"], "owned_process_start_ticks": {"1904930": 42578601, "1905175": 42578625}}
+{"time": 1795815106.598653, "foreign": [], "gpu": "3, 2032, 3996, 169.93, 28, 778", "apps": ["1905175, /tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_uniform_branch"], "owned_process_start_ticks": {"1904930": 42578601, "1905175": 42578625}}
+{"time": 1795815106.8877838, "foreign": [], "gpu": "2, 2032, 3996, 195.42, 28, 926", "apps": ["1905175, /tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_uniform_branch"], "owned_process_start_ticks": {"1904930": 42578601, "1905175": 42578625}}
+{"time": 1795815107.2159739, "foreign": [], "gpu": "11, 2032, 3996, 205.20, 28, 926", "apps": ["1905175, /tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_uniform_branch"], "owned_process_start_ticks": {"1904930": 42578601, "1905175": 42578625}}
+{"time": 1795815107.5033655, "foreign": [], "gpu": "1, 2032, 3996, 203.15, 28, 916", "apps": ["1905175, /tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_uniform_branch"], "owned_process_start_ticks": {"1904930": 42578601, "1905175": 42578625}}
+{"time": 1795815107.7924187, "foreign": [], "gpu": "4, 2032, 3996, 202.95, 28, 916", "apps": ["1905175, /tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_uniform_branch"], "owned_process_start_ticks": {"1904930": 42578601, "1905175": 42578625}}
+{"time": 1795815108.0904768, "foreign": [], "gpu": "0, 2032, 3996, 201.00, 28, 0", "apps": [], "owned_process_start_ticks": {"1904930": 42578601, "1905175": 42578625}}

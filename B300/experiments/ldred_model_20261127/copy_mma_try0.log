@@ -1,0 +1,8 @@
+COMMAND ["/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_copy_mma"]
+{"ts":0,"commands":1,"consumers":1,"mode":2,"cp_mode":0,"samples":1180,"min":299,"median":299,"p90":299,"max":299,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+{"ts":0,"commands":1,"consumers":1,"mode":2,"cp_mode":1,"samples":1180,"min":297,"median":297,"p90":297,"max":297,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+{"ts":0,"commands":1,"consumers":1,"mode":2,"cp_mode":2,"samples":1180,"min":298,"median":298,"p90":298,"max":298,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+{"ts":0,"commands":2,"consumers":1,"mode":2,"cp_mode":0,"samples":1180,"min":355,"median":355,"p90":355,"max":355,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+{"ts":0,"commands":2,"consumers":1,"mode":2,"cp_mode":1,"samples":1180,"min":353,"median":353,"p90":353,"max":353,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+{"ts":0,"commands":2,"consumers":1,"mode":2,"cp_mode":2,"samples":1180,"min":363,"median":363,"p90":363,"max":363,"registers":26,"static_smem":26652,"dynamic_smem":152980}
+BAD ACCUM TS=0 n=4 index=0 actual=12288 expected=16384
