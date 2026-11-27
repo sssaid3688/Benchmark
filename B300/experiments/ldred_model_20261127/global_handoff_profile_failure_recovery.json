@@ -1,0 +1,30 @@
+{
+  "time": 1795816831.5665088,
+  "reason": "Own NCU global_handoff profiling failed with Xid13/43; no compute apps, utilization stuck at 100%",
+  "fuser": {
+    "command": [
+      "sudo",
+      "-n",
+      "fuser",
+      "-v",
+      "/dev/nvidia0"
+    ],
+    "rc": 0,
+    "output": "                     USER        PID ACCESS COMMAND\n/dev/nvidia0:        root       1445 F.... nv-hostengine\n                     nvidia-persistenced   1457 F.... nvidia-persiste\n"
+  },
+  "recovery": {
+    "command": [
+      "nvidia-smi",
+      "-q",
+      "-d",
+      "RESET_STATUS"
+    ],
+    "rc": 2,
+    "output": "Failed to parse --display/-d flags\n"
+  },
+  "apps_before_reset": "",
+  "reset": {
+    "rc": 255,
+    "output": "The following GPUs could not be reset:\n  GPU 00000000:FE:00.0: In use by another client\n\n1 device is currently being used by one or more other processes (e.g., Fabric Manager, CUDA application, graphics application such as an X server, or a monitoring application such as another instance of nvidia-smi). Please first kill all processes using this device and all compute applications running in the system.\n"
+  }
+}

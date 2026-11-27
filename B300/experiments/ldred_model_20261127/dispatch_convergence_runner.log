@@ -1,0 +1,439 @@
+{
+  "status": "exploratory convergence check, not hardware validation",
+  "full_fa_time_used": false,
+  "results": [
+    {
+      "warps": 2,
+      "initial_release_gap": 0,
+      "iterations": 128,
+      "individual_warp_periods": [
+        142.0,
+        142.0
+      ],
+      "all_warp_envelope_period": 142.01052631578946,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 0,
+      "iterations": 1024,
+      "individual_warp_periods": [
+        142.0,
+        142.0
+      ],
+      "all_warp_envelope_period": 142.0013037809648,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 0,
+      "iterations": 4096,
+      "individual_warp_periods": [
+        142.0,
+        142.0
+      ],
+      "all_warp_envelope_period": 142.00032562683165,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 1,
+      "iterations": 128,
+      "individual_warp_periods": [
+        142.0,
+        142.0
+      ],
+      "all_warp_envelope_period": 142.01052631578946,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 1,
+      "iterations": 1024,
+      "individual_warp_periods": [
+        142.0,
+        142.0
+      ],
+      "all_warp_envelope_period": 142.0013037809648,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 1,
+      "iterations": 4096,
+      "individual_warp_periods": [
+        142.0,
+        142.0
+      ],
+      "all_warp_envelope_period": 142.00032562683165,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 4,
+      "iterations": 128,
+      "individual_warp_periods": [
+        139.0,
+        139.0
+      ],
+      "all_warp_envelope_period": 139.0421052631579,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 4,
+      "iterations": 1024,
+      "individual_warp_periods": [
+        139.0,
+        139.0
+      ],
+      "all_warp_envelope_period": 139.0052151238592,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 4,
+      "iterations": 4096,
+      "individual_warp_periods": [
+        139.0,
+        139.0
+      ],
+      "all_warp_envelope_period": 139.0013025073266,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 8,
+      "iterations": 128,
+      "individual_warp_periods": [
+        135.0,
+        135.0
+      ],
+      "all_warp_envelope_period": 135.0842105263158,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 8,
+      "iterations": 1024,
+      "individual_warp_periods": [
+        135.0,
+        135.0
+      ],
+      "all_warp_envelope_period": 135.01043024771838,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 8,
+      "iterations": 4096,
+      "individual_warp_periods": [
+        135.0,
+        135.0
+      ],
+      "all_warp_envelope_period": 135.0026050146532,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 16,
+      "iterations": 128,
+      "individual_warp_periods": [
+        134.0,
+        134.0
+      ],
+      "all_warp_envelope_period": 134.2421052631579,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 16,
+      "iterations": 1024,
+      "individual_warp_periods": [
+        134.0,
+        134.0
+      ],
+      "all_warp_envelope_period": 134.02998696219035,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 16,
+      "iterations": 4096,
+      "individual_warp_periods": [
+        134.0,
+        134.0
+      ],
+      "all_warp_envelope_period": 134.00748941712797,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 32,
+      "iterations": 128,
+      "individual_warp_periods": [
+        134.0,
+        134.0
+      ],
+      "all_warp_envelope_period": 134.57894736842104,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 32,
+      "iterations": 1024,
+      "individual_warp_periods": [
+        134.0,
+        134.0
+      ],
+      "all_warp_envelope_period": 134.07170795306388,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 2,
+      "initial_release_gap": 32,
+      "iterations": 4096,
+      "individual_warp_periods": [
+        134.0,
+        134.0
+      ],
+      "all_warp_envelope_period": 134.0179094757408,
+      "pure_issue_lower_bound": 134
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 0,
+      "iterations": 128,
+      "individual_warp_periods": [
+        274.0,
+        274.0,
+        274.0,
+        274.0
+      ],
+      "all_warp_envelope_period": 274.0315789473684,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 0,
+      "iterations": 1024,
+      "individual_warp_periods": [
+        274.0,
+        274.0,
+        274.0,
+        274.0
+      ],
+      "all_warp_envelope_period": 274.0039113428944,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 0,
+      "iterations": 4096,
+      "individual_warp_periods": [
+        274.0,
+        274.0,
+        274.0,
+        274.0
+      ],
+      "all_warp_envelope_period": 274.00097688049493,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 1,
+      "iterations": 128,
+      "individual_warp_periods": [
+        274.0,
+        274.0,
+        274.0,
+        274.0
+      ],
+      "all_warp_envelope_period": 274.0315789473684,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 1,
+      "iterations": 1024,
+      "individual_warp_periods": [
+        274.0,
+        274.0,
+        274.0,
+        274.0
+      ],
+      "all_warp_envelope_period": 274.0039113428944,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 1,
+      "iterations": 4096,
+      "individual_warp_periods": [
+        274.0,
+        274.0,
+        274.0,
+        274.0
+      ],
+      "all_warp_envelope_period": 274.00097688049493,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 4,
+      "iterations": 128,
+      "individual_warp_periods": [
+        267.4,
+        267.3578947368421,
+        268.62105263157895,
+        268.61052631578946
+      ],
+      "all_warp_envelope_period": 270.1578947368421,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 4,
+      "iterations": 1024,
+      "individual_warp_periods": [
+        268.0,
+        268.0,
+        268.0,
+        268.0
+      ],
+      "all_warp_envelope_period": 268.34159061277705,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 4,
+      "iterations": 4096,
+      "individual_warp_periods": [
+        268.0,
+        268.0,
+        268.0,
+        268.0
+      ],
+      "all_warp_envelope_period": 268.08531422989256,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 8,
+      "iterations": 128,
+      "individual_warp_periods": [
+        268.0,
+        268.0,
+        268.0,
+        268.0
+      ],
+      "all_warp_envelope_period": 268.5157894736842,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 8,
+      "iterations": 1024,
+      "individual_warp_periods": [
+        268.0,
+        268.0,
+        268.0,
+        268.0
+      ],
+      "all_warp_envelope_period": 268.0638852672751,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 8,
+      "iterations": 4096,
+      "individual_warp_periods": [
+        268.0,
+        268.0,
+        268.0,
+        268.0
+      ],
+      "all_warp_envelope_period": 268.0159557147509,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 16,
+      "iterations": 128,
+      "individual_warp_periods": [
+        268.0,
+        268.0,
+        268.0,
+        268.0
+      ],
+      "all_warp_envelope_period": 269.14736842105265,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 16,
+      "iterations": 1024,
+      "individual_warp_periods": [
+        268.0,
+        268.0,
+        268.0,
+        268.0
+      ],
+      "all_warp_envelope_period": 268.14211212516295,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 16,
+      "iterations": 4096,
+      "individual_warp_periods": [
+        268.0,
+        268.0,
+        268.0,
+        268.0
+      ],
+      "all_warp_envelope_period": 268.03549332464996,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 32,
+      "iterations": 128,
+      "individual_warp_periods": [
+        268.0,
+        268.0,
+        268.0,
+        268.0
+      ],
+      "all_warp_envelope_period": 270.36842105263156,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 32,
+      "iterations": 1024,
+      "individual_warp_periods": [
+        268.0,
+        268.0,
+        268.0,
+        268.0
+      ],
+      "all_warp_envelope_period": 268.29335071707953,
+      "pure_issue_lower_bound": 268
+    },
+    {
+      "warps": 4,
+      "initial_release_gap": 32,
+      "iterations": 4096,
+      "individual_warp_periods": [
+        268.0,
+        268.0,
+        268.0,
+        268.0
+      ],
+      "all_warp_envelope_period": 268.07326603712147,
+      "pure_issue_lower_bound": 268
+    }
+  ],
+  "interpretation": "A single warp can briefly run faster while another falls behind. Use an all-warp window and verify convergence; none of these policy predictions is a proven FA cycle lower bound."
+}

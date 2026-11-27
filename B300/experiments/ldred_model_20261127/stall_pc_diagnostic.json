@@ -1,0 +1,447 @@
+{
+  "status": "diagnostic PC sampling only; no theoretical latency derived",
+  "source_sha256": "eee3cade789d2dd9aadd9fd10d77938377f00072d50b44f088498b8c5d9b72e0",
+  "metrics": {
+    "stall_long_sb": {
+      "total_samples": 1469744,
+      "top": [
+        {
+          "pc": "0x7c90",
+          "instruction": "@!P0  BRA 0x7abb9b5c2f90",
+          "samples": 672817
+        },
+        {
+          "pc": "0x9b90",
+          "instruction": "@!P1  BRA 0x7abb9b5c3180",
+          "samples": 296287
+        },
+        {
+          "pc": "0x132c0",
+          "instruction": "@!P0  NANOSLEEP.SYNCS 0x989680",
+          "samples": 199321
+        },
+        {
+          "pc": "0xad30",
+          "instruction": "@!P0  BRA 0x7abb9b5c32c0",
+          "samples": 43136
+        },
+        {
+          "pc": "0xf230",
+          "instruction": "@!P0  BRA 0x7abb9b5c3900",
+          "samples": 39280
+        },
+        {
+          "pc": "0xf6c0",
+          "instruction": "@!P0  BRA 0x7abb9b5c39c0",
+          "samples": 36086
+        },
+        {
+          "pc": "0x9c70",
+          "instruction": "@!P0  BRA 0x7abb9b5c31d0",
+          "samples": 31479
+        },
+        {
+          "pc": "0xe730",
+          "instruction": "@!P0  BRA 0x7abb9b5c3780",
+          "samples": 30302
+        },
+        {
+          "pc": "0xed40",
+          "instruction": "@!P0  BRA 0x7abb9b5c3840",
+          "samples": 29772
+        },
+        {
+          "pc": "0x7d50",
+          "instruction": "@!P1  BRA 0x7abb9b5c2fe0",
+          "samples": 29535
+        }
+      ]
+    },
+    "stall_short_sb": {
+      "total_samples": 142621,
+      "top": [
+        {
+          "pc": "0x9c10",
+          "instruction": "FMNMX3.FTZ R77, R86, -INF , R77, !PT",
+          "samples": 77867
+        },
+        {
+          "pc": "0xac00",
+          "instruction": "SYNCS.ARRIVE.TRANS64.RED.A1T0 RZ, [R84+URZ], RZ",
+          "samples": 23743
+        },
+        {
+          "pc": "0xa3b0",
+          "instruction": "FADD2.FTZ R66, R20.F32x2.HI_LO, -12582912",
+          "samples": 16574
+        },
+        {
+          "pc": "0x7d10",
+          "instruction": "SYNCS.ARRIVE.TRANS64.RED.A1T0 RZ, [R70+URZ], RZ",
+          "samples": 7282
+        },
+        {
+          "pc": "0x82f0",
+          "instruction": "SYNCS.ARRIVE.TRANS64.RED.A1T0 RZ, [R69+URZ], RZ",
+          "samples": 1651
+        },
+        {
+          "pc": "0x7e00",
+          "instruction": "FMUL2 R52, R75.F32, R52.F32x2.HI_LO",
+          "samples": 1578
+        },
+        {
+          "pc": "0x81c0",
+          "instruction": "FMUL2 R20, R75.F32, R20.F32x2.HI_LO",
+          "samples": 1213
+        },
+        {
+          "pc": "0x3480",
+          "instruction": "UPRMT UR13, UR52, 0x5410, UR51",
+          "samples": 1096
+        },
+        {
+          "pc": "0x3440",
+          "instruction": "UPRMT UR13, UR55, 0x5410, UR54",
+          "samples": 1068
+        },
+        {
+          "pc": "0x9b90",
+          "instruction": "@!P1  BRA 0x7abb9b5c3180",
+          "samples": 1003
+        }
+      ]
+    },
+    "stall_wait": {
+      "total_samples": 345288,
+      "top": [
+        {
+          "pc": "0x9bc0",
+          "instruction": "LDTM.STAT.x32.MAX.F32 R86, R36, tmem[UR5]",
+          "samples": 14541
+        },
+        {
+          "pc": "0xad50",
+          "instruction": "BRA.U UP0, 0x7abb9b5bbb20",
+          "samples": 12628
+        },
+        {
+          "pc": "0x7cf0",
+          "instruction": "LDTM.x2 R4, tmem[UR4]",
+          "samples": 10285
+        },
+        {
+          "pc": "0x7d40",
+          "instruction": "VOTE.ANY P0, P0",
+          "samples": 8867
+        },
+        {
+          "pc": "0xae70",
+          "instruction": "BRA.U UP0, 0x7abb9b5ba800",
+          "samples": 8771
+        },
+        {
+          "pc": "0x7d60",
+          "instruction": "@!P0  BRA 0x7abb9b5b8ff0",
+          "samples": 7916
+        },
+        {
+          "pc": "0xa3f0",
+          "instruction": "R2UR UR4, R79",
+          "samples": 7453
+        },
+        {
+          "pc": "0xac90",
+          "instruction": "SHF.L.U32 R4, R0, 0x1f, RZ",
+          "samples": 6504
+        },
+        {
+          "pc": "0x9c30",
+          "instruction": "BRA.U !UP6, 0x7abb9b5ba9e0",
+          "samples": 6031
+        },
+        {
+          "pc": "0xad60",
+          "instruction": "BAR.SYNC.DEFER_BLOCKING 0xa, 0x100",
+          "samples": 5933
+        }
+      ]
+    },
+    "stall_barrier": {
+      "total_samples": 73869,
+      "top": [
+        {
+          "pc": "0x9c30",
+          "instruction": "BRA.U !UP6, 0x7abb9b5ba9e0",
+          "samples": 72465
+        },
+        {
+          "pc": "0x17e0",
+          "instruction": "BRA.U !UP0, 0x7abb9b5b2590",
+          "samples": 1111
+        },
+        {
+          "pc": "0x18b0",
+          "instruction": "UCGABAR_WAIT",
+          "samples": 204
+        },
+        {
+          "pc": "0xcfe0",
+          "instruction": "STS [R75+UR9+0x2b800], R44",
+          "samples": 60
+        },
+        {
+          "pc": "0xd000",
+          "instruction": "LDS R5, [R4+0x2b800]",
+          "samples": 29
+        },
+        {
+          "pc": "0x0",
+          "instruction": "LDC R1, c[0x0][0x37c]",
+          "samples": 0
+        },
+        {
+          "pc": "0x10",
+          "instruction": "IADD3 R1, PT, PT, R1, -0x58, RZ",
+          "samples": 0
+        },
+        {
+          "pc": "0x20",
+          "instruction": "S2R R2, SR_TID.X",
+          "samples": 0
+        },
+        {
+          "pc": "0x30",
+          "instruction": "LDCU UR5, c[0x0][0x2f8]",
+          "samples": 0
+        },
+        {
+          "pc": "0x40",
+          "instruction": "PLOP3.LUT P1, PT, PT, PT, PT, 0x8, 0x80",
+          "samples": 0
+        }
+      ]
+    },
+    "stall_not_selected": {
+      "total_samples": 317737,
+      "top": [
+        {
+          "pc": "0x7c90",
+          "instruction": "@!P0  BRA 0x7abb9b5c2f90",
+          "samples": 23744
+        },
+        {
+          "pc": "0x7ca0",
+          "instruction": "ULOP3.LUT UR4, UR10, 0x80, URZ, 0xc0, !UPT",
+          "samples": 15659
+        },
+        {
+          "pc": "0xa3b0",
+          "instruction": "FADD2.FTZ R66, R20.F32x2.HI_LO, -12582912",
+          "samples": 15479
+        },
+        {
+          "pc": "0xac50",
+          "instruction": "SEL R20, RZ, 0x1, P0",
+          "samples": 15249
+        },
+        {
+          "pc": "0xacc0",
+          "instruction": "LDS R74, [R75+0x2b800]",
+          "samples": 11275
+        },
+        {
+          "pc": "0xac30",
+          "instruction": "ISETP.NE.AND P0, PT, R72, 0x2, PT",
+          "samples": 10891
+        },
+        {
+          "pc": "0xa2b0",
+          "instruction": "FADD2.FTZ.RM R20, R98.F32x2.HI_LO, 12582912",
+          "samples": 9069
+        },
+        {
+          "pc": "0xa320",
+          "instruction": "MUFU.EX2 R59, R59",
+          "samples": 8935
+        },
+        {
+          "pc": "0x9ee0",
+          "instruction": "FADD2.FTZ R90, R90.F32x2.HI_LO, -R92.F32x2.HI_LO",
+          "samples": 8807
+        },
+        {
+          "pc": "0xa150",
+          "instruction": "FFMA2 R8, R8.F32x2.HI_LO, UR7.F32, R85.F32",
+          "samples": 8315
+        }
+      ]
+    },
+    "stall_math": {
+      "total_samples": 131232,
+      "top": [
+        {
+          "pc": "0xa3b0",
+          "instruction": "FADD2.FTZ R66, R20.F32x2.HI_LO, -12582912",
+          "samples": 16100
+        },
+        {
+          "pc": "0xac50",
+          "instruction": "SEL R20, RZ, 0x1, P0",
+          "samples": 13159
+        },
+        {
+          "pc": "0xa2b0",
+          "instruction": "FADD2.FTZ.RM R20, R98.F32x2.HI_LO, 12582912",
+          "samples": 9418
+        },
+        {
+          "pc": "0xa150",
+          "instruction": "FFMA2 R8, R8.F32x2.HI_LO, UR7.F32, R85.F32",
+          "samples": 8085
+        },
+        {
+          "pc": "0x9ee0",
+          "instruction": "FADD2.FTZ R90, R90.F32x2.HI_LO, -R92.F32x2.HI_LO",
+          "samples": 7280
+        },
+        {
+          "pc": "0xac30",
+          "instruction": "ISETP.NE.AND P0, PT, R72, 0x2, PT",
+          "samples": 7266
+        },
+        {
+          "pc": "0xa3c0",
+          "instruction": "FADD2.FTZ R66, R98.F32x2.HI_LO, -R66.F32x2.HI_LO",
+          "samples": 7105
+        },
+        {
+          "pc": "0xa2e0",
+          "instruction": "FFMA2.FTZ R100, R90.F32x2.HI_LO, R85.F32, 0.22756439447402954102",
+          "samples": 6573
+        },
+        {
+          "pc": "0x9dc0",
+          "instruction": "FFMA2 R44, R44.F32x2.HI_LO, UR7.F32, R85.F32",
+          "samples": 5382
+        },
+        {
+          "pc": "0x9fa0",
+          "instruction": "FADD2.FTZ.RM R60, R88.F32x2.HI_LO, 12582912",
+          "samples": 5297
+        }
+      ]
+    },
+    "stall_dispatch": {
+      "total_samples": 155119,
+      "top": [
+        {
+          "pc": "0x7c90",
+          "instruction": "@!P0  BRA 0x7abb9b5c2f90",
+          "samples": 10114
+        },
+        {
+          "pc": "0x7ca0",
+          "instruction": "ULOP3.LUT UR4, UR10, 0x80, URZ, 0xc0, !UPT",
+          "samples": 6579
+        },
+        {
+          "pc": "0xa3b0",
+          "instruction": "FADD2.FTZ R66, R20.F32x2.HI_LO, -12582912",
+          "samples": 5100
+        },
+        {
+          "pc": "0xacc0",
+          "instruction": "LDS R74, [R75+0x2b800]",
+          "samples": 4535
+        },
+        {
+          "pc": "0xac50",
+          "instruction": "SEL R20, RZ, 0x1, P0",
+          "samples": 4365
+        },
+        {
+          "pc": "0xa320",
+          "instruction": "MUFU.EX2 R59, R59",
+          "samples": 3136
+        },
+        {
+          "pc": "0xab70",
+          "instruction": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R41, R40, R56",
+          "samples": 3011
+        },
+        {
+          "pc": "0xa8c0",
+          "instruction": "FADD2 R50, R50.F32x2.HI_LO, R14.F32x2.HI_LO",
+          "samples": 2817
+        },
+        {
+          "pc": "0xa880",
+          "instruction": "FFMA2.FTZ R40, R40.F32x2.HI_LO, R92.F32x2.HI_LO, 1",
+          "samples": 2649
+        },
+        {
+          "pc": "0xaa40",
+          "instruction": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R31, R30, RZ",
+          "samples": 2641
+        }
+      ]
+    },
+    "stall_mio": {
+      "total_samples": 60977,
+      "top": [
+        {
+          "pc": "0xa070",
+          "instruction": "MUFU.EX2 R41, R41",
+          "samples": 10530
+        },
+        {
+          "pc": "0xa690",
+          "instruction": "MUFU.EX2 R14, R14",
+          "samples": 8426
+        },
+        {
+          "pc": "0xa160",
+          "instruction": "MUFU.EX2 R47, R47",
+          "samples": 5824
+        },
+        {
+          "pc": "0x9fe0",
+          "instruction": "MUFU.EX2 R39, R39",
+          "samples": 4344
+        },
+        {
+          "pc": "0xa330",
+          "instruction": "MUFU.EX2 R62, R62",
+          "samples": 4276
+        },
+        {
+          "pc": "0xa340",
+          "instruction": "MUFU.EX2 R63, R63",
+          "samples": 4145
+        },
+        {
+          "pc": "0xa320",
+          "instruction": "MUFU.EX2 R59, R59",
+          "samples": 2751
+        },
+        {
+          "pc": "0xa390",
+          "instruction": "MUFU.EX2 R94, R66",
+          "samples": 2443
+        },
+        {
+          "pc": "0xa350",
+          "instruction": "MUFU.EX2 R64, R64",
+          "samples": 1625
+        },
+        {
+          "pc": "0x9fb0",
+          "instruction": "MUFU.EX2 R38, R38",
+          "samples": 1430
+        }
+      ]
+    }
+  },
+  "interpretation": "Most long-scoreboard samples are at barrier-dependent branches, not local-memory load consumers. A generic L1TEX metric description alone does not prove spill traffic is the bottleneck; all replay/instrumentation limitations still apply."
+}

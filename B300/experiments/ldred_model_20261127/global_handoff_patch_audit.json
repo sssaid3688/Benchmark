@@ -1,0 +1,37 @@
+{
+  "status": "static audit PASS; runtime and loaded checks required",
+  "function": "_Z14global_handoffPmS_Pjiiii",
+  "raw_sha256": "6531195d7d8af25379593109c5b2ced70001dbb0b0dd0f139492f499c56f618c",
+  "patched_sha256": "70a04b73767d5c182702cc4f89b23510dddac65608d5f57fc0020d0a07fbedb6",
+  "old_clock_pc": "0x1e20",
+  "new_clock_pc": "0x1e70",
+  "arrival_pc": "0x1e80",
+  "moved_instructions": [
+    "CS2R R14, SR_GLOBALTIMERLO",
+    "@!P0 LDC.64 R12, c[0x0][0x380]",
+    "@!P0 R2UR UR4, R10",
+    "@!P0 IMAD R19, R25, 0x11, R26",
+    "@!P0 R2UR UR5, R11",
+    "VIADD R0, R0, 0x1"
+  ],
+  "protected_offsets": [
+    "0x3d0",
+    "0x7b0",
+    "0x1fe0",
+    "0x2460",
+    "0x2750",
+    "0x29e0",
+    "0x2cd0",
+    "0x2f70",
+    "0x270",
+    "0x900",
+    "0x1e80",
+    "0x2b60",
+    "0x2520",
+    "0x2550",
+    "0x2630",
+    "0x2650"
+  ],
+  "text_relocations_empty": true,
+  "all_non_clock_instruction_order_preserved": true
+}

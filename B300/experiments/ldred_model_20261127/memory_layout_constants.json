@@ -1,0 +1,13 @@
+{
+  "q_data_bytes": 16384,
+  "q_scale_bytes": 512,
+  "k_data_bytes": 8192,
+  "v_data_bytes": 8192,
+  "k_scale_bytes": 512,
+  "v_scale_layout_bytes": 512,
+  "k_transaction_bytes": 8704,
+  "v_transaction_bytes": 8704,
+  "q_stages": 2,
+  "kv_stages": 12,
+  "tensor_storage_bytes": 179200
+}

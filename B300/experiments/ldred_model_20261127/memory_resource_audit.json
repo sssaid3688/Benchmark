@@ -1,0 +1,79 @@
+{
+  "status": "type constants verified; memory roofline scenarios, not a fitted FA model",
+  "source_sha256": "de4e9dab54443c819a0262646f722022c0d36ba8f2b40c257e2cdffae6c3ff62",
+  "constants": {
+    "q_data_bytes": 16384,
+    "q_scale_bytes": 512,
+    "k_data_bytes": 8192,
+    "v_data_bytes": 8192,
+    "k_scale_bytes": 512,
+    "v_scale_layout_bytes": 512,
+    "k_transaction_bytes": 8704,
+    "v_transaction_bytes": 8704,
+    "q_stages": 2,
+    "kv_stages": 12,
+    "tensor_storage_bytes": 179200
+  },
+  "per_sm_kv_tile_tma_destination_bytes": 17408,
+  "flops_per_tma_destination_byte": 481.88235294117646,
+  "scenarios": [
+    {
+      "bandwidth_bytes_per_second": 8000000000000.0,
+      "assumed_sm_clock_hz": 2032000000.0,
+      "all_tma_destination_bytes_from_hbm_cycles": 654.401536,
+      "bandwidth_roof_pflops": 3.8550588235294114
+    },
+    {
+      "bandwidth_bytes_per_second": 7700000000000.0,
+      "assumed_sm_clock_hz": 2032000000.0,
+      "all_tma_destination_bytes_from_hbm_cycles": 679.8976997402598,
+      "bandwidth_roof_pflops": 3.710494117647059
+    }
+  ],
+  "official_bandwidth_reference": "https://docs.nvidia.com/enterprise-reference-architectures/hgx-ai-factory/latest/components.html",
+  "observations": [
+    {
+      "Section Name": "GPU Speed Of Light Throughput",
+      "Metric Name": "DRAM Frequency",
+      "Metric Unit": "hz",
+      "Metric Value": "3995998732.28"
+    },
+    {
+      "Section Name": "GPU Speed Of Light Throughput",
+      "Metric Name": "Memory Throughput",
+      "Metric Unit": "%",
+      "Metric Value": "18.60"
+    },
+    {
+      "Section Name": "GPU Speed Of Light Throughput",
+      "Metric Name": "DRAM Throughput",
+      "Metric Unit": "%",
+      "Metric Value": "0.12"
+    },
+    {
+      "Section Name": "GPU Speed Of Light Throughput",
+      "Metric Name": "L2 Cache Throughput",
+      "Metric Unit": "%",
+      "Metric Value": "14.95"
+    },
+    {
+      "Section Name": "Memory Workload Analysis",
+      "Metric Name": "Memory Throughput",
+      "Metric Unit": "byte/s",
+      "Metric Value": "9192164444.62"
+    },
+    {
+      "Section Name": "Memory Workload Analysis",
+      "Metric Name": "L2 Hit Rate",
+      "Metric Unit": "%",
+      "Metric Value": "99.49"
+    }
+  ],
+  "limitations": [
+    "TMA destination bytes are not mandatory DRAM bytes: cache reuse and multicast can reduce off-chip traffic.",
+    "These scenarios exclude amortized Q/O traffic, descriptor/local spill traffic, transaction inefficiency and tails.",
+    "Up to 8 TB/s is a published reference, not a measured sustained bandwidth guarantee for this board.",
+    "Small observed HBM throughput does not rule out memory-path latency, TMA or shared-memory bottlenecks.",
+    "No complete FA duration or measured FA cycles used to derive theoretical cycles."
+  ]
+}

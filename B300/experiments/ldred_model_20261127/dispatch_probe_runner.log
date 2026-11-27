@@ -1,0 +1,302 @@
+{
+  "status": "candidate scheduler exploration; does not establish actual GPU arbitration policy",
+  "sass_sha256": "7d532702891ca8b38a8c179c813582ea49b4a96b8a01b20a2d167cc2bd1e2b82",
+  "predictions": [
+    {
+      "warps_same_partition": 1,
+      "policy": "round_robin",
+      "initial_release_gap": 0,
+      "min_period": 76,
+      "max_period": 76,
+      "mean_period": 76.0
+    },
+    {
+      "warps_same_partition": 1,
+      "policy": "round_robin",
+      "initial_release_gap": 1,
+      "min_period": 76,
+      "max_period": 76,
+      "mean_period": 76.0
+    },
+    {
+      "warps_same_partition": 1,
+      "policy": "round_robin",
+      "initial_release_gap": 4,
+      "min_period": 76,
+      "max_period": 76,
+      "mean_period": 76.0
+    },
+    {
+      "warps_same_partition": 1,
+      "policy": "round_robin",
+      "initial_release_gap": 8,
+      "min_period": 76,
+      "max_period": 76,
+      "mean_period": 76.0
+    },
+    {
+      "warps_same_partition": 1,
+      "policy": "round_robin",
+      "initial_release_gap": 16,
+      "min_period": 76,
+      "max_period": 76,
+      "mean_period": 76.0
+    },
+    {
+      "warps_same_partition": 1,
+      "policy": "round_robin",
+      "initial_release_gap": 32,
+      "min_period": 76,
+      "max_period": 76,
+      "mean_period": 76.0
+    },
+    {
+      "warps_same_partition": 1,
+      "policy": "yield_aware",
+      "initial_release_gap": 0,
+      "min_period": 76,
+      "max_period": 76,
+      "mean_period": 76.0
+    },
+    {
+      "warps_same_partition": 1,
+      "policy": "yield_aware",
+      "initial_release_gap": 1,
+      "min_period": 76,
+      "max_period": 76,
+      "mean_period": 76.0
+    },
+    {
+      "warps_same_partition": 1,
+      "policy": "yield_aware",
+      "initial_release_gap": 4,
+      "min_period": 76,
+      "max_period": 76,
+      "mean_period": 76.0
+    },
+    {
+      "warps_same_partition": 1,
+      "policy": "yield_aware",
+      "initial_release_gap": 8,
+      "min_period": 76,
+      "max_period": 76,
+      "mean_period": 76.0
+    },
+    {
+      "warps_same_partition": 1,
+      "policy": "yield_aware",
+      "initial_release_gap": 16,
+      "min_period": 76,
+      "max_period": 76,
+      "mean_period": 76.0
+    },
+    {
+      "warps_same_partition": 1,
+      "policy": "yield_aware",
+      "initial_release_gap": 32,
+      "min_period": 76,
+      "max_period": 76,
+      "mean_period": 76.0
+    },
+    {
+      "warps_same_partition": 2,
+      "policy": "round_robin",
+      "initial_release_gap": 0,
+      "min_period": 142,
+      "max_period": 142,
+      "mean_period": 142.0
+    },
+    {
+      "warps_same_partition": 2,
+      "policy": "round_robin",
+      "initial_release_gap": 1,
+      "min_period": 142,
+      "max_period": 142,
+      "mean_period": 142.0
+    },
+    {
+      "warps_same_partition": 2,
+      "policy": "round_robin",
+      "initial_release_gap": 4,
+      "min_period": 139,
+      "max_period": 139,
+      "mean_period": 139.0
+    },
+    {
+      "warps_same_partition": 2,
+      "policy": "round_robin",
+      "initial_release_gap": 8,
+      "min_period": 135,
+      "max_period": 135,
+      "mean_period": 135.0
+    },
+    {
+      "warps_same_partition": 2,
+      "policy": "round_robin",
+      "initial_release_gap": 16,
+      "min_period": 134,
+      "max_period": 134,
+      "mean_period": 134.0
+    },
+    {
+      "warps_same_partition": 2,
+      "policy": "round_robin",
+      "initial_release_gap": 32,
+      "min_period": 134,
+      "max_period": 134,
+      "mean_period": 134.0
+    },
+    {
+      "warps_same_partition": 2,
+      "policy": "yield_aware",
+      "initial_release_gap": 0,
+      "min_period": 142,
+      "max_period": 142,
+      "mean_period": 142.0
+    },
+    {
+      "warps_same_partition": 2,
+      "policy": "yield_aware",
+      "initial_release_gap": 1,
+      "min_period": 142,
+      "max_period": 142,
+      "mean_period": 142.0
+    },
+    {
+      "warps_same_partition": 2,
+      "policy": "yield_aware",
+      "initial_release_gap": 4,
+      "min_period": 139,
+      "max_period": 139,
+      "mean_period": 139.0
+    },
+    {
+      "warps_same_partition": 2,
+      "policy": "yield_aware",
+      "initial_release_gap": 8,
+      "min_period": 135,
+      "max_period": 135,
+      "mean_period": 135.0
+    },
+    {
+      "warps_same_partition": 2,
+      "policy": "yield_aware",
+      "initial_release_gap": 16,
+      "min_period": 134,
+      "max_period": 134,
+      "mean_period": 134.0
+    },
+    {
+      "warps_same_partition": 2,
+      "policy": "yield_aware",
+      "initial_release_gap": 32,
+      "min_period": 134,
+      "max_period": 134,
+      "mean_period": 134.0
+    },
+    {
+      "warps_same_partition": 4,
+      "policy": "round_robin",
+      "initial_release_gap": 0,
+      "min_period": 274,
+      "max_period": 274,
+      "mean_period": 274.0
+    },
+    {
+      "warps_same_partition": 4,
+      "policy": "round_robin",
+      "initial_release_gap": 1,
+      "min_period": 274,
+      "max_period": 274,
+      "mean_period": 274.0
+    },
+    {
+      "warps_same_partition": 4,
+      "policy": "round_robin",
+      "initial_release_gap": 4,
+      "min_period": 266,
+      "max_period": 269,
+      "mean_period": 267.4
+    },
+    {
+      "warps_same_partition": 4,
+      "policy": "round_robin",
+      "initial_release_gap": 8,
+      "min_period": 268,
+      "max_period": 268,
+      "mean_period": 268.0
+    },
+    {
+      "warps_same_partition": 4,
+      "policy": "round_robin",
+      "initial_release_gap": 16,
+      "min_period": 268,
+      "max_period": 268,
+      "mean_period": 268.0
+    },
+    {
+      "warps_same_partition": 4,
+      "policy": "round_robin",
+      "initial_release_gap": 32,
+      "min_period": 268,
+      "max_period": 268,
+      "mean_period": 268.0
+    },
+    {
+      "warps_same_partition": 4,
+      "policy": "yield_aware",
+      "initial_release_gap": 0,
+      "min_period": 274,
+      "max_period": 274,
+      "mean_period": 274.0
+    },
+    {
+      "warps_same_partition": 4,
+      "policy": "yield_aware",
+      "initial_release_gap": 1,
+      "min_period": 274,
+      "max_period": 274,
+      "mean_period": 274.0
+    },
+    {
+      "warps_same_partition": 4,
+      "policy": "yield_aware",
+      "initial_release_gap": 4,
+      "min_period": 266,
+      "max_period": 269,
+      "mean_period": 267.4
+    },
+    {
+      "warps_same_partition": 4,
+      "policy": "yield_aware",
+      "initial_release_gap": 8,
+      "min_period": 268,
+      "max_period": 268,
+      "mean_period": 268.0
+    },
+    {
+      "warps_same_partition": 4,
+      "policy": "yield_aware",
+      "initial_release_gap": 16,
+      "min_period": 268,
+      "max_period": 268,
+      "mean_period": 268.0
+    },
+    {
+      "warps_same_partition": 4,
+      "policy": "yield_aware",
+      "initial_release_gap": 32,
+      "min_period": 268,
+      "max_period": 268,
+      "mean_period": 268.0
+    }
+  ],
+  "full_fa_time_used": false,
+  "limits": [
+    "Clock/prologue offsets omitted",
+    "Only encoded-delay loop plus one taken-backedge constraint",
+    "Independent arithmetic saturation does not prove policy for mixed async operations"
+  ],
+  "observed_file": "warp_partition_try0.fit.json",
+  "observed_sha256": "f715cfadb80b6c736af5a0c9bbbb48573666d6462dc2ef6a2ce41324ed5b0e08"
+}

@@ -1,0 +1,137 @@
+{
+  "time": 1795817099.8807583,
+  "operations": [
+    {
+      "args": [
+        "systemctl",
+        "is-active",
+        "nvidia-dcgm.service"
+      ],
+      "rc": 0,
+      "output": "active\n"
+    },
+    {
+      "args": [
+        "systemctl",
+        "is-active",
+        "nvidia-persistenced.service"
+      ],
+      "rc": 0,
+      "output": "active\n"
+    },
+    {
+      "args": [
+        "sudo",
+        "-n",
+        "systemctl",
+        "stop",
+        "nvidia-dcgm.service"
+      ],
+      "rc": 0,
+      "output": ""
+    },
+    {
+      "args": [
+        "sudo",
+        "-n",
+        "systemctl",
+        "stop",
+        "nvidia-persistenced.service"
+      ],
+      "rc": 0,
+      "output": ""
+    },
+    {
+      "args": [
+        "systemctl",
+        "show",
+        "nvidia-dcgm.service",
+        "-p",
+        "ActiveState",
+        "-p",
+        "MainPID"
+      ],
+      "rc": 0,
+      "output": "MainPID=0\nActiveState=inactive\n"
+    },
+    {
+      "args": [
+        "systemctl",
+        "show",
+        "nvidia-persistenced.service",
+        "-p",
+        "ActiveState",
+        "-p",
+        "MainPID"
+      ],
+      "rc": 0,
+      "output": "MainPID=0\nActiveState=inactive\n"
+    },
+    {
+      "args": [
+        "sudo",
+        "-n",
+        "fuser",
+        "-v",
+        "/dev/nvidia0",
+        "/dev/nvidiactl",
+        "/dev/nvidia-uvm",
+        "/dev/nvidia-uvm-tools"
+      ],
+      "rc": 1,
+      "output": ""
+    },
+    {
+      "args": [
+        "nvidia-smi",
+        "--query-compute-apps=pid",
+        "--format=csv,noheader"
+      ],
+      "rc": 0,
+      "output": ""
+    },
+    {
+      "args": [
+        "sudo",
+        "-n",
+        "nvidia-smi",
+        "--gpu-reset",
+        "-i",
+        "GPU-a3f3daca-9e84-5de8-3ff2-4ebafa87ffa6"
+      ],
+      "rc": 255,
+      "output": "The following GPUs could not be reset:\n  GPU 00000000:FE:00.0: In use by another client\n\n1 device is currently being used by one or more other processes (e.g., Fabric Manager, CUDA application, graphics application such as an X server, or a monitoring application such as another instance of nvidia-smi). Please first kill all processes using this device and all compute applications running in the system.\n"
+    },
+    {
+      "args": [
+        "sudo",
+        "-n",
+        "systemctl",
+        "start",
+        "nvidia-persistenced.service"
+      ],
+      "rc": 0,
+      "output": ""
+    },
+    {
+      "args": [
+        "sudo",
+        "-n",
+        "systemctl",
+        "start",
+        "nvidia-dcgm.service"
+      ],
+      "rc": 0,
+      "output": ""
+    },
+    {
+      "args": [
+        "nvidia-smi",
+        "--query-gpu=uuid,utilization.gpu,memory.used,power.draw",
+        "--format=csv,noheader"
+      ],
+      "rc": 0,
+      "output": "GPU-a3f3daca-9e84-5de8-3ff2-4ebafa87ffa6, 100 %, 0 MiB, 184.55 W\n"
+    }
+  ]
+}

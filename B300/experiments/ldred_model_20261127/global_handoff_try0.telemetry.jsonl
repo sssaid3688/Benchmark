@@ -1,0 +1,2 @@
+{"time": 1795816373.062974, "foreign": [], "gpu": "0, 120, 3996, 127.41, 26, 26", "apps": [], "owned_process_start_ticks": {"2064397": 42705349}}
+{"time": 1795816373.3534296, "foreign": [], "gpu": "0, 2032, 3996, 140.84, 27, 726", "apps": ["2064397, /tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_global_handoff"], "owned_process_start_ticks": {"2064397": 42705349}}

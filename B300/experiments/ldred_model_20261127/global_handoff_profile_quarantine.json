@@ -1,0 +1,13 @@
+{
+  "status": "quarantined; do not automatically repeat this profiler experiment",
+  "failed_attempt": "ncu_global_handoff_mode0_try0",
+  "target_pid": 2082384,
+  "driver_errors": ["Xid 13: Misaligned Address", "Xid 43"],
+  "profile_valid": false,
+  "root_cause": "not established; failure occurred during NCU SourceCounters replay of the independent patched globaltimer probe",
+  "gpu_after_failure": "100 percent utilization, zero allocated compute memory and no reported compute applications",
+  "recovery": "GPU reset refused as in-use even with fuser reporting no clients; DCGM and persistence services restored; reboot approval requested",
+  "production_fa_changed": false,
+  "ablation_results_affected": false,
+  "pending_mma_commit_probe": "not launched; idle monitor terminated before device recovery"
+}

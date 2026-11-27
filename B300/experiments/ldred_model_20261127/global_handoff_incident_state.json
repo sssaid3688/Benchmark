@@ -1,0 +1,28 @@
+{
+  "time": 1795817552.067062,
+  "driver_incident_lines": [
+    "[Fri Nov 27 21:56:09 2026] NVRM: gpuValidateRegOffset_IMPL: User does not have permission to access register offset 0x822ee8",
+    "[Fri Nov 27 21:56:09 2026] NVRM: gpuValidateRegOffset_IMPL: User does not have permission to access register offset 0x822eec",
+    "[Fri Nov 27 21:56:09 2026] NVRM: nvAssertFailedNoLog: Assertion failed: pStaticInfo->pSmIssueThrottleCtrl != NULL @ kernel_graphics.c:3499",
+    "[Fri Nov 27 21:56:09 2026] NVRM: refcntRequestReference_IMPL: Failed to enter state 1 (current state: 0, status: 0x00000056)",
+    "[Fri Nov 27 21:56:10 2026] NVRM: refcntRequestReference_IMPL: Failed to enter state 1 (current state: 0, status: 0x00000056)",
+    "[Fri Nov 27 21:56:10 2026] NVRM: refcntRequestReference_IMPL: Failed to enter state 1 (current state: 0, status: 0x00000056)",
+    "[Fri Nov 27 21:56:10 2026] NVRM: refcntRequestReference_IMPL: Failed to enter state 1 (current state: 0, status: 0x00000056)",
+    "[Fri Nov 27 21:56:10 2026] NVRM: Xid (PCI:0000:fe:00): 13, Graphics SM Warp Exception on (GPC 1, TPC 5, SM 0): Misaligned Address",
+    "[Fri Nov 27 21:56:10 2026] NVRM: Xid (PCI:0000:fe:00): 13, Graphics Exception: ESR 0x51a730=0xd00000f 0x51a734=0x20 0x51a728=0x1f81fb60 0x51a72c=0x1174",
+    "[Fri Nov 27 21:56:10 2026] NVRM: Xid (PCI:0000:fe:00): 43, pid=2082384, name=b300_fa_global_, channel 0x00000002",
+    "[Fri Nov 27 21:56:10 2026] NVRM: gpuValidateRegOffset_IMPL: User does not have permission to access register offset 0x822ee8",
+    "[Fri Nov 27 21:56:10 2026] NVRM: gpuValidateRegOffset_IMPL: User does not have permission to access register offset 0x822eec",
+    "[Fri Nov 27 21:56:10 2026] NVRM: nvAssertFailedNoLog: Assertion failed: pStaticInfo->pSmIssueThrottleCtrl != NULL @ kernel_graphics.c:3499",
+    "[Fri Nov 27 21:56:10 2026] NVRM: gpuValidateRegOffset_IMPL: User does not have permission to access register offset 0x822ee8",
+    "[Fri Nov 27 21:56:10 2026] NVRM: gpuValidateRegOffset_IMPL: User does not have permission to access register offset 0x822eec",
+    "[Fri Nov 27 21:56:10 2026] NVRM: nvAssertFailedNoLog: Assertion failed: pStaticInfo->pSmIssueThrottleCtrl != NULL @ kernel_graphics.c:3499"
+  ],
+  "final_gpu": "GPU-a3f3daca-9e84-5de8-3ff2-4ebafa87ffa6, 100 %, 0 MiB, 184.54 W\n",
+  "compute_apps": "",
+  "services": {
+    "nvidia-dcgm.service": "active",
+    "nvidia-persistenced.service": "active"
+  },
+  "reboot_performed": false
+}

@@ -1,0 +1,252 @@
+{
+  "base_commit": "0b2e60b980eca48cf314fb7129b7c382bae823c8",
+  "goal_complete": false,
+  "gpu_recovery_pending_user_approval": true,
+  "files": [
+    {
+      "name": "CONTINUATION.md",
+      "sha256": "1546b221f8928ae8c2257c279c8c18eb2813fa991f7b91dbfa4ad7bdaf14a49f",
+      "bytes": 42535
+    },
+    {
+      "name": "GLOBAL_HANDOFF_AND_MEMORY.md",
+      "sha256": "0b4bd4c35f0d1ba918e0820c731dfa43ce4ade14811258dd0c178f8c8a3e8a58",
+      "bytes": 5800
+    },
+    {
+      "name": "THEORETICAL_CEILING.md",
+      "sha256": "fec3411d7ca6cd8b05d3c839c790737c564f115161e9b95d025365217df0a410",
+      "bytes": 10225
+    },
+    {
+      "name": "dispatch_convergence_check.json",
+      "sha256": "c0a57e3d875bd757a4e3deb1daded845090e4450c8f9cc3f7ac0cfc77607e9b0",
+      "bytes": 9957
+    },
+    {
+      "name": "dispatch_convergence_check.py",
+      "sha256": "2b63eec27726e89f50eea937e1fe18452d340a1867d6b3af703784e57e4a9f18",
+      "bytes": 2498
+    },
+    {
+      "name": "dispatch_convergence_runner.log",
+      "sha256": "c0a57e3d875bd757a4e3deb1daded845090e4450c8f9cc3f7ac0cfc77607e9b0",
+      "bytes": 9957
+    },
+    {
+      "name": "dispatch_fa_explore.json",
+      "sha256": "f9e382bed4f78526717e01c1b04aa8cf02afe6d740c02f17de4b2950d2edc9a6",
+      "bytes": 14812
+    },
+    {
+      "name": "dispatch_fa_explore.py",
+      "sha256": "b173a0720ceae48755a1fcf94bc3781220f37c4e16917be08a8bfb539c7119e7",
+      "bytes": 1861
+    },
+    {
+      "name": "dispatch_probe_check.json",
+      "sha256": "6ba96da41683b42cc4f85f6dc19e5d94a6c84a4f52e1dcf9f0835baf84b413cb",
+      "bytes": 7261
+    },
+    {
+      "name": "dispatch_probe_check.py",
+      "sha256": "fdbc73137ec90b481791486aa21d18119c5ada931268f5ff0b83a03294882c52",
+      "bytes": 2453
+    },
+    {
+      "name": "dispatch_probe_runner.log",
+      "sha256": "eb74e1052c67d06ddfbac56eafebe1cdbbf7ce6e680563e0ab4c0b65c5cf3ba9",
+      "bytes": 7262
+    },
+    {
+      "name": "global_handoff_boundary.sass",
+      "sha256": "45d255bc28d8c3e0b59482463416200b1e5d90100f13ab49e421e80029a2d6f5",
+      "bytes": 176049
+    },
+    {
+      "name": "global_handoff_build.log",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    {
+      "name": "global_handoff_build_command.json",
+      "sha256": "c7a4e5bbe71cedebc9b923d578cdad908dfad1174fe148290c979a96a863eb12",
+      "bytes": 549
+    },
+    {
+      "name": "global_handoff_incident_state.json",
+      "sha256": "5ad126f39f638f8ce300813839829713323ea7e54b7d89671dd14b5969a8d52f",
+      "bytes": 2476
+    },
+    {
+      "name": "global_handoff_patch_audit.json",
+      "sha256": "a53de569683c72cd7dcdbb9e67764796e49d2e47033767d5d08ddd4393fc1360",
+      "bytes": 923
+    },
+    {
+      "name": "global_handoff_probe.cu",
+      "sha256": "ffdc85991fa4cab55cd11ec3e0e59dffe0e2b0fb4dec2cb10321c645e13489db",
+      "bytes": 5888
+    },
+    {
+      "name": "global_handoff_probe.sass",
+      "sha256": "40720d9c3a83bd3895dec7a87e8f72bc59eb852dbd0a89f9ff8e1f8b11cc9ae0",
+      "bytes": 176049
+    },
+    {
+      "name": "global_handoff_profile_failure_recovery.json",
+      "sha256": "d73e29763d8b5f268eea4b693d3df4238df07cf88b0d2525d404157822473763",
+      "bytes": 1137
+    },
+    {
+      "name": "global_handoff_profile_quarantine.json",
+      "sha256": "aad9aabd1dab7593388c8bebfb5762660b1b6793ba33bd322af21e5042dc8348",
+      "bytes": 813
+    },
+    {
+      "name": "global_handoff_profile_reset_clients.json",
+      "sha256": "02197f32be9aa9bdab929b8de56c985e2475bd942692e130e7b34ded63a87a37",
+      "bytes": 2840
+    },
+    {
+      "name": "global_handoff_profile_service_recovery.json",
+      "sha256": "ef8968f5a4c014427d43677cd21c4a192dbd17b48b14117fa7c137cfdff162fa",
+      "bytes": 2600
+    },
+    {
+      "name": "global_handoff_try0.log",
+      "sha256": "14dab2e180260f9b071305d950e162edf7a04fb23508a44a8d833ac67135a45c",
+      "bytes": 100496
+    },
+    {
+      "name": "global_handoff_try0.results.json",
+      "sha256": "8c4525490af1a7ff386bee15b2d17f0aa22096aed94eb68a7143a4c452406bbc",
+      "bytes": 326674
+    },
+    {
+      "name": "global_handoff_try0.telemetry.jsonl",
+      "sha256": "01f70d104b5b5db3519b09f014ac3dabd674a81320c4245a6e8ce251da49b11e",
+      "bytes": 385
+    },
+    {
+      "name": "handoff_followup_normalization_audit.json",
+      "sha256": "5962bc6f943f022484e33f9b020f5736815b57afe71fb2e80a991f196c53921b",
+      "bytes": 12637
+    },
+    {
+      "name": "handoff_followup_raw_manifest.json",
+      "sha256": "a0bfc2e2f3567e44ef1f6a2f2ea8a4e9e442153953ec2ab9ec82c459a7840193",
+      "bytes": 6345
+    },
+    {
+      "name": "instruction_dispatch_model.py",
+      "sha256": "380d4ee61ea18ef2044c0da718fce218aeb24774d577841aed8736a5b0ee66d6",
+      "bytes": 3310
+    },
+    {
+      "name": "memory_layout_build.log",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    {
+      "name": "memory_layout_build_command.json",
+      "sha256": "4e957045d056b2d942da6011d40c1638ba3d7bbdb04a49ffeab299646b18dd27",
+      "bytes": 1543
+    },
+    {
+      "name": "memory_layout_constants.json",
+      "sha256": "d6a49aee0bff31210278663a61ce767be91b10dfdf146fd461596d021b8e077f",
+      "bytes": 286
+    },
+    {
+      "name": "memory_layout_dump.cu",
+      "sha256": "de4e9dab54443c819a0262646f722022c0d36ba8f2b40c257e2cdffae6c3ff62",
+      "bytes": 1680
+    },
+    {
+      "name": "memory_resource_audit.json",
+      "sha256": "8ff7a18630add9b85a4f315d1ce9cd761fcf29495c86aae830d2841c9ea7da67",
+      "bytes": 2802
+    },
+    {
+      "name": "memory_resource_audit.py",
+      "sha256": "fdd7096962f6f29652e1666bf652b4ecff58186b635437980334f2d63907e361",
+      "bytes": 2429
+    },
+    {
+      "name": "mma_commit_read_build.log",
+      "sha256": "a7e73803b90977d94bcd76d903c4a539133c1f5e1a6b95f96d9a153fb049195d",
+      "bytes": 12958
+    },
+    {
+      "name": "mma_commit_read_build_command.json",
+      "sha256": "35248673d81eedbcd53583be26847a6ed5ae33ee30cdc27e9bff7e36175677cb",
+      "bytes": 551
+    },
+    {
+      "name": "mma_commit_read_early.sass",
+      "sha256": "a30d714e3eceeb123f528a1de8546dfc3ae3c47ef0be93629ba01d883caeb867",
+      "bytes": 4106268
+    },
+    {
+      "name": "mma_commit_read_patch_audit.json",
+      "sha256": "e9e5d081a8f6b4c2e32dd190da3b0a0b7277ddc5addf025f841ae9d111f21e26",
+      "bytes": 7241
+    },
+    {
+      "name": "mma_commit_read_probe.cu",
+      "sha256": "5b1e6f151bcec1c451af60c9c64f4d3775ba06331c9dbe4cbcb70b83a42adb24",
+      "bytes": 9243
+    },
+    {
+      "name": "mma_commit_read_probe.sass",
+      "sha256": "fffd5ee0ac88a3b53a3ee133a8c91937ea4328a1badead7d140d2c3b1e10b645",
+      "bytes": 4106268
+    },
+    {
+      "name": "mma_commit_read_wait.sass",
+      "sha256": "77b6929951e4097d9d55031e4f41154d3c664c4c1d0918f508a6032029d08c54",
+      "bytes": 4106268
+    },
+    {
+      "name": "ncu_global_handoff_mode0_try0.log",
+      "sha256": "3bd6c19ac0fbec44aef17b221597089b26aaaba44ed753ad51ee6d348cc76de3",
+      "bytes": 1276
+    },
+    {
+      "name": "ncu_global_handoff_mode0_try0.telemetry.jsonl",
+      "sha256": "53f94dbc1fba167dbad05c135e43b9f1cf60f063b06d0529e5fdd90ebceb325e",
+      "bytes": 1409
+    },
+    {
+      "name": "prepare_global_handoff.py",
+      "sha256": "d684383ae81e23f2a4154ea9a196c0b0e9f0a63c6af4e09250e431414e35fe23",
+      "bytes": 2858
+    },
+    {
+      "name": "prepare_mma_commit_read.py",
+      "sha256": "8efc25a4a3f39330f83b604a5dc2166bd85190a93fecea36b812c266a6277ef3",
+      "bytes": 3665
+    },
+    {
+      "name": "profile_global_handoff.py",
+      "sha256": "2554aabe18a776700c83d3759914b64e45c08a059d89d61f810178206d375381",
+      "bytes": 1138
+    },
+    {
+      "name": "run_global_handoff.py",
+      "sha256": "534ef44370638589f3417db1d37a084ce72e3e4a0fdd5296d43b2a4f2356fdff",
+      "bytes": 860
+    },
+    {
+      "name": "run_mma_commit_read.py",
+      "sha256": "46c4f799c597c656341b44e4554d0469e8557491b4d2c75c5650d156448c5de1",
+      "bytes": 863
+    },
+    {
+      "name": "stall_pc_diagnostic.json",
+      "sha256": "12a4402d77751157d7a84d654fc64ffa7008c89c3f2be18759342cb2e16eedb5",
+      "bytes": 11675
+    }
+  ]
+}

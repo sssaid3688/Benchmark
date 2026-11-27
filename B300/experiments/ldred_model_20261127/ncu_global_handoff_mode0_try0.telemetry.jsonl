@@ -1,0 +1,7 @@
+{"time": 1795816575.6933942, "foreign": [], "gpu": "0, 120, 3996, 127.10, 26, 0", "apps": [], "owned_process_start_ticks": {"2082368": 42725632}}
+{"time": 1795816575.985097, "foreign": [], "gpu": "0, 120, 3996, 127.00, 26, 0", "apps": [], "owned_process_start_ticks": {"2082368": 42725632}}
+{"time": 1795816576.3107922, "foreign": [], "gpu": "0, 120, 3996, 127.28, 26, 26", "apps": [], "owned_process_start_ticks": {"2082368": 42725632}}
+{"time": 1795816576.6163294, "foreign": [], "gpu": "0, 2032, 3996, 145.29, 28, 780", "apps": ["2082384, /tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_global_handoff"], "owned_process_start_ticks": {"2082368": 42725632, "2082384": 42725658}}
+{"time": 1795816576.9059246, "foreign": [], "gpu": "0, 2032, 3996, 170.98, 28, 780", "apps": ["2082384, /tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_global_handoff"], "owned_process_start_ticks": {"2082368": 42725632, "2082384": 42725658}}
+{"time": 1795816577.1945274, "foreign": [], "gpu": "17, 2032, 3996, 194.89, 28, 928", "apps": ["2082384, /tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_global_handoff"], "owned_process_start_ticks": {"2082368": 42725632, "2082384": 42725658}}
+{"time": 1795816577.6233535, "foreign": [], "gpu": "100, 2032, 3996, 222.79, 29, 0", "apps": ["2082384, [No data]"], "owned_process_start_ticks": {"2082368": 42725632, "2082384": 42725658}}

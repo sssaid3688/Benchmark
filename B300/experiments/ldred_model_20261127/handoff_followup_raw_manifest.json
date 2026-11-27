@@ -1,0 +1,196 @@
+{
+  "created": 1795817361.7373607,
+  "base_commit": "0b2e60b980eca48cf314fb7129b7c382bae823c8",
+  "files": [
+    {
+      "name": "global_handoff_boundary",
+      "bytes": 1051608,
+      "sha256": "70a04b73767d5c182702cc4f89b23510dddac65608d5f57fc0020d0a07fbedb6"
+    },
+    {
+      "name": "global_handoff_boundary.sass",
+      "bytes": 176052,
+      "sha256": "d7ecf89153315068bf60592af5facc6b8f7f76314e67bbea45b172204c9344ad"
+    },
+    {
+      "name": "global_handoff_build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "global_handoff_build_command.json",
+      "bytes": 549,
+      "sha256": "c7a4e5bbe71cedebc9b923d578cdad908dfad1174fe148290c979a96a863eb12"
+    },
+    {
+      "name": "global_handoff_patch_audit.json",
+      "bytes": 923,
+      "sha256": "a53de569683c72cd7dcdbb9e67764796e49d2e47033767d5d08ddd4393fc1360"
+    },
+    {
+      "name": "global_handoff_probe",
+      "bytes": 1051608,
+      "sha256": "6531195d7d8af25379593109c5b2ced70001dbb0b0dd0f139492f499c56f618c"
+    },
+    {
+      "name": "global_handoff_probe.cu",
+      "bytes": 5888,
+      "sha256": "ffdc85991fa4cab55cd11ec3e0e59dffe0e2b0fb4dec2cb10321c645e13489db"
+    },
+    {
+      "name": "global_handoff_probe.sass",
+      "bytes": 176052,
+      "sha256": "4f1b5382b2a91e718b22912e72cda0a901b16885c77a29b46742a580d1e5a160"
+    },
+    {
+      "name": "global_handoff_profile_failure_recovery.json",
+      "bytes": 1137,
+      "sha256": "d73e29763d8b5f268eea4b693d3df4238df07cf88b0d2525d404157822473763"
+    },
+    {
+      "name": "global_handoff_profile_reset_clients.json",
+      "bytes": 2840,
+      "sha256": "02197f32be9aa9bdab929b8de56c985e2475bd942692e130e7b34ded63a87a37"
+    },
+    {
+      "name": "global_handoff_profile_service_recovery.json",
+      "bytes": 2600,
+      "sha256": "ef8968f5a4c014427d43677cd21c4a192dbd17b48b14117fa7c137cfdff162fa"
+    },
+    {
+      "name": "global_handoff_try0.log",
+      "bytes": 100496,
+      "sha256": "14dab2e180260f9b071305d950e162edf7a04fb23508a44a8d833ac67135a45c"
+    },
+    {
+      "name": "global_handoff_try0.results.json",
+      "bytes": 326674,
+      "sha256": "8c4525490af1a7ff386bee15b2d17f0aa22096aed94eb68a7143a4c452406bbc"
+    },
+    {
+      "name": "global_handoff_try0.telemetry.jsonl",
+      "bytes": 385,
+      "sha256": "01f70d104b5b5db3519b09f014ac3dabd674a81320c4245a6e8ce251da49b11e"
+    },
+    {
+      "name": "memory_layout_build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "memory_layout_build_command.json",
+      "bytes": 1543,
+      "sha256": "4e957045d056b2d942da6011d40c1638ba3d7bbdb04a49ffeab299646b18dd27"
+    },
+    {
+      "name": "memory_layout_constants.json",
+      "bytes": 286,
+      "sha256": "d6a49aee0bff31210278663a61ce767be91b10dfdf146fd461596d021b8e077f"
+    },
+    {
+      "name": "memory_layout_dump",
+      "bytes": 1435576,
+      "sha256": "81e51cc321452d21bc1b3daf1e6fc5781fea97bb0be0c4ebd5a3e9a6959479a9"
+    },
+    {
+      "name": "memory_layout_dump.cu",
+      "bytes": 1680,
+      "sha256": "de4e9dab54443c819a0262646f722022c0d36ba8f2b40c257e2cdffae6c3ff62"
+    },
+    {
+      "name": "mma_commit_read_build.log",
+      "bytes": 12959,
+      "sha256": "1d97abadeabb2489c8a91e6576ad7f479e937901c348ccc67f8b9202f826cb01"
+    },
+    {
+      "name": "mma_commit_read_build_command.json",
+      "bytes": 551,
+      "sha256": "35248673d81eedbcd53583be26847a6ed5ae33ee30cdc27e9bff7e36175677cb"
+    },
+    {
+      "name": "mma_commit_read_early",
+      "bytes": 1964064,
+      "sha256": "02e065bc94b289f7da23a864cc596fc48e516c46567884c28517f10afcd0f8df"
+    },
+    {
+      "name": "mma_commit_read_early.sass",
+      "bytes": 4106271,
+      "sha256": "d17aa31589fd3502855ab6fce25879e8ed9461f1533360d29649d496e5b1cb63"
+    },
+    {
+      "name": "mma_commit_read_patch_audit.json",
+      "bytes": 7241,
+      "sha256": "e9e5d081a8f6b4c2e32dd190da3b0a0b7277ddc5addf025f841ae9d111f21e26"
+    },
+    {
+      "name": "mma_commit_read_probe",
+      "bytes": 1964064,
+      "sha256": "73f78561176abec11f6f93299400e9bdf41efe506d696644b0152c53cc19cbbf"
+    },
+    {
+      "name": "mma_commit_read_probe.cu",
+      "bytes": 9243,
+      "sha256": "5b1e6f151bcec1c451af60c9c64f4d3775ba06331c9dbe4cbcb70b83a42adb24"
+    },
+    {
+      "name": "mma_commit_read_probe.sass",
+      "bytes": 4106271,
+      "sha256": "e53b723fbb095ce4eedd14de3d0985bc7c27ded224385ae0b7cc1a4a3a81ca0a"
+    },
+    {
+      "name": "mma_commit_read_wait",
+      "bytes": 1964064,
+      "sha256": "6504835a201bc012f5815c13d08ddcbeba673991f8aefd44d75f210ab0d53630"
+    },
+    {
+      "name": "mma_commit_read_wait.sass",
+      "bytes": 4106271,
+      "sha256": "e00e4eaa072ce275352ac3d5d2a76bed3f57e300a63ad4abb4aeb32da3d29d78"
+    },
+    {
+      "name": "ncu_global_handoff_mode0_try0.log",
+      "bytes": 1276,
+      "sha256": "3bd6c19ac0fbec44aef17b221597089b26aaaba44ed753ad51ee6d348cc76de3"
+    },
+    {
+      "name": "ncu_global_handoff_mode0_try0.ncu-rep",
+      "bytes": 215636,
+      "sha256": "ba430252e3708884495ab6b86a0679881ba38799c3ec4615e4a1610b55c6c9d4"
+    },
+    {
+      "name": "ncu_global_handoff_mode0_try0.source.csv",
+      "bytes": 128604,
+      "sha256": "f71ba0c2abd92c4950fb95842e82503195ba9d3c9e7a6aa3c8db4a7ee3fc8410"
+    },
+    {
+      "name": "ncu_global_handoff_mode0_try0.telemetry.jsonl",
+      "bytes": 1409,
+      "sha256": "53f94dbc1fba167dbad05c135e43b9f1cf60f063b06d0529e5fdd90ebceb325e"
+    },
+    {
+      "name": "prepare_global_handoff.py",
+      "bytes": 2858,
+      "sha256": "d684383ae81e23f2a4154ea9a196c0b0e9f0a63c6af4e09250e431414e35fe23"
+    },
+    {
+      "name": "prepare_mma_commit_read.py",
+      "bytes": 3665,
+      "sha256": "8efc25a4a3f39330f83b604a5dc2166bd85190a93fecea36b812c266a6277ef3"
+    },
+    {
+      "name": "profile_global_handoff.py",
+      "bytes": 922,
+      "sha256": "a8d6cdf1848c7e1da00e2fe9e4cf38c7a72925a1b115a50a9fcd5fee3c6113a3"
+    },
+    {
+      "name": "run_global_handoff.py",
+      "bytes": 860,
+      "sha256": "534ef44370638589f3417db1d37a084ce72e3e4a0fdd5296d43b2a4f2356fdff"
+    },
+    {
+      "name": "run_mma_commit_read.py",
+      "bytes": 863,
+      "sha256": "46c4f799c597c656341b44e4554d0469e8557491b4d2c75c5650d156448c5de1"
+    }
+  ]
+}

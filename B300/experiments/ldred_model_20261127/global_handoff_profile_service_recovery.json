@@ -1,0 +1,124 @@
+{
+  "time": 1795817067.0633345,
+  "operations": [
+    {
+      "args": [
+        "nvidia-smi",
+        "--query-compute-apps=pid",
+        "--format=csv,noheader"
+      ],
+      "rc": 0,
+      "output": ""
+    },
+    {
+      "args": [
+        "systemctl",
+        "is-active",
+        "nvidia-dcgm.service"
+      ],
+      "rc": 0,
+      "output": "active\n"
+    },
+    {
+      "args": [
+        "systemctl",
+        "is-active",
+        "nvidia-persistenced.service"
+      ],
+      "rc": 0,
+      "output": "active\n"
+    },
+    {
+      "args": [
+        "sudo",
+        "-n",
+        "systemctl",
+        "stop",
+        "nvidia-dcgm.service"
+      ],
+      "rc": 0,
+      "output": ""
+    },
+    {
+      "args": [
+        "sudo",
+        "-n",
+        "systemctl",
+        "stop",
+        "nvidia-persistenced.service"
+      ],
+      "rc": 0,
+      "output": ""
+    },
+    {
+      "args": [
+        "nvidia-smi",
+        "--query-compute-apps=pid",
+        "--format=csv,noheader"
+      ],
+      "rc": 0,
+      "output": ""
+    },
+    {
+      "args": [
+        "sudo",
+        "-n",
+        "nvidia-smi",
+        "--gpu-reset",
+        "-i",
+        "GPU-a3f3daca-9e84-5de8-3ff2-4ebafa87ffa6"
+      ],
+      "rc": 255,
+      "output": "The following GPUs could not be reset:\n  GPU 00000000:FE:00.0: In use by another client\n\n1 device is currently being used by one or more other processes (e.g., Fabric Manager, CUDA application, graphics application such as an X server, or a monitoring application such as another instance of nvidia-smi). Please first kill all processes using this device and all compute applications running in the system.\n"
+    },
+    {
+      "args": [
+        "sudo",
+        "-n",
+        "systemctl",
+        "start",
+        "nvidia-persistenced.service"
+      ],
+      "rc": 0,
+      "output": ""
+    },
+    {
+      "args": [
+        "sudo",
+        "-n",
+        "systemctl",
+        "start",
+        "nvidia-dcgm.service"
+      ],
+      "rc": 0,
+      "output": ""
+    },
+    {
+      "args": [
+        "nvidia-smi",
+        "--query-gpu=uuid,utilization.gpu,memory.used,power.draw,clocks.sm",
+        "--format=csv,noheader"
+      ],
+      "rc": 0,
+      "output": "GPU-a3f3daca-9e84-5de8-3ff2-4ebafa87ffa6, 100 %, 0 MiB, 184.52 W, 2032 MHz\n"
+    },
+    {
+      "args": [
+        "systemctl",
+        "is-active",
+        "nvidia-dcgm.service"
+      ],
+      "rc": 0,
+      "output": "active\n"
+    },
+    {
+      "args": [
+        "systemctl",
+        "is-active",
+        "nvidia-persistenced.service"
+      ],
+      "rc": 0,
+      "output": "active\n"
+    }
+  ]
+}
