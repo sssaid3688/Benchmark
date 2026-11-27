@@ -1,0 +1,16 @@
+{
+  "base_sha256": "ca7d8000f38346fc9844f996a5a011c182fe4c7c33209e65fe26ef8bc71aa1e6",
+  "aggregate_sha256": "e2c006b1da305ad35fc803baf5df269c1de612ca6659cedf5693ef5c8a1a5282",
+  "mode_changed": 4,
+  "first_load_write_barrier_before": 0,
+  "first_load_write_barrier_after": 7,
+  "last_load_write_barrier": 2,
+  "stop_wait_mask": 4,
+  "changed_byte_offsets": [
+    26301,
+    26302,
+    26350
+  ],
+  "other_instruction_bits_unchanged": true,
+  "interpretation": "One factor: separate vs aggregated load completion bookkeeping. Matches native first-load no-write-barrier form; register/barrier IDs and neighboring address instructions still differ."
+}

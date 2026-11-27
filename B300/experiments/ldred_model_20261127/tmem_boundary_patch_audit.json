@@ -1,0 +1,208 @@
+{
+  "original_cubin_sha256": "0d5ef62045467d258da6419f18e2ea00aa99bf61f57834c8459ee5f9da7e3a1c",
+  "early_cubin_sha256": "e6ba405d64a987c5ded0bcfa283f125b00a5a5c4da4136893cf7b9858281ddba",
+  "wait_cubin_sha256": "ca7d8000f38346fc9844f996a5a011c182fe4c7c33209e65fe26ef8bc71aa1e6",
+  "host_sha256": "6364cecd6ca1a1afc4ec8a8e3408ae4d69eb1f5aadd054acdb9a040632a2b8b4",
+  "pair_differing_byte_offsets": [
+    18558,
+    26350,
+    34270,
+    42126,
+    48382,
+    54798
+  ],
+  "changed_functions": [
+    {
+      "mode": 5,
+      "function": "_Z13tmem_boundaryILi5EEvPjPmiij",
+      "old_start_pc": "0xd80",
+      "new_start_pc": "0xdb0",
+      "first_load_pc": "0xdc0",
+      "end_clock_pc": "0xdf0",
+      "end_clock_wait_mask": 3,
+      "loads": [
+        {
+          "pc": "0xdc0",
+          "asm": "LDTM.x32 R36, tmem[UR5]",
+          "write_barrier": 0
+        },
+        {
+          "pc": "0xdd0",
+          "asm": "LDTM.x32 R4, tmem[UR8+0x20]",
+          "write_barrier": 1
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0x1c00",
+        "0x1c40",
+        "0x1c70",
+        "0x70",
+        "0x280",
+        "0x1b10",
+        "0x1d40",
+        "0x1a90",
+        "0x1d50"
+      ],
+      "file_offset": 14976,
+      "bytes": 7808
+    },
+    {
+      "mode": 4,
+      "function": "_Z13tmem_boundaryILi4EEvPjPmiij",
+      "old_start_pc": "0xd70",
+      "new_start_pc": "0xda0",
+      "first_load_pc": "0xdb0",
+      "end_clock_pc": "0xde0",
+      "end_clock_wait_mask": 5,
+      "loads": [
+        {
+          "pc": "0xdb0",
+          "asm": "LDTM.STAT.x32.MAX.F32 R72, R36, tmem[UR5]",
+          "write_barrier": 0
+        },
+        {
+          "pc": "0xdc0",
+          "asm": "LDTM.STAT.x32.MAX.F32 R70, R4, tmem[UR8+0x20]",
+          "write_barrier": 2
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0x1c40",
+        "0x1c80",
+        "0x1cb0",
+        "0x70",
+        "0x280",
+        "0x1b50",
+        "0x1d80",
+        "0x1ad0",
+        "0x1d90"
+      ],
+      "file_offset": 22784,
+      "bytes": 7936
+    },
+    {
+      "mode": 3,
+      "function": "_Z13tmem_boundaryILi3EEvPjPmiij",
+      "old_start_pc": "0xd80",
+      "new_start_pc": "0xda0",
+      "first_load_pc": "0xdb0",
+      "end_clock_pc": "0xdd0",
+      "end_clock_wait_mask": 1,
+      "loads": [
+        {
+          "pc": "0xdb0",
+          "asm": "LDTM.x64 R4, tmem[UR5]",
+          "write_barrier": 0
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0x1be0",
+        "0x1c20",
+        "0x1c50",
+        "0x70",
+        "0x280",
+        "0x1af0",
+        "0x1d20",
+        "0x1a70",
+        "0x1d30"
+      ],
+      "file_offset": 30720,
+      "bytes": 7808
+    },
+    {
+      "mode": 2,
+      "function": "_Z13tmem_boundaryILi2EEvPjPmiij",
+      "old_start_pc": "0xdb0",
+      "new_start_pc": "0xdd0",
+      "first_load_pc": "0xde0",
+      "end_clock_pc": "0xe00",
+      "end_clock_wait_mask": 2,
+      "loads": [
+        {
+          "pc": "0xde0",
+          "asm": "LDTM.x32 R4, tmem[UR5]",
+          "write_barrier": 1
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0x1600",
+        "0x1640",
+        "0x1670",
+        "0x70",
+        "0x280",
+        "0x1510",
+        "0x1740",
+        "0x1490",
+        "0x1750"
+      ],
+      "file_offset": 38528,
+      "bytes": 6272
+    },
+    {
+      "mode": 1,
+      "function": "_Z13tmem_boundaryILi1EEvPjPmiij",
+      "old_start_pc": "0xda0",
+      "new_start_pc": "0xdc0",
+      "first_load_pc": "0xdd0",
+      "end_clock_pc": "0xdf0",
+      "end_clock_wait_mask": 2,
+      "loads": [
+        {
+          "pc": "0xdd0",
+          "asm": "LDTM.STAT.x32.MAX.F32 R38, R4, tmem[UR5]",
+          "write_barrier": 1
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0x1620",
+        "0x1660",
+        "0x1690",
+        "0x70",
+        "0x280",
+        "0x1530",
+        "0x1760",
+        "0x14b0",
+        "0x1770"
+      ],
+      "file_offset": 44800,
+      "bytes": 6400
+    },
+    {
+      "mode": 0,
+      "function": "_Z13tmem_boundaryILi0EEvPjPmiij",
+      "old_start_pc": "0xdb0",
+      "new_start_pc": "0xdd0",
+      "first_load_pc": "0xde0",
+      "end_clock_pc": "0xe00",
+      "end_clock_wait_mask": 4,
+      "loads": [
+        {
+          "pc": "0xde0",
+          "asm": "LDTM.x2 R16, tmem[UR5]",
+          "write_barrier": 2
+        }
+      ],
+      "protected_metadata_offsets": [
+        "0x1050",
+        "0x1090",
+        "0x10c0",
+        "0x70",
+        "0x280",
+        "0xf60",
+        "0x1190",
+        "0xee0",
+        "0x11a0"
+      ],
+      "file_offset": 51200,
+      "bytes": 4864
+    }
+  ],
+  "intervention": "Both copies rotate start clock behind address/WARPSYNC setup. Pair differs ONLY by six end-clock wait-mask bytes.",
+  "warning": "Unmodified compiler stop clock has no load-result wait. Early arm measures issue path, not completion.",
+  "limits": [
+    "Native runtime metadata and text relocations checked; debug lines may be stale",
+    "Embedded Mercury IR unchanged: loaded SASS must confirm rotated clock locations",
+    "Only independent microbenchmark copies; production FA untouched",
+    "Timing reflects scoreboard completion plus explicit clock boundary; not a resource throughput measurement"
+  ]
+}

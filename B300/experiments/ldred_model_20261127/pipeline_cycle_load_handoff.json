@@ -1,0 +1,1475 @@
+{
+  "status": "conditional optimistic recurrence bound, not full hardware prediction",
+  "parameters": {
+    "ready_check": 61,
+    "shuffle": 26,
+    "k32_service": 64,
+    "qk_completion_tail": 134,
+    "pv_completion_tail": 102,
+    "cross_role_handoff": 0,
+    "named_barrier_tail": 0,
+    "tmem_load_result": 28,
+    "stats_load_result": 11,
+    "score_pair_result": 46,
+    "store_wait_result": 0,
+    "local_role_handoff": 38
+  },
+  "instruction_and_backend_nodes": 794,
+  "dependency_edges": 848,
+  "boundary_nodes": 11,
+  "recurrence_cycles": 704.0,
+  "recurrence_exact": "704",
+  "certificate_total_cycles": 704,
+  "certificate_iteration_distance": 1,
+  "certificate_reasons": {
+    "encoded_issue_delay": 201,
+    "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT": 4
+  },
+  "certificate_path": [
+    {
+      "src": "mma:2820",
+      "dst": "mma:2830",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2830",
+      "dst": "mma:2840",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2840",
+      "dst": "mma:2850",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2850",
+      "dst": "mma:2860",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2860",
+      "dst": "mma:2870",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2870",
+      "dst": "mma:2880",
+      "lag": 0,
+      "cycles": 61,
+      "reason": "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+    },
+    {
+      "src": "mma:2880",
+      "dst": "mma:2890",
+      "lag": 0,
+      "cycles": 9,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2890",
+      "dst": "mma:28a0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:28a0",
+      "dst": "mma:28b0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:28b0",
+      "dst": "mma:28c0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:28c0",
+      "dst": "mma:28d0",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:28d0",
+      "dst": "mma:28e0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:28e0",
+      "dst": "mma:28f0",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:28f0",
+      "dst": "mma:2900",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2900",
+      "dst": "mma:2910",
+      "lag": 0,
+      "cycles": 7,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2910",
+      "dst": "mma:2920",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2920",
+      "dst": "mma:2930",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2930",
+      "dst": "mma:2940",
+      "lag": 0,
+      "cycles": 5,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2940",
+      "dst": "mma:2950",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2950",
+      "dst": "mma:2960",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2960",
+      "dst": "mma:2970",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2970",
+      "dst": "mma:2980",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2980",
+      "dst": "mma:2990",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2990",
+      "dst": "mma:29a0",
+      "lag": 0,
+      "cycles": 7,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:29a0",
+      "dst": "mma:29b0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:29b0",
+      "dst": "mma:29c0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:29c0",
+      "dst": "mma:29d0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:29d0",
+      "dst": "mma:29e0",
+      "lag": 0,
+      "cycles": 5,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:29e0",
+      "dst": "mma:29f0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:29f0",
+      "dst": "mma:2a00",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2a00",
+      "dst": "mma:2a10",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2a10",
+      "dst": "mma:2a20",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2a20",
+      "dst": "mma:2a30",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2a30",
+      "dst": "mma:2a40",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2a40",
+      "dst": "mma:2a50",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2a50",
+      "dst": "mma:2a60",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2a60",
+      "dst": "mma:2a70",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2a70",
+      "dst": "mma:2a80",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2a80",
+      "dst": "mma:2a90",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2a90",
+      "dst": "mma:2aa0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2aa0",
+      "dst": "mma:2ab0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2ab0",
+      "dst": "mma:2ac0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2ac0",
+      "dst": "mma:2ad0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2ad0",
+      "dst": "mma:2ae0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2ae0",
+      "dst": "mma:2af0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2af0",
+      "dst": "mma:2b00",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2b00",
+      "dst": "mma:2b10",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2b10",
+      "dst": "mma:2b20",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2b20",
+      "dst": "mma:2b30",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2b30",
+      "dst": "mma:2b40",
+      "lag": 0,
+      "cycles": 3,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2b40",
+      "dst": "mma:2b50",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2b50",
+      "dst": "mma:2b60",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2b60",
+      "dst": "mma:2b70",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2b70",
+      "dst": "mma:2b80",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2b80",
+      "dst": "mma:2b90",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2b90",
+      "dst": "mma:2ba0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2ba0",
+      "dst": "mma:2bb0",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2bb0",
+      "dst": "mma:2bc0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2bc0",
+      "dst": "mma:2bd0",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2bd0",
+      "dst": "mma:2be0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2be0",
+      "dst": "mma:2bf0",
+      "lag": 0,
+      "cycles": 7,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2bf0",
+      "dst": "mma:2c00",
+      "lag": 0,
+      "cycles": 5,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2c00",
+      "dst": "mma:2c10",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2c10",
+      "dst": "mma:2c20",
+      "lag": 0,
+      "cycles": 3,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2c20",
+      "dst": "mma:2c30",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2c30",
+      "dst": "mma:2c40",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2c40",
+      "dst": "mma:2c50",
+      "lag": 0,
+      "cycles": 5,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2c50",
+      "dst": "mma:2c60",
+      "lag": 0,
+      "cycles": 5,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2c60",
+      "dst": "mma:2c70",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2c70",
+      "dst": "mma:2c80",
+      "lag": 0,
+      "cycles": 6,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2c80",
+      "dst": "mma:2c90",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2c90",
+      "dst": "mma:2ca0",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2ca0",
+      "dst": "mma:2cb0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2cb0",
+      "dst": "mma:2cc0",
+      "lag": 0,
+      "cycles": 3,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2cc0",
+      "dst": "mma:2cd0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2cd0",
+      "dst": "mma:2ce0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2ce0",
+      "dst": "mma:2cf0",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2cf0",
+      "dst": "mma:2d00",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2d00",
+      "dst": "mma:2d10",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2d10",
+      "dst": "mma:2d20",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2d20",
+      "dst": "mma:2d30",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2d30",
+      "dst": "mma:2d40",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2d40",
+      "dst": "mma:2d50",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2d50",
+      "dst": "mma:2d60",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2d60",
+      "dst": "mma:2d70",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2d70",
+      "dst": "mma:2d80",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2d80",
+      "dst": "mma:2d90",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2d90",
+      "dst": "mma:2da0",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2da0",
+      "dst": "mma:2db0",
+      "lag": 0,
+      "cycles": 11,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2db0",
+      "dst": "mma:2dc0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2dc0",
+      "dst": "mma:2dd0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2dd0",
+      "dst": "mma:2de0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2de0",
+      "dst": "mma:2df0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2df0",
+      "dst": "mma:2e00",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2e00",
+      "dst": "mma:2e20",
+      "lag": 0,
+      "cycles": 61,
+      "reason": "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+    },
+    {
+      "src": "mma:2e20",
+      "dst": "mma:2e30",
+      "lag": 0,
+      "cycles": 6,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2e30",
+      "dst": "mma:2e40",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2e40",
+      "dst": "mma:2e50",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2e50",
+      "dst": "mma:2e60",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2e60",
+      "dst": "mma:2e70",
+      "lag": 0,
+      "cycles": 7,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2e70",
+      "dst": "mma:2e80",
+      "lag": 0,
+      "cycles": 5,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2e80",
+      "dst": "mma:2e90",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2e90",
+      "dst": "mma:2ea0",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2ea0",
+      "dst": "mma:2eb0",
+      "lag": 0,
+      "cycles": 5,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2eb0",
+      "dst": "mma:2ec0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2ec0",
+      "dst": "mma:2ed0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2ed0",
+      "dst": "mma:2ee0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2ee0",
+      "dst": "mma:2ef0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2ef0",
+      "dst": "mma:2f00",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2f00",
+      "dst": "mma:2f10",
+      "lag": 0,
+      "cycles": 7,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2f10",
+      "dst": "mma:2f20",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2f20",
+      "dst": "mma:2f30",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2f30",
+      "dst": "mma:2f40",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2f40",
+      "dst": "mma:2f50",
+      "lag": 0,
+      "cycles": 5,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2f50",
+      "dst": "mma:2f60",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2f60",
+      "dst": "mma:2f70",
+      "lag": 0,
+      "cycles": 61,
+      "reason": "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+    },
+    {
+      "src": "mma:2f70",
+      "dst": "mma:2f80",
+      "lag": 0,
+      "cycles": 5,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2f80",
+      "dst": "mma:2f90",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2f90",
+      "dst": "mma:2fa0",
+      "lag": 0,
+      "cycles": 8,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2fa0",
+      "dst": "mma:2fb0",
+      "lag": 0,
+      "cycles": 61,
+      "reason": "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+    },
+    {
+      "src": "mma:2fb0",
+      "dst": "mma:2fc0",
+      "lag": 0,
+      "cycles": 5,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:2fc0",
+      "dst": "mma:3000",
+      "lag": 0,
+      "cycles": 5,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3000",
+      "dst": "mma:3010",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3010",
+      "dst": "mma:3020",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3020",
+      "dst": "mma:3030",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3030",
+      "dst": "mma:3040",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3040",
+      "dst": "mma:3050",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3050",
+      "dst": "mma:3060",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3060",
+      "dst": "mma:3070",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3070",
+      "dst": "mma:3080",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3080",
+      "dst": "mma:3090",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3090",
+      "dst": "mma:30a0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:30a0",
+      "dst": "mma:30b0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:30b0",
+      "dst": "mma:30c0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:30c0",
+      "dst": "mma:30d0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:30d0",
+      "dst": "mma:30e0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:30e0",
+      "dst": "mma:30f0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:30f0",
+      "dst": "mma:3100",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3100",
+      "dst": "mma:3110",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3110",
+      "dst": "mma:3120",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3120",
+      "dst": "mma:3130",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3130",
+      "dst": "mma:3140",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3140",
+      "dst": "mma:3150",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3150",
+      "dst": "mma:3160",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3160",
+      "dst": "mma:3170",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3170",
+      "dst": "mma:3180",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3180",
+      "dst": "mma:3190",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3190",
+      "dst": "mma:31a0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:31a0",
+      "dst": "mma:31b0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:31b0",
+      "dst": "mma:31c0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:31c0",
+      "dst": "mma:31d0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:31d0",
+      "dst": "mma:31e0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:31e0",
+      "dst": "mma:31f0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:31f0",
+      "dst": "mma:3200",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3200",
+      "dst": "mma:3210",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3210",
+      "dst": "mma:3220",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3220",
+      "dst": "mma:3230",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3230",
+      "dst": "mma:3240",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3240",
+      "dst": "mma:3250",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3250",
+      "dst": "mma:3260",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3260",
+      "dst": "mma:3270",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3270",
+      "dst": "mma:3280",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3280",
+      "dst": "mma:3290",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3290",
+      "dst": "mma:32a0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:32a0",
+      "dst": "mma:32b0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:32b0",
+      "dst": "mma:32c0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:32c0",
+      "dst": "mma:32d0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:32d0",
+      "dst": "mma:32e0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:32e0",
+      "dst": "mma:32f0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:32f0",
+      "dst": "mma:3300",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3300",
+      "dst": "mma:3310",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3310",
+      "dst": "mma:3320",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3320",
+      "dst": "mma:3330",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3330",
+      "dst": "mma:3340",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3340",
+      "dst": "mma:3350",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3350",
+      "dst": "mma:3360",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3360",
+      "dst": "mma:3370",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3370",
+      "dst": "mma:3380",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3380",
+      "dst": "mma:3390",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3390",
+      "dst": "mma:33a0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:33a0",
+      "dst": "mma:33b0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:33b0",
+      "dst": "mma:33c0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:33c0",
+      "dst": "mma:33d0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:33d0",
+      "dst": "mma:33e0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:33e0",
+      "dst": "mma:33f0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:33f0",
+      "dst": "mma:3400",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3400",
+      "dst": "mma:3410",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3410",
+      "dst": "mma:3420",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3420",
+      "dst": "mma:3430",
+      "lag": 0,
+      "cycles": 8,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3430",
+      "dst": "mma:3440",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3440",
+      "dst": "mma:3450",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3450",
+      "dst": "mma:3460",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3460",
+      "dst": "mma:3470",
+      "lag": 0,
+      "cycles": 3,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3470",
+      "dst": "mma:3480",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3480",
+      "dst": "mma:3490",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3490",
+      "dst": "mma:34a0",
+      "lag": 0,
+      "cycles": 2,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:34a0",
+      "dst": "mma:34b0",
+      "lag": 0,
+      "cycles": 4,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:34b0",
+      "dst": "mma:34c0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:34c0",
+      "dst": "mma:34d0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:34d0",
+      "dst": "mma:34e0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:34e0",
+      "dst": "mma:34f0",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:34f0",
+      "dst": "mma:3500",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3500",
+      "dst": "mma:3510",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3510",
+      "dst": "mma:3520",
+      "lag": 0,
+      "cycles": 1,
+      "reason": "encoded_issue_delay"
+    },
+    {
+      "src": "mma:3520",
+      "dst": "mma:2820",
+      "lag": 1,
+      "cycles": 10,
+      "reason": "encoded_issue_delay"
+    }
+  ],
+  "assumptions": [
+    "Native ResidualMask steady unmasked paths, skip O rescale",
+    "Encoded issue delays remain effective on predicated instructions",
+    "Independent ready-check and SHFL latency inference is transferable",
+    "Tensor backend initiation service is 64 cycles/K32",
+    "Unmeasured completion and handoff delays are zero by default",
+    "Other SMSPs and peer CTA never arrive later (optimistic)",
+    "Issue/ALU/XU port competition is NOT in the recurrence-only graph",
+    "A max-cycle certificate proves the modeled lower bound, not model completeness"
+  ]
+}

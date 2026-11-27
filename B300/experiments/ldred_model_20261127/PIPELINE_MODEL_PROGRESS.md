@@ -224,3 +224,16 @@ NCU SourceCounters 核验实际加载代码：grouping=1 和 64、rounds=8、til
 此前拟议的无等待 S/P alias 微基准没有启动。[PTX 9.0 §9.7.16.6.2](https://docs.nvidia.com/cuda/archive/13.0.0/parallel-thread-execution/index.html#tcgen05-pipelined-instructions) 对自动流水顺序要求同 CTA group、accumulator 和 shape；拟议的不同 accumulator 读写复用不能直接套用该保证。缺少完整同步证明时，即使恒定输入检查通过，也不能据此接受该微基准。这是对实验设计的拒绝，不是宣称生产 FA 已发现精度错误。
 
 新增 `THEORETICAL_CEILING.md` 和 `ceiling_comparison.py/json` 集中列出 512/416/704/786 的来源和当前性能比例。条件 786 上限仍为同频 dense 的 65.14%；主性能相对标称口径 2.931 PF 上限为 58.56%–59.65%。更受控的 base-clock 交叉比较为 61.28%–61.49%。这些比值只衡量当前宽松上限，不能将尚未解释的差距自动视为可优化空间。完整紧模型仍未收敛。
+
+
+## Latest checkpoint: TMEM completion, local handoff, load/wait audit (2026-11-28)
+
+- PROGRESS, goal remains active. No GPU job/controller running. PID1814189 checked again: absent; compute-apps empty, never terminated by us.
+- Six TMEM kernels: clock-before-load rotation then end-clock scoreboard control, early/wait pair differs exactly6 bytes. All outputs checked; loaded SASS positions and counts checked. Wait min spans12/29/27/43/47/43 vs early3/3/3/3/5/5. Conditional latencies11/28/26/42/46/42. Native-style first-no-writebar/last-only completion control still mode4 span47 at1/4/8warps. Old failed throughput fit stays rejected; no new global initiation interval inferred.
+- Local handoff exact boundary: producer span2; total44/50/58 for1/4/8 consumers atdelay128/512/2048; conditional optimistic local arrival->readybranch38. Delay8192 separately retries. Loaded SASS audited. No cross-SM clock subtraction.
+- pipeline_cycle_bound adds first-score-load->both-results edge46. New independent parameters stats11/load28/pair46/local38 plusSS134/TS102: recurrence704 remains. 1024 modulo schedule feasible, notminimum. Four mathematical tests PASS after changes.
+- Load warp actualunrolled steady bodye340:f900=348instructions/4KV=87. Totalleaderissue2613/4=653.25; schedulerload667 vscriticalMMA786. Updated issue_resource_bound. NCU fixedcounts7064960=21280*1328/4 corroborate unroll; local spills execute, but no load latency inferred.
+- IMPORTANT: suspected native test_wait mismatch REJECTED by actual overload audit. PipelineUmmaAsync forwards state+token ->PipelineAsync three-arg wait ->ClusterBarrier::wait ->PTXtry_wait0x989680. Unused private two-arg overload uses test_wait but isn't called. Ready61 is not invalidated by this hypothesis.
+- NCU source first-false fractions stats100%,O30.0166%,QK18.8738% belong to profiled replay ONLY. Source counters mostly software SASS patching (NVIDIA official guide); synchronization-sensitive branch frequencies cannot be combined with uninstrumented timing to infer retry latency. Data-dependent rescale9.894% diagnostic. Do not claim these wait frequencies are normal native execution. Static loaded instructions/fixed tilework remain useful audit evidence.
+- New detailed Chinese TMEM_HANDOFF_CALIBRATION.md; THEORETICAL_CEILING.md updated. All previous “normalFAwait<2048=>firstdominates” extrapolations are unsupported; preserve isolated probe result only.
+- Next meaningful work: independent closed-loop cluster return/competition constraints or exact joint issue/dependency lowerbound. Full maximum bottleneck not proved; no force-fitting. Check gitlog/backupmanifest for checkpoint hash. Do notstage unrelated cutlass typechange.

@@ -1,0 +1,104 @@
+{
+  "status": "independent isolated scoreboard-completion parameters; loaded native boundary and output checks passed",
+  "results": [
+    {
+      "mode": 0,
+      "clock_span_min": 12,
+      "early_control_span_min": 3,
+      "clock_to_first_load_cycles": 1,
+      "conditional_load_to_completion_cycles": 11,
+      "sample_count": 472,
+      "one_warp_distribution": {
+        "min": 12,
+        "median": 13,
+        "p90": 13,
+        "max": 13
+      }
+    },
+    {
+      "mode": 1,
+      "clock_span_min": 29,
+      "early_control_span_min": 3,
+      "clock_to_first_load_cycles": 1,
+      "conditional_load_to_completion_cycles": 28,
+      "sample_count": 472,
+      "one_warp_distribution": {
+        "min": 29,
+        "median": 29,
+        "p90": 29,
+        "max": 29
+      }
+    },
+    {
+      "mode": 2,
+      "clock_span_min": 27,
+      "early_control_span_min": 3,
+      "clock_to_first_load_cycles": 1,
+      "conditional_load_to_completion_cycles": 26,
+      "sample_count": 472,
+      "one_warp_distribution": {
+        "min": 27,
+        "median": 27,
+        "p90": 27,
+        "max": 27
+      }
+    },
+    {
+      "mode": 3,
+      "clock_span_min": 43,
+      "early_control_span_min": 3,
+      "clock_to_first_load_cycles": 1,
+      "conditional_load_to_completion_cycles": 42,
+      "sample_count": 472,
+      "one_warp_distribution": {
+        "min": 43,
+        "median": 43,
+        "p90": 43,
+        "max": 43
+      }
+    },
+    {
+      "mode": 4,
+      "clock_span_min": 47,
+      "early_control_span_min": 5,
+      "clock_to_first_load_cycles": 1,
+      "conditional_load_to_completion_cycles": 46,
+      "sample_count": 472,
+      "one_warp_distribution": {
+        "min": 47,
+        "median": 47,
+        "p90": 47,
+        "max": 47
+      }
+    },
+    {
+      "mode": 5,
+      "clock_span_min": 43,
+      "early_control_span_min": 5,
+      "clock_to_first_load_cycles": 1,
+      "conditional_load_to_completion_cycles": 42,
+      "sample_count": 472,
+      "one_warp_distribution": {
+        "min": 43,
+        "median": 43,
+        "p90": 43,
+        "max": 43
+      }
+    }
+  ],
+  "suggested_conditional_parameters": {
+    "stats_load_result": 11,
+    "tmem_load_result": 28,
+    "score_pair_result": 46
+  },
+  "aggregate_native_style_control": "Mode4 first load has no write barrier; end clock waits only on last load. Individual spans remain exactly47 for 1/4/8 warps.",
+  "limits": [
+    "Same-SM clock offset cancellation and encoded start delay are assumed",
+    "Native score pair aggregates completion; independent matching control checked",
+    "Different warp starts are staggered by surrounding output/checkpoint work; all_warps_span is NOT TMEM bandwidth or initiation interval",
+    "Single-vs-double delta18/16 is a candidate serialization cost, not independently validated universal issue throughput",
+    "Other-warp or Tensor Core contention may add delays; optimistic isolated parameters only",
+    "Old multiwarp throughput model that failed holdout remains failed; these measurements do not validate it",
+    "No full FA measured cycles used"
+  ]
+}

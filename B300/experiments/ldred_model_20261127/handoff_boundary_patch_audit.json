@@ -1,0 +1,44 @@
+{
+  "original_sha256": "ed8ad1eda27cc914742e9eaa419b2b9109ea999f67f00473aee39b6c98b0e721",
+  "patched_sha256": "1f22e6ba32446d218414dd0e1477fe7d16a33751e43fe9cffa32a0a0941d24b7",
+  "function": "_Z7handoffPmii",
+  "old_clock_pc": "0x970",
+  "new_clock_pc": "0x9a0",
+  "arrive_pc": "0x9b0",
+  "byte_offset": 601640,
+  "bytes": 64,
+  "all_other_bytes_unchanged": true,
+  "protected_runtime_offsets": [
+    "0x70",
+    "0xe0",
+    "0xf0",
+    "0x780",
+    "0x9b0",
+    "0xa90",
+    "0x120",
+    "0xa80"
+  ],
+  "region_before": [
+    {
+      "pc": "0x970",
+      "asm": "CS2R R2, SR_CLOCKLO"
+    },
+    {
+      "pc": "0x980",
+      "asm": "S2UR UR5, SR_CgaCtaId"
+    },
+    {
+      "pc": "0x990",
+      "asm": "UMOV UR4, 0x400"
+    },
+    {
+      "pc": "0x9a0",
+      "asm": "ULEA UR4, UR5, UR4, 0x18"
+    }
+  ],
+  "limits": [
+    "Same-SM local handoff only; 1/4/8 consumers",
+    "Embedded IR unchanged; loaded native SASS verification required",
+    "No production FA changed; consumer clock exit still included"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "checks": [
+    {
+      "mode": 5,
+      "loaded_rotated_clock_region_matches": true,
+      "actual_loads": [
+        [
+          3520,
+          "LDTM.x32 R36, tmem[UR5]",
+          128
+        ],
+        [
+          3536,
+          "LDTM.x32 R4, tmem[UR8+0x20]",
+          128
+        ]
+      ],
+      "expected_each": 128,
+      "pass_check": true
+    },
+    {
+      "mode": 4,
+      "loaded_rotated_clock_region_matches": true,
+      "actual_loads": [
+        [
+          3504,
+          "LDTM.STAT.x32.MAX.F32 R72, R36, tmem[UR5]",
+          128
+        ],
+        [
+          3520,
+          "LDTM.STAT.x32.MAX.F32 R70, R4, tmem[UR8+0x20]",
+          128
+        ]
+      ],
+      "expected_each": 128,
+      "pass_check": true
+    },
+    {
+      "mode": 3,
+      "loaded_rotated_clock_region_matches": true,
+      "actual_loads": [
+        [
+          3504,
+          "LDTM.x64 R4, tmem[UR5]",
+          128
+        ]
+      ],
+      "expected_each": 128,
+      "pass_check": true
+    },
+    {
+      "mode": 2,
+      "loaded_rotated_clock_region_matches": true,
+      "actual_loads": [
+        [
+          3552,
+          "LDTM.x32 R4, tmem[UR5]",
+          128
+        ]
+      ],
+      "expected_each": 128,
+      "pass_check": true
+    },
+    {
+      "mode": 1,
+      "loaded_rotated_clock_region_matches": true,
+      "actual_loads": [
+        [
+          3536,
+          "LDTM.STAT.x32.MAX.F32 R38, R4, tmem[UR5]",
+          128
+        ]
+      ],
+      "expected_each": 128,
+      "pass_check": true
+    },
+    {
+      "mode": 0,
+      "loaded_rotated_clock_region_matches": true,
+      "actual_loads": [
+        [
+          3552,
+          "LDTM.x2 R16, tmem[UR5]",
+          128
+        ]
+      ],
+      "expected_each": 128,
+      "pass_check": true
+    }
+  ],
+  "source_sha256": "95f9f21d54e3b959e85c81cf05571a6c5de9aa99a7f337127ecc905434c80279",
+  "cubin_sha256": "ca7d8000f38346fc9844f996a5a011c182fe4c7c33209e65fe26ef8bc71aa1e6",
+  "actual_native_clock_rotation_verified": true,
+  "profile_timing_used": false,
+  "control_bits_note": "NCU source display lacks raw control bits; native code selection confirmed by rotated clocks, and early/wait cubins differ only in audited wait-mask bytes. Runtime timing difference supplies an independent ordering control."
+}

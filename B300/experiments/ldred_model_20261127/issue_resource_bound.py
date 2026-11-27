@@ -25,10 +25,16 @@ assert counts == dict(softmax_g0=284, softmax_g1=273,
                      correction_no_rescale=23, mma_controller=206)
 
 # At least these instructions execute on the leader SM each steady tile.
-# The load warp, extra wait polling, rescale, and tails are all omitted.
+# The load warp has a four-KV unrolled steady body, audited separately.
+# Its instruction work enters the mapping-independent bound but does not
+# exceed the critical MMA scheduler when the modulo-4 mapping applies.
+load_ranges = [(0xe340, 0xf900)]
+load_path = get_path(SASS, load_ranges)
+assert len(load_path) == 348 and '0xe340' in load_path[-1]['asm']
+load_per_tile = len(load_path) // 4
 leader_work = 4 * sum(counts[k] for k in
                       ('softmax_g0', 'softmax_g1', 'correction_no_rescale'))
-leader_work += counts['mma_controller']
+leader_work += counts['mma_controller'] + load_per_tile
 four_scheduler_bound = leader_work / 4
 mod4_bound = sum(counts.values())
 result = {
@@ -37,6 +43,10 @@ result = {
     'path_ranges_hex': {k: [[hex(a), hex(b)] for a, b in v]
                         for k, v in RANGES.items()},
     'instructions_per_warp': counts,
+    'load_warp_instructions_per_tile': load_per_tile,
+    'load_unrolled_path_ranges_hex': [['0xe340', '0xf900']],
+    'load_kv_unroll': 4,
+    'conditional_load_scheduler_cycles_at_least': 284 + 273 + 23 + load_per_tile,
     'leader_sm_instructions_per_tile_at_least': leader_work,
     'issue_limit_warp_instructions_per_sm_cycle': 4,
     'issue_limit_warp_instructions_per_scheduler_cycle': 1,
@@ -54,7 +64,7 @@ result = {
         '786-cycle bound additionally assumes static warp_index modulo 4 mapping',
         'Independent same-binary warp-mask probe supports modulo-4 resource-sharing classes',
         'The arithmetic probe does not separately identify issue and FP32 execution ports',
-        'Load-warp work, polling, correction rescale, tails and other delays omitted',
+        'Load work is amortized over four KV tiles; polling, rescale, tails and other delays omitted',
         'Bounds constrain throughput; a scheduler simulation is not a proof of tightness',
         'No equation here asserts issue capacity is the actual maximum bottleneck',
     ],

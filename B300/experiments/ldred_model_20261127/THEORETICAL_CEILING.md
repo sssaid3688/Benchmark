@@ -23,10 +23,10 @@ F_{tile}=4\times128\times128\times128=8,388,608\ FLOP.
 | 稠密 FP8 Tensor Core | 每 SM 8,388,608 FLOP ÷ 16,384 FLOP/cycle | 512 | QK 256＋PV 256，资源服务需求 |
 | score 的原生 EX2 主体 | 128×128×26/32 ÷ 32 results/cycle | 416 | 不等于整个 softmax；其他 6/32 用多项式 |
 | MMA 控制 warp 的循环链 | SASS 编码间隔 470＋四次 ready-wait 的净增量 234 | 704 | 依赖独立 ready-check 标定和谓词发射假设 |
-| leader SM 总发射量 | (4×284＋4×273＋4×23＋206) ÷ 4 | 631.5 | 不依赖具体 warp 到 scheduler 的映射 |
+| leader SM 总发射量 | (4×284＋4×273＋4×23＋206＋87) ÷ 4 | 653.25 | 不依赖具体 warp 到 scheduler 的映射 |
 | 最忙 scheduler 的发射量 | 284＋273＋23＋206 | **786** | 假设 warp 按模 4 共享 scheduler，每 cycle 最多发射一条 warp 指令 |
 
-284、273、23、206 分别来自 g0 softmax、g1 softmax、max 未变时的 correction、MMA controller 的实际 SASS 稳态路径。省略 load warp、额外轮询、O rescale、头尾和未识别等待，因此是乐观下界。独立同二进制 warp-mask 实验支持模 4 的资源共享分组；它未单独区分 issue 与 FP32 执行端口，也未完整证明 native 动态寄存器配置下的映射，故 786 保留“条件”二字。
+284、273、23、206 分别来自 g0 softmax、g1 softmax、max 未变时的 correction、MMA controller 的实际 SASS 稳态路径。另计 load warp 每 KV 平均 87 条指令（四 KV 展开共 348 条）；它所在 scheduler 的合计为 667，仍低于 MMA 所在 scheduler 的 786。省略额外轮询、O rescale、头尾和未识别等待，因此是乐观下界。独立同二进制 warp-mask 实验支持模 4 的资源共享分组；它未单独区分 issue 与 FP32 执行端口，也未完整证明 native 动态寄存器配置下的映射，故 786 保留“条件”二字。
 
 不能将 512、416、704、786 相加。它们有重叠：资源约束先取最大值，循环依赖另由事件图处理。事件图包括 S/P 双缓冲、O 单缓冲、C 提前归还、两 softmax 组的 max 交接及 score-load barrier；当前独立参数下，最大循环均值为 704。
 
@@ -36,9 +36,10 @@ F_{tile}=4\times128\times128\times128=8,388,608\ FLOP.
 - 将独立 MMA 微基准的起始 clock 移到第一条 MMA 紧前，实际加载 SASS 核验通过；服务完成到 consumer-ready 的乐观组合尾部为 SS 134、TS 102。它们包含通知等成本，不是纯 TC 延迟。
 - EX2 可与 packed FMA 或 max 重叠；packed FMA 与 max 同时执行时出现共同容量限制。模型不能把这些资源全部视为独立。
 - 首次 `mbarrier.try_wait` 可在 producer 迟到时直接阻塞到成功；不能人为给每个 tile 加一次完整的重试成本。
-- 部分 TMEM 返回参数推断没有通过留出配置验证，继续标为未识别，没有拿 FA 实测时间补齐。
+- 新增独立 TMEM 完成边界实验：x2 stats 返回 11、单 LD.RED x32 返回 28、连续两条 LD.RED x32 全部完成 46 cycles，均为有明确前提的孤立延迟。单普通 load x32 为 26、两条普通 x32 为 42。仅改变 end-clock 的等待控制位，完整数据校验通过；实际加载 SASS 已核对。旧的多 warp 吞吐模型仍因留出验证失败而不采用。
+- CTA 本地 arrive→consumer-ready 分支的乐观标定为 38 cycles，来自 44-cycle 同 SM 时间戳跨度减去已审计的 1＋5 编码间隔。跨 CTA 返回及多到达者的额外成本尚未分离；不能把这 38 cycles 当作它们的通用值。
 
-当前 T=1024 的周期调度有一个逐边和资源检查通过的可行解。**找到可行调度不等于证明最小周期为 1024**；低周期求解超时也不等于证明不可行，所以没有将这个数用于算力上限。
+加入上述 11/28/46/38 及 SS/TS 134/102 参数后，事件图最大循环均值仍为 704 cycles。当前 T=1024 的周期调度仍有一个逐边和资源检查通过的可行解。**找到可行调度不等于证明最小周期为 1024**；低周期求解超时也不等于证明不可行，所以没有将这个数用于算力上限。
 
 ## 4. 条件算力上限
 
@@ -69,9 +70,17 @@ P_{ceiling}(f)=148\times8,388,608\times f/786.
 
 最后一列是明确使用标称参考的比值，**不是严格同频利用率**。作为频率更受控的交叉检查，独立 NCU base-clock 数据中，H=16、S=170100 最优 225.951104 ms、1.0490 PFLOPS，全部有效样本的频率范围为 1079.99–1083.79 MHz。把该频率范围代入上面的理论公式，上限是 1.7059–1.7119 PFLOPS，实测占 **61.28%–61.49%**。此处未拼接不同样本的最优时长和最优 cycles，也没有用这组实测反推理论参数。
 
-因此，现有独立证据**尚不支持“已经很接近理论极限”**。这不等于剩余差距都可优化掉：该上限省略的等待可能正是实际瓶颈。要进一步收紧，仍需识别 TMEM 返回、同步交接及共享执行资源与串行链之间的耦合；不能为了接近实测而加入未经验证的固定开销。
+因此，现有独立证据**尚不支持“已经很接近理论极限”**。这不等于剩余差距都可优化掉：该上限省略的等待可能正是实际瓶颈。要进一步收紧，仍需识别 TMEM 竞争、跨 CTA 同步交接及共享执行资源与串行链之间的耦合；不能为了接近实测而加入未经验证的固定开销。
 
-## 6. 复核入口
+## 6. 同步计数的解释边界
+
+实际调用链已核对：`PipelineUmmaAsync::consumer_wait(state, token)` 经 `PipelineAsync` 的三参数重载进入 `ClusterBarrier::wait`，使用带 hint 的 `mbarrier.try_wait`。同文件中存在 `test_wait` 的另一个重载，但原生路径没有调用它。
+
+NCU source 导出中，correction 的 stats 首次检查失败率为 100%、O 为 30.02%、softmax QK 为 18.87%；这些是该 profiling replay 的动态诊断，不能直接代入无插桩 FA 的等待概率。NVIDIA 说明 source metrics 多数通过 SASS patching 收集，软件插桩会增加执行开销，并与硬件计时分 pass 采集。因此，同一报告中的计数和时长不保证来自同一执行时序；更不能用该失败率乘一个固定重试延迟来凑理论周期。[NVIDIA Profiling Guide](https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#source-metrics)
+
+固定 tile/unroll 次数可用于交叉核验静态工作量：load 展开循环 7,064,960 次正好等于 21,280 CTAs × 1,328 稳态 KV / 4。审计见 `load_wait_path_audit.json`。
+
+## 7. 复核入口
 
 - `ceiling_comparison.py/json`：先构造纯理论模型，再读入实测数据作比较。
 - `issue_resource_bound.py/json`、`controller_bound.py/json`：逐指令计数、假设与 cycles。

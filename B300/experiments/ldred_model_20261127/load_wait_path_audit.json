@@ -1,0 +1,188 @@
+{
+  "status": "audited static work and call chain; NCU counts diagnostic only",
+  "sass_sha256": "31a34dc7caa842882440efbe8b34d1f12d045935a09fa2d3cd452bb53533a785",
+  "source_sha256": {
+    "sm100_pipeline": "da9852dc2f490c83c9980d9ecf2263b026329bbcb0d71be0903244e001473ca7",
+    "sm90_pipeline": "67b1c16b4bb071668082ed5697cd2e21c50a6b37eb509aa187f21a5c3100ec3c",
+    "barrier": "6e769508bf60aa311216c18ce5d8934c68a928c0296d22b45802cd48551ea96c"
+  },
+  "source_export_sha256": "eee3cade789d2dd9aadd9fd10d77938377f00072d50b44f088498b8c5d9b72e0",
+  "load_loop": {
+    "start": "0xe340",
+    "end_exclusive": "0xf900",
+    "kv_unroll": 4,
+    "warp_instructions": 348,
+    "warp_instructions_per_kv": 87,
+    "encoded_stall_sum": 564,
+    "opcodes": {
+      "ULEA": 24,
+      "SHF.L.U32": 8,
+      "SYNCS.PHASECHK.TRANS64.TRYWAIT": 8,
+      "@!P0": 8,
+      "STL.64": 2,
+      "LDL.64": 6,
+      "S2UR": 9,
+      "@!P3": 15,
+      "R2UR": 53,
+      "UIADD3": 49,
+      "MOV.SPILL": 11,
+      "ULOP3.LUT": 8,
+      "UISETP.NE.AND": 9,
+      "USEL": 16,
+      "UMOV": 70,
+      "USHF.R.U32.HI": 8,
+      "R2UR.FILL": 11,
+      "LOP3.LUT": 8,
+      "LDL.LU.64": 2,
+      "UTMALDG.4D.2CTA": 8,
+      "UTMALDG.4D.MULTICAST.2CTA": 8,
+      "UTMAPF.L2.4D": 4,
+      "IMAD.U32": 2,
+      "BRA.U": 1
+    }
+  },
+  "source_call_chain": [
+    "PipelineUmmaAsync::consumer_wait(state, default WaitAgain)",
+    "PipelineAsync::consumer_wait(state, token)",
+    "PipelineAsync::consumer_wait(index, phase, token)",
+    "ClusterBarrier::wait(phase)",
+    "mbarrier.try_wait.parity.shared::cta.b64 with 0x989680 hint"
+  ],
+  "rejected_hypothesis": "Native first check is a test_wait overload, unlike the gate probe. The actual called overload forwards to wait/try_wait; unused two-argument private overload is irrelevant.",
+  "native_first_checks": {
+    "0x7d20": {
+      "pc": 32032,
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P1, [R0+URZ+0x2bd40], R7",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 3,
+      "rdbar": 7,
+      "wait": 0
+    },
+    "0x9b30": {
+      "pc": 39728,
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P1, [R84+URZ+0x2bce0], R5",
+      "stall": 2,
+      "yield": 1,
+      "wrbar": 1,
+      "rdbar": 7,
+      "wait": 0
+    }
+  },
+  "ncu_source_counts": {
+    "0x2820": {
+      "Source": "      ULEA UR5, UR17, UR22, 0x3",
+      "Instructions Executed": "14129920",
+      "Thread Instructions Executed": "452157440",
+      "Predicated-On Thread Instructions Executed": "452157440",
+      "L2 Theoretical Sectors Local": "0"
+    },
+    "0x7c60": {
+      "Source": "      SHF.L.U32 R5, R72, 0x1f, RZ",
+      "Instructions Executed": "113039360",
+      "Thread Instructions Executed": "3617259520",
+      "Predicated-On Thread Instructions Executed": "3617259520",
+      "L2 Theoretical Sectors Local": "0"
+    },
+    "0x7c90": {
+      "Source": "@!P0  BRA 0x7abb9b5c2f90",
+      "Instructions Executed": "113039360",
+      "Thread Instructions Executed": "3617259520",
+      "Predicated-On Thread Instructions Executed": "3617259520",
+      "L2 Theoretical Sectors Local": "0"
+    },
+    "0x7d50": {
+      "Source": "@!P1  BRA 0x7abb9b5c2fe0",
+      "Instructions Executed": "113039360",
+      "Thread Instructions Executed": "3617259520",
+      "Predicated-On Thread Instructions Executed": "1085778816",
+      "L2 Theoretical Sectors Local": "0"
+    },
+    "0x7d60": {
+      "Source": "@!P0  BRA 0x7abb9b5b8ff0",
+      "Instructions Executed": "113039360",
+      "Thread Instructions Executed": "3617259520",
+      "Predicated-On Thread Instructions Executed": "3259364608",
+      "L2 Theoretical Sectors Local": "0"
+    },
+    "0x7d70": {
+      "Source": "      R2UR UR5, R3",
+      "Instructions Executed": "11184216",
+      "Thread Instructions Executed": "357894912",
+      "Predicated-On Thread Instructions Executed": "357894912",
+      "L2 Theoretical Sectors Local": "0"
+    },
+    "0x9b90": {
+      "Source": "@!P1  BRA 0x7abb9b5c3180",
+      "Instructions Executed": "226078720",
+      "Thread Instructions Executed": "7234519040",
+      "Predicated-On Thread Instructions Executed": "1365427552",
+      "L2 Theoretical Sectors Local": "0"
+    },
+    "0xe340": {
+      "Source": "      ULEA UR5, UR6, UR8, 0x3",
+      "Instructions Executed": "7064960",
+      "Thread Instructions Executed": "226078720",
+      "Predicated-On Thread Instructions Executed": "226078720",
+      "L2 Theoretical Sectors Local": "0"
+    },
+    "0xe380": {
+      "Source": "      STL.64 [R1+0x50], R14",
+      "Instructions Executed": "7064960",
+      "Thread Instructions Executed": "226078720",
+      "Predicated-On Thread Instructions Executed": "226078720",
+      "L2 Theoretical Sectors Local": "56519680"
+    },
+    "0xe3a0": {
+      "Source": "      LDL.64 R8, [R1+0x40]",
+      "Instructions Executed": "7064960",
+      "Thread Instructions Executed": "226078720",
+      "Predicated-On Thread Instructions Executed": "226078720",
+      "L2 Theoretical Sectors Local": "56519680"
+    },
+    "0xe680": {
+      "Source": "      UTMALDG.4D.2CTA desc[UR16], [UR40], [UR14]",
+      "Instructions Executed": "7064960",
+      "Thread Instructions Executed": "226078720",
+      "Predicated-On Thread Instructions Executed": "226078720",
+      "L2 Theoretical Sectors Local": "0"
+    },
+    "0xf8f0": {
+      "Source": "      BRA.U UP0, 0x7abb9b5bf040",
+      "Instructions Executed": "7064960",
+      "Thread Instructions Executed": "226078720",
+      "Predicated-On Thread Instructions Executed": "226078720",
+      "L2 Theoretical Sectors Local": "0"
+    },
+    "0xfa60": {
+      "Source": "      ULEA UR41, UR6, UR8, 0x3",
+      "Instructions Executed": "0",
+      "Thread Instructions Executed": "0",
+      "Predicated-On Thread Instructions Executed": "0",
+      "L2 Theoretical Sectors Local": "0"
+    },
+    "0xfeb0": {
+      "Source": "      BRA.U UP0, 0x7abb9b5c0760",
+      "Instructions Executed": "0",
+      "Thread Instructions Executed": "0",
+      "Predicated-On Thread Instructions Executed": "0",
+      "L2 Theoretical Sectors Local": "0"
+    }
+  },
+  "diagnostic_first_false_fractions": {
+    "0x7c90": 1.0,
+    "0x7d50": 0.300166136821723,
+    "0x9b90": 0.1887378475957401
+  },
+  "diagnostic_rescale_fraction": 0.09894089987770631,
+  "interpretation_limits": [
+    "Native source has an unused test_wait overload; actual overload resolution is audited above.",
+    "First-false fractions belong to the profiled replay, not uninstrumented native FA.",
+    "NCU source counters mostly use SASS patching; synchronization-sensitive branches may respond to instrumentation.",
+    "Deterministic tile/unroll counts corroborate static work; branch fractions are NOT hardware latency parameters.",
+    "Do not multiply these fractions by a retry latency to fit the FA duration.",
+    "Load issue work is included in a separate resource bound; no TMA/local-memory latency is inferred here."
+  ],
+  "nvidia_profiling_reference": "https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#source-metrics",
+  "nvidia_overhead_reference": "https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#overhead"
+}

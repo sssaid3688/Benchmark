@@ -20,11 +20,15 @@ def reservations(asm,coupled):
         result.append(('packed_max_shared',2))
     return result
 
-def solve(period,seconds,ports,qk_tail=0,pv_tail=0,coupled=False):
+def solve(period,seconds,ports,qk_tail=0,pv_tail=0,coupled=False,extra_parameters=None):
     params=dict(ready_check=61,shuffle=26,k32_service=64,qk_completion_tail=0,
         pv_completion_tail=0,cross_role_handoff=0,named_barrier_tail=0,
         tmem_load_result=0,stats_load_result=0,store_wait_result=0)
     params['qk_completion_tail']=qk_tail;params['pv_completion_tail']=pv_tail
+    if extra_parameters:
+        assert set(extra_parameters)<= {'tmem_load_result','stats_load_result','score_pair_result','local_role_handoff','cluster_return_handoff','named_barrier_tail','store_wait_result'}
+        assert all(isinstance(v,int) and v>=0 for v in extra_parameters.values())
+        params.update(extra_parameters)
     nodes,edges=build(params)
     model=cp_model.CpModel()
     times={n:model.new_int_var(-2*period,3*period,n) for n in nodes}
@@ -74,7 +78,13 @@ if __name__=='__main__':
     ap.add_argument('--seconds',type=float,default=50);ap.add_argument('--ports',action='store_true')
     ap.add_argument('--qk-tail',type=int,default=0);ap.add_argument('--pv-tail',type=int,default=0)
     ap.add_argument('--coupled-packed-max',action='store_true')
+    ap.add_argument('--load-result',type=int,default=0)
+    ap.add_argument('--stats-load-result',type=int,default=0)
+    ap.add_argument('--score-pair-result',type=int,default=0)
+    ap.add_argument('--local-handoff',type=int,default=0)
     ap.add_argument('--output',default='pipeline_modulo_solver.json');args=ap.parse_args()
-    r=solve(args.period,args.seconds,args.ports,args.qk_tail,args.pv_tail,args.coupled_packed_max)
+    extra=dict(tmem_load_result=args.load_result,stats_load_result=args.stats_load_result,
+               score_pair_result=args.score_pair_result,local_role_handoff=args.local_handoff)
+    r=solve(args.period,args.seconds,args.ports,args.qk_tail,args.pv_tail,args.coupled_packed_max,extra)
     (ROOT/args.output).write_text(json.dumps(r,indent=2))
     print(json.dumps({k:v for k,v in r.items() if k not in ('timeline','response')},indent=2))

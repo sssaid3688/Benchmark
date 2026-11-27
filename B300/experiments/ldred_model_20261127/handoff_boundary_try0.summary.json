@@ -1,0 +1,110 @@
+[
+  {
+    "consumer_warps": 1,
+    "delay_cycles": 128,
+    "samples": 738,
+    "handoff_min": 44,
+    "handoff_median": 44,
+    "handoff_p90": 44,
+    "arrive_bracket_min": 2
+  },
+  {
+    "consumer_warps": 1,
+    "delay_cycles": 512,
+    "samples": 738,
+    "handoff_min": 44,
+    "handoff_median": 44,
+    "handoff_p90": 44,
+    "arrive_bracket_min": 2
+  },
+  {
+    "consumer_warps": 1,
+    "delay_cycles": 2048,
+    "samples": 738,
+    "handoff_min": 44,
+    "handoff_median": 44,
+    "handoff_p90": 44,
+    "arrive_bracket_min": 2
+  },
+  {
+    "consumer_warps": 1,
+    "delay_cycles": 8192,
+    "samples": 738,
+    "handoff_min": 105,
+    "handoff_median": 105,
+    "handoff_p90": 105,
+    "arrive_bracket_min": 2
+  },
+  {
+    "consumer_warps": 4,
+    "delay_cycles": 128,
+    "samples": 738,
+    "handoff_min": 50,
+    "handoff_median": 50,
+    "handoff_p90": 50,
+    "arrive_bracket_min": 2
+  },
+  {
+    "consumer_warps": 4,
+    "delay_cycles": 512,
+    "samples": 738,
+    "handoff_min": 50,
+    "handoff_median": 50,
+    "handoff_p90": 50,
+    "arrive_bracket_min": 2
+  },
+  {
+    "consumer_warps": 4,
+    "delay_cycles": 2048,
+    "samples": 738,
+    "handoff_min": 50,
+    "handoff_median": 50,
+    "handoff_p90": 50,
+    "arrive_bracket_min": 2
+  },
+  {
+    "consumer_warps": 4,
+    "delay_cycles": 8192,
+    "samples": 738,
+    "handoff_min": 111,
+    "handoff_median": 111,
+    "handoff_p90": 111,
+    "arrive_bracket_min": 2
+  },
+  {
+    "consumer_warps": 8,
+    "delay_cycles": 128,
+    "samples": 738,
+    "handoff_min": 58,
+    "handoff_median": 58,
+    "handoff_p90": 58,
+    "arrive_bracket_min": 2
+  },
+  {
+    "consumer_warps": 8,
+    "delay_cycles": 512,
+    "samples": 738,
+    "handoff_min": 58,
+    "handoff_median": 58,
+    "handoff_p90": 58,
+    "arrive_bracket_min": 2
+  },
+  {
+    "consumer_warps": 8,
+    "delay_cycles": 2048,
+    "samples": 738,
+    "handoff_min": 58,
+    "handoff_median": 58,
+    "handoff_p90": 58,
+    "arrive_bracket_min": 2
+  },
+  {
+    "consumer_warps": 8,
+    "delay_cycles": 8192,
+    "samples": 738,
+    "handoff_min": 121,
+    "handoff_median": 121,
+    "handoff_p90": 121,
+    "arrive_bracket_min": 2
+  }
+]

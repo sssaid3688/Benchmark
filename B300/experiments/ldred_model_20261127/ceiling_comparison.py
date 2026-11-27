@@ -7,11 +7,13 @@ from pathlib import Path
 import json
 p=Path(__file__).resolve().parent
 issue=json.loads((p/'issue_resource_bound.json').read_text())
+recurrence=json.loads((p/'pipeline_cycle_load_handoff.json').read_text())
 sm_count=148
 flops_per_sm_tile=4*128*128*128
 dense_flops_per_sm_cycle=16384
 tensor_cycles=flops_per_sm_tile/dense_flops_per_sm_cycle
-period=issue['conditional_mod4_mapping_issue_cycles_at_least']
+period=max(issue['conditional_mod4_mapping_issue_cycles_at_least'],
+           recurrence['recurrence_cycles'],tensor_cycles)
 fraction=tensor_cycles/period
 nominal=4.5*fraction
 def peak_at_mhz(mhz):return sm_count*flops_per_sm_tile/period*mhz*1e6/1e15
@@ -21,7 +23,9 @@ model={
     'flops_per_sm_tile':flops_per_sm_tile,
     'tensor_resource_cycles':tensor_cycles,
     'score_ex2_resource_cycles':128*128*(26/32)/32,
-    'controller_recurrence_bound_cycles':704,
+    'controller_recurrence_bound_cycles':recurrence['recurrence_cycles'],
+    'independent_recurrence_parameters':recurrence['parameters'],
+    'mapping_independent_issue_cycles':issue['mapping_independent_issue_cycles_at_least'],
     'conditional_issue_bound_cycles':period,
     'same_clock_dense_peak_fraction_at_most':fraction,
     'nominal_4_5_pflops_normalized_ceiling':nominal,

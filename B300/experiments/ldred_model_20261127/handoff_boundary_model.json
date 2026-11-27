@@ -1,0 +1,23 @@
+{
+  "loaded_boundary_matches": true,
+  "source_sha256": "5ad4c0e3657c0f7f1991c0cea86b2135a500364ce43d9bd106f1a91b3b7cdc9b",
+  "patched_binary_sha256": "1f22e6ba32446d218414dd0e1477fe7d16a33751e43fe9cffa32a0a0941d24b7",
+  "start_to_arrive_encoded": 1,
+  "consumer_branch_to_clock_encoded": 5,
+  "composite_clock_span": 44,
+  "conditional_arrive_to_ready_branch_cycles": 38,
+  "validated_delay_cycles": [
+    128,
+    512,
+    2048
+  ],
+  "consumer_warps_for_optimistic_parameter": 1,
+  "profile_timing_used": false,
+  "limits": [
+    "Local CTA barrier, one arriving lane and one waiting warp",
+    "Transfer to native multiple-arrival quorum is optimistic and conditional",
+    "Same-SM CS2R timestamp offsets assumed equal; encoded exit delays applicable in idle probe",
+    "Delay8192 hits a retry path; no universal extra61 cycles is added",
+    "This is arrival-to-ready notification, not ready-check issue latency"
+  ]
+}

@@ -110,6 +110,15 @@ def build(parameters):
             add(node(src, 0x9c20), node(dst, 0x9c30), 0,
                 parameters['named_barrier_tail'], 'both_score_load_groups_join')
 
+    # Native score loads use a completion barrier only on the second LDTM.
+    # An independently calibrated first-load -> both-results constraint avoids
+    # losing the first load's serialization when only scoreboard setters are
+    # represented. This is an isolated pair-completion latency, NOT throughput.
+    if parameters.get('score_pair_result', 0):
+        for group in ('g0', 'g1'):
+            add(node(group, 0x9bc0), node(group, 0x9c10), 0,
+                parameters['score_pair_result'], 'two_score_loads_complete')
+
     def handoff(src_role, src_pc, dst_role, dst_pc, lag, reason, cluster=False):
         # C/max are CTA-local; P/O returns aggregate both CTAs onto SM0.
         # A measured go->return roundtrip is NOT a one-way value for either.
@@ -267,6 +276,7 @@ if __name__ == '__main__':
     ap.add_argument('--named-tail', type=int, default=0)
     ap.add_argument('--load-result', type=int, default=0)
     ap.add_argument('--stats-load-result', type=int, default=0)
+    ap.add_argument('--score-pair-result', type=int, default=0)
     ap.add_argument('--store-wait-result', type=int, default=0)
     ap.add_argument('--output', default='pipeline_cycle_bound.json')
     args = ap.parse_args()
@@ -274,6 +284,7 @@ if __name__ == '__main__':
                       qk_completion_tail=args.qk_tail, pv_completion_tail=args.pv_tail,
                       cross_role_handoff=args.handoff, named_barrier_tail=args.named_tail,
                       tmem_load_result=args.load_result, stats_load_result=args.stats_load_result,
+                      score_pair_result=args.score_pair_result,
                       store_wait_result=args.store_wait_result)
     if args.local_handoff is not None:
         parameters['local_role_handoff'] = args.local_handoff
