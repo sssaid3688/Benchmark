@@ -1,0 +1,207 @@
+{
+  "status": "superseded exploratory sensitivity: score and x2 stats loads shared a parameter; do not use for inference",
+  "cases": [
+    {
+      "name": "zero_unknowns",
+      "parameters": {
+        "ready_check": 61,
+        "shuffle": 26,
+        "k32_service": 64,
+        "qk_completion_tail": 0,
+        "pv_completion_tail": 0,
+        "cross_role_handoff": 0,
+        "named_barrier_tail": 0,
+        "tmem_load_result": 0,
+        "store_wait_result": 0
+      },
+      "cycles": 704.0,
+      "distance": 1,
+      "reasons": {
+        "encoded_issue_delay": 201,
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT": 4
+      }
+    },
+    {
+      "name": "illustrative_composite_tails",
+      "parameters": {
+        "ready_check": 61,
+        "shuffle": 26,
+        "k32_service": 64,
+        "qk_completion_tail": 197,
+        "pv_completion_tail": 165,
+        "cross_role_handoff": 0,
+        "named_barrier_tail": 0,
+        "tmem_load_result": 0,
+        "store_wait_result": 0
+      },
+      "cycles": 704.0,
+      "distance": 1,
+      "reasons": {
+        "encoded_issue_delay": 201,
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT": 4
+      }
+    },
+    {
+      "name": "illustrative_tail_and_load",
+      "parameters": {
+        "ready_check": 61,
+        "shuffle": 26,
+        "k32_service": 64,
+        "qk_completion_tail": 197,
+        "pv_completion_tail": 165,
+        "cross_role_handoff": 0,
+        "named_barrier_tail": 24,
+        "tmem_load_result": 118,
+        "store_wait_result": 22
+      },
+      "cycles": 780.5,
+      "distance": 2,
+      "reasons": {
+        "tensor_backend_service": 7,
+        "QK_to_S_wait_return": 1,
+        "encoded_issue_delay": 202,
+        "scoreboard_result:LDTM.STAT.x32.MAX.F32": 1,
+        "both_score_load_groups_join": 1,
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT": 3,
+        "stats_C_ready": 1,
+        "scoreboard_result:LDTM.x2": 1,
+        "single_O_buffer_returned": 1,
+        "mma_command_precedes_service": 1
+      }
+    },
+    {
+      "name": "handoff_sensitivity_25",
+      "parameters": {
+        "ready_check": 61,
+        "shuffle": 26,
+        "k32_service": 64,
+        "qk_completion_tail": 197,
+        "pv_completion_tail": 165,
+        "cross_role_handoff": 25,
+        "named_barrier_tail": 24,
+        "tmem_load_result": 118,
+        "store_wait_result": 22
+      },
+      "cycles": 805.5,
+      "distance": 2,
+      "reasons": {
+        "tensor_backend_service": 7,
+        "QK_to_S_wait_return": 1,
+        "encoded_issue_delay": 202,
+        "scoreboard_result:LDTM.STAT.x32.MAX.F32": 1,
+        "both_score_load_groups_join": 1,
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT": 3,
+        "stats_C_ready": 1,
+        "scoreboard_result:LDTM.x2": 1,
+        "single_O_buffer_returned": 1,
+        "mma_command_precedes_service": 1
+      }
+    },
+    {
+      "name": "handoff_sensitivity_50",
+      "parameters": {
+        "ready_check": 61,
+        "shuffle": 26,
+        "k32_service": 64,
+        "qk_completion_tail": 197,
+        "pv_completion_tail": 165,
+        "cross_role_handoff": 50,
+        "named_barrier_tail": 24,
+        "tmem_load_result": 118,
+        "store_wait_result": 22
+      },
+      "cycles": 830.5,
+      "distance": 2,
+      "reasons": {
+        "tensor_backend_service": 7,
+        "QK_to_S_wait_return": 1,
+        "encoded_issue_delay": 202,
+        "scoreboard_result:LDTM.STAT.x32.MAX.F32": 1,
+        "both_score_load_groups_join": 1,
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT": 3,
+        "stats_C_ready": 1,
+        "scoreboard_result:LDTM.x2": 1,
+        "single_O_buffer_returned": 1,
+        "mma_command_precedes_service": 1
+      }
+    },
+    {
+      "name": "handoff_sensitivity_75",
+      "parameters": {
+        "ready_check": 61,
+        "shuffle": 26,
+        "k32_service": 64,
+        "qk_completion_tail": 197,
+        "pv_completion_tail": 165,
+        "cross_role_handoff": 75,
+        "named_barrier_tail": 24,
+        "tmem_load_result": 118,
+        "store_wait_result": 22
+      },
+      "cycles": 855.5,
+      "distance": 2,
+      "reasons": {
+        "tensor_backend_service": 7,
+        "QK_to_S_wait_return": 1,
+        "encoded_issue_delay": 202,
+        "scoreboard_result:LDTM.STAT.x32.MAX.F32": 1,
+        "both_score_load_groups_join": 1,
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT": 3,
+        "stats_C_ready": 1,
+        "scoreboard_result:LDTM.x2": 1,
+        "single_O_buffer_returned": 1,
+        "mma_command_precedes_service": 1
+      }
+    },
+    {
+      "name": "handoff_sensitivity_100",
+      "parameters": {
+        "ready_check": 61,
+        "shuffle": 26,
+        "k32_service": 64,
+        "qk_completion_tail": 197,
+        "pv_completion_tail": 165,
+        "cross_role_handoff": 100,
+        "named_barrier_tail": 24,
+        "tmem_load_result": 118,
+        "store_wait_result": 22
+      },
+      "cycles": 886.0,
+      "distance": 1,
+      "reasons": {
+        "encoded_issue_delay": 143,
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT": 2,
+        "scoreboard_result:LDTM.STAT.x32.MAX.F32": 1,
+        "both_score_load_groups_join": 1,
+        "stats_C_ready": 1,
+        "scoreboard_result:LDTM.x2": 1,
+        "stats_C_slot_returned": 1
+      }
+    },
+    {
+      "name": "handoff_sensitivity_150",
+      "parameters": {
+        "ready_check": 61,
+        "shuffle": 26,
+        "k32_service": 64,
+        "qk_completion_tail": 197,
+        "pv_completion_tail": 165,
+        "cross_role_handoff": 150,
+        "named_barrier_tail": 24,
+        "tmem_load_result": 118,
+        "store_wait_result": 22
+      },
+      "cycles": 986.0,
+      "distance": 1,
+      "reasons": {
+        "encoded_issue_delay": 143,
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT": 2,
+        "scoreboard_result:LDTM.STAT.x32.MAX.F32": 1,
+        "both_score_load_groups_join": 1,
+        "stats_C_ready": 1,
+        "scoreboard_result:LDTM.x2": 1,
+        "stats_C_slot_returned": 1
+      }
+    }
+  ]
+}

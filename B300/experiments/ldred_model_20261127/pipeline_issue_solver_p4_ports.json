@@ -1,0 +1,39 @@
+{
+  "status": "UNKNOWN",
+  "ortools_version": "9.15.6755",
+  "periods": 4,
+  "parameters": {
+    "ready_check": 61,
+    "shuffle": 26,
+    "k32_service": 64,
+    "qk_completion_tail": 0,
+    "pv_completion_tail": 0,
+    "cross_role_handoff": 0,
+    "named_barrier_tail": 0,
+    "tmem_load_result": 0,
+    "store_wait_result": 0
+  },
+  "include_port_intervals": true,
+  "variables": 3970,
+  "resource_intervals": {
+    "issue": 3930,
+    "alu": 455,
+    "fp32": 1090,
+    "xu": 530
+  },
+  "wall_seconds": 45.307462400000006,
+  "solver_response": "CpSolverResponse summary:\nstatus: UNKNOWN\nobjective: 29007\nbest_bound: 2816\nintegers: 3969\nbooleans: 2141\nconflicts: 52\nbranches: 2273\npropagations: 1835\ninteger_propagations: 3889047\nrestarts: 1\nlp_iterations: 0\nwalltime: 45.3075\nusertime: 45.3075\ndeterministic_time: 59.706\ngap_integral: 607.398\n",
+  "objective_best_bound": 2816.0,
+  "window_average_lower_bound": 704.0,
+  "feasible_window_span": null,
+  "feasible_window_average": null,
+  "interpretation": "Finite-window lower bound in the declared model; feasible schedule is not a lower bound",
+  "limitations": [
+    "Assumes one G0, G1, correction and MMA warp share an SMSP",
+    "Ignores all work of load/epilogue warps and other SMSPs/CTA contention",
+    "Finite initial/final state is deliberately free/optimistic",
+    "Arithmetic initiation intervals, when enabled, are treated as non-bursting issue reservations",
+    "Unknown hardware latencies remain zero; no full FA measurements are inputs",
+    "Best bound applies to this finite-window model; do not label feasible runtime as theoretical ceiling"
+  ]
+}

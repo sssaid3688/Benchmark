@@ -1,0 +1,239 @@
+{
+  "status": "complete diagnostic, NOT pure latency injection or theoretical-model input",
+  "verified_configs": 5,
+  "performance_configs": 14,
+  "sweeps": 2,
+  "kernel_samples": 280,
+  "baseline_relative_cycle_change_percent": -0.4181938940319818,
+  "confounds": [
+    "Clock polling consumes instruction issue bandwidth and integer operations as well as adding waiting time",
+    "Probe compilation changes integer schedule and register allocation; measured zero baseline is close, but exact native identity is not claimed",
+    "Delay input is a clock threshold, not an exact additive cycle count"
+  ],
+  "rows": [
+    {
+      "native": true,
+      "role": 0,
+      "delay": 0,
+      "samples": 20,
+      "best_by_cycles": {
+        "ms": 226.901056,
+        "sm_cycles": 245002768.96,
+        "clock_hz": 1079645677.14,
+        "sweep": 0
+      },
+      "min_ms": 225.980352,
+      "median_ms": 226.70384,
+      "median_sm_cycles": 245047181.10500002,
+      "cycle_change_vs_probe_zero_percent": 0.41995009970694497
+    },
+    {
+      "native": false,
+      "role": 0,
+      "delay": 0,
+      "samples": 20,
+      "best_by_cycles": {
+        "ms": 225.053984,
+        "sm_cycles": 243978182.34,
+        "clock_hz": 1083958843.07,
+        "sweep": 0
+      },
+      "min_ms": 224.848992,
+      "median_ms": 225.34472,
+      "median_sm_cycles": 244163287.81,
+      "cycle_change_vs_probe_zero_percent": 0.0
+    },
+    {
+      "native": false,
+      "role": 1,
+      "delay": 64,
+      "samples": 20,
+      "best_by_cycles": {
+        "ms": 231.795872,
+        "sm_cycles": 251331836.77,
+        "clock_hz": 1084160271.95,
+        "sweep": 0
+      },
+      "min_ms": 231.67696,
+      "median_ms": 232.402112,
+      "median_sm_cycles": 251571619.18,
+      "cycle_change_vs_probe_zero_percent": 3.014062306502563
+    },
+    {
+      "native": false,
+      "role": 1,
+      "delay": 128,
+      "samples": 20,
+      "best_by_cycles": {
+        "ms": 238.645152,
+        "sm_cycles": 258680648.08,
+        "clock_hz": 1083812956.53,
+        "sweep": 1
+      },
+      "min_ms": 238.645152,
+      "median_ms": 239.274544,
+      "median_sm_cycles": 259036743.945,
+      "cycle_change_vs_probe_zero_percent": 6.026139550261567
+    },
+    {
+      "native": false,
+      "role": 1,
+      "delay": 256,
+      "samples": 20,
+      "best_by_cycles": {
+        "ms": 253.12032,
+        "sm_cycles": 274844108.07,
+        "clock_hz": 1085692668.81,
+        "sweep": 1
+      },
+      "min_ms": 253.12032,
+      "median_ms": 253.888864,
+      "median_sm_cycles": 275115722.67,
+      "cycle_change_vs_probe_zero_percent": 12.6511007803912
+    },
+    {
+      "native": false,
+      "role": 1,
+      "delay": 512,
+      "samples": 20,
+      "best_by_cycles": {
+        "ms": 271.278016,
+        "sm_cycles": 294066042.82,
+        "clock_hz": 1083860241.74,
+        "sweep": 1
+      },
+      "min_ms": 270.813952,
+      "median_ms": 271.476592,
+      "median_sm_cycles": 294236692.595,
+      "cycle_change_vs_probe_zero_percent": 20.529647364205374
+    },
+    {
+      "native": false,
+      "role": 2,
+      "delay": 64,
+      "samples": 20,
+      "best_by_cycles": {
+        "ms": 238.931008,
+        "sm_cycles": 258811994.61,
+        "clock_hz": 1083078281.33,
+        "sweep": 1
+      },
+      "min_ms": 238.469184,
+      "median_ms": 239.17264,
+      "median_sm_cycles": 259125874.935,
+      "cycle_change_vs_probe_zero_percent": 6.0799749091204
+    },
+    {
+      "native": false,
+      "role": 2,
+      "delay": 128,
+      "samples": 20,
+      "best_by_cycles": {
+        "ms": 248.20576,
+        "sm_cycles": 268849217.53,
+        "clock_hz": 1083030724.19,
+        "sweep": 1
+      },
+      "min_ms": 247.731712,
+      "median_ms": 248.60368,
+      "median_sm_cycles": 269114999.24,
+      "cycle_change_vs_probe_zero_percent": 10.193958718546604
+    },
+    {
+      "native": false,
+      "role": 2,
+      "delay": 256,
+      "samples": 20,
+      "best_by_cycles": {
+        "ms": 264.7888,
+        "sm_cycles": 287389208.5,
+        "clock_hz": 1085238423.98,
+        "sweep": 0
+      },
+      "min_ms": 264.7136,
+      "median_ms": 265.134016,
+      "median_sm_cycles": 287646393.675,
+      "cycle_change_vs_probe_zero_percent": 17.792995153764934
+    },
+    {
+      "native": false,
+      "role": 2,
+      "delay": 512,
+      "samples": 20,
+      "best_by_cycles": {
+        "ms": 304.65312,
+        "sm_cycles": 330213572.82,
+        "clock_hz": 1083761212.18,
+        "sweep": 1
+      },
+      "min_ms": 304.371392,
+      "median_ms": 304.74956799999995,
+      "median_sm_cycles": 330366143.225,
+      "cycle_change_vs_probe_zero_percent": 35.34553362637367
+    },
+    {
+      "native": false,
+      "role": 3,
+      "delay": 64,
+      "samples": 20,
+      "best_by_cycles": {
+        "ms": 234.831776,
+        "sm_cycles": 254725164.36,
+        "clock_hz": 1084588933.04,
+        "sweep": 1
+      },
+      "min_ms": 234.831776,
+      "median_ms": 235.690944,
+      "median_sm_cycles": 255003892.76,
+      "cycle_change_vs_probe_zero_percent": 4.404894698749495
+    },
+    {
+      "native": false,
+      "role": 3,
+      "delay": 128,
+      "samples": 20,
+      "best_by_cycles": {
+        "ms": 242.870016,
+        "sm_cycles": 263185697.65,
+        "clock_hz": 1083511481.1,
+        "sweep": 1
+      },
+      "min_ms": 242.549088,
+      "median_ms": 243.27329600000002,
+      "median_sm_cycles": 263350670.735,
+      "cycle_change_vs_probe_zero_percent": 7.872636448792392
+    },
+    {
+      "native": false,
+      "role": 3,
+      "delay": 256,
+      "samples": 20,
+      "best_by_cycles": {
+        "ms": 253.415168,
+        "sm_cycles": 274779462.15,
+        "clock_hz": 1084183224.09,
+        "sweep": 0
+      },
+      "min_ms": 252.902976,
+      "median_ms": 253.594656,
+      "median_sm_cycles": 274979712.21500003,
+      "cycle_change_vs_probe_zero_percent": 12.62460418164617
+    },
+    {
+      "native": false,
+      "role": 3,
+      "delay": 512,
+      "samples": 20,
+      "best_by_cycles": {
+        "ms": 282.862528,
+        "sm_cycles": 307184199.22,
+        "clock_hz": 1085859957.03,
+        "sweep": 1
+      },
+      "min_ms": 282.815008,
+      "median_ms": 283.48691199999996,
+      "median_sm_cycles": 307258602.975,
+      "cycle_change_vs_probe_zero_percent": 25.90642174385831
+    }
+  ]
+}

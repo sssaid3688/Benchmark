@@ -1,0 +1,8 @@
+{
+  "status": "rejected before GPU execution",
+  "reason": "Expected 64 UP-predicated UIADD3; compiler emitted ordinary P-predicated IADD3",
+  "expected_uniform_targets": 64,
+  "actual_uniform_targets": 0,
+  "actual_vector_add_targets": 32,
+  "binary_sha256": "a609316f09349d8db69395756e5afbd721c8fdce2c127bfe0437c09015f9e44b"
+}

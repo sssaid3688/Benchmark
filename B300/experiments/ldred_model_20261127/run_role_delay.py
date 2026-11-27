@@ -54,7 +54,7 @@ for sweep,ordered in enumerate([configs,list(reversed(configs))]):
     with prefix.with_suffix('.csv').open('w') as f:
       subprocess.run([NCU,'--import',str(prefix.with_suffix('.ncu-rep')),'--page','raw','--csv','--print-units','base'],stdout=f,check=True)
     with prefix.with_suffix('.csv').open() as f:rows=list(csv.DictReader(f))
-    units=rows[0];assert units['gpu__time_duration.sum']=='nsecond',units['gpu__time_duration.sum']
+    units=rows[0];assert units['gpu__time_duration.sum'] in ('nsecond','ns'),units['gpu__time_duration.sum']
     rows=[r for r in rows if r.get('ID','').isdigit()];assert len(rows)==10,len(rows)
     def vals(k):return [float(r[k].replace(',','')) for r in rows]
     assert vals('profiler__replayer_passes')==[1.0]*10

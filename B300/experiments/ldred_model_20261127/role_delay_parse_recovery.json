@@ -1,0 +1,14 @@
+{
+  "reason": "Completed monitored run stopped at ns/nsecond parser assertion only; recovered existing first complete report without repeating/selection",
+  "prefix": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/role_delay_perf_s0_native1_r0_d0_try0",
+  "telemetry_samples": 20,
+  "foreign_process_records": 0,
+  "kernel_samples": 10,
+  "units": "ns",
+  "sha256": {
+    ".csv": "c6295de10588d37f84533683ec314e88e67a7f8e13932d2bc843f8fcac54a199",
+    ".log": "60425d095e306c8ffcdc8c6f298f2af8175e8413b6edb629251338a459898a74",
+    ".telemetry.jsonl": "8862a7477950cc4f7f3e737a2a44c45e63882f5af83a13d216c8ac7502655ed5",
+    ".ncu-rep": "35b6a1ed6eab57b1b53d966a0bf9f07347beb030b30b539702ee2466a9e9c012"
+  }
+}

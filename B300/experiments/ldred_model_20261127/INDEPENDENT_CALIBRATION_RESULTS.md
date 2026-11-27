@@ -117,10 +117,10 @@ NCU 设备属性给出每 SM 最大 IPC=4、每 scheduler 最大 IPC=1。以上�
 
 如果 warp 采用固定 `warp_index % 4` 分配到 scheduler，则 warp 0/4/8/12 同时承载 G0、G1、correction 和 MMA，最忙 scheduler 的工作量为 **786 条，至少 786 cycles**，对应同频 dense peak 的 65.14%。但本机精确映射尚未独立验证，**786 是额外假设下的条件下界，不是已确定的 FA 周期**。不采用该映射假设时，只保留 631.5 的总资源约束。先前只模拟两个 softmax warp 的 scheduler 会漏掉其他角色的发射竞争。
 
-## 正在等待运行的补充实验
+## 补充实验（现已完成，详细数据另见流水模型进展）
 
 - `mma_ready_handoff.cu`：producer 发出 1/2/4/8 条 K32 MMA，1/4/8 个 consumer warp 等待完成；只比较同一 SM 的时间戳，并逐元素检查输出。编译后的计时起点到第一条 MMA 之间仍有操作数准备指令，结果必须解释为组合跨度，不能直接称为纯 MMA latency。
 - `tmem_store_probe.cu`：独立测试 x2/x16/x64 store、wait、源寄存器覆盖的依赖链，审计保留目标 store 和等待。`fence_view_async_tmem_store` 实际包含 `tcgen05.wait::st.sync.aligned`，不能简单记为零成本。结果仍含循环和寄存器覆盖成本。
 - `b300_fa_role_delay`：同一二进制使用运行时参数，分别在 MMA、softmax、correction 的入口插入已审计的 clock 延迟；先检查精度与零延迟基线，再做同频敏感性实验。注入代码改变了整数指令调度和寄存器分配，不能忽略它与 native 的差异。native 中减少的 HFMA2 均为常量构造，核心 score 浮点运算及 TC/TMEM opcode 数保持不变。角色敏感性只验证依赖图，不作为理论 cycles 的拟合输入。
 
-上述三个实验由 `run_tail_calibrations.py` 串行执行。2026-11-28 01:03（北京时间）仍在等待其他 GPU 任务结束，尚无可接受的新测量结果。没有终止其他用户的进程。
+上述三个实验已完成：MMA ready 24 配置、store 9 组斜率、角色扰动 5 个 golden 与 28 次性能运行。角色扰动为 clock 轮询，会增加 issue 压力，不能解释成纯延迟注入。组合参数、原始数据和模型适用边界见 `PIPELINE_MODEL_PROGRESS.md`。没有终止其他用户的进程。

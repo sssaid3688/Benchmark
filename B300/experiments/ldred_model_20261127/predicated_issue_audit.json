@@ -1,0 +1,624 @@
+{
+  "sha256": "1435c8a52f237df42d8ea14975b508b0a30896b104e717f0b8a3120a757bc336",
+  "clocks": [
+    32,
+    1264
+  ],
+  "target_count": 64,
+  "backedges": [
+    [
+      192,
+      1248
+    ]
+  ],
+  "encoded_target_stalls": {
+    "1": 3,
+    "4": 61
+  },
+  "loop": [
+    {
+      "pc": 192,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 1
+    },
+    {
+      "pc": 208,
+      "asm": "UIADD3 UR4, UPT, UPT, UR4, 0x1, URZ",
+      "stall": 3,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 224,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 240,
+      "asm": "UISETP.NE.AND UP0, UPT, UR4, URZ, UPT",
+      "stall": 3,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 256,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 272,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 288,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 304,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 320,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 336,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 352,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 368,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 384,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 400,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 416,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 432,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 448,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 464,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 480,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 496,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 512,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 528,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 544,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 560,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 576,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 592,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 608,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 624,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 640,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 656,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 672,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 688,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 704,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 720,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 736,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 752,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 768,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 784,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 800,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 816,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 832,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 848,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 864,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 880,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 896,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 912,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 928,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 944,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 960,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 976,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 992,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1008,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1024,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1040,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1056,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1072,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1088,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1104,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1120,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1136,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1152,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1168,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1184,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1200,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1216,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 4,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1232,
+      "asm": "@P0 FFMA R9, R9, R2, R3",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1248,
+      "asm": "BRA.U UP0, 0xc0",
+      "stall": 6,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    }
+  ],
+  "limitation": "Vector P predication only; does not establish behavior of uniform UP predication"
+}

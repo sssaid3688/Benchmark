@@ -1,7 +1,7 @@
 #pragma once
-// Runtime-only latency injection. Same binary for every role/delay setting.
-// Arithmetic and synchronization are preserved; only a clock-dependent wait
-// is added. Verify the compiled clock/branch loop before using any result.
+// Runtime clock-polling perturbation, same binary for all role/delay settings.
+// It adds BOTH elapsed waiting and instruction-issue/integer work. Arithmetic
+// and synchronization are preserved; this is not pure latency injection.
 #if defined(MXFP8_ROLE_DELAY_PROBE)
 __device__ __constant__ unsigned g_mxfp8_delay_cfg[2];
 __device__ __forceinline__ void mxfp8_role_delay(unsigned role) {

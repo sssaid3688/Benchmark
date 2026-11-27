@@ -22,3 +22,6 @@ utccp_microbench
 mma_commit_frequency
 mma_ready_handoff
 tmem_store_probe
+.model_env/
+predicated_issue_probe
+predicated_uniform_probe

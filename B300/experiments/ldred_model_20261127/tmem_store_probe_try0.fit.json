@@ -1,0 +1,488 @@
+[
+  {
+    "slope": 39.0,
+    "intercept": 24.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      39.0,
+      39.0
+    ],
+    "n": 2,
+    "warps": 1,
+    "input_points": [
+      {
+        "n": 2,
+        "warps": 1,
+        "iterations": 64,
+        "min_cycles": 2520,
+        "median_cycles": 2520
+      },
+      {
+        "n": 2,
+        "warps": 1,
+        "iterations": 256,
+        "min_cycles": 10008,
+        "median_cycles": 10008
+      },
+      {
+        "n": 2,
+        "warps": 1,
+        "iterations": 1024,
+        "min_cycles": 39960,
+        "median_cycles": 39960
+      }
+    ],
+    "median_fit": {
+      "slope": 39.0,
+      "intercept": 24.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        39.0,
+        39.0
+      ]
+    },
+    "interpretation": "dependent STTM + wait + source-register overwrite + loop; not pure store latency"
+  },
+  {
+    "slope": 39.0,
+    "intercept": 24.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      39.0,
+      39.0
+    ],
+    "n": 2,
+    "warps": 4,
+    "input_points": [
+      {
+        "n": 2,
+        "warps": 4,
+        "iterations": 64,
+        "min_cycles": 2520,
+        "median_cycles": 2520
+      },
+      {
+        "n": 2,
+        "warps": 4,
+        "iterations": 256,
+        "min_cycles": 10008,
+        "median_cycles": 10008
+      },
+      {
+        "n": 2,
+        "warps": 4,
+        "iterations": 1024,
+        "min_cycles": 39960,
+        "median_cycles": 39960
+      }
+    ],
+    "median_fit": {
+      "slope": 39.0,
+      "intercept": 24.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        39.0,
+        39.0
+      ]
+    },
+    "interpretation": "dependent STTM + wait + source-register overwrite + loop; not pure store latency"
+  },
+  {
+    "slope": 40.0,
+    "intercept": 26.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      40.0,
+      40.0
+    ],
+    "n": 2,
+    "warps": 8,
+    "input_points": [
+      {
+        "n": 2,
+        "warps": 8,
+        "iterations": 64,
+        "min_cycles": 2586,
+        "median_cycles": 2586
+      },
+      {
+        "n": 2,
+        "warps": 8,
+        "iterations": 256,
+        "min_cycles": 10266,
+        "median_cycles": 10266
+      },
+      {
+        "n": 2,
+        "warps": 8,
+        "iterations": 1024,
+        "min_cycles": 40986,
+        "median_cycles": 40986
+      }
+    ],
+    "median_fit": {
+      "slope": 40.0,
+      "intercept": 26.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        40.0,
+        40.0
+      ]
+    },
+    "interpretation": "dependent STTM + wait + source-register overwrite + loop; not pure store latency"
+  },
+  {
+    "slope": 48.0,
+    "intercept": 49.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      48.0,
+      48.0
+    ],
+    "n": 16,
+    "warps": 1,
+    "input_points": [
+      {
+        "n": 16,
+        "warps": 1,
+        "iterations": 64,
+        "min_cycles": 3121,
+        "median_cycles": 3121
+      },
+      {
+        "n": 16,
+        "warps": 1,
+        "iterations": 256,
+        "min_cycles": 12337,
+        "median_cycles": 12337
+      },
+      {
+        "n": 16,
+        "warps": 1,
+        "iterations": 1024,
+        "min_cycles": 49201,
+        "median_cycles": 49201
+      }
+    ],
+    "median_fit": {
+      "slope": 48.0,
+      "intercept": 49.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        48.0,
+        48.0
+      ]
+    },
+    "interpretation": "dependent STTM + wait + source-register overwrite + loop; not pure store latency"
+  },
+  {
+    "slope": 48.0,
+    "intercept": 49.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      48.0,
+      48.0
+    ],
+    "n": 16,
+    "warps": 4,
+    "input_points": [
+      {
+        "n": 16,
+        "warps": 4,
+        "iterations": 64,
+        "min_cycles": 3121,
+        "median_cycles": 3121
+      },
+      {
+        "n": 16,
+        "warps": 4,
+        "iterations": 256,
+        "min_cycles": 12337,
+        "median_cycles": 12337
+      },
+      {
+        "n": 16,
+        "warps": 4,
+        "iterations": 1024,
+        "min_cycles": 49201,
+        "median_cycles": 49201
+      }
+    ],
+    "median_fit": {
+      "slope": 48.0,
+      "intercept": 49.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        48.0,
+        48.0
+      ]
+    },
+    "interpretation": "dependent STTM + wait + source-register overwrite + loop; not pure store latency"
+  },
+  {
+    "slope": 52.0,
+    "intercept": 82.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      52.0,
+      52.0
+    ],
+    "n": 16,
+    "warps": 8,
+    "input_points": [
+      {
+        "n": 16,
+        "warps": 8,
+        "iterations": 64,
+        "min_cycles": 3410,
+        "median_cycles": 3410
+      },
+      {
+        "n": 16,
+        "warps": 8,
+        "iterations": 256,
+        "min_cycles": 13394,
+        "median_cycles": 13394
+      },
+      {
+        "n": 16,
+        "warps": 8,
+        "iterations": 1024,
+        "min_cycles": 53330,
+        "median_cycles": 53330
+      }
+    ],
+    "median_fit": {
+      "slope": 52.0,
+      "intercept": 82.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        52.0,
+        52.0
+      ]
+    },
+    "interpretation": "dependent STTM + wait + source-register overwrite + loop; not pure store latency"
+  },
+  {
+    "slope": 72.0,
+    "intercept": 247.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      72.0,
+      72.0
+    ],
+    "n": 64,
+    "warps": 1,
+    "input_points": [
+      {
+        "n": 64,
+        "warps": 1,
+        "iterations": 64,
+        "min_cycles": 4855,
+        "median_cycles": 4855
+      },
+      {
+        "n": 64,
+        "warps": 1,
+        "iterations": 256,
+        "min_cycles": 18679,
+        "median_cycles": 18679
+      },
+      {
+        "n": 64,
+        "warps": 1,
+        "iterations": 1024,
+        "min_cycles": 73975,
+        "median_cycles": 73975
+      }
+    ],
+    "median_fit": {
+      "slope": 72.0,
+      "intercept": 247.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        72.0,
+        72.0
+      ]
+    },
+    "interpretation": "dependent STTM + wait + source-register overwrite + loop; not pure store latency"
+  },
+  {
+    "slope": 72.0,
+    "intercept": 247.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      72.0,
+      72.0
+    ],
+    "n": 64,
+    "warps": 4,
+    "input_points": [
+      {
+        "n": 64,
+        "warps": 4,
+        "iterations": 64,
+        "min_cycles": 4855,
+        "median_cycles": 4855
+      },
+      {
+        "n": 64,
+        "warps": 4,
+        "iterations": 256,
+        "min_cycles": 18679,
+        "median_cycles": 18679
+      },
+      {
+        "n": 64,
+        "warps": 4,
+        "iterations": 1024,
+        "min_cycles": 73975,
+        "median_cycles": 73975
+      }
+    ],
+    "median_fit": {
+      "slope": 72.0,
+      "intercept": 247.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        72.0,
+        72.0
+      ]
+    },
+    "interpretation": "dependent STTM + wait + source-register overwrite + loop; not pure store latency"
+  },
+  {
+    "slope": 100.0,
+    "intercept": 374.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      100.0,
+      100.0
+    ],
+    "n": 64,
+    "warps": 8,
+    "input_points": [
+      {
+        "n": 64,
+        "warps": 8,
+        "iterations": 64,
+        "min_cycles": 6774,
+        "median_cycles": 6774
+      },
+      {
+        "n": 64,
+        "warps": 8,
+        "iterations": 256,
+        "min_cycles": 25974,
+        "median_cycles": 25974
+      },
+      {
+        "n": 64,
+        "warps": 8,
+        "iterations": 1024,
+        "min_cycles": 102774,
+        "median_cycles": 102774
+      }
+    ],
+    "median_fit": {
+      "slope": 100.0,
+      "intercept": 374.0,
+      "r_squared": 1.0,
+      "residual_cycles": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "adjacent_slopes": [
+        100.0,
+        100.0
+      ]
+    },
+    "interpretation": "dependent STTM + wait + source-register overwrite + loop; not pure store latency"
+  }
+]

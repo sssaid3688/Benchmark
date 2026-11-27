@@ -1,0 +1,242 @@
+[
+  {
+    "slope": 262.796875,
+    "intercept": 388.0,
+    "r_squared": 0.9999992034285181,
+    "residual_cycles": [
+      104.0,
+      -130.0,
+      26.0
+    ],
+    "adjacent_slopes": [
+      261.578125,
+      263.0
+    ],
+    "warps": 1,
+    "flag": 0,
+    "input_points": [
+      {
+        "warps": 1,
+        "flag": 0,
+        "iterations": 64,
+        "min_cycles": 17311,
+        "median_cycles": 17323
+      },
+      {
+        "warps": 1,
+        "flag": 0,
+        "iterations": 256,
+        "min_cycles": 67534,
+        "median_cycles": 67535
+      },
+      {
+        "warps": 1,
+        "flag": 0,
+        "iterations": 1024,
+        "min_cycles": 269518,
+        "median_cycles": 269521
+      }
+    ],
+    "cycles_per_target_including_loop": 4.106201171875
+  },
+  {
+    "slope": 262.99776785714283,
+    "intercept": 210.33333333334303,
+    "r_squared": 0.9999999987087169,
+    "residual_cycles": [
+      -4.190476190484333,
+      5.238095238091773,
+      -1.047619047574699
+    ],
+    "adjacent_slopes": [
+      263.046875,
+      262.9895833333333
+    ],
+    "warps": 1,
+    "flag": 1,
+    "input_points": [
+      {
+        "warps": 1,
+        "flag": 1,
+        "iterations": 64,
+        "min_cycles": 17038,
+        "median_cycles": 17385
+      },
+      {
+        "warps": 1,
+        "flag": 1,
+        "iterations": 256,
+        "min_cycles": 67543,
+        "median_cycles": 67891
+      },
+      {
+        "warps": 1,
+        "flag": 1,
+        "iterations": 1024,
+        "min_cycles": 269519,
+        "median_cycles": 269889
+      }
+    ],
+    "cycles_per_target_including_loop": 4.109340122767857
+  },
+  {
+    "slope": 263.0,
+    "intercept": 207.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      263.0,
+      263.0
+    ],
+    "warps": 4,
+    "flag": 0,
+    "input_points": [
+      {
+        "warps": 4,
+        "flag": 0,
+        "iterations": 64,
+        "min_cycles": 17039,
+        "median_cycles": 17387
+      },
+      {
+        "warps": 4,
+        "flag": 0,
+        "iterations": 256,
+        "min_cycles": 67535,
+        "median_cycles": 67535
+      },
+      {
+        "warps": 4,
+        "flag": 0,
+        "iterations": 1024,
+        "min_cycles": 269519,
+        "median_cycles": 269519
+      }
+    ],
+    "cycles_per_target_including_loop": 4.109375
+  },
+  {
+    "slope": 263.0,
+    "intercept": 207.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      263.0,
+      263.0
+    ],
+    "warps": 4,
+    "flag": 1,
+    "input_points": [
+      {
+        "warps": 4,
+        "flag": 1,
+        "iterations": 64,
+        "min_cycles": 17039,
+        "median_cycles": 17039
+      },
+      {
+        "warps": 4,
+        "flag": 1,
+        "iterations": 256,
+        "min_cycles": 67535,
+        "median_cycles": 67544
+      },
+      {
+        "warps": 4,
+        "flag": 1,
+        "iterations": 1024,
+        "min_cycles": 269519,
+        "median_cycles": 269870
+      }
+    ],
+    "cycles_per_target_including_loop": 4.109375
+  },
+  {
+    "slope": 263.99925595238096,
+    "intercept": 217.66666666665697,
+    "r_squared": 0.999999999989409,
+    "residual_cycles": [
+      0.3809523809613893,
+      -0.4761904761835467,
+      0.09523809526581317
+    ],
+    "adjacent_slopes": [
+      263.9947916666667,
+      264.0
+    ],
+    "warps": 8,
+    "flag": 0,
+    "input_points": [
+      {
+        "warps": 8,
+        "flag": 0,
+        "iterations": 64,
+        "min_cycles": 17114,
+        "median_cycles": 17474
+      },
+      {
+        "warps": 8,
+        "flag": 0,
+        "iterations": 256,
+        "min_cycles": 67801,
+        "median_cycles": 68161
+      },
+      {
+        "warps": 8,
+        "flag": 0,
+        "iterations": 1024,
+        "min_cycles": 270553,
+        "median_cycles": 270900
+      }
+    ],
+    "cycles_per_target_including_loop": 4.1249883742559526
+  },
+  {
+    "slope": 264.0,
+    "intercept": 217.0,
+    "r_squared": 1.0,
+    "residual_cycles": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "adjacent_slopes": [
+      264.0,
+      264.0
+    ],
+    "warps": 8,
+    "flag": 1,
+    "input_points": [
+      {
+        "warps": 8,
+        "flag": 1,
+        "iterations": 64,
+        "min_cycles": 17113,
+        "median_cycles": 17511
+      },
+      {
+        "warps": 8,
+        "flag": 1,
+        "iterations": 256,
+        "min_cycles": 67801,
+        "median_cycles": 83356
+      },
+      {
+        "warps": 8,
+        "flag": 1,
+        "iterations": 1024,
+        "min_cycles": 270553,
+        "median_cycles": 270558
+      }
+    ],
+    "cycles_per_target_including_loop": 4.125
+  }
+]

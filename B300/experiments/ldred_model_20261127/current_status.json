@@ -1,5 +1,5 @@
 {
-  "updated_unix": 1795799098.284466,
+  "updated_unix": 1795801567.7683883,
   "priority_ablation": "complete",
   "accepted_runs": 36,
   "measured_samples": 360,
@@ -9,21 +9,24 @@
   "primitive_tmem_latency_calibration": "complete",
   "mma_calibration": "complete_try3",
   "full_fa_diagnostics": "complete_base_clock",
-  "theoretical_model": "conditional_controller_704cycle_bound_only_full_recurrence_unfinished",
-  "checkpoint_commit": "731d3e7b0",
+  "theoretical_model": "full_validated_tight_model_unfinished_partial_bounds_and_constraint_graph_complete",
+  "checkpoint_commit": "ca94fe245",
   "barrier_handoff": "complete_try0",
   "mma_operand_feedback": "complete_try0_not_pure_1factor_ablation",
   "utccp_calibration": "complete_try0_composite",
-  "active_gpu_job": "none_own_controller_waiting",
+  "active_gpu_job": null,
   "new_calibration_text_backup": "remote_snapshot/calibration_20261128",
   "mma_commit_frequency": "complete_try0_service_256_all_commit_frequencies",
   "issue_resource_model": "631.5_unconditional_map_786_conditional_map_not_full_model",
-  "active_controller": {
-    "remote_pid": 4023156,
-    "exec_session": 29041,
-    "script": "run_tail_calibrations.py"
-  },
-  "mma_ready_handoff": "compiled_audited_waiting_idle_not_runtime_validated",
-  "tmem_store_probe": "compiled_audited_waiting_idle_not_runtime_validated",
-  "role_delay": "compiled_audited_waiting_idle_zero_baseline_required"
+  "active_controller": null,
+  "mma_ready_handoff": "complete_try0_24_configs_all_output_checked",
+  "tmem_store_probe": "complete_try0_9_linear_fits_all_output_checked",
+  "role_delay": "complete_5_golden_28_runs_280_samples_busywait_confound_documented",
+  "new_followup_backup": "remote_snapshot/followup_ca94fe245",
+  "pipeline_graph": "794_nodes_842_edges_exact_max_cycle_mean_default_704",
+  "cycle_algorithm_tests": "100_random_graph_exhaustive_cycle_crosschecks_and_3_structural_tests_passed",
+  "issue_solver": "p4_feasible4597_lowerbound2817_gap_unresolved_not_theoretical_ceiling",
+  "predicated_issue": "complete_try0_P_predication_both_flags263cycles_4warps",
+  "predicated_uniform": "audit_rejected_compiler_generated_vector_P_no_GPU_run",
+  "completed_gpu_text_backup": "remote_snapshot/completed_tail_20261128"
 }
