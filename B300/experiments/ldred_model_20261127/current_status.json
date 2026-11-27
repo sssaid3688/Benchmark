@@ -1,26 +1,14 @@
 {
-  "time": 1795773475.3164833,
-  "commit": "64f590ca68625771a342cdd01b071911f6e193f4",
-  "processes": [
-    {
-      "pid": 388033,
-      "args": [
-        "python3",
-        "-u",
-        "run_calibrations.py"
-      ]
-    },
-    {
-      "pid": 3990520,
-      "args": [
-        "python3",
-        "-u",
-        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/run_ablation.py"
-      ]
-    }
-  ],
-  "runner_last": "WAIT_IDLE {\"time\": 1795773468.9823782, \"foreign\": [\"412203, python3\"], \"gpu\": \"88, 2032, 3996, 454.81, 31, 14080\", \"apps\": [\"412203, python3\"]}",
-  "calibration_last": "WAIT_PRIORITY 1795773463.9623508",
-  "correctness_records": 1,
-  "performance_records": 0
+  "updated_unix": 1795794866.6071243,
+  "priority_ablation": "complete",
+  "accepted_runs": 36,
+  "measured_samples": 360,
+  "planned_golden_checks": 21,
+  "nomask_sass_audit": "complete",
+  "fixed_clock_control": "complete",
+  "primitive_tmem_latency_calibration": "complete",
+  "mma_calibration": "waiting_for_gpu_idle",
+  "full_fa_diagnostics": "queued_after_mma_calibration",
+  "theoretical_model": "unfinished_do_not_treat_experimental_scheduler_as_upper_bound",
+  "checkpoint_commit": "0f35630d0"
 }

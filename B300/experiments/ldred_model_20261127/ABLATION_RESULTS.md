@@ -54,7 +54,7 @@ S=170100：A/B 最优时延比对应吞吐提升 1.268%；A/C 为 3.964%。以�
 |8193（三轮）|0.000708|0.000014|
 |16385|0.000408|0.000014|
 
-误差相对于仓库 MXFP8 golden；日志只打印到六位小数。三变体的误差统计一致。masked 尾块必须在 mask 后重新取 max，三者均保留这一逻辑。
+误差相对于仓库 MXFP8 golden；日志只打印到六位小数。仓库 FP8 判定阈值为最大绝对误差 <0.1 且平均绝对误差 <0.1，O/LSE 分别检查；上表同时给出实际误差，避免只报宽松阈值下的 pass。三变体的误差统计一致。masked 尾块必须在 mask 后重新取 max，三者均保留这一逻辑。
 
 已分别审计实际运行的 NoMask 和 ResidualMask 固定长度模板。NoMask 的 A→B 差异是 −2 LDTM.STAT.x32、+2 LDTM.x32、+32 FMNMX3；ResidualMask 是 −4 STAT、+4 普通 x32、+32 FMNMX3。两模板中 A/B 的其他 opcode 计数各自完全一致。静态计数不能直接充当每 tile 的动态计数。编译器仍可能重排指令、重新分配寄存器，这是这种实现级消融的一部分。
 
@@ -65,7 +65,7 @@ S=170100：A/B 最优时延比对应吞吐提升 1.268%；A/C 为 3.964%。以�
 ## 复现与文件
 
 - 远端工作树：/workspace/oyhj/Bench/Benchmark_b300_ldred_model；分支 b300-fa-ldred-model-20261127。
-- 精度基线 dd578affc；实验初始提交 64f590ca68625771a342cdd01b071911f6e193f4；后续监控和参数探针另有工作区修改，以保存的源码和二进制 SHA256 为准。
+- 精度基线 dd578affc；实验初始提交 64f590ca68625771a342cdd01b071911f6e193f4；后续结果提交 0f35630d0。理论模型仍在进行，以保存的源码和二进制 SHA256 为准。
 - CUTLASS 2e602843e75100d0e03934efb386b3e1e35d7907；CUDA 13.0.88；sm_103a；148 SM B300 SXM6 AC。
 - ablation_summary.json/csv：完整主结果；performance.json：36 组有效运行及全部 360 个计时样本。
 - fixed_clock_summary.json：同频对照；remote_snapshot：本轮日志、CSV、监控和审计备份。
