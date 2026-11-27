@@ -20,6 +20,7 @@
       "mma_operand_read": 15,
       "cp_operand_read": 12,
       "store_wait_result": 0,
+      "assume_immediate_named_join": false,
       "local_role_handoff": 38
     },
     "mapping_independent_issue_cycles": 653.25,

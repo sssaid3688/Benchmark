@@ -1,0 +1,31 @@
+{
+  "status": "preserved rejected experimental variants; no named release parameter accepted",
+  "early": {
+    "loaded_native_sass_verified": true,
+    "data_checks_pass": true,
+    "completion_boundary_valid": false
+  },
+  "read_wait": {
+    "log": "named_release_wait_try0.log",
+    "failure": "BAD CLOCK at first4-warp config",
+    "accepted": false
+  },
+  "ldc_gate": {
+    "log": "named_release_gate_try0.log",
+    "failure": "BAD CLOCK at first4-warp config",
+    "loaded_variant_separately_verified": false,
+    "accepted": false
+  },
+  "lds_gate": {
+    "log": "named_release_lds_try0.log",
+    "failure": "BAD DATA warp4 leader0 delay512 thread96 got0",
+    "accepted": false
+  },
+  "branch_probe": {
+    "gpu_runs": 0,
+    "first_compile_failure": "PTX nop is not a supported instruction; then replaced with bar.warp.sync",
+    "final_sass_rejection": "32 repeated integer adds folded to VIADD +0x20, and no desired BRA.U gate before timestamp",
+    "accepted": false
+  },
+  "model_action": "Omit immediate named join by default, do not assert native BRA.U is exempt; old776 phase bound withdrawn"
+}

@@ -1,0 +1,5 @@
+COMMAND ["/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_named_release_wait"]
+{"warps":1,"leader":0,"delay":512,"samples":1180,"prearrival_end_count":0,"leader_span":{"min":2,"median":2,"p90":2},"first_release":{"min":2,"median":2,"p90":2},"last_release":{"min":2,"median":2,"p90":2}}
+{"warps":1,"leader":0,"delay":2048,"samples":1180,"prearrival_end_count":0,"leader_span":{"min":2,"median":2,"p90":2},"first_release":{"min":2,"median":2,"p90":2},"last_release":{"min":2,"median":2,"p90":2}}
+{"warps":1,"leader":0,"delay":8192,"samples":1180,"prearrival_end_count":0,"leader_span":{"min":2,"median":2,"p90":2},"first_release":{"min":2,"median":2,"p90":2},"last_release":{"min":2,"median":2,"p90":2}}
+BAD CLOCK

@@ -167,3 +167,12 @@ Previous goalturn PROGRESS(fc94705e9). Thisturn PROGRESS: two rigorous independe
 - Updatedsoftmax_phase_bound allowsnewTMEM28/pair46/local38+coupledpacked/max. 45sbound776,feasible826,greedy932,557nodes574edges. Only776isprovenconditionalLB;826notceiling. Stillbelowissue786;2.931nominalPF boundunchanged.
 - operand_read_sensitivity.json isUNVALIDATEDhypothesissweep,notamodelinput. Actualreadparamsareoperand_read_model.json. NewREAD_RELEASE_AND_RETURN.md andTHEORETICAL_CEILING.md summarize.
 - Nextpriorities: nativeTMEMstore/fence completion,last-arrivingnamedbarrierrelease,andcleanmultiwarpTMEMthroughput/queueing. Currentstore_wait_result/named_tail/cluster_returnremain0optimistic;lastclosedreturncannotbesplitarbitrarily. OldTMEMmodel30/28/44,II18/24failedholdout staysrejected. Moreoptimizerretrieswithsamezero-unknownmodel are lowvalue. Needjointresource/recurrenceboundwithvalidatedmissinglatencies; neverfitFAcycles.
+
+
+## 2026-11-28：TMEM stream 与 deferred-barrier 边界校验
+
+新增 `TMEM_STREAM_AND_DEFERRED_BARRIER.md`。72 个 stream 配置全部数据正确，NCU 实际循环计数匹配；原生 stride64 的两条 LD.RED 循环在 1/2/4/8 warp 时为 76/76/76/80 cycles，256 次留出均精确通过。它含 WARPSYNC、R2UR、FADD 和循环控制，不作为纯 TMEM 服务周期。
+
+直接在 deferred BAR 后取 clock 的测法被否决：实际加载 SASS 已确认，早到 warp 的结束 clock 可早于 leader 到达；read-scoreboard wait、LDC issue 边界未通过完成校验，LDS 改版未通过数据校验。原生 BAR 后的 BRA.U gating 仍未验证。
+
+当前模型默认删除四条即时 barrier 汇合边，854→850 edges，recurrence 仍为 767，issue 条件界仍为 786。旧 softmax phase 的 776-cycle 界暂时撤出已接受结果；旧 T1024 可行调度在新图上逐边复核仍成立，没有重新求解。四个数学测试通过。生产 FA 未改。完整瓶颈与紧上限尚未收敛，目标保持 active。

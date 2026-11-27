@@ -1,0 +1,306 @@
+{
+  "status": "native-layout composite stream holdout validated; not a pure hardware service parameter",
+  "source_of_cycles": "Independent rolled loop, unprofiled clock64; full FA timings never used",
+  "configs": 72,
+  "launches": 1440,
+  "warmup_launches_per_config": 10,
+  "measured_launches_per_config": 10,
+  "complete_values_and_checksums_validated_all_launches": true,
+  "loops": {
+    "2": {
+      "instructions": 9,
+      "encoded_stall_sum": 31,
+      "loop_start": "0xd80",
+      "loop_end": "0xe00"
+    },
+    "1": {
+      "instructions": 11,
+      "encoded_stall_sum": 33,
+      "loop_start": "0xd80",
+      "loop_end": "0xe20"
+    },
+    "0": {
+      "instructions": 11,
+      "encoded_stall_sum": 33,
+      "loop_start": "0xd70",
+      "loop_end": "0xe10"
+    }
+  },
+  "fits": [
+    {
+      "mode": 0,
+      "stride": 64,
+      "warps": 1,
+      "endpoint_slope": 76.0,
+      "holdout256_prediction": 19637.0,
+      "holdout256_observed": 19637,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 107.78947368421052
+    },
+    {
+      "mode": 0,
+      "stride": 64,
+      "warps": 2,
+      "endpoint_slope": 76.0,
+      "holdout256_prediction": 19639.0,
+      "holdout256_observed": 19639,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 215.57894736842104
+    },
+    {
+      "mode": 0,
+      "stride": 64,
+      "warps": 4,
+      "endpoint_slope": 76.0,
+      "holdout256_prediction": 19644.0,
+      "holdout256_observed": 19644,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 431.1578947368421
+    },
+    {
+      "mode": 0,
+      "stride": 64,
+      "warps": 8,
+      "endpoint_slope": 80.0,
+      "holdout256_prediction": 20676.0,
+      "holdout256_observed": 20676,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 819.2
+    },
+    {
+      "mode": 0,
+      "stride": 128,
+      "warps": 1,
+      "endpoint_slope": 76.0,
+      "holdout256_prediction": 19637.0,
+      "holdout256_observed": 19637,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 107.78947368421052
+    },
+    {
+      "mode": 0,
+      "stride": 128,
+      "warps": 2,
+      "endpoint_slope": 76.0,
+      "holdout256_prediction": 19639.0,
+      "holdout256_observed": 19639,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 215.57894736842104
+    },
+    {
+      "mode": 0,
+      "stride": 128,
+      "warps": 4,
+      "endpoint_slope": 76.0,
+      "holdout256_prediction": 19644.0,
+      "holdout256_observed": 19644,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 431.1578947368421
+    },
+    {
+      "mode": 0,
+      "stride": 128,
+      "warps": 8,
+      "endpoint_slope": 79.9875,
+      "holdout256_prediction": 20685.6,
+      "holdout256_observed": 20676,
+      "holdout_error_cycles": -9.599999999998545,
+      "exact_holdout_pass": false,
+      "delivered_bytes_per_sm_cycle": 819.3280200031255
+    },
+    {
+      "mode": 1,
+      "stride": 64,
+      "warps": 1,
+      "endpoint_slope": 72.0,
+      "holdout256_prediction": 18613.0,
+      "holdout256_observed": 18613,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 113.77777777777777
+    },
+    {
+      "mode": 1,
+      "stride": 64,
+      "warps": 2,
+      "endpoint_slope": 72.0,
+      "holdout256_prediction": 18615.0,
+      "holdout256_observed": 18615,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 227.55555555555554
+    },
+    {
+      "mode": 1,
+      "stride": 64,
+      "warps": 4,
+      "endpoint_slope": 72.0,
+      "holdout256_prediction": 18619.0,
+      "holdout256_observed": 18619,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 455.1111111111111
+    },
+    {
+      "mode": 1,
+      "stride": 64,
+      "warps": 8,
+      "endpoint_slope": 74.99895833333333,
+      "holdout256_prediction": 19398.8,
+      "holdout256_observed": 19398,
+      "holdout_error_cycles": -0.7999999999992724,
+      "exact_holdout_pass": false,
+      "delivered_bytes_per_sm_cycle": 873.8254697981916
+    },
+    {
+      "mode": 1,
+      "stride": 128,
+      "warps": 1,
+      "endpoint_slope": 72.0,
+      "holdout256_prediction": 18613.0,
+      "holdout256_observed": 18613,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 113.77777777777777
+    },
+    {
+      "mode": 1,
+      "stride": 128,
+      "warps": 2,
+      "endpoint_slope": 72.0,
+      "holdout256_prediction": 18615.0,
+      "holdout256_observed": 18615,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 227.55555555555554
+    },
+    {
+      "mode": 1,
+      "stride": 128,
+      "warps": 4,
+      "endpoint_slope": 72.0,
+      "holdout256_prediction": 18619.0,
+      "holdout256_observed": 18619,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 455.1111111111111
+    },
+    {
+      "mode": 1,
+      "stride": 128,
+      "warps": 8,
+      "endpoint_slope": 75.01145833333334,
+      "holdout256_prediction": 19401.2,
+      "holdout256_observed": 19399,
+      "holdout_error_cycles": -2.2000000000007276,
+      "exact_holdout_pass": false,
+      "delivered_bytes_per_sm_cycle": 873.6798544666786
+    },
+    {
+      "mode": 2,
+      "stride": 64,
+      "warps": 1,
+      "endpoint_slope": 75.0,
+      "holdout256_prediction": 19381.0,
+      "holdout256_observed": 19381,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 109.22666666666667
+    },
+    {
+      "mode": 2,
+      "stride": 64,
+      "warps": 2,
+      "endpoint_slope": 75.0,
+      "holdout256_prediction": 19383.0,
+      "holdout256_observed": 19383,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 218.45333333333335
+    },
+    {
+      "mode": 2,
+      "stride": 64,
+      "warps": 4,
+      "endpoint_slope": 75.0,
+      "holdout256_prediction": 19388.0,
+      "holdout256_observed": 19388,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 436.9066666666667
+    },
+    {
+      "mode": 2,
+      "stride": 64,
+      "warps": 8,
+      "endpoint_slope": 79.0,
+      "holdout256_prediction": 20421.0,
+      "holdout256_observed": 20421,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 829.5696202531645
+    },
+    {
+      "mode": 2,
+      "stride": 128,
+      "warps": 1,
+      "endpoint_slope": 75.0,
+      "holdout256_prediction": 19381.0,
+      "holdout256_observed": 19381,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 109.22666666666667
+    },
+    {
+      "mode": 2,
+      "stride": 128,
+      "warps": 2,
+      "endpoint_slope": 75.0,
+      "holdout256_prediction": 19383.0,
+      "holdout256_observed": 19383,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 218.45333333333335
+    },
+    {
+      "mode": 2,
+      "stride": 128,
+      "warps": 4,
+      "endpoint_slope": 75.0,
+      "holdout256_prediction": 19388.0,
+      "holdout256_observed": 19388,
+      "holdout_error_cycles": 0.0,
+      "exact_holdout_pass": true,
+      "delivered_bytes_per_sm_cycle": 436.9066666666667
+    },
+    {
+      "mode": 2,
+      "stride": 128,
+      "warps": 8,
+      "endpoint_slope": 79.0,
+      "holdout256_prediction": 20421.0,
+      "holdout256_observed": 20433,
+      "holdout_error_cycles": 12.0,
+      "exact_holdout_pass": false,
+      "delivered_bytes_per_sm_cycle": 829.5696202531645
+    }
+  ],
+  "native_eight_warp_score_payload_bytes": 65536,
+  "native_eight_warp_composite_cycles": 80,
+  "achieved_payload_bytes_per_sm_cycle": 819.2,
+  "interpretation": "Demonstrates at least this delivery rate for isolated score reads. It does not establish a universal TMEM peak or a lower bound of80 cycles for native FA.",
+  "limitations": [
+    "WARPSYNC, R2UR, two FADD checksum operations and loop control remain in the slope",
+    "The ordinary-load controls read their last elements, not software max; this is not a replacement for the completed FA ablation",
+    "Stride128 eight-warp fits have nonzero holdout errors and are not exact universal relations",
+    "No simultaneous Tensor Core, stats or output-TMEM traffic; native contention not excluded",
+    "No new resource latency inserted into the FA recurrence model"
+  ]
+}

@@ -28,7 +28,7 @@ F_{tile}=4\times128\times128\times128=8,388,608\ FLOP.
 
 284、273、23、206 分别来自 g0 softmax、g1 softmax、max 未变时的 correction、MMA controller 的实际 SASS 稳态路径。另计 load warp 每 KV 平均 87 条指令（四 KV 展开共 348 条）；它所在 scheduler 的合计为 667，仍低于 MMA 所在 scheduler 的 786。省略额外轮询、O rescale、头尾和未识别等待，因此是乐观下界。独立同二进制 warp-mask 实验支持模 4 的资源共享分组；它未单独区分 issue 与 FP32 执行端口，也未完整证明 native 动态寄存器配置下的映射，故 786 保留“条件”二字。
 
-不能将 512、416、767、786 相加。它们有重叠：资源约束先取最大值，循环依赖另由事件图处理。事件图包括 S/P 双缓冲、O 单缓冲、C 提前归还、两 softmax 组的 max 交接及 score-load barrier；加入独立读屏障参数后，最大循环均值为 767。
+不能将 512、416、767、786 相加。它们有重叠：资源约束先取最大值，循环依赖另由事件图处理。事件图包括 S/P 双缓冲、O 单缓冲、C 提前归还及两 softmax 组的 max 交接。新增校验发现 deferred barrier 的后续独立取时可以提前执行，因此当前默认去掉未经验证的即时 barrier 汇合边；加入独立读屏障参数后，最大循环均值仍为 767。
 
 ## 3. 独立实验对模型的约束
 
@@ -36,10 +36,10 @@ F_{tile}=4\times128\times128\times128=8,388,608\ FLOP.
 - 将独立 MMA 微基准的起始 clock 移到第一条 MMA 紧前，实际加载 SASS 核验通过；服务完成到 consumer-ready 的乐观组合尾部为 SS 134、TS 102。它们包含通知等成本，不是纯 TC 延迟。
 - EX2 可与 packed FMA 或 max 重叠；packed FMA 与 max 同时执行时出现共同容量限制。模型不能把这些资源全部视为独立。
 - 首次 `mbarrier.try_wait` 可在 producer 迟到时直接阻塞到成功；不能人为给每个 tile 加一次完整的重试成本。
-- 新增独立 TMEM 完成边界实验：x2 stats 返回 11、单 LD.RED x32 返回 28、连续两条 LD.RED x32 全部完成 46 cycles，均为有明确前提的孤立延迟。单普通 load x32 为 26、两条普通 x32 为 42。仅改变 end-clock 的等待控制位，完整数据校验通过；实际加载 SASS 已核对。旧的多 warp 吞吐模型仍因留出验证失败而不采用。
+- 新增独立 TMEM 完成边界实验：x2 stats 返回 11、单 LD.RED x32 返回 28、连续两条 LD.RED x32 全部完成 46 cycles，均为有明确前提的孤立延迟。单普通 load x32 为 26、两条普通 x32 为 42。仅改变 end-clock 的等待控制位，完整数据校验通过；实际加载 SASS 已核对。旧的多 warp 吞吐模型仍因留出验证失败而不采用。新的固定地址、原生 stride64 读取循环在 1/2/4 warp 时为 76 cycles/轮，8 warp 为 80，独立长度验证通过；含循环控制和两条 FADD，不能称作纯 TMEM 服务周期。
 - CTA 本地 arrive→consumer-ready 分支的乐观标定为 38 cycles，来自 44-cycle 同 SM 时间戳跨度减去已审计的 1＋5 编码间隔。跨 CTA 返回及多到达者的额外成本尚未分离；不能把这 38 cycles 当作它们的通用值。
 
-新增单条 MMA/copy 的操作数读屏障参数 15/12 cycles 后，事件图最大循环均值从 704 修正为 767 cycles；独立逐条线性推导得到相同结果。两组 softmax 的有限阶段模型另给出 776-cycle 已证明条件下界和 826-cycle 可行值（后者不是下界）。详见 `READ_RELEASE_AND_RETURN.md`。当前 T=1024 的周期调度仍有一个逐边和资源检查通过的可行解。**找到可行调度不等于证明最小周期为 1024**；低周期求解超时也不等于证明不可行，所以没有将这个数用于算力上限。
+新增单条 MMA/copy 的操作数读屏障参数 15/12 cycles 后，事件图最大循环均值从 704 修正为 767 cycles；独立逐条线性推导得到相同结果。历史两组 softmax 阶段模型给出的 776-cycle 条件下界和 826-cycle 可行值依赖即时 barrier 汇合。由于原生 BRA.U 阻塞点尚未独立验证，这个阶段界已暂时撤出已接受结果，不能用于当前上限。读屏障详见 `READ_RELEASE_AND_RETURN.md`，新读取与 deferred barrier 审计见 `TMEM_STREAM_AND_DEFERRED_BARRIER.md`。当前 T=1024 的周期调度仍有一个逐边和资源检查通过的可行解。**找到可行调度不等于证明最小周期为 1024**；低周期求解超时也不等于证明不可行，所以没有将这个数用于算力上限。
 
 ## 4. 条件算力上限
 
@@ -87,5 +87,6 @@ NCU source 导出中，correction 的 stats 首次检查失败率为 100%、O �
 - `pipeline_cycle_bound.py`：循环依赖图；`pipeline_modulo_solver.py`：条件资源调度。
 - `mma_mixed_probe.cu`、`mma_mixed_try0.fit.json`、`mma_mixed_loaded_audit.json`：新增 SS/TS 混合验证。
 - `PIPELINE_MODEL_PROGRESS.md`：所有已接受、拒绝或未验证参数的详细记录。
+- `pipeline_cycle_deferred_relaxed.json`、`deferred_relaxation_check.json`：去掉四条未验证 barrier 汇合边后的当前模型和交叉复核。
 
 所有文件保存在本地 `C:\F\Project\BenchMark\B300\FA\ldred_model_20261127`。完整最大瓶颈与紧上限仍未证明，目标继续进行。

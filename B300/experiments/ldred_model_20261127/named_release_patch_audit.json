@@ -1,0 +1,41 @@
+{
+  "original_sha256": "38b48ab275e5724ebba3c83d74736d8f581ff7722eb03b38355dbf5ff0a09fbc",
+  "hashes": {
+    "early": "48da18143bdbea064cf68f778e6e0dbd5ed14b5df2ec2e23f32838080bf1cb90",
+    "wait": "e4256f8bca5e85d49b54583dd552246caccefa420352113981c2feb45bbd2677",
+    "gate": "8ce334f7034e37fff06dd31db585bfb80b9b108d892eb420135e9a6bb362145f",
+    "lds": "d978ad6c94448e08246de6c0b2f9db7db4285a4b900f50065d1784b49c2f3bb6"
+  },
+  "function": "_Z13named_releasePmPjiiii",
+  "start_pc": "0x3d0",
+  "barrier_pc": "0x3e0",
+  "stop_pc": "0x3f0",
+  "read_barrier": 0,
+  "start_encoded_delay": 1,
+  "early_to_wait_differing_bytes": [
+    597710
+  ],
+  "intervention": "Both rotate only CS2R/WARPSYNC. The pair differs only by the end clock read-scoreboard wait bit.",
+  "note": "BAR.SYNC.DEFER_BLOCKING may impose warp blocking beyond its encoded read barrier; measured control decides, not assumed.",
+  "protected_metadata_offsets": [
+    "0x510"
+  ],
+  "gate_variant": {
+    "gate_pc": "0x3f0",
+    "stop_pc": "0x400",
+    "gate_instruction": "@!P0 LDC.64 R8, c[0x0][0x380]",
+    "gate_to_stop_encoded_delay": 1,
+    "intervention": "Only rotate the existing stop clock after the next existing LDC.64; no instructions added or removed.",
+    "source": "https://arxiv.org/html/2611.24437v1#S3",
+    "limitation": "Attempt only: runtime completion validation rejected LDC issue as a boundary on this binary."
+  },
+  "lds_variant": {
+    "ldc_pc": "0x3f0",
+    "lds_pc": "0x400",
+    "stop_pc": "0x410",
+    "lds_write_barrier": 2,
+    "end_clock_wait_mask": 4,
+    "intervention": "Rotate existing end clock after LDC+LDS and wait on the existing LDS write scoreboard.",
+    "limitation": "BAR release + shared-load completion composite, not pure named-barrier latency."
+  }
+}

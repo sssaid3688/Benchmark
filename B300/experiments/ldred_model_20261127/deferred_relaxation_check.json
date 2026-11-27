@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "removed_edges": 4,
+  "recurrence_before": 767,
+  "recurrence_after": 767.0,
+  "old_1024_timeline_remains_feasible": true,
+  "optimizer_rerun": false,
+  "phase_bound_776_status": "Withdrawn from accepted bounds pending native BRA.U gating validation; historical JSON retained",
+  "caveat": "This relaxation does not prove native BRA.U is exempt. It avoids requiring that unverified assumption.",
+  "strongest_established_conditional_bound_remains": 786
+}

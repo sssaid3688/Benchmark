@@ -114,12 +114,18 @@ def build(parameters):
     add(node('tc', 0x34c0), node('corr', 0x7d50), 0,
         parameters['k32_service'] + parameters['pv_completion_tail'], 'PV_to_O_wait_return')
 
-    # Representative G0/G1 warps must both reach the score-load barrier.
-    # Other SMSPs' arrivals are assumed no later than this SMSP (optimistic).
-    for src in ('g0', 'g1'):
-        for dst in ('g0', 'g1'):
-            add(node(src, 0x9c20), node(dst, 0x9c30), 0,
-                parameters['named_barrier_tail'], 'both_score_load_groups_join')
+    # DEFER_BLOCKING does not gate all later instructions. An independent
+    # clock immediately after BAR demonstrably executes before last arrival.
+    # The native next instruction is BRA.U, whose precise gating is not yet
+    # independently checked. Omit these edges by default (optimistic), rather
+    # than assume an immediate all-instruction join. Legacy reproduction only.
+    if parameters.get('assume_immediate_named_join', False):
+        for src in ('g0', 'g1'):
+            for dst in ('g0', 'g1'):
+                add(node(src, 0x9c20), node(dst, 0x9c30), 0,
+                    parameters['named_barrier_tail'], 'both_score_load_groups_join')
+    else:
+        assert not parameters['named_barrier_tail'], 'A nonzero named tail needs a validated gating point'
 
     # Native score loads use a completion barrier only on the second LDTM.
     # An independently calibrated first-load -> both-results constraint avoids
@@ -271,6 +277,7 @@ def evaluate(parameters):
             'Tensor backend initiation service is 64 cycles/K32',
             'Unmeasured completion and handoff delays are zero by default',
             'Other SMSPs and peer CTA never arrive later (optimistic)',
+            'Immediate named-barrier join omitted unless explicitly requested as an unvalidated legacy assumption',
             'Issue/ALU/XU port competition is NOT in the recurrence-only graph',
             'A max-cycle certificate proves the modeled lower bound, not model completeness',
         ])
@@ -285,6 +292,7 @@ if __name__ == '__main__':
     ap.add_argument('--local-handoff', type=int, default=None)
     ap.add_argument('--cluster-return', type=int, default=None)
     ap.add_argument('--named-tail', type=int, default=0)
+    ap.add_argument('--legacy-immediate-named-join', action='store_true')
     ap.add_argument('--load-result', type=int, default=0)
     ap.add_argument('--stats-load-result', type=int, default=0)
     ap.add_argument('--score-pair-result', type=int, default=0)
@@ -300,7 +308,8 @@ if __name__ == '__main__':
                       score_pair_result=args.score_pair_result,
                       mma_operand_read=args.mma_operand_read,
                       cp_operand_read=args.cp_operand_read,
-                      store_wait_result=args.store_wait_result)
+                      store_wait_result=args.store_wait_result,
+                      assume_immediate_named_join=args.legacy_immediate_named_join)
     if args.local_handoff is not None:
         parameters['local_role_handoff'] = args.local_handoff
     if args.cluster_return is not None:

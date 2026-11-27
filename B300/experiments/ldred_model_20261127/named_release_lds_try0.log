@@ -1,0 +1,5 @@
+COMMAND ["/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_named_release_lds"]
+{"warps":1,"leader":0,"delay":512,"samples":1180,"prearrival_end_count":0,"leader_span":{"min":4,"median":4,"p90":4},"first_release":{"min":4,"median":4,"p90":4},"last_release":{"min":4,"median":4,"p90":4}}
+{"warps":1,"leader":0,"delay":2048,"samples":1180,"prearrival_end_count":0,"leader_span":{"min":4,"median":4,"p90":4},"first_release":{"min":4,"median":4,"p90":4},"last_release":{"min":4,"median":4,"p90":4}}
+{"warps":1,"leader":0,"delay":8192,"samples":1180,"prearrival_end_count":0,"leader_span":{"min":4,"median":4,"p90":4},"first_release":{"min":4,"median":4,"p90":4},"last_release":{"min":4,"median":4,"p90":4}}
+BAD DATA warp4 leader0 delay512 thread96 got0

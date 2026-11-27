@@ -7,7 +7,7 @@ from pathlib import Path
 import json
 p=Path(__file__).resolve().parent
 issue=json.loads((p/'issue_resource_bound.json').read_text())
-recurrence=json.loads((p/'pipeline_cycle_operand_reads.json').read_text())
+recurrence=json.loads((p/'pipeline_cycle_deferred_relaxed.json').read_text())
 sm_count=148
 flops_per_sm_tile=4*128*128*128
 dense_flops_per_sm_cycle=16384

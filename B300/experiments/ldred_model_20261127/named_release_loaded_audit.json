@@ -1,0 +1,30 @@
+{
+  "loaded_rotated_clock_region_matches": true,
+  "checks": [
+    {
+      "pc": "0x3c0",
+      "asm": "WARPSYNC.ALL",
+      "warp_executions": 1024
+    },
+    {
+      "pc": "0x3d0",
+      "asm": "CS2R R4, SR_CLOCKLO",
+      "warp_executions": 1024
+    },
+    {
+      "pc": "0x3e0",
+      "asm": "BAR.SYNC.DEFER_BLOCKING 0x3, R11",
+      "warp_executions": 1024
+    },
+    {
+      "pc": "0x3f0",
+      "asm": "CS2R R6, SR_CLOCKLO",
+      "warp_executions": 1024
+    }
+  ],
+  "profile_timing_used": false,
+  "source_sha256": "99d0b4e1f7f2cab92ca9fe5a6e8af8532cd28a70fe2955fcbf7b1332fb312581",
+  "early_sha256": "48da18143bdbea064cf68f778e6e0dbd5ed14b5df2ec2e23f32838080bf1cb90",
+  "conclusion": "The early end clock is truly after the native deferred BAR; it is not a completion timestamp.",
+  "caveat": "Read-scoreboard wait alone also failed unprofiled host completion validation; no named-barrier release latency is inferred."
+}

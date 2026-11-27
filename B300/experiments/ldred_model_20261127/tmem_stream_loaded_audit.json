@@ -1,0 +1,92 @@
+{
+  "checks": [
+    {
+      "mode": 2,
+      "loaded_timed_region_matches": true,
+      "loads": [
+        [
+          "0xdc0",
+          "LDTM.x64 R4, tmem[UR4]",
+          8192
+        ]
+      ],
+      "checksum_adds": [
+        [
+          "0xde0",
+          "FADD R72, R35, R75",
+          8192
+        ],
+        [
+          "0xdf0",
+          "FADD R75, R67, R72",
+          8192
+        ]
+      ],
+      "pass_check": true
+    },
+    {
+      "mode": 1,
+      "loaded_timed_region_matches": true,
+      "loads": [
+        [
+          "0xdd0",
+          "LDTM.x32 R36, tmem[UR4]",
+          8192
+        ],
+        [
+          "0xde0",
+          "LDTM.x32 R4, tmem[UR5+0x20]",
+          8192
+        ]
+      ],
+      "checksum_adds": [
+        [
+          "0xe00",
+          "FADD R72, R67, R75",
+          8192
+        ],
+        [
+          "0xe10",
+          "FADD R75, R35, R72",
+          8192
+        ]
+      ],
+      "pass_check": true
+    },
+    {
+      "mode": 0,
+      "loaded_timed_region_matches": true,
+      "loads": [
+        [
+          "0xdc0",
+          "LDTM.STAT.x32.MAX.F32 R68, R36, tmem[UR4]",
+          8192
+        ],
+        [
+          "0xdd0",
+          "LDTM.STAT.x32.MAX.F32 R69, R4, tmem[UR5+0x20]",
+          8192
+        ]
+      ],
+      "checksum_adds": [
+        [
+          "0xdf0",
+          "FADD R76, R68, R76",
+          8192
+        ],
+        [
+          "0xe00",
+          "FADD R76, R69, R76",
+          8192
+        ]
+      ],
+      "pass_check": true
+    }
+  ],
+  "source_sha256": "74a53a1d6fdb0a3b27b755e2674a576cc720ed80d8b7b684a1cd92a893aa65e7",
+  "cubin_sha256": "6afad9f0b2cfe181d90cc8545cea36d3c7ce6ef9e8a9c3fa2ac6ebd37ac5f4b1",
+  "native_stride": 64,
+  "warps": 8,
+  "iterations": 1024,
+  "profile_timing_used": false
+}
