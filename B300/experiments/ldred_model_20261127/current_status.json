@@ -1,5 +1,5 @@
 {
-  "updated_unix": 1795802627.225674,
+  "updated_unix": 1795803640.9374015,
   "priority_ablation": "complete",
   "accepted_runs": 36,
   "measured_samples": 360,
@@ -10,7 +10,7 @@
   "mma_calibration": "complete_try3",
   "full_fa_diagnostics": "complete_base_clock",
   "theoretical_model": "full_validated_tight_model_unfinished_partial_bounds_and_constraint_graph_complete",
-  "checkpoint_commit": "a9c05ed05",
+  "checkpoint_commit": "b38511f61",
   "barrier_handoff": "complete_try0",
   "mma_operand_feedback": "complete_try0_not_pure_1factor_ablation",
   "utccp_calibration": "complete_try0_composite",
@@ -32,5 +32,8 @@
   "latest_commit_backup": "remote_snapshot/followup_a9c05ed05",
   "cluster_return": "complete_try0_27_configs_354_samples_each_roundtrip_not_oneway",
   "softmax_phase_bound": "proof_lower716_feasible762_below_whole_issue786",
-  "handoff_model": "separate_local_and_cluster_optional_parameters_default_unchanged"
+  "handoff_model": "separate_local_and_cluster_optional_parameters_default_unchanged",
+  "warp_partition": "complete_try0_mod4_resource_sharing_supported_44_fits_all_outputs_checked",
+  "gate_retry": "complete_try0_first_check_blocks_for_short_waits_no_fixed_retry_each_tile",
+  "modulo_model": "1024_feasible_786_and900_UNKNOWN_not_minimum_or_ceiling"
 }

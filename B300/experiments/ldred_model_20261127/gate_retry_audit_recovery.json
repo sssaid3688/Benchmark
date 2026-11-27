@@ -1,0 +1,8 @@
+{
+  "rejected": "Initial audit expected3 phasechecks, compiler emitted4 because blocking wait has its own fast check",
+  "gpu_launched_on_rejected_audit": false,
+  "action": "Manual SASS review identified extra fast check; accepted experiment scope restricted to first-check semantics, total duration not native FA cost",
+  "binary_rebuilt": false,
+  "manual_audit": "gate_retry_manual_audit.json",
+  "accepted": "gate_retry_try0"
+}

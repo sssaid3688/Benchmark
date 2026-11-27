@@ -87,9 +87,23 @@
     "All listed predicated instructions consume one issue slot",
     "Four warp schedulers, at most one issued warp instruction each/cycle",
     "786-cycle bound additionally assumes static warp_index modulo 4 mapping",
-    "Exact modulo-4 mapping has not been independently verified on this GPU",
+    "Independent same-binary warp-mask probe supports modulo-4 resource-sharing classes",
+    "The arithmetic probe does not separately identify issue and FP32 execution ports",
     "Load-warp work, polling, correction rescale, tails and other delays omitted",
     "Bounds constrain throughput; a scheduler simulation is not a proof of tightness",
     "No equation here asserts issue capacity is the actual maximum bottleneck"
-  ]
+  ],
+  "mapping_evidence": {
+    "source": "warp_partition_try0.fit.json and warp_partition_audit.json",
+    "single_warp_composite_slope": 76,
+    "warp0_with_warp4_8_or12_composite_slope": 134,
+    "warp0_with_other_warps_composite_slope": "76, except one reverse point yielding 75.99944",
+    "same_partition_four_warps_composite_slope_range": [
+      269.07719,
+      270.32385
+    ],
+    "warps0_1_2_3_composite_slope": 76,
+    "evidence_scope": "Runtime mask, same binary, 512 threads and 179632 dynamic shared bytes, forward/reverse sweeps, all outputs checked",
+    "transfer_limit": "Shared-resource classes supported; native dynamic-register configuration and hardware scheduler mapping remain modeling assumptions"
+  }
 }

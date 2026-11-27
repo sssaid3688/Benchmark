@@ -26,3 +26,5 @@ tmem_store_probe
 predicated_issue_probe
 predicated_uniform_probe
 cluster_return_probe
+warp_partition_probe
+gate_retry_probe

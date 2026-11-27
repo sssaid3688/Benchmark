@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Feasibility of a one-tile periodic schedule, never a fitted FA prediction.
+
+Exact modulo resource reservations close the finite-window boundary loophole.
+Infeasibility applies ONLY to period-one schedules of this declared model.
+Feasibility is NOT a performance ceiling and does not identify real latency.
+"""
+import argparse,json
+from collections import defaultdict
+import ortools
+from ortools.sat.python import cp_model
+from pipeline_cycle_bound import ROOT,build
+from pipeline_issue_solver import port_interval
+
+def solve(period,seconds,ports):
+    params=dict(ready_check=61,shuffle=26,k32_service=64,qk_completion_tail=0,
+        pv_completion_tail=0,cross_role_handoff=0,named_barrier_tail=0,
+        tmem_load_result=0,stats_load_result=0,store_wait_result=0)
+    nodes,edges=build(params)
+    model=cp_model.CpModel()
+    times={n:model.new_int_var(-2*period,3*period,n) for n in nodes}
+    model.add(times['mma:2820']==0)
+    for e in edges:model.add(times[e.dst]+e.lag*period>=times[e.src]+e.cycles)
+    phases={};resources=defaultdict(list)
+    for n,i in nodes.items():
+        if i['role']=='tc':continue
+        p=model.new_int_var(0,period-1,'phase/'+n);phases[n]=p
+        model.add_modulo_equality(p,times[n]+2*period,period)
+        port,width=port_interval(i['asm'])
+        if ports and port:
+            # Two neighboring copies enforce reservations across period wrap.
+            for k in range(2):
+                resources[port].append(model.new_fixed_size_interval_var(p+k*period,width,f'{port}/{k}/{n}'))
+    model.add_all_different(list(phases.values()))
+    for rs in resources.values():model.add_no_overlap(rs)
+    solver=cp_model.CpSolver();solver.parameters.max_time_in_seconds=seconds
+    solver.parameters.num_search_workers=4;solver.parameters.random_seed=1963
+    status=solver.solve(model);feasible=status in (cp_model.FEASIBLE,cp_model.OPTIMAL)
+    result=dict(period=period,status=solver.status_name(status),ports=ports,
+        solve_kind='feasibility_only_no_period_optimization',
+        ortools_version=ortools.__version__,parameters=params,
+        issue_instructions=len(phases),wall_seconds=solver.wall_time,
+        response=solver.response_stats(),
+        scope='One-tile-periodic schedules, each node within [-2T,3T] relative to MMA start',
+        limitations=['One G0, G1, correction and MMA warp share an issue partition',
+            'A feasible schedule is not a proven minimum or a hardware prediction',
+            'Infeasibility is conditional on period-one and time-window assumptions',
+            'Hardware delays not identified independently remain zero',
+            'Throughput-based port initiation intervals are an additional assumption'])
+    if feasible:
+        got={n:solver.value(t) for n,t in times.items()}
+        for e in edges:assert got[e.dst]+e.lag*period>=got[e.src]+e.cycles
+        assert len({got[n]%period for n in phases})==len(phases)
+        checks=defaultdict(list)
+        for n in phases:
+            port,width=port_interval(nodes[n]['asm'])
+            if ports and port:
+                for k in range(3):checks[port].append((got[n]%period+k*period,got[n]%period+k*period+width))
+        for vals in checks.values():
+            vals.sort();assert all(a[1]<=b[0] for a,b in zip(vals,vals[1:]))
+        result['timeline']=got
+    return result
+
+if __name__=='__main__':
+    ap=argparse.ArgumentParser();ap.add_argument('--period',type=int,default=1024)
+    ap.add_argument('--seconds',type=float,default=50);ap.add_argument('--ports',action='store_true')
+    ap.add_argument('--output',default='pipeline_modulo_solver.json');args=ap.parse_args()
+    r=solve(args.period,args.seconds,args.ports)
+    (ROOT/args.output).write_text(json.dumps(r,indent=2))
+    print(json.dumps({k:v for k,v in r.items() if k not in ('timeline','response')},indent=2))

@@ -1,0 +1,98 @@
+{
+  "sha256": "84c35c6ecd0ee7c8edae93f11b0d4365a1ef314fe000952ab404a6ef4c4fe384",
+  "clock_reads": [
+    {
+      "pc": 576,
+      "asm": "CS2R R4, SR_CLOCKLO",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 1
+    },
+    {
+      "pc": 768,
+      "asm": "CS2R R8, SR_CLOCKLO",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 1
+    },
+    {
+      "pc": 848,
+      "asm": "CS2R R10, SR_CLOCKLO",
+      "stall": 11,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 1
+    },
+    {
+      "pc": 1008,
+      "asm": "CS2R R4, SR_CLOCKLO",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 1
+    },
+    {
+      "pc": 1056,
+      "asm": "CS2R R6, SR_CLOCKLO",
+      "stall": 6,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1168,
+      "asm": "CS2R R6, SR_CLOCKLO",
+      "stall": 11,
+      "yield": 0,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    }
+  ],
+  "phasechecks": [
+    {
+      "pc": 704,
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P2, [R11+URZ], R10",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 1,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 800,
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P2, [R11+URZ], R10",
+      "stall": 2,
+      "yield": 1,
+      "wrbar": 0,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1424,
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P2, [R11+URZ], R10",
+      "stall": 2,
+      "yield": 1,
+      "wrbar": 1,
+      "rdbar": 0,
+      "wait": 1
+    },
+    {
+      "pc": 1456,
+      "asm": "@!P2 SYNCS.PHASECHK.TRANS64 P2, [R11+URZ], R10",
+      "stall": 2,
+      "yield": 1,
+      "wrbar": 1,
+      "rdbar": 7,
+      "wait": 0
+    }
+  ],
+  "limitation": "First span includes flag materialization and a global store. Blocking wait compiles its own extra fast check; full path is NOT native FA instruction-identical. Use first-result semantics, not total duration as native handoff cost."
+}

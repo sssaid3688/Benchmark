@@ -1,0 +1,30 @@
+{
+  "period": 900,
+  "status": "UNKNOWN",
+  "ports": true,
+  "ortools_version": "9.15.6755",
+  "parameters": {
+    "ready_check": 61,
+    "shuffle": 26,
+    "k32_service": 64,
+    "qk_completion_tail": 0,
+    "pv_completion_tail": 0,
+    "cross_role_handoff": 0,
+    "named_barrier_tail": 0,
+    "tmem_load_result": 0,
+    "stats_load_result": 0,
+    "store_wait_result": 0
+  },
+  "issue_instructions": 786,
+  "wall_seconds": 40.0606558,
+  "response": "CpSolverResponse summary:\nstatus: UNKNOWN\nobjective: 0\nbest_bound: 0\nintegers: 1578\nbooleans: 1402\nconflicts: 4640\nbranches: 20777\npropagations: 376057\ninteger_propagations: 25539762\nrestarts: 26\nlp_iterations: 0\nwalltime: 40.0607\nusertime: 40.0607\ndeterministic_time: 20.7981\ngap_integral: 0\n",
+  "scope": "One-tile-periodic schedules, each node within [-2T,3T] relative to MMA start",
+  "limitations": [
+    "One G0, G1, correction and MMA warp share an issue partition",
+    "A feasible schedule is not a proven minimum or a hardware prediction",
+    "Infeasibility is conditional on period-one and time-window assumptions",
+    "Hardware delays not identified independently remain zero",
+    "Throughput-based port initiation intervals are an additional assumption"
+  ],
+  "solve_kind": "feasibility_only_no_period_optimization"
+}

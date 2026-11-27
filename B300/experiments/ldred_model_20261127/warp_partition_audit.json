@@ -1,0 +1,623 @@
+{
+  "sha256": "d80bdb96bde15331eb8952dcdcce738d7ed8d9edb1bff6cd25127414f7cd35be",
+  "clocks": [
+    464,
+    1904
+  ],
+  "target_count": 64,
+  "backedges": [
+    [
+      832,
+      1888
+    ]
+  ],
+  "loop": [
+    {
+      "pc": 832,
+      "asm": "FFMA R22, R22, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 1
+    },
+    {
+      "pc": 848,
+      "asm": "FFMA R20, R20, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 864,
+      "asm": "FFMA R18, R18, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 880,
+      "asm": "FFMA R16, R16, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 896,
+      "asm": "FFMA R14, R14, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 912,
+      "asm": "FFMA R12, R12, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 928,
+      "asm": "FFMA R10, R10, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 944,
+      "asm": "FFMA R6, R6, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 960,
+      "asm": "FFMA R22, R22, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 976,
+      "asm": "FFMA R20, R20, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 992,
+      "asm": "FFMA R18, R18, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1008,
+      "asm": "FFMA R16, R16, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1024,
+      "asm": "FFMA R14, R14, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1040,
+      "asm": "FFMA R12, R12, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1056,
+      "asm": "FFMA R10, R10, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1072,
+      "asm": "FFMA R6, R6, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1088,
+      "asm": "FFMA R22, R22, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1104,
+      "asm": "FFMA R20, R20, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1120,
+      "asm": "FFMA R18, R18, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1136,
+      "asm": "FFMA R16, R16, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1152,
+      "asm": "FFMA R14, R14, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1168,
+      "asm": "FFMA R12, R12, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1184,
+      "asm": "FFMA R10, R10, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1200,
+      "asm": "FFMA R6, R6, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1216,
+      "asm": "FFMA R22, R22, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1232,
+      "asm": "FFMA R20, R20, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1248,
+      "asm": "FFMA R18, R18, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1264,
+      "asm": "FFMA R16, R16, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1280,
+      "asm": "FFMA R14, R14, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1296,
+      "asm": "FFMA R12, R12, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1312,
+      "asm": "FFMA R10, R10, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1328,
+      "asm": "FFMA R6, R6, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1344,
+      "asm": "UIADD3 UR4, UPT, UPT, UR4, 0x1, URZ",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1360,
+      "asm": "FFMA R22, R22, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1376,
+      "asm": "FFMA R20, R20, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1392,
+      "asm": "FFMA R18, R18, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1408,
+      "asm": "FFMA R16, R16, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1424,
+      "asm": "FFMA R14, R14, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1440,
+      "asm": "FFMA R12, R12, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1456,
+      "asm": "FFMA R10, R10, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1472,
+      "asm": "FFMA R6, R6, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1488,
+      "asm": "UISETP.NE.AND UP0, UPT, UR4, URZ, UPT",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1504,
+      "asm": "FFMA R22, R22, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1520,
+      "asm": "FFMA R20, R20, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1536,
+      "asm": "FFMA R18, R18, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1552,
+      "asm": "FFMA R16, R16, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1568,
+      "asm": "FFMA R14, R14, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1584,
+      "asm": "FFMA R12, R12, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1600,
+      "asm": "FFMA R10, R10, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1616,
+      "asm": "FFMA R6, R6, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1632,
+      "asm": "FFMA R22, R22, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1648,
+      "asm": "FFMA R20, R20, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1664,
+      "asm": "FFMA R18, R18, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1680,
+      "asm": "FFMA R16, R16, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1696,
+      "asm": "FFMA R14, R14, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1712,
+      "asm": "FFMA R12, R12, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1728,
+      "asm": "FFMA R10, R10, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1744,
+      "asm": "FFMA R6, R6, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1760,
+      "asm": "FFMA R22, R22, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1776,
+      "asm": "FFMA R20, R20, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1792,
+      "asm": "FFMA R18, R18, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1808,
+      "asm": "FFMA R16, R16, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1824,
+      "asm": "FFMA R14, R14, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1840,
+      "asm": "FFMA R12, R12, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1856,
+      "asm": "FFMA R10, R10, R8.reuse, R9.reuse",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1872,
+      "asm": "FFMA R6, R6, R8, R9",
+      "stall": 1,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    },
+    {
+      "pc": 1888,
+      "asm": "BRA.U UP0, 0x340",
+      "stall": 6,
+      "yield": 1,
+      "wrbar": 7,
+      "rdbar": 7,
+      "wait": 0
+    }
+  ],
+  "encoded_target_stalls": {
+    "1": 64
+  },
+  "interpretation": "Measures independent arithmetic streams sharing execution/issue resources; does not separately identify issue and FP32 ports"
+}

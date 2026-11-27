@@ -1,0 +1,11 @@
+{
+  "sha256": "84c35c6ecd0ee7c8edae93f11b0d4365a1ef314fe000952ab404a6ef4c4fe384",
+  "predicate_dependency_verified": true,
+  "first_check_pc": "0x2c0",
+  "predicate_consumer_pc": "0x2e0",
+  "predicate_wait_mask": 2,
+  "flag_store_pc": "0x2f0",
+  "middle_clock_pc": "0x300",
+  "middle_clock_wait_mask": 1,
+  "notes": "First PHASECHK writes barrier1; SEL waits bit1; STG reads flag; clock waits store read barrier0. Blocking wait adds its own fast PHASECHK at0x320 and retry at0x590/0x5b0; total path not identical to FA."
+}

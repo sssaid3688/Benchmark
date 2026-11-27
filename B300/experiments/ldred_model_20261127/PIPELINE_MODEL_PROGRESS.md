@@ -124,3 +124,44 @@ t(dst, k + iteration_distance) >= t(src, k) + cycles
 `softmax_phase_bound.py` 单独取 BAR(k) 返回到 BAR(k+1) 到齐之间的两个 softmax 组：557 条指令、570 条边，其他角色和未识别延迟均乐观省略。45 秒资源约束求解证明下界 **716 cycles**，并找到经逐边 / 资源非重叠检查的 **762 cycles 可行调度**；初始贪心调度为 855。
 
 762 仍不是已证明的最小周期。它小于现有整体 issue 下界 786，因此即使将这个零未知成本的子问题求到最优，也不能进一步抬高当前整体下界。后续应处理尚未校准的完整依赖与交接，而不是拿 855 或 762 当成理论串行瓶颈。当前仍没有证据证明实测已接近完整理论上限。
+
+
+## 调度分区竞争的独立验证
+
+`warp_partition_probe.cu` 的同一二进制仅通过运行时 mask 改变活动 warp。每个活动线程有 8 条独立 FP32 累加链，每轮共 64 条 FFMA；SASS 保留 64 条目标指令、一个循环回边，无循环内 spill。512 线程、179632 字节动态 shared，与 FA 的 CTA 大小及 shared 占用一致。128/512/2048 轮、正反顺序测量；所有线程的 8 个输出都精确检查，inactive 线程同样检查。
+
+| 活动 warp | 每轮组合周期斜率 |
+|---|---:|
+| 单个 0 / 4 / 8 / 12 | 76 |
+| 0 与 4、8、12 中任一个 | 134 |
+| 0 与其余任一个 | 约 76 |
+| 0、1、2、3 | 76 |
+| 0、4、8、12 或 1、5、9、13 | 269.08–270.32 |
+
+两个方向的配对斜率均为 134，R²=1；非同余配对除一项 75.99944 外均为 76。四个同余 warp 有少量调度波动，完整残差保留。记录的 physical warp ID 为 `[2,3,0,1,6,7,4,5,10,11,8,9,14,15,12,13]`，因此没有把 CTA 逻辑 warp ID 与硬件 warp ID 当作相同值。
+
+这支持逻辑 warp index 模 4 的共享资源分类，强化了 786-cycle 条件 issue 下界的依据；但该算术实验不能单独分离 issue 和 FP32 执行端口，也没有复制 native 的动态寄存器分配，故继续保留迁移假设。它不证明 issue 是真实最大瓶颈。
+
+## 首次 try_wait 不等于立即失败
+
+检查 native SASS 发现首次 PHASECHK 之外还有 out-of-line wait 路径，曾怀疑迟到的 producer 会让每个 tile 额外经过一次完整重试。新增 `gate_retry_probe.cu` 对首次 `try_wait` 的布尔结果进行物化，并在结果的 global store 之后读中间 clock；人工检查 SASS 的 predicate scoreboard、SEL、STG、clock 依赖，确认中间 clock 不能提前到结果之前。
+
+该探针的阻塞 wait 又被编译器增加了自己的 fast check，所以完整探针不是 native FA 的逐指令副本。只使用首次检查结果及其是否先于 producer 到达的证据，**不将完整探针时长作为 FA 的 handoff 参数**。
+
+| producer 预延迟 cycles | 首次结果（1/4/8 consumer warp） | 首次结果物化是否早于 arrive |
+|---:|---|---|
+| 已 ready | 全部 true | 不适用 |
+| 128 | 全部 true | 否 |
+| 512 | 全部 true | 否 |
+| 2048 | 全部 true | 否 |
+| 8192 | 全部 false | 是 |
+
+因此，在测试覆盖的短等待范围内，第一次 `try_wait` 自身阻塞并等到完成；不能给每次交接再固定加一轮“失败重试”。8192 配置出现约 7811–7824 cycles 的首次检查组合跨度，表明有超时分支，但该阈值不能视为所有时钟状态下固定的硬件 cycles。
+
+这与 NVIDIA 对 potentially blocking `mbarrier.try_wait` 的说明一致：可等到 phase 完成，也可受实现相关的等待期限影响提前返回。来源：[NVIDIA PTX ISA 9.2，mbarrier.test_wait / mbarrier.try_wait](https://docs.nvidia.com/cuda/pdf/ptx_isa_9.2.pdf)。15 配置所有时间戳顺序、各 lane 返回值及 ready 对照检查通过；原始结果见 `gate_retry_try0.summary.json`。
+
+## 闭合周期资源模型
+
+新增 `pipeline_modulo_solver.py` 将同一周期内所有指令的 issue 相位设为互异，并对 ALU/FP32/XU 端口建立跨周期边界的资源占用约束，避免有限窗口末端自由状态造成的解释歧义。它仍使用未知延迟为 0 的乐观参数，没有读取 FA 时间。
+
+在 T=1024 cycles 时找到逐边及跨周期资源检查通过的可行调度。求解器返回 `OPTIMAL` 是因为本次只求固定 T 的可行性，**不表示 1024 是最小周期**。T=786 的 50 秒和 T=900 的 40 秒均返回 UNKNOWN，不能解释为不可行，也不能用来抬高下界。当前只能说这个乐观周期模型有已证 786 的 issue 下界和 1024 的可行调度；这不是实际 GPU 的性能上下界。
