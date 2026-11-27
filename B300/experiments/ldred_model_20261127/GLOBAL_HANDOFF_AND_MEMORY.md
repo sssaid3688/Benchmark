@@ -2,6 +2,8 @@
 
 更新：2026-11-28。完整 FA 的紧理论上限仍未证明，当前接受的条件 issue 下界仍为 786 cycles。本文新增结果没有改变该数字。
 
+**后续状态更新：GPU 已经恢复，无需重启。** 本文下述等待恢复和 UTCBAR 尚未运行的段落是当时的记录；最新健康检查、已完成的 UTCBAR 数据和写回反例见 `RECOVERY_COMMIT_AND_STORE.md`。触发异常的 NCU 配置仍保持禁用。
+
 ## 单向交接：数据正确，但时间分辨率不足
 
 `global_handoff_probe.cu` 使用两个 CTA、每 CTA 512 线程、总 shared 179632 B。运行时选择 1/4/8 个 producer warp，以及本 CTA、对侧 CTA、两侧一起到达三种情况。producer 先写 shared payload，再通过与 FA 相同形式的 cluster arrival 通知 rank 0 的 consumer；consumer 检查全部参与者的数据与计数。每轮结束前 cluster 同步，避免跨轮覆盖。producer 的 globaltimer 经静态原生指令审计移至 arrival 紧前。

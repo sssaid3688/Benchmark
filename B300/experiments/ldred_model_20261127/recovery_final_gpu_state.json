@@ -1,0 +1,12 @@
+{
+  "time": 1795819430.8760495,
+  "gpu": "GPU-a3f3daca-9e84-5de8-3ff2-4ebafa87ffa6, 0 %, 0 MiB, 127.39 W, 120 MHz\n",
+  "apps": "",
+  "services": {
+    "nvidia-dcgm.service": "active",
+    "nvidia-persistenced.service": "active"
+  },
+  "reboot_performed": false,
+  "reboot_request_withdrawn": true,
+  "failed_globaltimer_profile_still_quarantined": true
+}

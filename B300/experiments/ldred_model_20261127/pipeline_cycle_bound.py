@@ -86,6 +86,8 @@ def build(parameters):
                 elif kind == 'rdbar':
                     if 'UTCQMMA' in origin['asm']:
                         latency = parameters.get('mma_operand_read', 0)
+                    elif origin['asm'].startswith('UTCBAR'):
+                        latency = parameters.get('commit_operand_read', 0)
                     elif 'UTCCP' in origin['asm']:
                         latency = parameters.get('cp_operand_read', 0)
                         # Each pair has mutually exclusive UP predicates.
@@ -319,6 +321,7 @@ if __name__ == '__main__':
     ap.add_argument('--store-wait-result', type=int, default=0)
     ap.add_argument('--mma-operand-read', type=int, default=0)
     ap.add_argument('--cp-operand-read', type=int, default=0)
+    ap.add_argument('--commit-operand-read', type=int, default=0)
     ap.add_argument('--output', default='pipeline_cycle_bound.json')
     args = ap.parse_args()
     parameters = dict(ready_check=61, shuffle=26, k32_service=64,
@@ -328,6 +331,7 @@ if __name__ == '__main__':
                       score_pair_result=args.score_pair_result,
                       mma_operand_read=args.mma_operand_read,
                       cp_operand_read=args.cp_operand_read,
+                      commit_operand_read=args.commit_operand_read,
                       store_wait_result=args.store_wait_result,
                       assume_immediate_named_join=args.legacy_immediate_named_join,
                       named_branch_gate=args.named_branch_gate,

@@ -1,0 +1,9 @@
+COMMAND ["/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_mma_commit_read_early"]
+{"ts":0,"commands":1,"consumers":1,"mode":2,"samples":1180,"min":3,"median":3,"p90":3,"max":3,"registers":24,"static_smem":24604,"dynamic_smem":155028}
+{"ts":0,"commands":2,"consumers":1,"mode":2,"samples":1180,"min":3,"median":3,"p90":3,"max":3,"registers":24,"static_smem":24604,"dynamic_smem":155028}
+{"ts":0,"commands":4,"consumers":1,"mode":2,"samples":1180,"min":3,"median":3,"p90":3,"max":3,"registers":24,"static_smem":24604,"dynamic_smem":155028}
+{"ts":0,"commands":8,"consumers":1,"mode":2,"samples":1180,"min":3,"median":3,"p90":3,"max":3,"registers":24,"static_smem":24604,"dynamic_smem":155028}
+{"ts":1,"commands":1,"consumers":1,"mode":2,"samples":1180,"min":3,"median":3,"p90":3,"max":3,"registers":24,"static_smem":8220,"dynamic_smem":171412}
+{"ts":1,"commands":2,"consumers":1,"mode":2,"samples":1180,"min":3,"median":3,"p90":3,"max":3,"registers":24,"static_smem":8220,"dynamic_smem":171412}
+{"ts":1,"commands":4,"consumers":1,"mode":2,"samples":1180,"min":3,"median":3,"p90":3,"max":3,"registers":24,"static_smem":8220,"dynamic_smem":171412}
+{"ts":1,"commands":8,"consumers":1,"mode":2,"samples":1180,"min":3,"median":3,"p90":3,"max":3,"registers":24,"static_smem":8220,"dynamic_smem":171412}

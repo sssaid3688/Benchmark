@@ -1,0 +1,40 @@
+{
+  "status": "static PASS; runtime required",
+  "changes": [
+    {
+      "function": "_Z14store_boundaryILi64EEvPjPmiii",
+      "start_pc": "0x930",
+      "store_pc": "0x940",
+      "fence_pc": "0x950",
+      "end_pc": "0x960",
+      "first_load_pc": "0x9b0",
+      "store_read_tag": 1,
+      "fence_tag": 0
+    },
+    {
+      "function": "_Z14store_boundaryILi16EEvPjPmiii",
+      "start_pc": "0x650",
+      "store_pc": "0x660",
+      "fence_pc": "0x670",
+      "end_pc": "0x680",
+      "first_load_pc": "0x6d0",
+      "store_read_tag": 1,
+      "fence_tag": 0
+    },
+    {
+      "function": "_Z14store_boundaryILi2EEvPjPmiii",
+      "start_pc": "0x570",
+      "store_pc": "0x580",
+      "fence_pc": "0x590",
+      "end_pc": "0x5a0",
+      "first_load_pc": "0x600",
+      "store_read_tag": 2,
+      "fence_tag": 0
+    }
+  ],
+  "parent_sha256": "041910448db33e4fd2dcc895d87c76df4520d25a78bc57ae2559743c8e5bd2de",
+  "early_sha256": "a866ecf20c7d745929a80b77a48e426083e03bc116f3abcee64c0e8cc9deafe4",
+  "wait_sha256": "28efe5395ac77943cdc4b1066056096047a9d7a3f48fe563d13e095ea844a39a",
+  "early_wait_differing_bits": 3,
+  "limits": "Common native-style store read tag is deliberately added in both arms. No instruction or data operand changes; pre-start tag wait excludes previous pending use from timing. Not a universal fence-latency claim."
+}

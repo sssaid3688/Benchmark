@@ -1,0 +1,51 @@
+{
+  "status": "runtime artifact audit; not NCU instrumentation",
+  "variants": {
+    "early": {
+      "binary_sha256": "02e065bc94b289f7da23a864cc596fc48e516c46567884c28517f10afcd0f8df",
+      "elf_inventory": "ELF file    1: mma_commit_read_probe.sm_103a.cubin\nELF file    2: mma_commit_read_probe.sm_103a.cubin\n",
+      "ptx_dump": "\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_commit_read_probe.cu \n\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_commit_read_probe.cu\n",
+      "has_embedded_ptx": false,
+      "result_file": "mma_commit_read_early_try0.results.json",
+      "all_8_runtime_configs_correct": true,
+      "module_kernel_names": [
+        [],
+        [
+          "_Z21mma_commit_read_probeILi128ELb1ELi8EEvPfPyPjiiih",
+          "_Z21mma_commit_read_probeILi128ELb1ELi4EEvPfPyPjiiih",
+          "_Z21mma_commit_read_probeILi128ELb1ELi2EEvPfPyPjiiih",
+          "_Z21mma_commit_read_probeILi128ELb1ELi1EEvPfPyPjiiih",
+          "_Z21mma_commit_read_probeILi128ELb0ELi8EEvPfPyPjiiih",
+          "_Z21mma_commit_read_probeILi128ELb0ELi4EEvPfPyPjiiih",
+          "_Z21mma_commit_read_probeILi128ELb0ELi2EEvPfPyPjiiih",
+          "_Z21mma_commit_read_probeILi128ELb0ELi1EEvPfPyPjiiih"
+        ]
+      ]
+    },
+    "wait": {
+      "binary_sha256": "6504835a201bc012f5815c13d08ddcbeba673991f8aefd44d75f210ab0d53630",
+      "elf_inventory": "ELF file    1: mma_commit_read_probe.sm_103a.cubin\nELF file    2: mma_commit_read_probe.sm_103a.cubin\n",
+      "ptx_dump": "\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_commit_read_probe.cu \n\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\nidentifier = /workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_commit_read_probe.cu\n",
+      "has_embedded_ptx": false,
+      "result_file": "mma_commit_read_wait_try0.results.json",
+      "all_8_runtime_configs_correct": true,
+      "module_kernel_names": [
+        [],
+        [
+          "_Z21mma_commit_read_probeILi128ELb1ELi8EEvPfPyPjiiih",
+          "_Z21mma_commit_read_probeILi128ELb1ELi4EEvPfPyPjiiih",
+          "_Z21mma_commit_read_probeILi128ELb1ELi2EEvPfPyPjiiih",
+          "_Z21mma_commit_read_probeILi128ELb1ELi1EEvPfPyPjiiih",
+          "_Z21mma_commit_read_probeILi128ELb0ELi8EEvPfPyPjiiih",
+          "_Z21mma_commit_read_probeILi128ELb0ELi4EEvPfPyPjiiih",
+          "_Z21mma_commit_read_probeILi128ELb0ELi2EEvPfPyPjiiih",
+          "_Z21mma_commit_read_probeILi128ELb0ELi1EEvPfPyPjiiih"
+        ]
+      ]
+    }
+  },
+  "full_fa_time_used": false,
+  "interpretation": "The exact hashed executable has native cubin and no PTX fallback; source clock and UTCBAR patch audit retained. Runtime output checks passed. No dynamic instruction-count/loaded-memory disassembly claim is made.",
+  "conditional_commit_read_cycles": 12,
+  "conditional_derivation": "13 clock-span cycles minus the audited 1-cycle start-clock to UTCBAR issue interval. Early-clock control span is 3. Read-tag release does not grow with 1/2/4/8 MMA commands in either SS or TS."
+}

@@ -1,0 +1,23 @@
+{
+  "time": 1795817819.0165575,
+  "source_sha256": "797a556accc115b510b94ad9b2b3c9361966aac1bc60e5c9aa726ee94517c7cf",
+  "build": [
+    "/usr/local/cuda-13.0/bin/nvcc",
+    "-std=c++17",
+    "-gencode",
+    "arch=compute_103a,code=sm_103a",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/cuda_health_check.cu",
+    "-o",
+    "/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_cuda_health_check"
+  ],
+  "scope": "256-byte memory health check; no user kernel, no performance sample",
+  "build_rc": 0,
+  "build_output": "",
+  "gpu_before": "100 %, 0 MiB\n",
+  "pid": 2244971,
+  "runtime_rc": 0,
+  "timeout": false,
+  "runtime_output": "device_count: 0 no error\ncount=1\nmalloc_256: 0 no error\nmemset_256: 0 no error\ncopy_back: 0 no error\nfree: 0 no error\nreset_own_runtime_context: 0 no error\nHEALTH_MEMORY_PASS\n",
+  "gpu_after": "44 %, 0 MiB, 184.93 W\n",
+  "compute_apps_after": ""
+}

@@ -1,0 +1,40 @@
+{
+  "status": "static PASS; runtime required",
+  "changes": [
+    {
+      "function": "_Z14store_boundaryILi64EEvPjPmiii",
+      "start_pc": "0x930",
+      "store_pc": "0x940",
+      "fence_pc": "0x950",
+      "end_pc": "0x960",
+      "fence_tag": 0,
+      "original_end_wait": 0,
+      "start_to_store_stall": 1
+    },
+    {
+      "function": "_Z14store_boundaryILi16EEvPjPmiii",
+      "start_pc": "0x650",
+      "store_pc": "0x660",
+      "fence_pc": "0x670",
+      "end_pc": "0x680",
+      "fence_tag": 0,
+      "original_end_wait": 0,
+      "start_to_store_stall": 1
+    },
+    {
+      "function": "_Z14store_boundaryILi2EEvPjPmiii",
+      "start_pc": "0x570",
+      "store_pc": "0x580",
+      "fence_pc": "0x590",
+      "end_pc": "0x5a0",
+      "fence_tag": 0,
+      "original_end_wait": 0,
+      "start_to_store_stall": 1
+    }
+  ],
+  "early_wait_differing_bits": 3,
+  "raw_sha256": "9d0556ff5687348d51724196ce2d311631025c69a777218061c16ce1f29e8602",
+  "early_sha256": "041910448db33e4fd2dcc895d87c76df4520d25a78bc57ae2559743c8e5bd2de",
+  "wait_sha256": "32ccab70d2657e26f0dae99b11b7fddfb3971546cfd1b76359bc13d249669f69",
+  "note": "For x16/x64 the early clock already waits on store operand reads because its destination aliases the source. Completion wait is the only arm difference."
+}

@@ -1,0 +1,8 @@
+device_count: 0 no error
+count=1
+malloc_256: 0 no error
+memset_256: 0 no error
+copy_back: 0 no error
+free: 0 no error
+reset_own_runtime_context: 0 no error
+HEALTH_MEMORY_PASS

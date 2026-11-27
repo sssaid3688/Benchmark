@@ -1,0 +1,367 @@
+{
+  "base_commit": "49aa1301119eaba1484f98a2d40d30c4d605773a",
+  "goal_complete": false,
+  "gpu_recovered_without_reboot": true,
+  "files": [
+    {
+      "name": "CONTINUATION.md",
+      "sha256": "9596047625949059183a9ff6d314ac1c89319e8d122ba1da898c6ec0db4bf4ef",
+      "bytes": 47148
+    },
+    {
+      "name": "GLOBAL_HANDOFF_AND_MEMORY.md",
+      "sha256": "aa516870a7b21e7ed39d1e07b0373da56a683d770c1fc10c2c316c3c9cb86e8f",
+      "bytes": 6082
+    },
+    {
+      "name": "RECOVERY_COMMIT_AND_STORE.md",
+      "sha256": "06f2db358d5631427c23ff33ca0c9aeaa275460391a57919108994c978ba35ec",
+      "bytes": 5899
+    },
+    {
+      "name": "THEORETICAL_CEILING.md",
+      "sha256": "1e9dbf2f5e572c451e5dd82cc56e00b42233aa982ec1d4f9e74307bc9eb8b6ee",
+      "bytes": 10540
+    },
+    {
+      "name": "ceiling_commit_read_runner.log",
+      "sha256": "aa43cd24a1ea1099d3da5764cf9078831b294e7410446a311d3ae2360e63d24c",
+      "bytes": 4846
+    },
+    {
+      "name": "ceiling_comparison.json",
+      "sha256": "e4a0332b38c87e030210bcb1706d6430e434ad7c7330e766efc785ce414096ce",
+      "bytes": 4845
+    },
+    {
+      "name": "ceiling_comparison.py",
+      "sha256": "1af03e0f792f780a46608619f25dbf9acec57779212e53c951d0dc451442fa06",
+      "bytes": 4300
+    },
+    {
+      "name": "check_commit_read_model.py",
+      "sha256": "516893c62468440d5adad3dad17eedf27b66cfe9ce86d2e3b9a52b9eed18ceb2",
+      "bytes": 1677
+    },
+    {
+      "name": "commit_read_model_check.json",
+      "sha256": "87ff2f7c6bb03f449a754719802cdc2b4425f1ccfe4389baf0b2479179070bdb",
+      "bytes": 879
+    },
+    {
+      "name": "cuda_health_check.cu",
+      "sha256": "797a556accc115b510b94ad9b2b3c9361966aac1bc60e5c9aa726ee94517c7cf",
+      "bytes": 765
+    },
+    {
+      "name": "cuda_health_check.json",
+      "sha256": "34ffe3248dd984093280b4a7ab6a97efa2c714ec4cebf0a8d00fcd03981118cf",
+      "bytes": 949
+    },
+    {
+      "name": "cuda_health_check.log",
+      "sha256": "07a1abd534f0b1ee41f87a2235d8d712a4aee9e7be0d376b4dcf70cf17e22e9a",
+      "bytes": 175
+    },
+    {
+      "name": "cuda_health_idle_followup.json",
+      "sha256": "3df1d5f0a6bbd0f73a3c46385c4289fcd8e3df8e69904e84a8fdfcacb3baeed4",
+      "bytes": 599
+    },
+    {
+      "name": "global_handoff_profile_quarantine.json",
+      "sha256": "3c972599f4295fb2df9dced9dc051cd8e8a62d03f0f730be301bb86e31bfccda",
+      "bytes": 1027
+    },
+    {
+      "name": "mma_commit_read_early_try0.log",
+      "sha256": "642ac88b18aa59af584e7855a06a45ea005f8aaab2240579bd4d1f22d5aafdb2",
+      "bytes": 1311
+    },
+    {
+      "name": "mma_commit_read_early_try0.results.json",
+      "sha256": "8d5a4497cc2d516cbc7ac528bba05dca8fddb6e39758e1e95472061a5b3775e8",
+      "bytes": 1838
+    },
+    {
+      "name": "mma_commit_read_early_try0.telemetry.jsonl",
+      "sha256": "8de2c0e05d1e03b894f5432d2b3c93249fc0af53bbbe325b371a0e6ae2e14b34",
+      "bytes": 293
+    },
+    {
+      "name": "mma_commit_read_runtime_artifact_audit.json",
+      "sha256": "7e5591681e233634af49f41f0ad10e7afa9a02e34a6aff300827a61bc581da67",
+      "bytes": 3578
+    },
+    {
+      "name": "mma_commit_read_wait_try0.log",
+      "sha256": "22e2cd0844aa0e1ac95913f424012170bff87a52990c9fe2f00c6afbff34de9a",
+      "bytes": 1342
+    },
+    {
+      "name": "mma_commit_read_wait_try0.results.json",
+      "sha256": "87315213cff26a716abcb60355166b820ff1ca569e69daaef686d67191da3b8b",
+      "bytes": 1870
+    },
+    {
+      "name": "mma_commit_read_wait_try0.telemetry.jsonl",
+      "sha256": "6b975fe4fd5f338ae5c1a72cd1ae7a2c872bb65157390e73bb6a89b99d433485",
+      "bytes": 315
+    },
+    {
+      "name": "pipeline_cycle_bound.py",
+      "sha256": "106092eef30e597bf633a7433cf7475dc376564569141f71bf3f673f6c457377",
+      "bytes": 16706
+    },
+    {
+      "name": "pipeline_cycle_commit_read.json",
+      "sha256": "9e0f4426caeb4554df8d6ecbce1d031b305091e9d7ebf8896a8e6918c942bb4d",
+      "bytes": 28978
+    },
+    {
+      "name": "pipeline_modulo_solver.py",
+      "sha256": "c7d94cf343252997c85198f2c5118080cf7059188e845c68a5e01cd3d197a6bd",
+      "bytes": 5808
+    },
+    {
+      "name": "prepare_tmem_store_boundary.py",
+      "sha256": "2a468405f386454e2a4adbc51fc89bbc9229a51af609822170f0ae623ed4f88d",
+      "bytes": 3977
+    },
+    {
+      "name": "prepare_tmem_store_tag2.py",
+      "sha256": "082b1e4e4f5657e2ea8ab1fa656d7cac571b35ac7c28fbe64d4c076019f238a8",
+      "bytes": 2919
+    },
+    {
+      "name": "prepare_tmem_store_tracked.py",
+      "sha256": "1970f63f956d193705756cbfdc83ed7273d9941d6270048dafda92eca8423dc3",
+      "bytes": 3237
+    },
+    {
+      "name": "recovery_commit_store_normalization_audit.json",
+      "sha256": "267b7c020ca893505167fa06e85ff5658a7633b7355aa99fecbf4d5be05dd1cb",
+      "bytes": 18912
+    },
+    {
+      "name": "recovery_commit_store_raw_manifest.json",
+      "sha256": "20347198e9f29d58678f908da88c90f7be8512a6cd7d94fddbfffbfbac1522d9",
+      "bytes": 10694
+    },
+    {
+      "name": "recovery_commit_store_validation.json",
+      "sha256": "a1bdba1503d822068e265bb1b0d01e44f01b1ca0f7df9edad53cb4fbeb5d3197",
+      "bytes": 407
+    },
+    {
+      "name": "recovery_final_gpu_state.json",
+      "sha256": "7a227c464365e77ffd6ac5144db821f8af597f622cff8f107179a259c394fec0",
+      "bytes": 355
+    },
+    {
+      "name": "run_tmem_store_boundary.py",
+      "sha256": "03338a808cb4361970a4ccc70a22f72b8086acd0c18e40e797feaa7beefe5b49",
+      "bytes": 895
+    },
+    {
+      "name": "run_tmem_store_tag2.py",
+      "sha256": "2e3deeb43297627fb867c74d08c6b4340c59197fcfa58352a5040fda16602155",
+      "bytes": 879
+    },
+    {
+      "name": "run_tmem_store_tracked.py",
+      "sha256": "213f2c8bcb07630d47e4694f7b15fa51decebef6d05da4be6e58580e5ec057ab",
+      "bytes": 891
+    },
+    {
+      "name": "store_boundary_clock_audit.json",
+      "sha256": "5b562e1a5f5d4748954b8c674fb7491b47a92bd1bd48b2198554bacfcc1ea1bb",
+      "bytes": 3999
+    },
+    {
+      "name": "tmem_store_boundary.cu",
+      "sha256": "2665902c7a02aab3cce09917841ae39900acfb9350e272792898f3ca740aafc6",
+      "bytes": 4843
+    },
+    {
+      "name": "tmem_store_boundary.sass",
+      "sha256": "012163168ba976be8a0f550bc6a7a0f381812138afa693f708a3ededa8a49fec",
+      "bytes": 232091
+    },
+    {
+      "name": "tmem_store_boundary_build.log",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    {
+      "name": "tmem_store_boundary_build_command.json",
+      "sha256": "08d44c7596e50833ca4cb185f073b02dc2962dfa0887e48aafc49e400d79235b",
+      "bytes": 547
+    },
+    {
+      "name": "tmem_store_boundary_early.sass",
+      "sha256": "15bc215108f3ff950c4b6a2233fc5ccb19c71bd1b9e886879d15ab3521fdc959",
+      "bytes": 232091
+    },
+    {
+      "name": "tmem_store_boundary_early_try0.log",
+      "sha256": "6febd2b9063c3a8bc242e0a5c176a25f5126cf84d64e0d0a0a4f91e36260d550",
+      "bytes": 2563
+    },
+    {
+      "name": "tmem_store_boundary_early_try0.results.json",
+      "sha256": "41fc97758ded2da3001c05151117e13d3af2873b7bb9d18d8e19e0f24bb36994",
+      "bytes": 3758
+    },
+    {
+      "name": "tmem_store_boundary_early_try0.telemetry.jsonl",
+      "sha256": "cd950836535bd6c47ec5416f1c443201f02617556ac9a8a7dfd064209bf5b689",
+      "bytes": 295
+    },
+    {
+      "name": "tmem_store_boundary_early_try1.log",
+      "sha256": "c36d61d3995d5d9feee775da3ec67fe97d55116f52ed65c34ef6e7b3cd8ea3cc",
+      "bytes": 2515
+    },
+    {
+      "name": "tmem_store_boundary_early_try1.results.json",
+      "sha256": "7c5a57295ba59a330869443c9d293e5130fac57aa96db1f6a992f9720df91da1",
+      "bytes": 3710
+    },
+    {
+      "name": "tmem_store_boundary_early_try1.telemetry.jsonl",
+      "sha256": "83ebbd2d6857c1c44a1fee0f37729399f15ec0aa32781e613e8f9465239ee27a",
+      "bytes": 295
+    },
+    {
+      "name": "tmem_store_boundary_patch_audit.json",
+      "sha256": "9240750d5293a782500d24875e418a853d8392542b0a6f38fc7914f9a80f4408",
+      "bytes": 1294
+    },
+    {
+      "name": "tmem_store_boundary_wait.sass",
+      "sha256": "3295494cf9b3a019e043ce4225f1be00f2f05fc32a666f7fce2b12d5446199a1",
+      "bytes": 232091
+    },
+    {
+      "name": "tmem_store_boundary_wait_try0.log",
+      "sha256": "6c92b325e283ca219d9fd358e1d9249601476b7b5192c25819c90d7dccc3c668",
+      "bytes": 2562
+    },
+    {
+      "name": "tmem_store_boundary_wait_try0.results.json",
+      "sha256": "4f25d2304ac4230fd4be02d234c1afc39ab88fda9b445030a7e7c19fcb289f46",
+      "bytes": 3758
+    },
+    {
+      "name": "tmem_store_boundary_wait_try0.telemetry.jsonl",
+      "sha256": "b904f0056641503d8fe6560acb21e8e8a3e520ec68e47574935c23e7860b18b5",
+      "bytes": 291
+    },
+    {
+      "name": "tmem_store_boundary_wait_try1.log",
+      "sha256": "31f83515aae6797232f4774431b8262f20300d240a8069e41ffbe739d712f94e",
+      "bytes": 2514
+    },
+    {
+      "name": "tmem_store_boundary_wait_try1.results.json",
+      "sha256": "7c5a57295ba59a330869443c9d293e5130fac57aa96db1f6a992f9720df91da1",
+      "bytes": 3710
+    },
+    {
+      "name": "tmem_store_boundary_wait_try1.telemetry.jsonl",
+      "sha256": "698a22e00dfd6af4d45dcfcc94169330ae0ab6280625b720fbe628b007add711",
+      "bytes": 295
+    },
+    {
+      "name": "tmem_store_tag2_early.sass",
+      "sha256": "0877f1d7e36f8eae6506313d20e07fc046bf2187568539441991313f77f72952",
+      "bytes": 232091
+    },
+    {
+      "name": "tmem_store_tag2_early_try0.log",
+      "sha256": "8fd014066e4cc47c50278c965b358a68a1ef59ccb82df5e9f3a3108f76310b28",
+      "bytes": 2511
+    },
+    {
+      "name": "tmem_store_tag2_early_try0.results.json",
+      "sha256": "7c5a57295ba59a330869443c9d293e5130fac57aa96db1f6a992f9720df91da1",
+      "bytes": 3710
+    },
+    {
+      "name": "tmem_store_tag2_early_try0.telemetry.jsonl",
+      "sha256": "3537267b38834fddffc1c33876396d8f81e025e0ed02f9db09e625a2bd535e83",
+      "bytes": 295
+    },
+    {
+      "name": "tmem_store_tag2_patch_audit.json",
+      "sha256": "4967793dd7813aa2c0a7d910b87e1805b6e57f141987d809311aecf44868d4cf",
+      "bytes": 1324
+    },
+    {
+      "name": "tmem_store_tag2_wait.sass",
+      "sha256": "c914f36dfa79e6d9db7218726a68ac03898d4b8039fedee26c2baf847ba4208e",
+      "bytes": 232091
+    },
+    {
+      "name": "tmem_store_tag2_wait_try0.log",
+      "sha256": "384ac0dd5c98e5a68707b984080012f37bd0aea89ba89bff4144ec7f03875ff3",
+      "bytes": 2510
+    },
+    {
+      "name": "tmem_store_tag2_wait_try0.results.json",
+      "sha256": "7c5a57295ba59a330869443c9d293e5130fac57aa96db1f6a992f9720df91da1",
+      "bytes": 3710
+    },
+    {
+      "name": "tmem_store_tag2_wait_try0.telemetry.jsonl",
+      "sha256": "0b68c4a8c331b809bb915678eb22980ab5c8c68b9d85a44021f3f5905ea36423",
+      "bytes": 296
+    },
+    {
+      "name": "tmem_store_tracked_early.sass",
+      "sha256": "e6e3f1814b39927d57ef3b3a6513c20e79c40c3672099d32d058dffe72ea0c48",
+      "bytes": 232091
+    },
+    {
+      "name": "tmem_store_tracked_early_try0.log",
+      "sha256": "7313d05e0e8d4c3cb6a14aa65208a18c496dbfda73367462d4265a6d38dcc215",
+      "bytes": 2514
+    },
+    {
+      "name": "tmem_store_tracked_early_try0.results.json",
+      "sha256": "7c5a57295ba59a330869443c9d293e5130fac57aa96db1f6a992f9720df91da1",
+      "bytes": 3710
+    },
+    {
+      "name": "tmem_store_tracked_early_try0.telemetry.jsonl",
+      "sha256": "32c18ab8fe19476dfad79720fba73b62931bc4383facfbc7e03d382d8dbcb6ff",
+      "bytes": 295
+    },
+    {
+      "name": "tmem_store_tracked_patch_audit.json",
+      "sha256": "a0d93a38b8dddaa366c29a20694eea47054257d1903de229ac5014ad04d8a791",
+      "bytes": 1344
+    },
+    {
+      "name": "tmem_store_tracked_wait.sass",
+      "sha256": "2c77fa8c308f26f37a901b7711c99217ee48b96ec4c347ffc932013f732412c1",
+      "bytes": 232091
+    },
+    {
+      "name": "tmem_store_tracked_wait_try0.log",
+      "sha256": "55d439139dce9f0ff04b2b18564b91054d382d9db26d5f11e04983c711fd9999",
+      "bytes": 2513
+    },
+    {
+      "name": "tmem_store_tracked_wait_try0.results.json",
+      "sha256": "7c5a57295ba59a330869443c9d293e5130fac57aa96db1f6a992f9720df91da1",
+      "bytes": 3710
+    },
+    {
+      "name": "tmem_store_tracked_wait_try0.telemetry.jsonl",
+      "sha256": "b7b6863ef7facc8bfd3ff23b75544d62058340f56b4a6bfe0a0f385eda2d010a",
+      "bytes": 296
+    }
+  ]
+}

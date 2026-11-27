@@ -4,7 +4,7 @@
 
 目前最大的已建立约束是 **786 cycles/稳态 KV tile 的条件 issue 下界**，高于 Tensor Core 的 512 cycles 和 MMA 控制串行链的 767 cycles。它约束当前代码最高达到同频稠密 FP8 峰值的 65.14%，但上限仍偏松；不能据此说“issue 就是实际最大瓶颈”，也不能说性能已接近完整理论极限。
 
-最新补充：前向 BRA.U 的独立实验支持一个额外迁移假设，使控制链条件界为 772；校正后的 softmax phase 条件下界为 779，均未超过 786。新增内存流量核对、单向 globaltimer 实验及 NCU 失败记录见 `GLOBAL_HANDOFF_AND_MEMORY.md`。GPU 当前需恢复后才能继续新的硬件实验；已有消融数据有效。
+最新补充：前向 BRA.U 的独立实验支持一个额外迁移假设，使控制链条件界为 772；校正后的 softmax phase 条件下界为 779，均未超过 786。新增 UTCBAR 读屏障参数 12 cycles 已加入，三条新边被已有依赖覆盖，循环界仍为 772。GPU 已经恢复，无需重启；失败的 NCU 配置保持禁用。写回 clock-only 探针未能确认完成边界，19-cycle 候选已撤出，未进入理论模型。详见 `RECOVERY_COMMIT_AND_STORE.md`。
 
 ## 1. 统计单位与适用代码
 
@@ -92,5 +92,6 @@ NCU source 导出中，correction 的 stats 首次检查失败率为 100%、O �
 - `pipeline_cycle_forward_branch.json`、`softmax_phase_forward_branch.json`：最新分支后继依赖与前向分支迁移假设下的结果。
 - `pipeline_cycle_deferred_relaxed.json`、`deferred_relaxation_check.json`：历史的 barrier 放松校验，最新模型已加入经独立验证的后继边。
 - `GLOBAL_HANDOFF_AND_MEMORY.md`：本轮新增证据、无效报告、恢复状态和未验证调度假设。
+- `RECOVERY_COMMIT_AND_STORE.md`、`pipeline_cycle_commit_read.json`：最新恢复状态、UTCBAR 校准及写回取时反例；GPU 故障与恢复的历史阶段需按时间区分。
 
 所有文件保存在本地 `C:\F\Project\BenchMark\B300\FA\ldred_model_20261127`。完整最大瓶颈与紧上限仍未证明，目标继续进行。

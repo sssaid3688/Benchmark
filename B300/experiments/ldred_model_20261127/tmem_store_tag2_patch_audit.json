@@ -1,0 +1,40 @@
+{
+  "status": "static PASS; runtime required",
+  "changes": [
+    {
+      "function": "_Z14store_boundaryILi64EEvPjPmiii",
+      "start_pc": "0x930",
+      "store_pc": "0x940",
+      "fence_pc": "0x950",
+      "end_pc": "0x960",
+      "first_load_pc": "0x9b0",
+      "store_read_tag": 1,
+      "fence_tag": 2
+    },
+    {
+      "function": "_Z14store_boundaryILi16EEvPjPmiii",
+      "start_pc": "0x650",
+      "store_pc": "0x660",
+      "fence_pc": "0x670",
+      "end_pc": "0x680",
+      "first_load_pc": "0x6d0",
+      "store_read_tag": 1,
+      "fence_tag": 2
+    },
+    {
+      "function": "_Z14store_boundaryILi2EEvPjPmiii",
+      "start_pc": "0x570",
+      "store_pc": "0x580",
+      "fence_pc": "0x590",
+      "end_pc": "0x5a0",
+      "first_load_pc": "0x600",
+      "store_read_tag": 3,
+      "fence_tag": 2
+    }
+  ],
+  "parent_sha256": "041910448db33e4fd2dcc895d87c76df4520d25a78bc57ae2559743c8e5bd2de",
+  "early_sha256": "53e9a5a342faee3c98c9212b5e369f71adcc6ac3fa22cac352aa90f6c104a48d",
+  "wait_sha256": "a0f5e16345aedd98f2bcb5b0a35cc16a9075999f0169690ae149be0d2b3316aa",
+  "early_wait_differing_bits": 3,
+  "note": "Fence tag remapped from 0 to native-style 2 in both arms; first readback wait retargeted and all introduced tags resolved before the start timestamp. Only end-clock wait differs between arms."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS for accepted UTCBAR change; store latency inference rejected",
+  "math_tests": {
+    "command": "python test_cycle_bound.py",
+    "tests": 4,
+    "result": "OK"
+  },
+  "named_branch_check": "PASS",
+  "commit_read_edge_check": "PASS; exactly three edges, recurrence unchanged at 772",
+  "gpu_recovered_without_reboot": true,
+  "accepted_store_parameter": null,
+  "goal_complete": false
+}

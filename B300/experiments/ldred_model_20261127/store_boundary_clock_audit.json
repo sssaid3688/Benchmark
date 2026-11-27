@@ -1,0 +1,99 @@
+{
+  "status": "runtime data checks PASS; store completion latency inference REJECTED",
+  "variants": {
+    "tmem_store_boundary_early": {
+      "binary_sha256": "041910448db33e4fd2dcc895d87c76df4520d25a78bc57ae2559743c8e5bd2de",
+      "module_kernel_names": [
+        [],
+        [
+          "_Z14store_boundaryILi64EEvPjPmiii",
+          "_Z14store_boundaryILi16EEvPjPmiii",
+          "_Z14store_boundaryILi2EEvPjPmiii"
+        ]
+      ],
+      "has_embedded_ptx": false,
+      "all_18_configs_full_element_checks_passed": true,
+      "clock_span_min_median_p90_max": 3,
+      "result_file": "tmem_store_boundary_early_try1.results.json"
+    },
+    "tmem_store_boundary_wait": {
+      "binary_sha256": "32ccab70d2657e26f0dae99b11b7fddfb3971546cfd1b76359bc13d249669f69",
+      "module_kernel_names": [
+        [],
+        [
+          "_Z14store_boundaryILi64EEvPjPmiii",
+          "_Z14store_boundaryILi16EEvPjPmiii",
+          "_Z14store_boundaryILi2EEvPjPmiii"
+        ]
+      ],
+      "has_embedded_ptx": false,
+      "all_18_configs_full_element_checks_passed": true,
+      "clock_span_min_median_p90_max": 3,
+      "result_file": "tmem_store_boundary_wait_try1.results.json"
+    },
+    "tmem_store_tracked_early": {
+      "binary_sha256": "a866ecf20c7d745929a80b77a48e426083e03bc116f3abcee64c0e8cc9deafe4",
+      "module_kernel_names": [
+        [],
+        [
+          "_Z14store_boundaryILi64EEvPjPmiii",
+          "_Z14store_boundaryILi16EEvPjPmiii",
+          "_Z14store_boundaryILi2EEvPjPmiii"
+        ]
+      ],
+      "has_embedded_ptx": false,
+      "all_18_configs_full_element_checks_passed": true,
+      "clock_span_min_median_p90_max": 3,
+      "result_file": "tmem_store_tracked_early_try0.results.json"
+    },
+    "tmem_store_tracked_wait": {
+      "binary_sha256": "28efe5395ac77943cdc4b1066056096047a9d7a3f48fe563d13e095ea844a39a",
+      "module_kernel_names": [
+        [],
+        [
+          "_Z14store_boundaryILi64EEvPjPmiii",
+          "_Z14store_boundaryILi16EEvPjPmiii",
+          "_Z14store_boundaryILi2EEvPjPmiii"
+        ]
+      ],
+      "has_embedded_ptx": false,
+      "all_18_configs_full_element_checks_passed": true,
+      "clock_span_min_median_p90_max": 3,
+      "result_file": "tmem_store_tracked_wait_try0.results.json"
+    },
+    "tmem_store_tag2_early": {
+      "binary_sha256": "53e9a5a342faee3c98c9212b5e369f71adcc6ac3fa22cac352aa90f6c104a48d",
+      "module_kernel_names": [
+        [],
+        [
+          "_Z14store_boundaryILi64EEvPjPmiii",
+          "_Z14store_boundaryILi16EEvPjPmiii",
+          "_Z14store_boundaryILi2EEvPjPmiii"
+        ]
+      ],
+      "has_embedded_ptx": false,
+      "all_18_configs_full_element_checks_passed": true,
+      "clock_span_min_median_p90_max": 3,
+      "result_file": "tmem_store_tag2_early_try0.results.json"
+    },
+    "tmem_store_tag2_wait": {
+      "binary_sha256": "a0f5e16345aedd98f2bcb5b0a35cc16a9075999f0169690ae149be0d2b3316aa",
+      "module_kernel_names": [
+        [],
+        [
+          "_Z14store_boundaryILi64EEvPjPmiii",
+          "_Z14store_boundaryILi16EEvPjPmiii",
+          "_Z14store_boundaryILi2EEvPjPmiii"
+        ]
+      ],
+      "has_embedded_ptx": false,
+      "all_18_configs_full_element_checks_passed": true,
+      "clock_span_min_median_p90_max": 3,
+      "result_file": "tmem_store_tag2_wait_try0.results.json"
+    }
+  },
+  "accepted_store_parameter": null,
+  "full_fa_time_used": false,
+  "reason": "The aggregate-only prototype end-clock aliased STTM source registers, producing 17/20 (x16) and 41/44 (x64) spans. With full element checks the end-clock no longer aliases, and even explicit store read tags plus fence-tag remapping retain 3-cycle spans. A wait mask on CS2R alone is not established as a universal store completion boundary. No 19/43-cycle parameter is accepted.",
+  "next_possible_test": "A native-style memory/barrier consumer after the fence, with full data checks; direct clock-only measurements are insufficient. Do not revive failed NCU globaltimer replay."
+}

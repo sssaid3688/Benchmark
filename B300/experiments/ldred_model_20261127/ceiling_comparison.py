@@ -9,6 +9,7 @@ p=Path(__file__).resolve().parent
 issue=json.loads((p/'issue_resource_bound.json').read_text())
 recurrence=json.loads((p/'pipeline_cycle_named_branch.json').read_text())
 forward=json.loads((p/'pipeline_cycle_forward_branch.json').read_text())
+commit_read=json.loads((p/'pipeline_cycle_commit_read.json').read_text())
 phase=json.loads((p/'softmax_phase_forward_branch.json').read_text())
 sm_count=148
 flops_per_sm_tile=4*128*128*128
@@ -16,7 +17,7 @@ dense_flops_per_sm_cycle=16384
 tensor_cycles=flops_per_sm_tile/dense_flops_per_sm_cycle
 period=max(issue['conditional_mod4_mapping_issue_cycles_at_least'],
            recurrence['recurrence_cycles'],forward['recurrence_cycles'],
-           phase['conditional_lower_bound'],tensor_cycles)
+           commit_read['recurrence_cycles'],phase['conditional_lower_bound'],tensor_cycles)
 fraction=tensor_cycles/period
 nominal=4.5*fraction
 def peak_at_mhz(mhz):return sm_count*flops_per_sm_tile/period*mhz*1e6/1e15
@@ -28,11 +29,14 @@ model={
     'score_ex2_resource_cycles':128*128*(26/32)/32,
     'controller_recurrence_bound_cycles':recurrence['recurrence_cycles'],
     'forward_branch_conditional_recurrence_cycles':forward['recurrence_cycles'],
+    'commit_read_conditional_recurrence_cycles':commit_read['recurrence_cycles'],
+    'commit_operand_read_cycles':commit_read['parameters']['commit_operand_read'],
     'post_branch_phase_conditional_lower_bound':phase['conditional_lower_bound'],
     'branch_transfer_note':'10-cycle forward-uniform lower constraint extrapolates local measured targets; backward/P branches unchanged',
     'independent_recurrence_parameters':recurrence['parameters'],
     'mapping_independent_issue_cycles':issue['mapping_independent_issue_cycles_at_least'],
-    'conditional_issue_bound_cycles':period,
+    'conditional_issue_bound_cycles':issue['conditional_mod4_mapping_issue_cycles_at_least'],
+    'conditional_combined_bound_cycles':period,
     'same_clock_dense_peak_fraction_at_most':fraction,
     'nominal_4_5_pflops_normalized_ceiling':nominal,
     'ceiling_at_2032_mhz_pflops':peak_at_mhz(2032),

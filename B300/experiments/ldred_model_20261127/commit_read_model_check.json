@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "added_edges": [
+    {
+      "src": "mma:2df0",
+      "dst": "mma:2e20",
+      "lag": 0,
+      "cycles": 12,
+      "reason": "scoreboard_result:UTCBAR.2CTA.MULTICAST"
+    },
+    {
+      "src": "mma:2df0",
+      "dst": "mma:2f90",
+      "lag": 0,
+      "cycles": 12,
+      "reason": "scoreboard_result:UTCBAR.2CTA.MULTICAST"
+    },
+    {
+      "src": "mma:34f0",
+      "dst": "mma:2880",
+      "lag": 1,
+      "cycles": 12,
+      "reason": "scoreboard_result:UTCBAR.2CTA.MULTICAST"
+    }
+  ],
+  "before_cycles": 772,
+  "after_cycles": 772,
+  "full_fa_time_used": false,
+  "artifact_audit_sha256": "7e5591681e233634af49f41f0ad10e7afa9a02e34a6aff300827a61bc581da67",
+  "interpretation": "UTCBAR read release does not strengthen the existing recurrence: other dependencies already hide it. No TMEM store/fence parameter accepted from the new clock probes."
+}
