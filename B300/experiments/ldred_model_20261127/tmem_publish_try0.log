@@ -1,0 +1,2 @@
+COMMAND ["/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_tmem_publish"]
+CUDA an illegal memory access was encountered

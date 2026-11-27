@@ -1,0 +1,22 @@
+{
+  "reference_sha256": "d6e75e24755835bef2f01845dd186ef3aa91f337dc90ba88daf16d9dc9e7b336",
+  "variants": [
+    {
+      "gap": 3,
+      "sha256": "fc18021db1aa7a28f280f7041f34603084f4e97b9751a935f820e8ef76f4c0a0",
+      "changed_byte_offsets": [
+        640221
+      ]
+    },
+    {
+      "gap": 11,
+      "sha256": "be2ae08da4a22d7f44f0a1e6b50c19b742cd6906c24aea46f4bbe3f357e37676",
+      "changed_byte_offsets": [
+        640221
+      ]
+    }
+  ],
+  "only_change": "Start CS2R stall field; preserved prior slot interval unchanged",
+  "minimum_gap": 3,
+  "reason": "Prior data VIADD remains at least 7 cycles before STTM; pointer IMAD remains at least 9 before STG; no clock GPR use before STG"
+}

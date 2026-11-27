@@ -1,0 +1,44 @@
+{
+  "only_change": "start CS2R stall field",
+  "minimum_gap": 3,
+  "producer_data_min_gap": 7,
+  "producer_pointer_min_gap": 9,
+  "variants": [
+    {
+      "base": "tmem_publish_boundary",
+      "name": "tmem_publish_gap3",
+      "gap": 3,
+      "sha256": "fc18021db1aa7a28f280f7041f34603084f4e97b9751a935f820e8ef76f4c0a0",
+      "changed_byte_offsets": [
+        640221
+      ]
+    },
+    {
+      "base": "tmem_publish_boundary",
+      "name": "tmem_publish_gap11",
+      "gap": 11,
+      "sha256": "be2ae08da4a22d7f44f0a1e6b50c19b742cd6906c24aea46f4bbe3f357e37676",
+      "changed_byte_offsets": [
+        640221
+      ]
+    },
+    {
+      "base": "tmem_publish_native_path",
+      "name": "tmem_publish_native_path_gap3",
+      "gap": 3,
+      "sha256": "f1609dbbebf1478541b007da395014db2fce8b2771ea571e71fe47052014746d",
+      "changed_byte_offsets": [
+        640221
+      ]
+    },
+    {
+      "base": "tmem_publish_native_path",
+      "name": "tmem_publish_native_path_gap11",
+      "gap": 11,
+      "sha256": "a27c5dd52fa2fd0b47e38894053afbaac4980a0c2d898bef4bf82da7a81d0ed4",
+      "changed_byte_offsets": [
+        640221
+      ]
+    }
+  ]
+}

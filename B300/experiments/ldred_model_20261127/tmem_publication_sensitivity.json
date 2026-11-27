@@ -1,0 +1,129 @@
+{
+  "status": "Sensitivity only; no new accepted parameter or FA timing input",
+  "rows": [
+    {
+      "hypothetical_publication": 0,
+      "recurrence": 772.0,
+      "reasons": [
+        "encoded_issue_delay",
+        "forward_uniform_taken_branch",
+        "scoreboard_result:@!UP1",
+        "scoreboard_result:@UP1",
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT",
+        "scoreboard_result:UTCQMMA.2CTA"
+      ]
+    },
+    {
+      "hypothetical_publication": 38,
+      "recurrence": 772.0,
+      "reasons": [
+        "encoded_issue_delay",
+        "forward_uniform_taken_branch",
+        "scoreboard_result:@!UP1",
+        "scoreboard_result:@UP1",
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT",
+        "scoreboard_result:UTCQMMA.2CTA"
+      ]
+    },
+    {
+      "hypothetical_publication": 66,
+      "recurrence": 772.0,
+      "reasons": [
+        "encoded_issue_delay",
+        "forward_uniform_taken_branch",
+        "scoreboard_result:@!UP1",
+        "scoreboard_result:@UP1",
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT",
+        "scoreboard_result:UTCQMMA.2CTA"
+      ]
+    },
+    {
+      "hypothetical_publication": 75,
+      "recurrence": 772.0,
+      "reasons": [
+        "encoded_issue_delay",
+        "forward_uniform_taken_branch",
+        "scoreboard_result:@!UP1",
+        "scoreboard_result:@UP1",
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT",
+        "scoreboard_result:UTCQMMA.2CTA"
+      ]
+    },
+    {
+      "hypothetical_publication": 85,
+      "recurrence": 772.0,
+      "reasons": [
+        "encoded_issue_delay",
+        "forward_uniform_taken_branch",
+        "scoreboard_result:@!UP1",
+        "scoreboard_result:@UP1",
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT",
+        "scoreboard_result:UTCQMMA.2CTA"
+      ]
+    },
+    {
+      "hypothetical_publication": 100,
+      "recurrence": 772.0,
+      "reasons": [
+        "encoded_issue_delay",
+        "forward_uniform_taken_branch",
+        "scoreboard_result:@!UP1",
+        "scoreboard_result:@UP1",
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT",
+        "scoreboard_result:UTCQMMA.2CTA"
+      ]
+    },
+    {
+      "hypothetical_publication": 128,
+      "recurrence": 772.0,
+      "reasons": [
+        "encoded_issue_delay",
+        "forward_uniform_taken_branch",
+        "scoreboard_result:@!UP1",
+        "scoreboard_result:@UP1",
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT",
+        "scoreboard_result:UTCQMMA.2CTA"
+      ]
+    },
+    {
+      "hypothetical_publication": 192,
+      "recurrence": 772.0,
+      "reasons": [
+        "encoded_issue_delay",
+        "forward_uniform_taken_branch",
+        "scoreboard_result:@!UP1",
+        "scoreboard_result:@UP1",
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT",
+        "scoreboard_result:UTCQMMA.2CTA"
+      ]
+    },
+    {
+      "hypothetical_publication": 256,
+      "recurrence": 772.0,
+      "reasons": [
+        "encoded_issue_delay",
+        "forward_uniform_taken_branch",
+        "scoreboard_result:@!UP1",
+        "scoreboard_result:@UP1",
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT",
+        "scoreboard_result:UTCQMMA.2CTA"
+      ]
+    },
+    {
+      "hypothetical_publication": 384,
+      "recurrence": 827.0,
+      "reasons": [
+        "HYPOTHETICAL_local_P_publication",
+        "QK_to_S_wait_return",
+        "encoded_issue_delay",
+        "forward_uniform_taken_branch",
+        "mma_command_precedes_service",
+        "scoreboard_result:@!UP1",
+        "scoreboard_result:SYNCS.PHASECHK.TRANS64.TRYWAIT",
+        "scoreboard_result:UTCQMMA.2CTA",
+        "tensor_backend_service",
+        "two_score_loads_complete"
+      ]
+    }
+  ]
+}

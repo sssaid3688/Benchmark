@@ -6,6 +6,8 @@
 
 最新补充：前向 BRA.U 的独立实验支持一个额外迁移假设，使控制链条件界为 772；校正后的 softmax phase 条件下界为 779，均未超过 786。新增 UTCBAR 读屏障参数 12 cycles 已加入，三条新边被已有依赖覆盖，循环界仍为 772。GPU 已经恢复，无需重启；失败的 NCU 配置保持禁用。写回 clock-only 探针未能确认完成边界，19-cycle 候选已撤出，未进入理论模型。详见 `RECOVERY_COMMIT_AND_STORE.md`。
 
+新增写回发布链实验：54 个有效配置全部数据正确，原生首次失败分支计数为 0。单 producer 的局部 `STTM.x16 → wait::st → arrival → consumer wait branch` 组合值为 75 cycles，不能当作纯 store 延迟或多 CTA 通用参数。敏感性扫描中，加入这个量级的假设边仍未超过 772-cycle 控制循环；整体 786 条件界保持不变。详见 `TMEM_PUBLICATION_CHAIN.md`。
+
 ## 1. 统计单位与适用代码
 
 参考 FAG 文档的“指令工作量除以资源吞吐”方法，再加入循环依赖。FAG 原文提取在 `reference_extract/BenchMark性能分析报告_二阶段.txt` 第 604 行起。旧 FA 文档从性能反推的 1428 cycles **没有作为参数使用**。

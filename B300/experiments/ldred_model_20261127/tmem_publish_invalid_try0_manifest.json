@@ -1,0 +1,22 @@
+{
+  "status": "INVALID; no model input",
+  "reason": [
+    "Consumer warp12 reads rows owned by other warps when producers>1",
+    "Clock rotation removed seven cycles between ISETP and predicated pointer LDC; predicate dependency not preserved"
+  ],
+  "files": {
+    "prepare_tmem_publish.py": "0daf18b7048f7386cd45ae2953529aecd44313a06458a863baabb22c5c6de405",
+    "run_tmem_publish.py": "72c2357a6ebe4d539debbe69a1abc84af9533f397189995cf27fb3950a0ce713",
+    "tmem_publish_boundary": "ad87f3b77f6d46aa58a897c4da40c0d57499972ef540fef9a16c5ccf4d36370f",
+    "tmem_publish_boundary.sass": "e70e6013b8f2d6be910ec1c11ece913ffe80534e568048f746267a2e8d9f84d3",
+    "tmem_publish_build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tmem_publish_build_command.json": "16522db71c0f4a51041fa8b598c2d1d57cab04e747cfd50fda742f73d6522b50",
+    "tmem_publish_handoff": "f22c6cf324f91f9ac34bd318f895cba81cdef378f0bb0d4ec9ad823cf3820bf6",
+    "tmem_publish_handoff.cu": "03d15a6367c4f8cfb4103b7a23e87dfd45479e8e77dbbcd790a2aa24dca309c7",
+    "tmem_publish_handoff.sass": "dd668ca53c5346dff2ceb9372a9d7a597ebabc52c42f159cdef68b0e66de7e11",
+    "tmem_publish_patch_audit.json": "c1af644bd5e6cc39899feb580c453c098b06d28e6ee1e443e163fed629e8452b",
+    "tmem_publish_try0.log": "3c54a971585236ad5ddf05fa01ae7b31b223d377628c2bd918fca4a8c6fef10e",
+    "tmem_publish_try0.telemetry.jsonl": "7320e6ac245723bf4de9770bf29fd54a882107c78880ac4f638469aafc184b57"
+  },
+  "archive_sha256": "38e31a275ad7ae84c8e5388b199a26463962cb87723196082155072be29f2493"
+}

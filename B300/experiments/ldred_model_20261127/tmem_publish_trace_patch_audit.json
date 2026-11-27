@@ -1,0 +1,32 @@
+{
+  "status": "static PASS; runtime and endpoint interpretation required",
+  "function": "_Z15publish_handoffPmPjS0_iii",
+  "original_sha256": "21678eec9f9ee7e2e4566d3a4c47b34844ff191430c9740d28171102903e6401",
+  "patched_sha256": "78685ebd583eb8965db56a3eb498a21dbd779e2fed08dff6f8470fe8d480f0e1",
+  "old_clock_pc": "0x12c0",
+  "start_pc": "0x1410",
+  "store_pc": "0x1420",
+  "fence_pc": "0x1430",
+  "arrival_pc": "0x1440",
+  "start_to_store_stall": 9,
+  "consumer_clock_pc": "0x10f0",
+  "all_non_clock_instruction_order_preserved": true,
+  "has_embedded_ptx": false,
+  "preserved_old_interval": {
+    "pc": "0x12b0",
+    "old_stall": 2,
+    "new_stall": 11
+  },
+  "producer_sequence": [
+    "STTM.x16 tmem[UR4], R4",
+    "FENCE.VIEW.ASYNC.T",
+    "SYNCS.ARRIVE.TRANS64.RED.A1T0 RZ, [R32+URZ], RZ"
+  ],
+  "consumer_exit_note": "Consumer wait success paths and encoded exit overhead must be audited for this exact binary; no pure latency inferred.",
+  "limitations": [
+    "Only same-CTA local publication measured; peer rank1 remains outside timing",
+    "1/4/8 producer warps, one consumer warp12",
+    "No store/fence pure latency is extracted",
+    "No NCU source instrumentation"
+  ]
+}

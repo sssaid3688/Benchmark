@@ -1,0 +1,7 @@
+{
+  "source_empty_flag_status": "Optimized away by compiler; entire instruction sequence identical to baseline, no runtime inference",
+  "ptx_retry_counter_status": "All 9 configs pass, but compiler changed wait lowering and timing; counter is PTX timeout, not native first-fallback branch",
+  "ptx_retry_one_producer_spans": 129,
+  "replacement": "Native first-fallback branch marker independently checks all 27 configurations with zero marker counts",
+  "production_model_unchanged": true
+}

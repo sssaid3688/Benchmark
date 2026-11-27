@@ -1,0 +1,17 @@
+{
+  "status": "static PASS; runtime expects all consumer counters zero",
+  "original_sha256": "d6e75e24755835bef2f01845dd186ef3aa91f337dc90ba88daf16d9dc9e7b336",
+  "patched_sha256": "800dd67bd0b7d06fad687071c5a6c6375dc41d2349801f032fb97e2f251e4fec",
+  "changed_pcs": [
+    "0x1070",
+    "0x43d0",
+    "0x43e0"
+  ],
+  "marker_register": "R31",
+  "marker_scope": "native first false branch; not merely PTX try_wait timeout",
+  "direct_success_path_unchanged": true,
+  "limitations": [
+    "If fallback is taken its timing changes; no fallback-arm timing may be used",
+    "Host correctness check rejects any nonzero consumer counter"
+  ]
+}
