@@ -2215,8 +2215,12 @@ struct Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8 {
     Tensor tScS_P = tScS_full.compose(make_layout(make_shape(_128{}, tilePlikeFP32)));
 
     // Each thread owns a single row.
-    #if defined CUTE_ARCH_TCGEN05_TMEM_STAT_ENABLED
+    #if defined(CUTE_ARCH_TCGEN05_TMEM_STAT_ENABLED) && !defined(MXFP8_DISABLE_LDRED)
       using TMEM_LOAD = SM100_TMEM_LOAD_STAT_32dp32b32x;
+    #elif defined(MXFP8_DISABLE_LDRED) && !defined(MXFP8_PLAIN_LOAD64)
+      // Matched-granularity control: the same two x32 loads, without reduction.
+      // The existing four-accumulator register max below consumes all 64 values.
+      using TMEM_LOAD = SM100_TMEM_LOAD_32dp32b32x;
     #else
       // [MXFP8 N128 M3b] split-N: each group reads only its 64-col score half.
       // Use the 64-wide TMEM-load atom so the whole half lands in ONE tcgen05.ld
@@ -2471,7 +2475,7 @@ struct Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8 {
     // Reused to derive the P amax as exp2(scale*(blk_max-row_max)) on the idle SFU.
     float blk_max_score[2] = { -INFINITY, -INFINITY };
 #endif
-    #if defined CUTE_ARCH_TCGEN05_TMEM_STAT_ENABLED
+    #if defined(CUTE_ARCH_TCGEN05_TMEM_STAT_ENABLED) && !defined(MXFP8_DISABLE_LDRED)
       // The hardware reduction sees the original scores, before masking.
       if (!need_apply_mask) {
         float curr_max = tiled_tmem_load.get_max();

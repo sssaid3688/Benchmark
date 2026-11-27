@@ -272,6 +272,26 @@ if(NOT WIN32 AND (NOT (CMAKE_CXX_COMPILER_ID MATCHES "Clang")) AND (CUTLASS_NVCC
     )
     target_compile_options(${OP6_FA4_MUFU_NO_E2RSF_TARGET} PRIVATE $<$<COMPILE_LANGUAGE:CUDA>:-lineinfo>)
 
+    # Valid LD.RED ablation. Same corrected pipeline, tile, MUFU policy and flags.
+    foreach(LDRED_ARM IN ITEMS ldred32 load32_max load64_max)
+      set(LDRED_TARGET b300_fa_${LDRED_ARM})
+      cutlass_add_executable(${LDRED_TARGET} b200_blackwell_fmha.cu)
+      target_link_libraries(${LDRED_TARGET} PRIVATE CUTLASS cutlass_tools_util_includes cuda nvidia-ml)
+      target_include_directories(${LDRED_TARGET} PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
+      target_compile_definitions(${LDRED_TARGET} PRIVATE
+        ${OP6_FA4_MUFU_NO_E2RSF_DEFS}
+        MXFP8_FA4_MUFU_SPLIT MXFP8_FA4_MUFU_BEGIN_PAIR=4
+        MXFP8_FA4_MUFU_END_PAIR=28 MXFP8_FA4_MUFU_PERIOD=4 MXFP8_FA4_MUFU_SLOT=0
+        MXFP8_NVML_ENERGY MXFP8_AB_OUTPUT_DIGEST)
+      if(NOT LDRED_ARM STREQUAL "ldred32")
+        target_compile_definitions(${LDRED_TARGET} PRIVATE MXFP8_DISABLE_LDRED)
+      endif()
+      if(LDRED_ARM STREQUAL "load64_max")
+        target_compile_definitions(${LDRED_TARGET} PRIVATE MXFP8_PLAIN_LOAD64)
+      endif()
+      target_compile_options(${LDRED_TARGET} PRIVATE $<$<COMPILE_LANGUAGE:CUDA>:-lineinfo>)
+    endforeach()
+
     # WITH-EXP (full softmax, exp kept) + stage each SF to TMEM ONCE then reuse.
     # Isolates the pure per-tile UTCCP staging cost on the real (exp-present) baseline.
     set(WITHEXP_SFINCE_TARGET op6static2sm_no_e2rsf_fa4mufu_sfonce_b200_blackwell_fmha_${PREC})

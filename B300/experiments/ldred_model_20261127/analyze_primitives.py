@@ -1,0 +1,39 @@
+#!/usr/bin/env python3
+"""Fit independently calibrated cycle slopes; expose residuals and intercepts."""
+from collections import defaultdict
+import json
+from pathlib import Path
+import sys
+
+def fit(x,y):
+    xm=sum(x)/len(x);ym=sum(y)/len(y)
+    slope=sum((a-xm)*(b-ym) for a,b in zip(x,y))/sum((a-xm)**2 for a in x)
+    intercept=ym-slope*xm
+    pred=[intercept+slope*a for a in x]
+    ss=sum((b-ym)**2 for b in y)
+    residual=[b-p for b,p in zip(y,pred)]
+    return {'slope':slope,'intercept':intercept,'r_squared':1-sum(r*r for r in residual)/ss if ss else 1,
+            'residual_cycles':residual,'adjacent_slopes':[(y[i+1]-y[i])/(x[i+1]-x[i]) for i in range(len(x)-1)]}
+
+if __name__=='__main__':
+    path=Path(sys.argv[1]);groups=defaultdict(list)
+    for line in path.read_text().splitlines():
+        if not line.startswith('{'):continue
+        row=json.loads(line)
+        if 'iterations' not in row:continue
+        key=(row.get('op',str(row.get('mode'))),row.get('ilp',1),row['warps'])
+        groups[key].append(row)
+    results=[]
+    for (op,ilp,warps),data in sorted(groups.items()):
+        data.sort(key=lambda r:r['iterations'])
+        x=[r['iterations']*r.get('unroll',1) for r in data]
+        r=fit(x,[r['min_cycles'] for r in data])
+        r.update(op=op,ilp=ilp,warps=warps)
+        r['lane_target_ops_per_sm_cycle']=warps*32*ilp/r['slope']
+        r['cycles_per_serial_chain_operation']=r['slope']/ilp
+        # With ILP>1 this last quantity is issue interval per chain operation,
+        # NOT the dependency latency of one instruction.
+        r['median_fit']=fit(x,[v['median_cycles'] for v in data])
+        results.append(r)
+    path.with_suffix('.fit.json').write_text(json.dumps(results,indent=2))
+    print(json.dumps(results,indent=2))

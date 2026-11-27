@@ -1,0 +1,13 @@
+__pycache__/
+*.log
+*.jsonl
+*.sass
+*.ptx
+*.resources
+*.sqlite
+*.nsys-rep
+*.ncu-rep
+primitive_microbench
+tmem_microbench
+ncu_metric_catalog.txt
+experiment.patch

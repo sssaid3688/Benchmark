@@ -1536,6 +1536,23 @@ struct FwdRunner {
     }
 #endif
 
+#if defined(MXFP8_AB_OUTPUT_DIGEST)
+    if (std::getenv("FA_OUTPUT_DIGEST")) {
+      auto digest_buffer = [](auto const& buffer, char const* label) {
+        size_t bytes = buffer.size() * sizeof(*buffer.get());
+        std::vector<unsigned char> host(bytes);
+        cudaError_t err = cudaMemcpy(host.data(), buffer.get(), bytes, cudaMemcpyDeviceToHost);
+        if (err != cudaSuccess) { std::cerr << "Digest copy failed" << std::endl; std::exit(2); }
+        uint64_t hash = 14695981039346656037ull;
+        for (unsigned char b : host) { hash ^= b; hash *= 1099511628211ull; }
+        std::cout << "[OUTPUT_DIGEST] " << label << " bytes=" << bytes << " fnv1a=" << hash << std::endl;
+      };
+      // --benchmark=false (default) uses one buffer; all controls get identical seeds.
+      digest_buffer(buffers[0]->block_O, "O");
+      digest_buffer(buffers[0]->block_LSE, "LSE");
+    }
+#endif
+
     // Measure elapsed runtime
     float runtime_ms = 0;
     result = cudaEventElapsedTime(&runtime_ms, events[0], events[1]);
