@@ -29,10 +29,15 @@ if __name__=='__main__':
         x=[r['iterations']*r.get('unroll',1) for r in data]
         r=fit(x,[r['min_cycles'] for r in data])
         r.update(op=op,ilp=ilp,warps=warps)
-        r['lane_target_ops_per_sm_cycle']=warps*32*ilp/r['slope']
-        r['cycles_per_serial_chain_operation']=r['slope']/ilp
-        # With ILP>1 this last quantity is issue interval per chain operation,
-        # NOT the dependency latency of one instruction.
+        if 'mode' in data[0]:
+            r['interpretation']='TMEM load + optional max + SHFL/address/control chain; not isolated load latency'
+            r['cycles_per_load_max_address_iteration']=r['slope']
+        else:
+            r['lane_target_instructions_per_sm_cycle']=warps*32*ilp/r['slope']
+            r['cycles_per_target_instruction_aggregate']=r['slope']/ilp
+            r['interpretation']='serial dependency chain' if ilp==1 else 'ILP issue interval; not dependency latency'
+            if op=='CVT2':r['interpretation']+='; includes two LOP3 feedback operations per conversion'
+        r['input_points']=data
         r['median_fit']=fit(x,[v['median_cycles'] for v in data])
         results.append(r)
     path.with_suffix('.fit.json').write_text(json.dumps(results,indent=2))

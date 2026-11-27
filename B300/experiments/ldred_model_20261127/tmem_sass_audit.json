@@ -1,0 +1,135 @@
+{
+  "cubin_sha256": "5db3c3d33fbe33eb5b500dca216360df0c78bc2d5a0d30a0fb3be5872130fff6",
+  "host_sha256": "2a5b83454745f540b5b5e70e5b21ecf1beacd5d79c4ea03cf654b17b75016464",
+  "kernels": [
+    {
+      "mode": 4,
+      "kernel": "_Z10tmem_chainILi4EEvPjPmij",
+      "load_instructions": [
+        "LDTM.x32 R4, tmem[UR5]"
+      ],
+      "loop_range": [
+        "0xd50",
+        "0xef0"
+      ],
+      "loop_counts": {
+        "R2UR": 1,
+        "UIADD3": 1,
+        "UISETP.NE.AND": 1,
+        "LDTM.x32": 1,
+        "NOP": 1,
+        "FMNMX3.FTZ": 17,
+        "FMNMX.FTZ": 1,
+        "LOP3.LUT": 1,
+        "SHFL.IDX": 1,
+        "IADD3": 1,
+        "BRA.U": 1
+      },
+      "two_clocks": true,
+      "single_rolled_loop": true
+    },
+    {
+      "mode": 3,
+      "kernel": "_Z10tmem_chainILi3EEvPjPmij",
+      "load_instructions": [
+        "LDTM.STAT.x32.MAX.F32 R41, R4, tmem[UR5]"
+      ],
+      "loop_range": [
+        "0xd50",
+        "0xdd0"
+      ],
+      "loop_counts": {
+        "R2UR": 1,
+        "UIADD3": 1,
+        "UISETP.NE.AND": 1,
+        "LDTM.STAT.x32.MAX.F32": 1,
+        "NOP": 1,
+        "LOP3.LUT": 1,
+        "SHFL.IDX": 1,
+        "IADD3": 1,
+        "BRA.U": 1
+      },
+      "two_clocks": true,
+      "single_rolled_loop": true
+    },
+    {
+      "mode": 2,
+      "kernel": "_Z10tmem_chainILi2EEvPjPmij",
+      "load_instructions": [
+        "LDTM.x64 R4, tmem[UR5]"
+      ],
+      "loop_range": [
+        "0xd50",
+        "0xff0"
+      ],
+      "loop_counts": {
+        "R2UR": 1,
+        "UIADD3": 1,
+        "UISETP.NE.AND": 1,
+        "LDTM.x64": 1,
+        "NOP": 1,
+        "FMNMX3.FTZ": 33,
+        "FMNMX.FTZ": 1,
+        "LOP3.LUT": 1,
+        "SHFL.IDX": 1,
+        "IADD3": 1,
+        "BRA.U": 1
+      },
+      "two_clocks": true,
+      "single_rolled_loop": true
+    },
+    {
+      "mode": 1,
+      "kernel": "_Z10tmem_chainILi1EEvPjPmij",
+      "load_instructions": [
+        "LDTM.x32 R4, tmem[UR5]",
+        "LDTM.x32 R36, tmem[UR5+0x20]"
+      ],
+      "loop_range": [
+        "0xd50",
+        "0x1000"
+      ],
+      "loop_counts": {
+        "R2UR": 1,
+        "UIADD3": 1,
+        "UISETP.NE.AND": 1,
+        "LDTM.x32": 2,
+        "NOP": 1,
+        "FMNMX3.FTZ": 33,
+        "FMNMX.FTZ": 1,
+        "LOP3.LUT": 1,
+        "SHFL.IDX": 1,
+        "IADD3": 1,
+        "BRA.U": 1
+      },
+      "two_clocks": true,
+      "single_rolled_loop": true
+    },
+    {
+      "mode": 0,
+      "kernel": "_Z10tmem_chainILi0EEvPjPmij",
+      "load_instructions": [
+        "LDTM.STAT.x32.MAX.F32 R2, R4, tmem[UR5]",
+        "LDTM.STAT.x32.MAX.F32 R3, R36, tmem[UR8+0x20]"
+      ],
+      "loop_range": [
+        "0xd50",
+        "0xe00"
+      ],
+      "loop_counts": {
+        "R2UR": 2,
+        "UIADD3": 1,
+        "UISETP.NE.AND": 1,
+        "LDTM.STAT.x32.MAX.F32": 2,
+        "NOP": 1,
+        "FMNMX.FTZ": 1,
+        "LOP3.LUT": 1,
+        "SHFL.IDX": 1,
+        "IADD3": 1,
+        "BRA.U": 1
+      },
+      "two_clocks": true,
+      "single_rolled_loop": true
+    }
+  ]
+}

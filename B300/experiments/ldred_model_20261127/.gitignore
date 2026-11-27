@@ -3,6 +3,7 @@ __pycache__/
 *.jsonl
 *.sass
 *.ptx
+*.cubin
 *.resources
 *.sqlite
 *.nsys-rep
@@ -11,3 +12,4 @@ primitive_microbench
 tmem_microbench
 ncu_metric_catalog.txt
 experiment.patch
+unmasked_schedule.txt

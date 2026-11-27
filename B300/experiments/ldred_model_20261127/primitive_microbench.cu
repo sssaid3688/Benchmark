@@ -6,6 +6,7 @@
 #include <cstdint>
 #include <cstdio>
 #include <cstdlib>
+#include <cstring>
 #include <vector>
 
 static void ck(cudaError_t e) { if(e!=cudaSuccess){fprintf(stderr,"%s\n",cudaGetErrorString(e));exit(1);} }
@@ -85,7 +86,7 @@ template<Op O,int ILP> void run(const char* name,uint64_t* in,uint64_t* out,uint
     }
   }
 }
-int main(){
+int main(int argc,char** argv){
   cudaDeviceProp p{};ck(cudaGetDeviceProperties(&p,0));
   int clock_khz=0;ck(cudaDeviceGetAttribute(&clock_khz,cudaDevAttrClockRate,0));
   printf("{\"gpu\":\"%s\",\"sm\":%d,\"cc\":\"%d.%d\",\"clock_khz\":%d}\n",p.name,p.multiProcessorCount,p.major,p.minor,clock_khz);
@@ -94,6 +95,18 @@ int main(){
   std::vector<uint64_t> host(bytes/8);
   for(size_t i=0;i<host.size();i++) host[i]=0x3f0000013f000001ull+uint64_t(i&255);
   ck(cudaMemcpy(in,host.data(),bytes,cudaMemcpyHostToDevice));
+  if(argc==2 && std::strcmp(argv[1],"--ncu-suite")==0){
+    // One launch per operation, same ILP/warp/iteration counts. The counters
+    // reveal which execution pipes are shared (especially EX2 vs FP8 CVT).
+    // NCU replay timing is deliberately excluded from parameter fitting.
+#define NCU_TEST(OP) arithmetic<OP,8><<<1,256>>>(in,out,cyc,64);ck(cudaGetLastError());ck(cudaDeviceSynchronize())
+    NCU_TEST(EX2);NCU_TEST(FMAX3);NCU_TEST(FFMA);NCU_TEST(FFMA2);NCU_TEST(FADD2);NCU_TEST(CVT2);
+#undef NCU_TEST
+    ck(cudaMemcpy(host.data(),out,bytes,cudaMemcpyDeviceToHost));
+    uint64_t digest=0;for(auto x:host)digest^=x;
+    printf("{\"ncu_suite_sink_xor\":%llu}\n",(unsigned long long)digest);
+    ck(cudaFree(in));ck(cudaFree(out));ck(cudaFree(cyc));return 0;
+  }
 #define TEST(OP) run<OP,1>(#OP,in,out,cyc);run<OP,8>(#OP,in,out,cyc)
   TEST(EX2);TEST(FMAX3);TEST(FFMA);TEST(FFMA2);TEST(FADD2);TEST(CVT2);
   ck(cudaMemcpy(host.data(),out,bytes,cudaMemcpyDeviceToHost));

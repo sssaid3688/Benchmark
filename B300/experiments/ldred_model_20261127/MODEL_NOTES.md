@@ -114,6 +114,16 @@ model_time = waves * (ceil(SK/128)*T_period + T_prologue_epilogue) / f_SM
 
 两组实验都保留输出到 HBM，并需在运行后验证线性、指令数量与结果。它们是推导参数的独立标定，不能把完整 FA 或完整 softmax 的实测 cycles 重新命名为理论 cycles。
 
+### TMEM 微基准的编译干扰修正
+
+最终 SASS 检查发现：仅用 CUDA `#pragma unroll 1` 时，PTX 虽已含 statement-scope `nounroll`，ptxas 13.0 仍将两种 LD.RED 依赖循环展开四次，普通 load 循环保持一次。直接作差会夹带不同的循环控制成本，因此该构建不用于参数标定。
+
+`build_tmem.py` 改用 PTX module-scope `.pragma "nounroll"`，正常保留 O3 优化，生成 cubin，再由 CUDA Driver API 显式加载。`tmem_sass_audit.json` 已核验五种模式都只有一个回边、一个迭代体、两次 clock 读取；目标 load 都处于计时区间内。主机端逐线程检查最终加载数据和 max，错误立即退出。模块级 pragma 的含义来自 [NVIDIA PTX 规范](https://docs.nvidia.com/cuda/pdf/ptx_isa_9.0.pdf) 第 12.1 节。
+
+普通 x32/x64 的 64 元素四累加器 max 微基准每迭代为 33 条 FMNMX3.FTZ + 1 条 FMNMX.FTZ，ld.red32 为 1 条 FMNMX.FTZ 合并两个 max。两次 ld.red32 的地址搬运比普通 x32 多一条 R2UR；这是已记录的编译调度差异，不能把两者原始周期差全部归因于 max 指令。单次 x32 的配对控制没有这项差异。
+
+分析输出区分：ILP=1 的依赖链、ILP=8 的发射间隔、含整数反馈的 FP8 转换链、含 SHFL/地址/循环控制的 TMEM 链。后两种不会直接命名为单条转换或 load 的纯延迟。
+
 ## 一手资料
 
 - [NVIDIA Blackwell Ultra datasheet，技术规格及 sparse/dense 脚注，第 5 页](https://dam-cdn.nvd.orangelogic.com/AssetLink/1k0p832eq8r5ca0u5383ie5o4tp3bst1.pdf)
