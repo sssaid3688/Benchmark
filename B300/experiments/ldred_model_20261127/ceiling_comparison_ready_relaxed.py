@@ -21,6 +21,21 @@ for r in fresh['rounds']:
     proof=json.loads(b)
     assert proof['parameters']['ready_check']==0 and not proof['previous_resource_cuts_reused']
     assert proof['all_new_threshold_work_witnesses_verified']
+extension=json.loads((p/'pipeline_ready_relaxed_extension_summary.json').read_text())
+closure_audit=json.loads((p/'pipeline_ready_relaxed_fixed_point_audit.json').read_text())
+assert extension['selected_operator_fixed_point'] and closure_audit['selected_operator_fixed_point']
+assert not extension['full_FA_timing_used'] and not closure_audit['full_FA_timing_used']
+assert not extension['new_hardware_parameter'] and not closure_audit['new_hardware_parameter']
+assert closure_audit['parameters']==fresh['parameters']
+assert closure_audit['maximum_excess_cycles']==0
+assert closure_audit['conditional_recurrence_exact']==extension['selected_graph_exact']
+assert sha((p/extension['parent_summary']['name']).read_bytes())==extension['parent_summary']['sha256']
+for r in extension['records']:
+    b=(p/r['file']).read_bytes();assert sha(b)==r['sha256']
+    proof=json.loads(b)
+    assert proof['parameters']==fresh['parameters'] and not proof['previous_resource_cuts_reused']
+    assert proof['all_new_threshold_work_witnesses_verified']
+assert closure_audit['source']==dict(name=extension['records'][-1]['file'],sha256=extension['records'][-1]['sha256'])
 grid=json.loads((p/'mma_grid_scale_summary.json').read_text())
 sustained=json.loads((p/'mma_grid_sustained_summary.json').read_text())
 assert grid['full_device_148_distinct_SM_checks'] and sustained['all_148_SM_checks_passed']
@@ -28,7 +43,7 @@ assert grid['ordinary_launches']==642 and sustained['ordinary_launches']==80
 assert not grid['new_FA_parameters'] and not sustained['new_FA_parameters']
 assert grid['no_full_FA_timing_inputs'] and sustained['no_full_FA_timing_inputs']
 flops_per_sm_tile=4*128**3;sm_count=148;tensor_cycles=flops_per_sm_tile/16384
-period=max(fresh['selected_graph_cycles'],issue['conditional_mod4_mapping_issue_cycles_at_least'],tensor_cycles)
+period=max(extension['selected_graph_cycles'],issue['conditional_mod4_mapping_issue_cycles_at_least'],tensor_cycles)
 assert period==fresh['combined_bound_cycles']
 fraction=tensor_cycles/period;nominal=4.5*fraction
 def peak_at_mhz(mhz):return sm_count*flops_per_sm_tile/period*mhz*1e6/1e15
@@ -42,10 +57,14 @@ model=dict(
     ready_check_cycles_used=0,ready_check_status='unknown;0 is an optimistic relaxation, not an accepted measured latency',
     withdrawn_ready_check_cycles=61,prospective38_cycle_model_accepted=False,
     independent_recurrence_parameters=fresh['parameters'],
-    fresh_resource_window_graph_exact=fresh['selected_graph_exact'],
-    fresh_resource_window_graph_cycles=fresh['selected_graph_cycles'],
-    fresh_resource_window_rounds=len(fresh['rounds']),
-    fresh_resource_window_fixed_point=fresh['selected_operator_fixed_point'],
+    fresh_resource_window_graph_exact=extension['selected_graph_exact'],
+    fresh_resource_window_graph_cycles=extension['selected_graph_cycles'],
+    fresh_resource_window_rounds=len(fresh['rounds'])+len(extension['records']),
+    fresh_resource_window_fixed_point=extension['selected_operator_fixed_point'],
+    fresh_resource_window_independent_audit=dict(windows=closure_audit['windows_verified'],
+        resource_windows=closure_audit['resource_windows_verified'],
+        maximum_excess_cycles=closure_audit['maximum_excess_cycles'],
+        full_hardware_bottleneck_proven=False),
     old61_dependent_constraints_reused=False,
     conditional_combined_bound_cycles=period,same_clock_dense_peak_fraction_at_most=fraction,
     nominal_4_5_pflops_normalized_ceiling=nominal,ceiling_at_2032_mhz_pflops=peak_at_mhz(2032),
@@ -61,7 +80,8 @@ model=dict(
                  'The strongest established constraint is not proved to be the actual dominant hardware bottleneck.'],
     finite_shape_note='Asymptotic steady-state ceiling; NoMask aligned kernel not covered.',
     source_sha256={n:sha((p/n).read_bytes()) for n in ['pipeline_ready_relaxed_summary.json','ready_check_retraction.json',
-                       'ready_wait_unroll_summary.json','native_register_dependency_ready_relaxed.json','issue_resource_bound.json']})
+                       'ready_wait_unroll_summary.json','native_register_dependency_ready_relaxed.json','issue_resource_bound.json',
+                       'pipeline_ready_relaxed_extension_summary.json','pipeline_ready_relaxed_fixed_point_audit.json']})
 
 # Complete FA measurements are comparison-only and are opened after model construction.
 observed=json.loads((p/'ablation_summary.json').read_text());comparison=[]

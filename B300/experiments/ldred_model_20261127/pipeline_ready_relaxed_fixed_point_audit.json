@@ -1,0 +1,52 @@
+{
+  "status": "PASS independent ready-relaxed dense-threshold fixed-point and exact recurrence verification",
+  "source": {
+    "name": "pipeline_ready_relaxed_round4.json",
+    "sha256": "af3b34f034ea1850a2e955a27746d7230493b223a1846bc4544c4a05ec070ca1"
+  },
+  "parameters": {
+    "ready_check": 0,
+    "shuffle": 26,
+    "k32_service": 64,
+    "qk_completion_tail": 134,
+    "pv_completion_tail": 102,
+    "cross_role_handoff": 0,
+    "named_barrier_tail": 0,
+    "tmem_load_result": 28,
+    "stats_load_result": 11,
+    "score_pair_result": 46,
+    "mma_operand_read": 15,
+    "cp_operand_read": 12,
+    "store_wait_result": 0,
+    "assume_immediate_named_join": false,
+    "named_branch_gate": true,
+    "forward_uniform_branch_issue": 10,
+    "local_role_handoff": 38,
+    "commit_operand_read": 12,
+    "ex2_result": 14
+  },
+  "anchors": 131,
+  "layers": 3,
+  "windows_verified": 35192,
+  "resource_windows_verified": {
+    "issue": 35132,
+    "alu": 31978,
+    "packed_max_shared": 32012,
+    "fp32": 31377,
+    "xu": 30976
+  },
+  "maximum_excess_cycles": 0,
+  "verification_sha256": "c69c9786e8a9874d95c70abcdcc52ce7b34df5f39def86a51874a4c4a8d48139",
+  "selected_operator_fixed_point": true,
+  "conditional_recurrence_exact": "2197/3",
+  "conditional_recurrence_cycles": 732.3333333333334,
+  "full_FA_timing_used": false,
+  "new_hardware_parameter": false,
+  "full_hardware_bottleneck_proven": false,
+  "self_tests": "PASS 100 randomized exhaustive threshold comparisons",
+  "wall_seconds": 310.46073839999735,
+  "source_sha256": {
+    "audit_ready_relaxed_fixed_point.py": "0076c06cc5a0a77bc322e85a93f95b7c98b034ea107499947706f9b1321b608d",
+    "audit_closure_fixed_point.py": "7100e39d96d325a1b1dcfac993054d856553b23e389b04740ed69d85945f81e0"
+  }
+}

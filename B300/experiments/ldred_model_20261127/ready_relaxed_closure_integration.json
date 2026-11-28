@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "numerical_bound_unchanged": true,
+  "performance_sources_unchanged": {
+    "ablation_summary.json": "881cb7dece8d1edb75e7283325d2e60b4d7350fc57becf2ded9d08a3b1e443e5",
+    "performance.json": "a5cd33b6bf5a67b024203f9918be4b7bc831aa71da2739e82aa5245f62d084dc",
+    "fixed_clock_summary.json": "d4fa1cddcafe3731d0012628d28b11d61d0c1c993d56411cebd802d9cc1e4eeb"
+  },
+  "raw_archive": "ready_relaxed_closure_raw.zip",
+  "raw_sha256": "27d636c25085361f49c3695e616edf5f25ee535da2c39ab35127de2b1774e058",
+  "selected_window_fixed_point": true,
+  "actual_bottleneck_proven": false,
+  "full_FA_used_only_for_comparison": true
+}

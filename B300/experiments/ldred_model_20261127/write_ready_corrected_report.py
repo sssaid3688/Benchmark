@@ -47,10 +47,10 @@ A：两条 LD.RED x32。B：两条普通 load x32，再显式计算相同 max。
 | Tensor Core 服务 |512|工作量÷稠密FP8容量|
 | score EX2 主体服务 |416|26/32使用EX2；不等于整个softmax|
 | controller已约束的顺序/读取等待 |533|470编码间隔＋49 MMA读等待＋14 copy读等待；ready额外延迟放松为0，此项未加分支迁移|
-| 两轮重新推导的依赖＋资源窗口图 |2197/3 = 732.333|39612条新约束的工作量和循环证书已核验；未声明闭包固定点|
+| 四轮重新推导的依赖＋资源窗口图 |2197/3 = 732.333|39710条新约束已核验；第四轮无新约束，独立算法确认所选131锚点、三层窗口闭包固定点|
 | 最忙SMSP发射工作量 |**786**|G0 284＋G1 273＋correction 23＋MMA 206；沿用已说明的模4共享分组条件|
 
-这些项取最大值，不能相加。当前最强已建立约束是发射工作量；**尚不能把它称为真实硬件的唯一或实际最大瓶颈**。696个已校准浮点寄存器使用关系的复核没有发现漏掉的约束；这不覆盖RF端口/仲裁或所有未校准指令。
+资源窗口闭包在第四轮达到固定点，独立算法检查全部35192个窗口后通过。这只证明所选约束生成方法已收敛，不证明实际硬件可按该周期调度；详见 [READY_RELAXED_FIXED_POINT.md](READY_RELAXED_FIXED_POINT.md)。\n\n这些项取最大值，不能相加。当前最强已建立约束是发射工作量；**尚不能把它称为真实硬件的唯一或实际最大瓶颈**。696个已校准浮点寄存器使用关系的复核没有发现漏掉的约束；这不覆盖RF端口/仲裁或所有未校准指令。
 
 ## 4. 算力上限与实测比较
 
@@ -75,7 +75,7 @@ A：两条 LD.RED x32。B：两条普通 load x32，再显式计算相同 max。
 
 仍需独立分离原生单检查的结果等待、混合执行/读取排队及调度约束，再判断实际最大瓶颈。固定往返时间不能直接加入既有TC completion tail；旧往返敏感性结果依赖61的图，只供历史比较。禁止把完整FA时延反推为模型参数。
 
-当前入口为 `ceiling_comparison.py`（调用 `ceiling_comparison_ready_relaxed.py`），先构建理论，再读取FA实测作比较；输出为 `ceiling_comparison.json`。新证明在 `pipeline_ready_relaxed_round1/2.json` 和 `pipeline_ready_relaxed_summary.json`。`controller_bound.py/json` 同步采用ready=0。原始实验、失败构建、全部输出和散列见校准纠错报告。
+当前入口为 `ceiling_comparison.py`（调用 `ceiling_comparison_ready_relaxed.py`），先构建理论，再读取FA实测作比较；输出为 `ceiling_comparison.json`。新证明在 `pipeline_ready_relaxed_round1`至`round4.json`、`pipeline_ready_relaxed_summary.json`、`pipeline_ready_relaxed_extension_summary.json`及独立复核`pipeline_ready_relaxed_fixed_point_audit.json`。`controller_bound.py/json` 同步采用ready=0。原始实验、失败构建、全部输出和散列见校准纠错报告。
 
 主目标继续进行，完整最大瓶颈和紧上限尚未证明。
 '''

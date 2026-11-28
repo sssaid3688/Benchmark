@@ -34,8 +34,20 @@
     },
     "fresh_resource_window_graph_exact": "2197/3",
     "fresh_resource_window_graph_cycles": 732.3333333333334,
-    "fresh_resource_window_rounds": 2,
-    "fresh_resource_window_fixed_point": false,
+    "fresh_resource_window_rounds": 4,
+    "fresh_resource_window_fixed_point": true,
+    "fresh_resource_window_independent_audit": {
+      "windows": 35192,
+      "resource_windows": {
+        "issue": 35132,
+        "alu": 31978,
+        "packed_max_shared": 32012,
+        "fp32": 31377,
+        "xu": 30976
+      },
+      "maximum_excess_cycles": 0,
+      "full_hardware_bottleneck_proven": false
+    },
     "old61_dependent_constraints_reused": false,
     "conditional_combined_bound_cycles": 786,
     "same_clock_dense_peak_fraction_at_most": 0.6513994910941476,
@@ -74,7 +86,9 @@
       "ready_check_retraction.json": "94e27c27159dabe948a1beeb005cecc7c2a381fe3715483e3262f77236d4b707",
       "ready_wait_unroll_summary.json": "93a52e15863cddc55df1ee688ac25b88023077230510bea3fa1dd055d706a199",
       "native_register_dependency_ready_relaxed.json": "70abee32c9bf750a5ed46f6e6abfcb67a7ef57f33534b5021fb3241152c73b10",
-      "issue_resource_bound.json": "fc61cccf94edc4c7a2f4a4988f70dae7e67ad710dacddcebdaf1471a85695ca8"
+      "issue_resource_bound.json": "fc61cccf94edc4c7a2f4a4988f70dae7e67ad710dacddcebdaf1471a85695ca8",
+      "pipeline_ready_relaxed_extension_summary.json": "dc1fd22027e93c02d0fb7a7311c1211b8bfcc0996b6cc34d96c667472cb221a0",
+      "pipeline_ready_relaxed_fixed_point_audit.json": "cc34b7b59ed23effb49fdef879719d67ccba0703e1ea374d02cb694ebfbf958d"
     }
   },
   "main_performance_comparison": [

@@ -1,5 +1,15 @@
 # Active goal checkpoint — 2026-11-28
 
+## Authoritative latest: ready-relaxed closure fixed point independently verified
+
+Goal ACTIVE; actual complete FA bottleneck/tightness still unproved. Parent8939f164929fbafd9cba85992dafe41ad936f9cd verified. Its60file commit and local65entry backup followup_ready_revision_20261128.zip verified, SHA8536f1593413daf9c0592c35066b25148f26e85648c626d513c7d657810fef7e. Preserve Tcutlass. NoGPUtestsstarted this follow-up; noSourceCounters/globaltimer, noFAchanges, noFAmeasurementfitting, no subagents.
+
+- CPU extend_ready_relaxed_closure.py session96432 TERMINAL0: freshready0 thirdround98cuts (maxstrengthening4), fourthround0, exact2197/3 both,234.413s. No61-derivedcutsused. ThirdSHA61aeaf63cf04b8b8d860153c6bb664684475e41a7a1fae9c692abb31d9b3f59e; fourthSHAaf3b34f034ea1850a2e955a27746d7230493b223a1846bc4544c4a05ec070ca1.
+- Independent audit_ready_relaxed_fixed_point.py session21669 TERMINAL0:100randomexhaustivetests, all35192windows, weighted2Dsuffixalgorithm(notstrongest_corner), maximumexcess0, exactlowercycle+all-edgepotentialverified. Resourcecounts {"alu": 31978, "fp32": 31377, "issue": 35132, "packed_max_shared": 32012, "xu": 30976}. Current selected131anchors/3layerswindowoperatorFIXEDPOINT, notfullhardwaretimelineproof. DoNOT repeat thissameclosure.
+- Combinedbound still786, graph732.333, nominal2.931297710PF,2032MHz3.209613760PF. LDRED0.54–1.40% and FAobservationsunchanged. ready61withdrawn,38candidateunaccepted. Modelnowloads extension/auditbeforeFAobservations; mainreportandREADY_RELAXED_FIXED_POINT.md updated.
+- RawCPUarchive ready_relaxed_closure_raw.zip SHA27d636c25085361f49c3695e616edf5f25ee535da2c39ab35127de2b1774e058 verified BEFOREintegration. Report/currententryoldbytesandparents preserved. Follow-up commit/backup record will identify resulting HEAD; do not assume theparent remainsHEAD.
+- NEXT meaningful work remains directsinglePHASECHK result with auditedclockboundary anduniformaddressmatching, or independentmixedschedulingconstraint. READY_SINGLE_CHECK_NEXT.md is DESIGNONLY, notbuilt/running/numericallyfrozen. No pending GPUjob. Previous ready1690launches, failed128holdout, valid61retraction mustremainpreserved.
+
 ## Authoritative latest:61-cycle ready transfer WITHDRAWN; current bound786
 
 Goal ACTIVE. This is a material calibration correction, not completion. Parent d96d3a1b3a08fbc7a4c7fc3cf5d317f32c2a8afe. No full-FA timing fitted, no productionFA edits, no subagents. Preserve T cutlass. Globaltimer+SourceCounters quarantine remains. All GPU and CPU jobs from this turn TERMINAL. Do NOT repeat completed sweeps.

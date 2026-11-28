@@ -1,0 +1,28 @@
+{
+  "status": "Selected resource-window fixed point",
+  "parent_summary": {
+    "name": "pipeline_ready_relaxed_summary.json",
+    "sha256": "def84500e3acec38b3214a11c8d5c3abf30452dd9cf81ee0da90d6516d5b5913"
+  },
+  "records": [
+    {
+      "file": "pipeline_ready_relaxed_round3.json",
+      "sha256": "61aeaf63cf04b8b8d860153c6bb664684475e41a7a1fae9c692abb31d9b3f59e",
+      "new_cuts": 98,
+      "recurrence_exact": "2197/3"
+    },
+    {
+      "file": "pipeline_ready_relaxed_round4.json",
+      "sha256": "af3b34f034ea1850a2e955a27746d7230493b223a1846bc4544c4a05ec070ca1",
+      "new_cuts": 0,
+      "recurrence_exact": "2197/3"
+    }
+  ],
+  "selected_operator_fixed_point": true,
+  "selected_graph_exact": "2197/3",
+  "selected_graph_cycles": 732.3333333333334,
+  "full_FA_timing_used": false,
+  "new_hardware_parameter": false,
+  "full_hardware_bottleneck_proven": false,
+  "wall_seconds": 234.41301689995453
+}
