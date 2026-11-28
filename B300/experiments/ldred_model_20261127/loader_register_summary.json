@@ -1,0 +1,355 @@
+{
+  "status": "Completed whole-kernel diagnostic, not theoretical-cycle calibration",
+  "golden_runs": 21,
+  "golden_lengths": [
+    127,
+    129,
+    8192,
+    8193,
+    16385
+  ],
+  "q8193_repetitions": 3,
+  "performance_runs": 24,
+  "kernel_samples": 240,
+  "all_output_digests_match": true,
+  "results": [
+    {
+      "h": 16,
+      "q": 8193,
+      "arms": {
+        "r32": {
+          "samples": 20,
+          "min_ms": 0.414722,
+          "median_ms": 0.416418,
+          "max_ms": 0.418114,
+          "sweep_min_ms": [
+            0.414722,
+            0.415778
+          ],
+          "sweep_median_ms": [
+            0.4166265,
+            0.416402
+          ],
+          "tflops": 1325.92445013286,
+          "sampled_active_sm_clock_range": null,
+          "sampled_active_gpu_observations": 0,
+          "best_speedup_percent": 0.0,
+          "median_speedup_percent": 0.0,
+          "per_sweep_best_speedup_percent": [
+            0.0,
+            0.0
+          ]
+        },
+        "r48": {
+          "samples": 20,
+          "min_ms": 0.416994,
+          "median_ms": 0.417442,
+          "max_ms": 0.419747,
+          "sweep_min_ms": [
+            0.416994,
+            0.417154
+          ],
+          "sweep_median_ms": [
+            0.4174105,
+            0.41805
+          ],
+          "tflops": 1318.700124721219,
+          "sampled_active_sm_clock_range": null,
+          "sampled_active_gpu_observations": 0,
+          "best_speedup_percent": -0.5448519642968441,
+          "median_speedup_percent": -0.24530353917430192,
+          "per_sweep_best_speedup_percent": [
+            -0.5448519642968441,
+            -0.3298542025247375
+          ]
+        },
+        "r48_sched32": {
+          "samples": 20,
+          "min_ms": 0.416419,
+          "median_ms": 0.417186,
+          "max_ms": 0.418658,
+          "sweep_min_ms": [
+            0.416514,
+            0.416419
+          ],
+          "sweep_median_ms": [
+            0.4169625,
+            0.417218
+          ],
+          "tflops": 1320.5210132294637,
+          "sampled_active_sm_clock_range": null,
+          "sampled_active_gpu_observations": 0,
+          "best_speedup_percent": -0.40752223121423015,
+          "median_speedup_percent": -0.18409054953905102,
+          "per_sweep_best_speedup_percent": [
+            -0.4302376390709628,
+            -0.1539314968817429
+          ]
+        }
+      }
+    },
+    {
+      "h": 16,
+      "q": 170100,
+      "arms": {
+        "r32": {
+          "samples": 20,
+          "min_ms": 135.828452,
+          "median_ms": 136.161371,
+          "max_ms": 136.368739,
+          "sweep_min_ms": [
+            135.902656,
+            135.828452
+          ],
+          "sweep_median_ms": [
+            136.1248015,
+            136.1743635
+          ],
+          "tflops": 1745.0497773470909,
+          "sampled_active_sm_clock_range": [
+            1912.0,
+            2032.0
+          ],
+          "sampled_active_gpu_observations": 20,
+          "best_speedup_percent": 0.0,
+          "median_speedup_percent": 0.0,
+          "per_sweep_best_speedup_percent": [
+            0.0,
+            0.0
+          ]
+        },
+        "r48": {
+          "samples": 20,
+          "min_ms": 135.893535,
+          "median_ms": 136.113915,
+          "max_ms": 136.498061,
+          "sweep_min_ms": [
+            135.893535,
+            135.903846
+          ],
+          "sweep_median_ms": [
+            136.095336,
+            136.113915
+          ],
+          "tflops": 1744.2140269586776,
+          "sampled_active_sm_clock_range": [
+            1912.0,
+            1987.0
+          ],
+          "sampled_active_gpu_observations": 19,
+          "best_speedup_percent": -0.04789263889559692,
+          "median_speedup_percent": 0.034864914435828176,
+          "per_sweep_best_speedup_percent": [
+            0.006711871907660871,
+            -0.05547598704453982
+          ]
+        },
+        "r48_sched32": {
+          "samples": 20,
+          "min_ms": 135.918328,
+          "median_ms": 136.15088500000002,
+          "max_ms": 136.644028,
+          "sweep_min_ms": [
+            135.918328,
+            136.104072
+          ],
+          "sweep_median_ms": [
+            136.09308099999998,
+            136.169624
+          ],
+          "tflops": 1743.8958631097935,
+          "sampled_active_sm_clock_range": [
+            1912.0,
+            2010.0
+          ],
+          "sampled_active_gpu_observations": 19,
+          "best_speedup_percent": -0.0661250041274819,
+          "median_speedup_percent": 0.007701749423061344,
+          "per_sweep_best_speedup_percent": [
+            -0.011530453788388684,
+            -0.20250679935571725
+          ]
+        }
+      }
+    },
+    {
+      "h": 16,
+      "q": 510300,
+      "arms": {
+        "r32": {
+          "samples": 20,
+          "min_ms": 1219.976916,
+          "median_ms": 1225.8998175,
+          "max_ms": 1232.225572,
+          "sweep_min_ms": [
+            1222.748329,
+            1219.976916
+          ],
+          "sweep_median_ms": [
+            1228.981456,
+            1224.2191404999999
+          ],
+          "tflops": 1748.5959457941087,
+          "sampled_active_sm_clock_range": [
+            1695.0,
+            2032.0
+          ],
+          "sampled_active_gpu_observations": 169,
+          "best_speedup_percent": 0.0,
+          "median_speedup_percent": 0.0,
+          "per_sweep_best_speedup_percent": [
+            0.0,
+            0.0
+          ]
+        },
+        "r48": {
+          "samples": 20,
+          "min_ms": 1228.390644,
+          "median_ms": 1233.648643,
+          "max_ms": 1241.722198,
+          "sweep_min_ms": [
+            1228.390644,
+            1232.253218
+          ],
+          "sweep_median_ms": [
+            1231.952751,
+            1236.5755165
+          ],
+          "tflops": 1736.6191282062548,
+          "sampled_active_sm_clock_range": [
+            1687.0,
+            2032.0
+          ],
+          "sampled_active_gpu_observations": 171,
+          "best_speedup_percent": -0.684939114531391,
+          "median_speedup_percent": -0.6281225650405897,
+          "per_sweep_best_speedup_percent": [
+            -0.4593257875708856,
+            -0.9962483214225215
+          ]
+        },
+        "r48_sched32": {
+          "samples": 20,
+          "min_ms": 1230.310641,
+          "median_ms": 1234.5395375,
+          "max_ms": 1239.413226,
+          "sweep_min_ms": [
+            1230.310641,
+            1230.40772
+          ],
+          "sweep_median_ms": [
+            1235.2975705,
+            1233.6558344999999
+          ],
+          "tflops": 1733.908996792949,
+          "sampled_active_sm_clock_range": [
+            1695.0,
+            2032.0
+          ],
+          "sampled_active_gpu_observations": 170,
+          "best_speedup_percent": -0.8399281169835793,
+          "median_speedup_percent": -0.6998333984098992,
+          "per_sweep_best_speedup_percent": [
+            -0.6146668774524633,
+            -0.8477518330265221
+          ]
+        }
+      }
+    },
+    {
+      "h": 40,
+      "q": 170100,
+      "arms": {
+        "r32": {
+          "samples": 20,
+          "min_ms": 339.910208,
+          "median_ms": 340.4633255,
+          "max_ms": 341.128558,
+          "sweep_min_ms": [
+            340.125469,
+            339.910208
+          ],
+          "sweep_median_ms": [
+            340.67315099999996,
+            340.08628699999997
+          ],
+          "tflops": 1743.3090000050838,
+          "sampled_active_sm_clock_range": [
+            1912.0,
+            2032.0
+          ],
+          "sampled_active_gpu_observations": 47,
+          "best_speedup_percent": 0.0,
+          "median_speedup_percent": 0.0,
+          "per_sweep_best_speedup_percent": [
+            0.0,
+            0.0
+          ]
+        },
+        "r48": {
+          "samples": 20,
+          "min_ms": 339.411616,
+          "median_ms": 340.75713099999996,
+          "max_ms": 341.028054,
+          "sweep_min_ms": [
+            340.582115,
+            339.411616
+          ],
+          "sweep_median_ms": [
+            340.901977,
+            340.5640885
+          ],
+          "tflops": 1745.8699021072987,
+          "sampled_active_sm_clock_range": [
+            1912.0,
+            2032.0
+          ],
+          "sampled_active_gpu_observations": 48,
+          "best_speedup_percent": 0.1468989205130944,
+          "median_speedup_percent": -0.08622137976621591,
+          "per_sweep_best_speedup_percent": [
+            -0.13407809156390504,
+            0.1468989205130944
+          ]
+        },
+        "r48_sched32": {
+          "samples": 20,
+          "min_ms": 340.465502,
+          "median_ms": 340.7611115,
+          "max_ms": 341.03878,
+          "sweep_min_ms": [
+            340.465502,
+            340.649533
+          ],
+          "sweep_median_ms": [
+            340.864204,
+            340.747987
+          ],
+          "tflops": 1740.465689824868,
+          "sampled_active_sm_clock_range": [
+            1912.0,
+            2032.0
+          ],
+          "sampled_active_gpu_observations": 49,
+          "best_speedup_percent": -0.16309846276290063,
+          "median_speedup_percent": -0.08738849297950102,
+          "per_sweep_best_speedup_percent": [
+            -0.09987296745266327,
+            -0.21703390974558978
+          ]
+        }
+      }
+    }
+  ],
+  "controls": "A original32; B compiled Load48; C B with103 non-Load control words restored to A",
+  "limitations": [
+    "Three source/binary controls are not an isolated spill-latency measurement.",
+    "Schedule control applies to ResidualMask, which all performance shapes use.",
+    "Large shapes checked by cross-arm output digest, not giant golden.",
+    "Only20best-sample comparisons; no confidence interval or strict clock locking.",
+    "Telemetry clocks are not synchronized to individual kernels and cannot normalize their timings.",
+    "All arms keep LD.RED; this is separate from the completed LD.RED ablation."
+  ],
+  "theory_parameters_changed": false,
+  "actual_bottleneck_proved": false
+}

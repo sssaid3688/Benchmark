@@ -1,0 +1,1058 @@
+[
+  {
+    "h": 16,
+    "q": 8193,
+    "sweep": 0,
+    "arm": "r32",
+    "ms": [
+      0.416194,
+      0.417571,
+      0.416514,
+      0.416834,
+      0.416354,
+      0.416739,
+      0.41677,
+      0.416322,
+      0.41677,
+      0.414722
+    ],
+    "best_ms": 0.414722,
+    "median_ms": 0.4166265,
+    "attributes": [
+      66,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "33558528",
+        "7354502833396419628"
+      ],
+      [
+        "LSE",
+        "524352",
+        "3649420959449971914"
+      ]
+    ],
+    "trace": "loader_perf_h16_q8193_sweep0_r32",
+    "sqlite_sha256": "72254cf9d3301a6a8ddfbac7bba7157f5c510156489c46fe5a48d80fabab340b"
+  },
+  {
+    "h": 16,
+    "q": 8193,
+    "sweep": 0,
+    "arm": "r48",
+    "ms": [
+      0.417059,
+      0.417442,
+      0.417826,
+      0.417442,
+      0.417154,
+      0.417379,
+      0.418658,
+      0.41773,
+      0.416994,
+      0.417026
+    ],
+    "best_ms": 0.416994,
+    "median_ms": 0.4174105,
+    "attributes": [
+      66,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "33558528",
+        "7354502833396419628"
+      ],
+      [
+        "LSE",
+        "524352",
+        "3649420959449971914"
+      ]
+    ],
+    "trace": "loader_perf_h16_q8193_sweep0_r48",
+    "sqlite_sha256": "b53782f9ae72073f8c6680f5482aca0286090adf875274d533e73ce667ab835b"
+  },
+  {
+    "h": 16,
+    "q": 8193,
+    "sweep": 0,
+    "arm": "r48_sched32",
+    "ms": [
+      0.416707,
+      0.416674,
+      0.416578,
+      0.416642,
+      0.417922,
+      0.418339,
+      0.417218,
+      0.416514,
+      0.417666,
+      0.417923
+    ],
+    "best_ms": 0.416514,
+    "median_ms": 0.4169625,
+    "attributes": [
+      66,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "33558528",
+        "7354502833396419628"
+      ],
+      [
+        "LSE",
+        "524352",
+        "3649420959449971914"
+      ]
+    ],
+    "trace": "loader_perf_h16_q8193_sweep0_r48_sched32",
+    "sqlite_sha256": "8014aef4e50de18dc07b46e373319078aaf086b058e10bcefd7117ea179cf6ed"
+  },
+  {
+    "h": 16,
+    "q": 8193,
+    "sweep": 1,
+    "arm": "r48_sched32",
+    "ms": [
+      0.416419,
+      0.417442,
+      0.417058,
+      0.418658,
+      0.417154,
+      0.416835,
+      0.417954,
+      0.41677,
+      0.418018,
+      0.417282
+    ],
+    "best_ms": 0.416419,
+    "median_ms": 0.417218,
+    "attributes": [
+      66,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "33558528",
+        "7354502833396419628"
+      ],
+      [
+        "LSE",
+        "524352",
+        "3649420959449971914"
+      ]
+    ],
+    "trace": "loader_perf_h16_q8193_sweep1_r48_sched32",
+    "sqlite_sha256": "dafa0d4d6bd05e091d5c01a4f1aa8fd8a3f89e8b6b17a4ba5695a553a7cdde6d"
+  },
+  {
+    "h": 16,
+    "q": 8193,
+    "sweep": 1,
+    "arm": "r48",
+    "ms": [
+      0.417314,
+      0.418115,
+      0.41805,
+      0.417218,
+      0.417186,
+      0.417154,
+      0.419747,
+      0.418562,
+      0.418274,
+      0.41805
+    ],
+    "best_ms": 0.417154,
+    "median_ms": 0.41805,
+    "attributes": [
+      66,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "33558528",
+        "7354502833396419628"
+      ],
+      [
+        "LSE",
+        "524352",
+        "3649420959449971914"
+      ]
+    ],
+    "trace": "loader_perf_h16_q8193_sweep1_r48",
+    "sqlite_sha256": "f7b51f86ee30657fc0e4b977c1ce160be7263d0bbc9a2bdcd56e2c78079c94d4"
+  },
+  {
+    "h": 16,
+    "q": 8193,
+    "sweep": 1,
+    "arm": "r32",
+    "ms": [
+      0.416386,
+      0.416418,
+      0.415778,
+      0.416995,
+      0.418114,
+      0.416418,
+      0.416354,
+      0.41757,
+      0.415875,
+      0.416194
+    ],
+    "best_ms": 0.415778,
+    "median_ms": 0.416402,
+    "attributes": [
+      66,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "33558528",
+        "7354502833396419628"
+      ],
+      [
+        "LSE",
+        "524352",
+        "3649420959449971914"
+      ]
+    ],
+    "trace": "loader_perf_h16_q8193_sweep1_r32",
+    "sqlite_sha256": "1fc3b02e252ef61315f0dbe30dd38f7064026f29f8c0fefbb1ee63117bcb4ed3"
+  },
+  {
+    "h": 16,
+    "q": 170100,
+    "sweep": 0,
+    "arm": "r32",
+    "ms": [
+      136.215898,
+      136.368739,
+      135.902656,
+      136.060866,
+      135.968129,
+      136.097633,
+      136.087778,
+      136.15197,
+      136.229442,
+      136.266147
+    ],
+    "best_ms": 135.902656,
+    "median_ms": 136.1248015,
+    "attributes": [
+      1330,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "696729600",
+        "2316189917014991417"
+      ],
+      [
+        "LSE",
+        "10886400",
+        "204711289664833720"
+      ]
+    ],
+    "trace": "loader_perf_h16_q170100_sweep0_r32",
+    "sqlite_sha256": "b142d635b3d8cfd7d791ce234f332da6f7ea03ee315ab01697b21f52ab8df1da"
+  },
+  {
+    "h": 16,
+    "q": 170100,
+    "sweep": 0,
+    "arm": "r48",
+    "ms": [
+      135.893535,
+      136.035079,
+      136.117288,
+      136.073384,
+      136.127144,
+      135.914279,
+      136.017159,
+      136.165609,
+      136.17156,
+      136.302473
+    ],
+    "best_ms": 135.893535,
+    "median_ms": 136.095336,
+    "attributes": [
+      1330,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "696729600",
+        "2316189917014991417"
+      ],
+      [
+        "LSE",
+        "10886400",
+        "204711289664833720"
+      ]
+    ],
+    "trace": "loader_perf_h16_q170100_sweep0_r48",
+    "sqlite_sha256": "b0ed78400818da2c1c62d5447e3a9479ac76f35c612a06afacfa87b6e93ffdbe"
+  },
+  {
+    "h": 16,
+    "q": 170100,
+    "sweep": 0,
+    "arm": "r48_sched32",
+    "ms": [
+      136.172596,
+      136.057017,
+      136.017112,
+      136.115929,
+      136.116857,
+      136.070233,
+      135.918328,
+      136.027417,
+      136.644028,
+      136.26585
+    ],
+    "best_ms": 135.918328,
+    "median_ms": 136.09308099999998,
+    "attributes": [
+      1330,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "696729600",
+        "2316189917014991417"
+      ],
+      [
+        "LSE",
+        "10886400",
+        "204711289664833720"
+      ]
+    ],
+    "trace": "loader_perf_h16_q170100_sweep0_r48_sched32",
+    "sqlite_sha256": "4ab1ac16437f53404bf2408e84d88a031d053788f5befefd90223cfd8219ae10"
+  },
+  {
+    "h": 16,
+    "q": 170100,
+    "sweep": 1,
+    "arm": "r48_sched32",
+    "ms": [
+      136.16093,
+      136.104072,
+      136.164552,
+      136.174696,
+      136.126504,
+      136.196553,
+      136.14084,
+      136.467562,
+      136.207272,
+      136.179464
+    ],
+    "best_ms": 136.104072,
+    "median_ms": 136.169624,
+    "attributes": [
+      1330,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "696729600",
+        "2316189917014991417"
+      ],
+      [
+        "LSE",
+        "10886400",
+        "204711289664833720"
+      ]
+    ],
+    "trace": "loader_perf_h16_q170100_sweep1_r48_sched32",
+    "sqlite_sha256": "b75a90a281333d58666eda80ddc18444687658199632716ee16eb554fe3883db"
+  },
+  {
+    "h": 16,
+    "q": 170100,
+    "sweep": 1,
+    "arm": "r48",
+    "ms": [
+      135.903846,
+      135.987434,
+      135.963626,
+      136.134411,
+      136.116235,
+      136.364045,
+      135.99921,
+      136.498061,
+      136.172139,
+      136.111595
+    ],
+    "best_ms": 135.903846,
+    "median_ms": 136.113915,
+    "attributes": [
+      1330,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "696729600",
+        "2316189917014991417"
+      ],
+      [
+        "LSE",
+        "10886400",
+        "204711289664833720"
+      ]
+    ],
+    "trace": "loader_perf_h16_q170100_sweep1_r48",
+    "sqlite_sha256": "fbae8bb04dbe0adc00dca7dde4d6ed0a46ec3318fd0d2c77d8b6fabda9435885"
+  },
+  {
+    "h": 16,
+    "q": 170100,
+    "sweep": 1,
+    "arm": "r32",
+    "ms": [
+      135.828452,
+      135.985386,
+      136.28014,
+      135.98033,
+      136.184524,
+      136.267723,
+      136.184012,
+      136.305196,
+      136.158027,
+      136.164715
+    ],
+    "best_ms": 135.828452,
+    "median_ms": 136.1743635,
+    "attributes": [
+      1330,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "696729600",
+        "2316189917014991417"
+      ],
+      [
+        "LSE",
+        "10886400",
+        "204711289664833720"
+      ]
+    ],
+    "trace": "loader_perf_h16_q170100_sweep1_r32",
+    "sqlite_sha256": "539b0388bb051277dea58672b7edc9d972d383b3d615aa378cc0325c378fe9b9"
+  },
+  {
+    "h": 16,
+    "q": 510300,
+    "sweep": 0,
+    "arm": "r32",
+    "ms": [
+      1222.748329,
+      1226.86054,
+      1232.225572,
+      1229.160412,
+      1226.165155,
+      1230.496194,
+      1229.031264,
+      1228.931648,
+      1232.218985,
+      1226.646373
+    ],
+    "best_ms": 1222.748329,
+    "median_ms": 1228.981456,
+    "attributes": [
+      3988,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "2090188800",
+        "1383311855233266622"
+      ],
+      [
+        "LSE",
+        "32659200",
+        "11752225297335926335"
+      ]
+    ],
+    "trace": "loader_perf_h16_q510300_sweep0_r32",
+    "sqlite_sha256": "4ca45cc33dc82651b764ef676d69f5635128e3c515de8fd0197ade83037b9d2b"
+  },
+  {
+    "h": 16,
+    "q": 510300,
+    "sweep": 0,
+    "arm": "r48",
+    "ms": [
+      1230.462841,
+      1230.939265,
+      1230.284918,
+      1231.568185,
+      1233.794039,
+      1234.931643,
+      1234.907754,
+      1228.390644,
+      1233.081446,
+      1232.337317
+    ],
+    "best_ms": 1228.390644,
+    "median_ms": 1231.952751,
+    "attributes": [
+      3988,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "2090188800",
+        "1383311855233266622"
+      ],
+      [
+        "LSE",
+        "32659200",
+        "11752225297335926335"
+      ]
+    ],
+    "trace": "loader_perf_h16_q510300_sweep0_r48",
+    "sqlite_sha256": "9784f37ebb437dd9d8258939d964f53767b552a90a07e653f2440d714957c089"
+  },
+  {
+    "h": 16,
+    "q": 510300,
+    "sweep": 0,
+    "arm": "r48_sched32",
+    "ms": [
+      1239.413226,
+      1234.887745,
+      1235.863979,
+      1235.224636,
+      1231.567726,
+      1235.060808,
+      1235.875847,
+      1238.833941,
+      1230.310641,
+      1235.370505
+    ],
+    "best_ms": 1230.310641,
+    "median_ms": 1235.2975705,
+    "attributes": [
+      3988,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "2090188800",
+        "1383311855233266622"
+      ],
+      [
+        "LSE",
+        "32659200",
+        "11752225297335926335"
+      ]
+    ],
+    "trace": "loader_perf_h16_q510300_sweep0_r48_sched32",
+    "sqlite_sha256": "88a59ba51ed7e7dc1b98166512df387370cba1698c5eaa137d33460d61f67656"
+  },
+  {
+    "h": 16,
+    "q": 510300,
+    "sweep": 1,
+    "arm": "r48_sched32",
+    "ms": [
+      1233.481681,
+      1238.184528,
+      1234.147559,
+      1235.153201,
+      1230.40772,
+      1233.829988,
+      1231.213531,
+      1234.19133,
+      1232.423094,
+      1232.061228
+    ],
+    "best_ms": 1230.40772,
+    "median_ms": 1233.6558344999999,
+    "attributes": [
+      3988,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "2090188800",
+        "1383311855233266622"
+      ],
+      [
+        "LSE",
+        "32659200",
+        "11752225297335926335"
+      ]
+    ],
+    "trace": "loader_perf_h16_q510300_sweep1_r48_sched32",
+    "sqlite_sha256": "b4a04436ffd15bbcc00084f066ded520c3daff1edd93b8c6bdb41193720d1b33"
+  },
+  {
+    "h": 16,
+    "q": 510300,
+    "sweep": 1,
+    "arm": "r48",
+    "ms": [
+      1238.395137,
+      1237.500627,
+      1235.196631,
+      1239.520738,
+      1235.650406,
+      1233.503247,
+      1232.253218,
+      1233.316182,
+      1238.74136,
+      1241.722198
+    ],
+    "best_ms": 1232.253218,
+    "median_ms": 1236.5755165,
+    "attributes": [
+      3988,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "2090188800",
+        "1383311855233266622"
+      ],
+      [
+        "LSE",
+        "32659200",
+        "11752225297335926335"
+      ]
+    ],
+    "trace": "loader_perf_h16_q510300_sweep1_r48",
+    "sqlite_sha256": "0aadbc374871c5792f3904b59633c8db479392c87f6b798b846edddea2962121"
+  },
+  {
+    "h": 16,
+    "q": 510300,
+    "sweep": 1,
+    "arm": "r32",
+    "ms": [
+      1220.971332,
+      1224.151742,
+      1219.976916,
+      1225.584958,
+      1221.024641,
+      1224.286539,
+      1223.917011,
+      1225.393637,
+      1226.455606,
+      1225.63448
+    ],
+    "best_ms": 1219.976916,
+    "median_ms": 1224.2191404999999,
+    "attributes": [
+      3988,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "2090188800",
+        "1383311855233266622"
+      ],
+      [
+        "LSE",
+        "32659200",
+        "11752225297335926335"
+      ]
+    ],
+    "trace": "loader_perf_h16_q510300_sweep1_r32",
+    "sqlite_sha256": "1922d804d4913704854587ed4e152587b456bd501063c8a5feaf5338b25381d3"
+  },
+  {
+    "h": 40,
+    "q": 170100,
+    "sweep": 0,
+    "arm": "r32",
+    "ms": [
+      340.226991,
+      340.739604,
+      340.346705,
+      340.856213,
+      340.795892,
+      340.125469,
+      341.128558,
+      340.862701,
+      340.606698,
+      340.579946
+    ],
+    "best_ms": 340.125469,
+    "median_ms": 340.67315099999996,
+    "attributes": [
+      1330,
+      40,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "1741824000",
+        "4747734524681969340"
+      ],
+      [
+        "LSE",
+        "27216000",
+        "15061683976086519713"
+      ]
+    ],
+    "trace": "loader_perf_h40_q170100_sweep0_r32",
+    "sqlite_sha256": "9e6b886f3434ba34d17d93dd88f69aaea07a6805a77747a479c3ff4b0d2a4238"
+  },
+  {
+    "h": 40,
+    "q": 170100,
+    "sweep": 0,
+    "arm": "r48",
+    "ms": [
+      340.736389,
+      340.582115,
+      340.956359,
+      340.891686,
+      340.907238,
+      341.028054,
+      341.004365,
+      340.754348,
+      340.896716,
+      340.993741
+    ],
+    "best_ms": 340.582115,
+    "median_ms": 340.901977,
+    "attributes": [
+      1330,
+      40,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "1741824000",
+        "4747734524681969340"
+      ],
+      [
+        "LSE",
+        "27216000",
+        "15061683976086519713"
+      ]
+    ],
+    "trace": "loader_perf_h40_q170100_sweep0_r48",
+    "sqlite_sha256": "e7e0238213883f3b908f29879b9971184ccb948a6587b532b06c345c0b368897"
+  },
+  {
+    "h": 40,
+    "q": 170100,
+    "sweep": 0,
+    "arm": "r48_sched32",
+    "ms": [
+      340.465502,
+      340.69248,
+      340.554079,
+      340.733024,
+      340.858977,
+      340.869431,
+      340.874043,
+      341.03878,
+      340.924635,
+      340.900443
+    ],
+    "best_ms": 340.465502,
+    "median_ms": 340.864204,
+    "attributes": [
+      1330,
+      40,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "1741824000",
+        "4747734524681969340"
+      ],
+      [
+        "LSE",
+        "27216000",
+        "15061683976086519713"
+      ]
+    ],
+    "trace": "loader_perf_h40_q170100_sweep0_r48_sched32",
+    "sqlite_sha256": "89db31e6ab2584c3459c4372e2a521205247d214e8ca01f7be3672a6ea7326ba"
+  },
+  {
+    "h": 40,
+    "q": 170100,
+    "sweep": 1,
+    "arm": "r48_sched32",
+    "ms": [
+      340.688125,
+      340.714877,
+      340.744094,
+      340.649533,
+      340.776606,
+      340.685294,
+      340.770343,
+      340.7986,
+      340.789192,
+      340.75188
+    ],
+    "best_ms": 340.649533,
+    "median_ms": 340.747987,
+    "attributes": [
+      1330,
+      40,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "1741824000",
+        "4747734524681969340"
+      ],
+      [
+        "LSE",
+        "27216000",
+        "15061683976086519713"
+      ]
+    ],
+    "trace": "loader_perf_h40_q170100_sweep1_r48_sched32",
+    "sqlite_sha256": "a1101a857955bb8c352f6f03d5d02c7fed0528a71fecea1b8e1ef87c7a3fc917"
+  },
+  {
+    "h": 40,
+    "q": 170100,
+    "sweep": 1,
+    "arm": "r48",
+    "ms": [
+      340.588456,
+      340.539721,
+      340.591368,
+      340.759914,
+      339.411616,
+      339.528406,
+      340.071509,
+      340.780955,
+      339.559153,
+      340.885148
+    ],
+    "best_ms": 339.411616,
+    "median_ms": 340.5640885,
+    "attributes": [
+      1330,
+      40,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "1741824000",
+        "4747734524681969340"
+      ],
+      [
+        "LSE",
+        "27216000",
+        "15061683976086519713"
+      ]
+    ],
+    "trace": "loader_perf_h40_q170100_sweep1_r48",
+    "sqlite_sha256": "b4f40be2ba48bb8cd6c3d0790db746c691153bb15f51f7654da8edede05cef84"
+  },
+  {
+    "h": 40,
+    "q": 170100,
+    "sweep": 1,
+    "arm": "r32",
+    "ms": [
+      339.910208,
+      339.940192,
+      340.708133,
+      340.073248,
+      340.048001,
+      340.215781,
+      340.099326,
+      340.658019,
+      340.072318,
+      340.664451
+    ],
+    "best_ms": 339.910208,
+    "median_ms": 340.08628699999997,
+    "attributes": [
+      1330,
+      40,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+    "digest": [
+      [
+        "O",
+        "1741824000",
+        "4747734524681969340"
+      ],
+      [
+        "LSE",
+        "27216000",
+        "15061683976086519713"
+      ]
+    ],
+    "trace": "loader_perf_h40_q170100_sweep1_r32",
+    "sqlite_sha256": "e30389ea9f311c5b09ec1a3f4c936379cc3dcf570545101d5d650a5a331bab69"
+  }
+]

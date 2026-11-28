@@ -1,0 +1,14 @@
+--- kernel/sm100_fmha_fwd_kernel_mxfp8_pvmx.hpp
++++ isolated/kernel/sm100_fmha_fwd_kernel_mxfp8_pvmx.hpp
+@@ -1006,7 +1006,11 @@
+       }
+     }
+     else if (role == WarpRole::Load) {
++#if defined(MXFP8_MODEL_LOAD_REGS)
++      warpgroup_reg_set<MXFP8_MODEL_LOAD_REGS>();
++#else
+       warpgroup_reg_set<NumRegsOther>();
++#endif
+ 
+       if constexpr (IsMla && CollectiveMainloop::IsOrderLoadEpilogue) {
+         cutlass::arch::NamedBarrier::arrive((NumWarpsLoad + NumWarpsEpilogue) * NumThreadsPerWarp, 

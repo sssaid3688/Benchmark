@@ -1,0 +1,89 @@
+{
+  "status": "Frozen before first GPU launch",
+  "created": 1795862367.951416,
+  "arms": {
+    "r32": {
+      "binary": "/tmp/b300_fa_loader_register_20261128/loader_register_r32",
+      "sha256": "3e087ebf517fb5a5c1110323249c42d386a14be536243ddd6521dd2951ded2d3"
+    },
+    "r48": {
+      "binary": "/tmp/b300_fa_loader_register_20261128/loader_register_r48",
+      "sha256": "bf27e1ea3a1739e9cf2484c3218f6265679fc6ba077f8c5e89c50bce221798b1"
+    },
+    "r48_sched32": {
+      "binary": "/tmp/b300_fa_loader_register_20261128/loader_register_r48_sched32",
+      "sha256": "0f3ebf980fb3b7d103e38d37a62b65edcafbba98a7cbfa447eacf667b4c0753d"
+    }
+  },
+  "verification_h16": [
+    [
+      127,
+      0
+    ],
+    [
+      129,
+      0
+    ],
+    [
+      8192,
+      0
+    ],
+    [
+      8193,
+      0
+    ],
+    [
+      8193,
+      1
+    ],
+    [
+      8193,
+      2
+    ],
+    [
+      16385,
+      0
+    ]
+  ],
+  "performance_shapes": [
+    [
+      16,
+      8193
+    ],
+    [
+      16,
+      170100
+    ],
+    [
+      16,
+      510300
+    ],
+    [
+      40,
+      170100
+    ]
+  ],
+  "performance_order": [
+    "forward",
+    "reverse"
+  ],
+  "warmup_launches": 10,
+  "measured_launches": 10,
+  "total_samples_per_arm_shape": 20,
+  "statistic": "Best valid individual main-kernel GPU duration; all samples and medians retained",
+  "timer": "NSYS CUPTI GPU kernel start/end only, no CPU launch/wait/allocation/other kernels",
+  "clock_control": "none; telemetry retained; sub-percent differences not considered stable by default",
+  "hypotheses": [
+    "Do Load spills / register limits materially constrain whole FA?",
+    "Does the non-Load compiler scheduling change explain any benefit?"
+  ],
+  "theoretical_model_fitting": false,
+  "NCU": false,
+  "production_source_changed": false,
+  "stop_on": "Any golden/digest mismatch, runtime failure, foreign GPU process, or timeout; no automatic retry",
+  "limitations": [
+    "Three source/binary controls are not an isolated spill-latency measurement.",
+    "Schedule control applies to ResidualMask, which all performance shapes use.",
+    "Large shapes checked by cross-arm output digest, not giant golden."
+  ]
+}

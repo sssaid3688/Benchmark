@@ -1,0 +1,16 @@
+{
+  "updated_user_request": "Summarize completed experiments and bottleneck evidence; do not continue theoretical modeling",
+  "completed_inflight_loader_runs": 24,
+  "loader_golden_runs": 21,
+  "loader_main_kernel_samples": 240,
+  "new_NCU_recovery_runs": 0,
+  "new_theoretical_model_work": false,
+  "production_FA_changed": false,
+  "prepared_but_not_launched": [
+    "continue_whole_kernel_diagnostics.py"
+  ],
+  "report": "B300_MXFP8_FA_实验总结_20261128.md",
+  "report_sha256": "b5e0005c6f14167f0f0daf22bbf70424b970e2fdf7678be9dc1f19e00f83f32d",
+  "report_links_checked": 32,
+  "summary_numerical_checks_passed": true
+}

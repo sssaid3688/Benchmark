@@ -1,0 +1,951 @@
+{
+  "status": "Experimental diagnostic schedule control prepared; no GPU execution yet",
+  "binary": "/tmp/b300_fa_loader_register_20261128/loader_register_r48_sched32",
+  "binary_sha256": "0f3ebf980fb3b7d103e38d37a62b65edcafbba98a7cbfa447eacf667b4c0753d",
+  "parent_binary_sha256": "bf27e1ea3a1739e9cf2484c3218f6265679fc6ba077f8c5e89c50bce221798b1",
+  "residual_sass_sha256": "ff19f293e13214aa69132b248db96423c9172cf848d20a4ea4c4da7a2538de92",
+  "changed_control_words": 103,
+  "changes": [
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x7a0",
+      "new_pc": "0x7a0",
+      "asm": "SYNCS.EXCH.64 URZ, [UR5+0x2bc18], UR6",
+      "before_hi": 952177203872000,
+      "after_hi": 670702227161344,
+      "xor": 281474976710656
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x7c0",
+      "new_pc": "0x7c0",
+      "asm": "SHFL.IDX PT, R0, R71, RZ, 0x1f",
+      "before_hi": 4048401814388736,
+      "after_hi": 4329876791099392,
+      "xor": 281474976710656
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x7e0",
+      "new_pc": "0x7e0",
+      "asm": "ISETP.NE.AND P0, PT, R0, RZ, PT",
+      "before_hi": 13469017506337392,
+      "after_hi": 148577006327452272,
+      "xor": 153122387330596864
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x830",
+      "new_pc": "0x830",
+      "asm": "S2UR UR5, SR_CgaCtaId",
+      "before_hi": 4048401813506048,
+      "after_hi": 13055601068247040,
+      "xor": 9007199254740992
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xa50",
+      "new_pc": "0xa50",
+      "asm": "SHFL.IDX PT, R0, R71, RZ, 0x1f",
+      "before_hi": 4048401814388736,
+      "after_hi": 4329876791099392,
+      "xor": 281474976710656
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xa70",
+      "new_pc": "0xa70",
+      "asm": "ISETP.NE.AND P0, PT, R0, RZ, PT",
+      "before_hi": 13469017506337392,
+      "after_hi": 148577006327452272,
+      "xor": 153122387330596864
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xa90",
+      "new_pc": "0xa90",
+      "asm": "S2UR UR6, SR_CgaCtaId",
+      "before_hi": 4048401813506048,
+      "after_hi": 13055601068247040,
+      "xor": 9007199254740992
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xbb0",
+      "new_pc": "0xbb0",
+      "asm": "SHFL.IDX PT, R0, R71, RZ, 0x1f",
+      "before_hi": 4118770558566400,
+      "after_hi": 4329876791099392,
+      "xor": 492581209243648
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xbd0",
+      "new_pc": "0xbd0",
+      "asm": "ISETP.NE.AND P0, PT, R0, RZ, PT",
+      "before_hi": 22476216761078384,
+      "after_hi": 148577006327452272,
+      "xor": 162129586585337856
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xcc0",
+      "new_pc": "0xcc0",
+      "asm": "SYNCS.EXCH.64 URZ, [UR6+0x2bd00], UR8",
+      "before_hi": 10240851435323648,
+      "after_hi": 9677901481902336,
+      "xor": 1688849860263936
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xcd0",
+      "new_pc": "0xcd0",
+      "asm": "SYNCS.EXCH.64 URZ, [UR6+0x2bd10], UR4",
+      "before_hi": 1233652180582656,
+      "after_hi": 670702227161344,
+      "xor": 1688849860263936
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xce0",
+      "new_pc": "0xce0",
+      "asm": "SYNCS.EXCH.64 URZ, [UR6+0x2bd08], UR8",
+      "before_hi": 1233652180582656,
+      "after_hi": 670702227161344,
+      "xor": 1688849860263936
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xcf0",
+      "new_pc": "0xcf0",
+      "asm": "SYNCS.EXCH.64 URZ, [UR6+0x2bd18], UR4",
+      "before_hi": 1235851203838208,
+      "after_hi": 670702227161344,
+      "xor": 1695446930030592
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xd00",
+      "new_pc": "0xd00",
+      "asm": "NOP",
+      "before_hi": 22485012788019200,
+      "after_hi": 4470614278537216,
+      "xor": 18014398509481984
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xd10",
+      "new_pc": "0xd10",
+      "asm": "SHFL.IDX PT, R0, R71, RZ, 0x1f",
+      "before_hi": 4118770558566400,
+      "after_hi": 4329876791099392,
+      "xor": 492581209243648
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xd30",
+      "new_pc": "0xd30",
+      "asm": "ISETP.NE.AND P0, PT, R0, RZ, PT",
+      "before_hi": 22476216761078384,
+      "after_hi": 148577006327452272,
+      "xor": 162129586585337856
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xde0",
+      "new_pc": "0xde0",
+      "asm": "SYNCS.EXCH.64 URZ, [UR5+0x2bd20], UR6",
+      "before_hi": 10240851435323648,
+      "after_hi": 9677901481902336,
+      "xor": 1688849860263936
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xdf0",
+      "new_pc": "0xdf0",
+      "asm": "SYNCS.EXCH.64 URZ, [UR5+0x2bd28], UR6",
+      "before_hi": 1235851203838208,
+      "after_hi": 670702227161344,
+      "xor": 1695446930030592
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xe00",
+      "new_pc": "0xe00",
+      "asm": "NOP",
+      "before_hi": 22485012788019200,
+      "after_hi": 4470614278537216,
+      "xor": 18014398509481984
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xe10",
+      "new_pc": "0xe10",
+      "asm": "SHFL.IDX PT, R0, R71, RZ, 0x1f",
+      "before_hi": 4118770558566400,
+      "after_hi": 4329876791099392,
+      "xor": 492581209243648
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xe30",
+      "new_pc": "0xe30",
+      "asm": "ISETP.NE.AND P0, PT, R0, RZ, PT",
+      "before_hi": 22476216761078384,
+      "after_hi": 148577006327452272,
+      "xor": 162129586585337856
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xee0",
+      "new_pc": "0xee0",
+      "asm": "SYNCS.EXCH.64 URZ, [UR5+0x2bd30], UR6",
+      "before_hi": 10240851435323648,
+      "after_hi": 9677901481902336,
+      "xor": 1688849860263936
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xef0",
+      "new_pc": "0xef0",
+      "asm": "SYNCS.EXCH.64 URZ, [UR5+0x2bd38], UR6",
+      "before_hi": 1235851203838208,
+      "after_hi": 670702227161344,
+      "xor": 1695446930030592
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xf00",
+      "new_pc": "0xf00",
+      "asm": "NOP",
+      "before_hi": 22485012788019200,
+      "after_hi": 4470614278537216,
+      "xor": 18014398509481984
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xf10",
+      "new_pc": "0xf10",
+      "asm": "SHFL.IDX PT, R0, R71, RZ, 0x1f",
+      "before_hi": 4118770558566400,
+      "after_hi": 4329876791099392,
+      "xor": 492581209243648
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xf30",
+      "new_pc": "0xf30",
+      "asm": "ISETP.NE.AND P0, PT, R0, RZ, PT",
+      "before_hi": 22476216761078384,
+      "after_hi": 148577006327452272,
+      "xor": 162129586585337856
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1020",
+      "new_pc": "0x1020",
+      "asm": "SYNCS.EXCH.64 URZ, [UR6+0x2bd40], UR8",
+      "before_hi": 10240851435323648,
+      "after_hi": 9677901481902336,
+      "xor": 1688849860263936
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1030",
+      "new_pc": "0x1030",
+      "asm": "SYNCS.EXCH.64 URZ, [UR6+0x2bd48], UR4",
+      "before_hi": 1235851203838208,
+      "after_hi": 670702227161344,
+      "xor": 1695446930030592
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1040",
+      "new_pc": "0x1040",
+      "asm": "NOP",
+      "before_hi": 22485012788019200,
+      "after_hi": 4470614278537216,
+      "xor": 18014398509481984
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1050",
+      "new_pc": "0x1050",
+      "asm": "SHFL.IDX PT, R0, R71, RZ, 0x1f",
+      "before_hi": 4118770558566400,
+      "after_hi": 4329876791099392,
+      "xor": 492581209243648
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1070",
+      "new_pc": "0x1070",
+      "asm": "ISETP.NE.AND P0, PT, R0, RZ, PT",
+      "before_hi": 22476216761078384,
+      "after_hi": 148577006327452272,
+      "xor": 162129586585337856
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1160",
+      "new_pc": "0x1160",
+      "asm": "SYNCS.EXCH.64 URZ, [UR6+0x2bd50], UR8",
+      "before_hi": 10240851435323648,
+      "after_hi": 9677901481902336,
+      "xor": 1688849860263936
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1170",
+      "new_pc": "0x1170",
+      "asm": "SYNCS.EXCH.64 URZ, [UR6+0x2bd60], UR4",
+      "before_hi": 1233652180582656,
+      "after_hi": 670702227161344,
+      "xor": 1688849860263936
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1180",
+      "new_pc": "0x1180",
+      "asm": "SYNCS.EXCH.64 URZ, [UR6+0x2bd58], UR8",
+      "before_hi": 1233652180582656,
+      "after_hi": 670702227161344,
+      "xor": 1688849860263936
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1190",
+      "new_pc": "0x1190",
+      "asm": "SYNCS.EXCH.64 URZ, [UR6+0x2bd68], UR4",
+      "before_hi": 1235851203838208,
+      "after_hi": 670702227161344,
+      "xor": 1695446930030592
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x11a0",
+      "new_pc": "0x11a0",
+      "asm": "NOP",
+      "before_hi": 22485012788019200,
+      "after_hi": 4470614278537216,
+      "xor": 18014398509481984
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x11b0",
+      "new_pc": "0x11b0",
+      "asm": "SHFL.IDX PT, R0, R71, RZ, 0x1f",
+      "before_hi": 4118770558566400,
+      "after_hi": 4329876791099392,
+      "xor": 492581209243648
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x11f0",
+      "new_pc": "0x11f0",
+      "asm": "ISETP.NE.AND P0, PT, R0, RZ, PT",
+      "before_hi": 22476216761078384,
+      "after_hi": 148577006327452272,
+      "xor": 162129586585337856
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x12a0",
+      "new_pc": "0x12a0",
+      "asm": "SYNCS.EXCH.64 URZ, [UR5+0x2bd70], UR6",
+      "before_hi": 9748270226080000,
+      "after_hi": 9677901481902336,
+      "xor": 211106232532992
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1300",
+      "new_pc": "0x1300",
+      "asm": "LDCU UR4, c[0x0][UR4+0x2b4]",
+      "before_hi": 4189139436046336,
+      "after_hi": 4329876924401664,
+      "xor": 422212465065984
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1320",
+      "new_pc": "0x1320",
+      "asm": "@P3 S2R R5, SR_CgaCtaId",
+      "before_hi": 4259508046039040,
+      "after_hi": 4118770557683712,
+      "xor": 422212465065984
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x13f0",
+      "new_pc": "0x13f0",
+      "asm": "LDCU UR10, c[0x0][UR10+0x2a4]",
+      "before_hi": 4329876924401664,
+      "after_hi": 4189139436046336,
+      "xor": 422212465065984
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1450",
+      "new_pc": "0x1450",
+      "asm": "LDCU UR11, c[0x0][UR11+0x2a0]",
+      "before_hi": 4118770691868672,
+      "after_hi": 4259508180224000,
+      "xor": 422212465065984
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1480",
+      "new_pc": "0x1480",
+      "asm": "FMUL R0, R0, UR4",
+      "before_hi": 40499411435913216,
+      "after_hi": 148585802492805120,
+      "xor": 180143985094819840
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1490",
+      "new_pc": "0x1490",
+      "asm": "LDCU UR4, c[0x0][0x36c]",
+      "before_hi": 4191338459301888,
+      "after_hi": 4332075947657216,
+      "xor": 422212465065984
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x14a0",
+      "new_pc": "0x14a0",
+      "asm": "@!UP2 S2UR UR6, SR_CgaCtaId",
+      "before_hi": 4329876790216704,
+      "after_hi": 4189139301861376,
+      "xor": 422212465065984
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1570",
+      "new_pc": "0x1570",
+      "asm": "F2I.U32.TRUNC.NTZ R4, R4",
+      "before_hi": 4118770559807488,
+      "after_hi": 4259508048162816,
+      "xor": 422212465065984
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x15a0",
+      "new_pc": "0x15a0",
+      "asm": "ISETP.NE.OR P4, PT, R5, RZ, !P3",
+      "before_hi": 76530407439881840,
+      "after_hi": 22487211911435888,
+      "xor": 90071992547409920
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x15e0",
+      "new_pc": "0x15e0",
+      "asm": "@!UP2 ULEA UR6, UR6, UR7, 0x18",
+      "before_hi": 148585802615406847,
+      "after_hi": 40499411558514943,
+      "xor": 180143985094819840
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x15f0",
+      "new_pc": "0x15f0",
+      "asm": "R2UR UR12, R4",
+      "before_hi": 22487211812192256,
+      "after_hi": 76530407340638208,
+      "xor": 90071992547409920
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x16c0",
+      "new_pc": "0x16c0",
+      "asm": "@!UP0 SYNCS.EXCH.64 URZ, [UR6+0x2bd90], UR16",
+      "before_hi": 2429920831602944,
+      "after_hi": 1866970878181632,
+      "xor": 3940649673949184
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1740",
+      "new_pc": "0x1740",
+      "asm": "UISETP.EQ.U32.AND UP0, UPT, UR4, 0x1, UPT",
+      "before_hi": 40501610521043056,
+      "after_hi": 148588001577934960,
+      "xor": 180143985094819840
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x1790",
+      "new_pc": "0x1790",
+      "asm": "@UP3 USEL UR6, URZ, 0x2, !UP2",
+      "before_hi": 76499621232246784,
+      "after_hi": 40470824213282816,
+      "xor": 108086391056891904
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x37a0",
+      "new_pc": "0x37a0",
+      "asm": "UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1d0], gdesc[UR6]",
+      "before_hi": 3344714525835264,
+      "after_hi": 1092914712150016,
+      "xor": 2251799813685248
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x3810",
+      "new_pc": "0x3810",
+      "asm": "UTCCP.T.S.2CTA.4x32dp128bit tmem[0x1e0], gdesc[UR8]",
+      "before_hi": 3344714525835264,
+      "after_hi": 1092914712150016,
+      "xor": 2251799813685248
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x3830",
+      "new_pc": "0x3830",
+      "asm": "BSYNC.RECONVERGENT B0",
+      "before_hi": 274695388072509952,
+      "after_hi": 139587399251395072,
+      "xor": 153122387330596864
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x3850",
+      "new_pc": "0x3850",
+      "asm": "IMAD.MOV.U32 R0, RZ, RZ, 0x100",
+      "before_hi": 13477813660025087,
+      "after_hi": 4470614405284095,
+      "xor": 9007199254740992
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x4020",
+      "new_pc": "0x4020",
+      "asm": "LDC.64 R8, c[0x4][R23]",
+      "before_hi": 2641026929920512,
+      "after_hi": 2359551953209856,
+      "xor": 281474976710656
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0x4080",
+      "new_pc": "0x4080",
+      "asm": "CALL.ABS.NOINC R8",
+      "before_hi": 229659391802998784,
+      "after_hi": 85544203727142912,
+      "xor": 144115188075855872
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xa040",
+      "new_pc": "0xa040",
+      "asm": "MUFU.EX2 R40, R40",
+      "before_hi": 4329876790183936,
+      "after_hi": 4048401813473280,
+      "xor": 281474976710656
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xa3a0",
+      "new_pc": "0xa3a0",
+      "asm": "MUFU.EX2 R95, R67",
+      "before_hi": 1798801023043584,
+      "after_hi": 2924700929886208,
+      "xor": 3377699720527872
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xa3b0",
+      "new_pc": "0xa3b0",
+      "asm": "FADD2.FTZ R66, R20.F32x2.HI_LO, -12582912",
+      "before_hi": 40470823997341696,
+      "after_hi": 148557215054233600,
+      "xor": 180143985094819840
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xa3e0",
+      "new_pc": "0xa3e0",
+      "asm": "BRA.U !UP6, 0xa450",
+      "before_hi": 247675989465759744,
+      "after_hi": 139589598408867840,
+      "xor": 180143985094819840
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xafb0",
+      "new_pc": "0xafb0",
+      "asm": "SHFL.IDX PT, R4, R4, RZ, 0x1f",
+      "before_hi": 4332075814354944,
+      "after_hi": 4050600837644288,
+      "xor": 281474976710656
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xafc0",
+      "new_pc": "0xafc0",
+      "asm": "@!P1 BRA 0x12580",
+      "before_hi": 157601797760876544,
+      "after_hi": 13486609685020672,
+      "xor": 144115188075855872
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xafe0",
+      "new_pc": "0xafe0",
+      "asm": "LDC R77, c[0x0][0x384]",
+      "before_hi": 4329876790183936,
+      "after_hi": 4048401813473280,
+      "xor": 281474976710656
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xb060",
+      "new_pc": "0xb060",
+      "asm": "LDTM.STAT.x32.MAX.F32 RZ, R16, tmem[UR4]",
+      "before_hi": 4048401950572546,
+      "after_hi": 4329876927283202,
+      "xor": 281474976710656
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xb0d0",
+      "new_pc": "0xb0d0",
+      "asm": "ISETP.LE.U32.AND P3, PT, R77.reuse, UR8, PT",
+      "before_hi": 436816178706788464,
+      "after_hi": 301708189885673584,
+      "xor": 153122387330596864
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xb190",
+      "new_pc": "0xb190",
+      "asm": "FSEL R48, R16, -INF , !P3",
+      "before_hi": 13477813625552896,
+      "after_hi": 148585802446667776,
+      "xor": 153122387330596864
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xbed0",
+      "new_pc": "0xbed0",
+      "asm": "STS [R75+0x2b800], R80",
+      "before_hi": 3344714371696640,
+      "after_hi": 2218814464854016,
+      "xor": 3377699720527872
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xbee0",
+      "new_pc": "0xbee0",
+      "asm": "SYNCS.ARRIVE.TRANS64.A1T0 RZ, [R78+UR5+0x2bd70], RZ",
+      "before_hi": 3344714506960901,
+      "after_hi": 2218814600118277,
+      "xor": 3377699720527872
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xc020",
+      "new_pc": "0xc020",
+      "asm": "FFMA2 R80, R60.F32x2.HI_LO, UR4.F32, R74.reuse.F32",
+      "before_hi": 1301509506137587786,
+      "after_hi": 1157394318061731914,
+      "xor": 144115188075855872
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xc210",
+      "new_pc": "0xc210",
+      "asm": "MUFU.EX2 R48, R48",
+      "before_hi": 4329876790183936,
+      "after_hi": 4118770557650944,
+      "xor": 492581209243648
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xc600",
+      "new_pc": "0xc600",
+      "asm": "MUFU.EX2 R91, R47",
+      "before_hi": 2361750976464896,
+      "after_hi": 2924700929886208,
+      "xor": 562949953421312
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xc610",
+      "new_pc": "0xc610",
+      "asm": "FADD2.FTZ R46, R20.F32x2.HI_LO, -12582912",
+      "before_hi": 76499621016305664,
+      "after_hi": 148557215054233600,
+      "xor": 216172782113783808
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xc630",
+      "new_pc": "0xc630",
+      "asm": "BRA.U !UP6, 0xc6a0",
+      "before_hi": 211647192446795776,
+      "after_hi": 67532004370939904,
+      "xor": 144115188075855872
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xc7a0",
+      "new_pc": "0xc7a0",
+      "asm": "MUFU.EX2 R68, R8",
+      "before_hi": 4470614278539264,
+      "after_hi": 76528208316467200,
+      "xor": 72057594037927936
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xd060",
+      "new_pc": "0xd060",
+      "asm": "STTM.x2 tmem[UR4], R76",
+      "before_hi": 3346913529954308,
+      "after_hi": 1658063669690372,
+      "xor": 3940649673949184
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xd1b0",
+      "new_pc": "0xd1b0",
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [R0+URZ+0x2bd28], R83",
+      "before_hi": 4120969715126783,
+      "after_hi": 4332075947659775,
+      "xor": 492581209243648
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xd1c0",
+      "new_pc": "0xd1c0",
+      "asm": "@!P0 BRA 0x12770",
+      "before_hi": 31501008194502656,
+      "after_hi": 157601797760876544,
+      "xor": 162129586585337856
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xd1e0",
+      "new_pc": "0xd1e0",
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [R2+URZ+0x2bce0], R5",
+      "before_hi": 4120969715126783,
+      "after_hi": 4332075947659775,
+      "xor": 492581209243648
+    },
+    {
+      "region": "common_MMA_correction_softmax_empty",
+      "old_pc": "0xd1f0",
+      "new_pc": "0xd1f0",
+      "asm": "@!P0 BRA 0x127c0",
+      "before_hi": 31501008194502656,
+      "after_hi": 157601797760876544,
+      "xor": 162129586585337856
+    },
+    {
+      "region": "epilogue_main",
+      "old_pc": "0x11830",
+      "new_pc": "0x11740",
+      "asm": "UTMASTG.5D [UR40], [UR6]",
+      "before_hi": 3344714506043392,
+      "after_hi": 1092914692358144,
+      "xor": 2251799813685248
+    },
+    {
+      "region": "epilogue_main",
+      "old_pc": "0x11870",
+      "new_pc": "0x11780",
+      "asm": "UTMASTG.5D [UR32], [UR6]",
+      "before_hi": 3344714506043392,
+      "after_hi": 1092914692358144,
+      "xor": 2251799813685248
+    },
+    {
+      "region": "epilogue_main",
+      "old_pc": "0x118a0",
+      "new_pc": "0x117b0",
+      "asm": "UTMASTG.5D [UR24], [UR6]",
+      "before_hi": 3344714506043392,
+      "after_hi": 1092914692358144,
+      "xor": 2251799813685248
+    },
+    {
+      "region": "epilogue_main",
+      "old_pc": "0x118c0",
+      "new_pc": "0x117d0",
+      "asm": "UTMASTG.5D [UR16], [UR6]",
+      "before_hi": 3346913529298944,
+      "after_hi": 1095113715613696,
+      "xor": 2251799813685248
+    },
+    {
+      "region": "epilogue_main",
+      "old_pc": "0x118d0",
+      "new_pc": "0x117e0",
+      "asm": "NOP",
+      "before_hi": 148585802354393088,
+      "after_hi": 13477813533278208,
+      "xor": 153122387330596864
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x12330",
+      "new_pc": "0x12240",
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [R0+URZ+0x2bd20], R5",
+      "before_hi": 38109073152938495,
+      "after_hi": 37827598176227839,
+      "xor": 281474976710656
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x12340",
+      "new_pc": "0x12250",
+      "asm": "@!P0 NANOSLEEP.SYNCS 0x989680",
+      "before_hi": 148594598507184128,
+      "after_hi": 13486609686069248,
+      "xor": 153122387330596864
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x12350",
+      "new_pc": "0x12260",
+      "asm": "@!P0 SYNCS.PHASECHK.TRANS64 P0, [R0+URZ+0x2bd20], R5",
+      "before_hi": 4332075947659519,
+      "after_hi": 4050600970948863,
+      "xor": 281474976710656
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x12360",
+      "new_pc": "0x12270",
+      "asm": "@!P0 BRA 0x12240",
+      "before_hi": 148594598506397695,
+      "after_hi": 13486609685282815,
+      "xor": 153122387330596864
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x12670",
+      "new_pc": "0x12580",
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [R76+URZ+0x2bce0], R5",
+      "before_hi": 9961575481872895,
+      "after_hi": 672901250421247,
+      "xor": 9288674231451648
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x12680",
+      "new_pc": "0x12590",
+      "asm": "@!P0 NANOSLEEP.SYNCS 0x989680",
+      "before_hi": 148594598507184128,
+      "after_hi": 13486609686069248,
+      "xor": 153122387330596864
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x12690",
+      "new_pc": "0x125a0",
+      "asm": "@!P0 SYNCS.PHASECHK.TRANS64 P0, [R76+URZ+0x2bce0], R5",
+      "before_hi": 4332075947659519,
+      "after_hi": 4050600970948863,
+      "xor": 281474976710656
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x126a0",
+      "new_pc": "0x125b0",
+      "asm": "@!P0 BRA 0x12580",
+      "before_hi": 148594598506397695,
+      "after_hi": 13486609685282815,
+      "xor": 153122387330596864
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x12860",
+      "new_pc": "0x12770",
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [R0+URZ+0x2bd28], R83",
+      "before_hi": 9750469249339903,
+      "after_hi": 672901250421247,
+      "xor": 9218305487273984
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x12870",
+      "new_pc": "0x12780",
+      "asm": "@!P0 NANOSLEEP.SYNCS 0x989680",
+      "before_hi": 22493808940810240,
+      "after_hi": 13486609686069248,
+      "xor": 27021597764222976
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x12880",
+      "new_pc": "0x12790",
+      "asm": "@!P0 SYNCS.PHASECHK.TRANS64 P0, [R0+URZ+0x2bd28], R83",
+      "before_hi": 4120969715126527,
+      "after_hi": 4050600970948863,
+      "xor": 211106232532992
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x12890",
+      "new_pc": "0x127a0",
+      "asm": "@!P0 BRA 0x12770",
+      "before_hi": 22493808940023807,
+      "after_hi": 13486609685282815,
+      "xor": 27021597764222976
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x128b0",
+      "new_pc": "0x127c0",
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [R2+URZ+0x2bce0], R5",
+      "before_hi": 9750469249339903,
+      "after_hi": 672901250421247,
+      "xor": 9218305487273984
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x128c0",
+      "new_pc": "0x127d0",
+      "asm": "@!P0 NANOSLEEP.SYNCS 0x989680",
+      "before_hi": 22493808940810240,
+      "after_hi": 13486609686069248,
+      "xor": 27021597764222976
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x128d0",
+      "new_pc": "0x127e0",
+      "asm": "@!P0 SYNCS.PHASECHK.TRANS64 P0, [R2+URZ+0x2bce0], R5",
+      "before_hi": 4120969715126527,
+      "after_hi": 4050600970948863,
+      "xor": 211106232532992
+    },
+    {
+      "region": "nonloader_cold_helpers_before",
+      "old_pc": "0x128e0",
+      "new_pc": "0x127f0",
+      "asm": "@!P0 BRA 0x127c0",
+      "before_hi": 22493808940023807,
+      "after_hi": 13486609685282815,
+      "xor": 27021597764222976
+    }
+  ],
+  "static_gate": true,
+  "baseline_rebuilt_native_exact": true,
+  "unchanged": "All bytes outside 103 control fields in the native ResidualMask function match compiled r48",
+  "remaining_differences_from_r32": [
+    "Load register allocation/scheduling/spill removal",
+    "Common stack allocation 88 -> 24 bytes",
+    "Code address relocation/layout",
+    "Other specialized kernels remain compiler-generated r48; schedule control applies only to ResidualMask"
+  ],
+  "limitations": [
+    "Diagnostic binary only, never deploy without separate production validation.",
+    "Restoring instruction controls can affect cross-region dependency handling; golden and repeated tests mandatory before timing.",
+    "No claim of pure spill latency or hardware theoretical cycles from this comparison."
+  ]
+}

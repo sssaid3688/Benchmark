@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "golden_runs": 21,
+  "performance_runs": 24,
+  "main_kernel_samples": 240,
+  "all_digests_match": true,
+  "ended": 1795863210.0253808
+}
