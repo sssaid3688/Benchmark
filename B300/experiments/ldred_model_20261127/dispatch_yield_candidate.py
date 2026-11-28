@@ -1,4 +1,10 @@
-"""Explicit raw-bit polarity candidates, not an accepted hardware policy.
+"""Historical raw-bit candidates; rejected as a complete hardware model.
+
+The B300 delay2 F2FP mixed holdout differs by about80 cycles although this
+next-cycle-only rule is provably redundant at every changed instruction.
+See one_cycle_only_yield_rejection.json and DISPATCH_COUPLING_AND_FIXED_POINT.md.
+Keep the implementation for reproduction; never use its native schedules as
+a calibrated theoretical ceiling. Yield/reuse coupling remains unmodeled.
 
 The older instruction_dispatch_model.py is retained unchanged for historical
 reproduction. Here an asserted yield forbids the same warp in the next cycle,

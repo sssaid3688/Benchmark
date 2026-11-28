@@ -1,0 +1,27 @@
+{
+  "status": "PASS independent dense-threshold fixed-point and exact recurrence verification",
+  "source": {
+    "name": "pipeline_energetic_closure_round3.json",
+    "sha256": "9e636bc2c344408b4481d62470c56ec8345dba7a3e23c9d2ac3a4b3d88bb7ee4"
+  },
+  "anchors": 131,
+  "layers": 3,
+  "windows_verified": 35192,
+  "resource_windows_verified": {
+    "issue": 35132,
+    "alu": 31978,
+    "packed_max_shared": 32012,
+    "fp32": 31377,
+    "xu": 30976
+  },
+  "maximum_excess_cycles": 0,
+  "verification_sha256": "fb03454db0200603590682a3cf351c55f61f74ddebb4ed53ec20ca1dff86e4ab",
+  "selected_window_operator_fixed_point": true,
+  "conditional_recurrence_exact": "2410/3",
+  "conditional_recurrence_cycles": 803.3333333333334,
+  "full_FA_timing_used": false,
+  "new_hardware_parameter": false,
+  "full_hardware_bottleneck_proven": false,
+  "self_tests": "PASS 100 randomized exhaustive threshold comparisons",
+  "wall_seconds": 347.20932729996275
+}

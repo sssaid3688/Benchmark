@@ -1,0 +1,34 @@
+{
+  "consulted_date": "2026-11-28",
+  "sources": [
+    {
+      "title": "Analyzing Modern NVIDIA GPU cores",
+      "url": "https://arxiv.org/html/2503.20481v1",
+      "location": "Section 4, paragraphs on stall and yield; Section 5.1.2",
+      "relevance": "Earlier-architecture hypothesis: next-cycle exclusion becomes redundant when encoded stall exceeds one; greedy/youngest scheduling is described.",
+      "transfer_status": "Not accepted as a full B300 model; independent B300 mixed delay2 holdout contradicts a next-cycle-only model."
+    },
+    {
+      "title": "Principles and Automation of Low-Level Optimizations on GPUs, Da Yan, July 2022",
+      "url": "https://repository.hkust.edu.hk/ir/bitstream/1783.1-134713/1/991013114652903412.pdf",
+      "location": "PDF pages 30 and 54, yield and reuse discussion",
+      "relevance": "Motivates testing interactions between yield and operand reuse.",
+      "transfer_status": "Historical architecture evidence only; no B300 cache policy or cycle constant imported."
+    },
+    {
+      "title": "Dissecting an Unexplored SASS Control-Code Field: Barrier Exemption and Programmable Warp Priority",
+      "url": "https://arxiv.org/html/2611.24437v1",
+      "location": "Section II-B; Table II",
+      "relevance": "Reports dual use of bits124:122 depending on arithmetic/yield context; motivates checking that binary controls do not accidentally introduce scheduling marks.",
+      "transfer_status": "Its Blackwell evaluation is RTX PRO 6000 and GB10, not B300. Changed F2FP sites have zero reuse/mark fields; retained FMA reuse sites have raw1. No new mark is introduced by our matched controls."
+    },
+    {
+      "title": "CuAssembler User Guide",
+      "url": "https://github.com/cloudcores/CuAssembler/blob/master/UserGuide.md",
+      "relevance": "Notes instruction-context dependence and uncertainty of undocumented yield/stall fields.",
+      "transfer_status": "Context only; independent machine-code diffs and hardware outputs remain authoritative."
+    }
+  ],
+  "full_FA_timing_used": false,
+  "new_theory_parameter_from_literature": false
+}

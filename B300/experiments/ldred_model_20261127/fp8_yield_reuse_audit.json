@@ -1,0 +1,643 @@
+{
+  "status": "PASS independently reconstructed every output byte and every launch digest; all matched controls and sampled telemetry verified",
+  "configurations": 72,
+  "ordinary_launches": 1440,
+  "final_output_files": 72,
+  "summary": [
+    {
+      "prefix": "fp8_yield_reuse_c128_f128_all_raw0_try0",
+      "cvt_kept": 128,
+      "fma_kept": 128,
+      "mode": "all_raw0",
+      "CVT_path": [
+        394.9479166666667,
+        395.0229166666667
+      ],
+      "CVT_path_512_residuals": [
+        -58.000000000007276,
+        13.19999999999709
+      ],
+      "FMA_path": [
+        290.003125,
+        290.00625
+      ],
+      "FMA_path_512_residuals": [
+        -30.40000000000873,
+        -17.200000000004366
+      ],
+      "mixed": [
+        516.2182291666667,
+        517.7869791666667
+      ],
+      "mixed_512_residuals": [
+        329.79999999998836,
+        -45.80000000000291
+      ]
+    },
+    {
+      "prefix": "fp8_yield_reuse_c128_f128_all_raw0_try1",
+      "cvt_kept": 128,
+      "fma_kept": 128,
+      "mode": "all_raw0",
+      "CVT_path": [
+        394.9635416666667,
+        394.9875
+      ],
+      "CVT_path_512_residuals": [
+        -58.000000000007276,
+        6.799999999995634
+      ],
+      "FMA_path": [
+        289.9625,
+        290.0239583333333
+      ],
+      "FMA_path_512_residuals": [
+        -78.19999999999709,
+        -11.599999999991269
+      ],
+      "mixed": [
+        516.9802083333333,
+        517.3994791666667
+      ],
+      "mixed_512_residuals": [
+        -411.3999999999942,
+        226.60000000002037
+      ]
+    },
+    {
+      "prefix": "fp8_yield_reuse_c128_f128_all_raw1_try0",
+      "cvt_kept": 128,
+      "fma_kept": 128,
+      "mode": "all_raw1",
+      "CVT_path": [
+        394.9770833333333,
+        395.0078125
+      ],
+      "CVT_path_512_residuals": [
+        -92.0,
+        75.80000000000291
+      ],
+      "FMA_path": [
+        289.9848958333333,
+        290.01458333333335
+      ],
+      "FMA_path_512_residuals": [
+        -30.19999999999709,
+        25.39999999999418
+      ],
+      "mixed": [
+        517.15625,
+        517.2875
+      ],
+      "mixed_512_residuals": [
+        376.59999999999127,
+        482.0
+      ]
+    },
+    {
+      "prefix": "fp8_yield_reuse_c128_f128_all_raw1_try1",
+      "cvt_kept": 128,
+      "fma_kept": 128,
+      "mode": "all_raw1",
+      "CVT_path": [
+        394.96510416666666,
+        395.053125
+      ],
+      "CVT_path_512_residuals": [
+        24.59999999999127,
+        -58.599999999998545
+      ],
+      "FMA_path": [
+        289.95989583333335,
+        290.0182291666667
+      ],
+      "FMA_path_512_residuals": [
+        -77.60000000000582,
+        14.999999999992724
+      ],
+      "mixed": [
+        516.0890625,
+        517.134375
+      ],
+      "mixed_512_residuals": [
+        -49.59999999999127,
+        1371.8000000000175
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "cvt_kept": 128,
+      "fma_kept": 128,
+      "CVT_path": {
+        "all_raw1": [
+          394.96510416666666,
+          395.053125
+        ],
+        "all_raw0": [
+          394.9479166666667,
+          395.0229166666667
+        ],
+        "all_raw0_minus_all_raw1": [
+          -0.10520833333333712,
+          0.05781250000001137
+        ]
+      },
+      "FMA_path": {
+        "all_raw1": [
+          289.95989583333335,
+          290.0182291666667
+        ],
+        "all_raw0": [
+          289.9625,
+          290.0239583333333
+        ],
+        "all_raw0_minus_all_raw1": [
+          -0.05572916666670835,
+          0.06406249999997726
+        ]
+      },
+      "mixed": {
+        "all_raw1": [
+          516.0890625,
+          517.2875
+        ],
+        "all_raw0": [
+          516.2182291666667,
+          517.7869791666667
+        ],
+        "all_raw0_minus_all_raw1": [
+          -1.0692708333333485,
+          1.6979166666667425
+        ]
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "prefix": "fp8_yield_reuse_c128_f128_all_raw0_try0",
+      "files": [
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0.results.json",
+          "bytes": 29444,
+          "sha256": "c2e820d9ff2f551e43e730df6ed6d7a62b5fd66c078fc04199ad1cb80928ab4f"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0.log",
+          "bytes": 14724,
+          "sha256": "df5bc895434396572c74621d58f41e1c59fb7bfe6a272f2e08200a4a1c5cfa09"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0.telemetry.jsonl",
+          "bytes": 312,
+          "sha256": "5595df4637ff796d8fe0ea39d74cae83f95b2c30c1518af6b189a045d1bad9b4"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s0_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s0_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s0_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s0_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s0_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s0_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s0_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s0_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s0_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s1_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s1_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s1_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s1_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s1_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s1_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s1_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s1_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try0_outputs/b1_s1_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        }
+      ],
+      "telemetry_samples": 2,
+      "no_foreign_observed": true
+    },
+    {
+      "prefix": "fp8_yield_reuse_c128_f128_all_raw0_try1",
+      "files": [
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1.results.json",
+          "bytes": 29441,
+          "sha256": "4ef1368f02dc500ff0141a9f2e81920dc1a3cf4bd03a1929c9019837e1be8349"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1.log",
+          "bytes": 14724,
+          "sha256": "4880a6a13ef91cf099e8ea57c950115f097b134164bcf501992170c8e85b38f5"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1.telemetry.jsonl",
+          "bytes": 312,
+          "sha256": "f9fe2190e36819520b8da24ef6c901acf7f5f1aac8d85a246aff12d6094a857e"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s0_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s0_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s0_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s0_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s0_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s0_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s0_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s0_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s0_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s1_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s1_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s1_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s1_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s1_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s1_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s1_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s1_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw0_try1_outputs/b1_s1_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        }
+      ],
+      "telemetry_samples": 2,
+      "no_foreign_observed": true
+    },
+    {
+      "prefix": "fp8_yield_reuse_c128_f128_all_raw1_try0",
+      "files": [
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0.results.json",
+          "bytes": 29384,
+          "sha256": "6ed79000ad72ddf18798c068056b46d007bde55d5aff3a9614f146bf0816cadc"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0.log",
+          "bytes": 14724,
+          "sha256": "0181749fc029d55b586440aadf2fb3cb7d13b72354d0f0c5c924f6e2eea5b468"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0.telemetry.jsonl",
+          "bytes": 311,
+          "sha256": "e21060693854cd507321005117e84b1459e1acc968315bab4c4b9cbfeab99884"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s0_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s0_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s0_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s0_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s0_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s0_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s0_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s0_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s0_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s1_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s1_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s1_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s1_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s1_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s1_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s1_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s1_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try0_outputs/b1_s1_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        }
+      ],
+      "telemetry_samples": 2,
+      "no_foreign_observed": true
+    },
+    {
+      "prefix": "fp8_yield_reuse_c128_f128_all_raw1_try1",
+      "files": [
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1.results.json",
+          "bytes": 29439,
+          "sha256": "c97c369c8285f935627dd7c906a08f1ed8059b19236bef83487092f1f2adec7b"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1.log",
+          "bytes": 14724,
+          "sha256": "efbaa7c410a08ce4c6433061e5bbfe0cee72392de7b9cc7bbc4bf1cf0e19c437"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1.telemetry.jsonl",
+          "bytes": 313,
+          "sha256": "c85e4d77806ef7fc8ceb28fd6c9772adad42cb5f09925496a6bf502d7e21c6b6"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s0_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s0_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s0_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s0_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s0_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s0_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s0_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s0_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s0_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s1_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s1_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s1_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s1_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s1_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s1_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s1_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s1_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "fp8_yield_reuse_c128_f128_all_raw1_try1_outputs/b1_s1_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        }
+      ],
+      "telemetry_samples": 2,
+      "no_foreign_observed": true
+    }
+  ],
+  "prospective_predictions": [
+    "If the large mixed yield gap depends on FMA reuse hints, clearing both hints should greatly reduce that gap",
+    "A surviving large gap rejects a reuse-hint-only explanation and points to broader dispatch/read-allocation coupling",
+    "Neither outcome alone establishes a specific cache/bank or arbitration mechanism"
+  ],
+  "full_FA_timing_used": false,
+  "NCU_used": false,
+  "accepted_new_FA_cycle_parameter": false,
+  "statistical_confidence_interval_claimed": false
+}

@@ -1,0 +1,196 @@
+{
+  "archive": "dispatch_coupling_cpu_raw.tar.gz",
+  "bytes": 1037809,
+  "sha256": "2a847212c2a69e69ce2e5e122eedc5ccdc42a67a07cb336ac9433bc72b503692",
+  "files": [
+    {
+      "name": "archive_dispatch_coupling_cpu.py",
+      "bytes": 2319,
+      "sha256": "ffec5581bbcddaa222b1a7ec0e0e2bf376a1912a6da298f901b7aa1821f88c39"
+    },
+    {
+      "name": "audit_closure_fixed_point.py",
+      "bytes": 5184,
+      "sha256": "7100e39d96d325a1b1dcfac993054d856553b23e389b04740ed69d85945f81e0"
+    },
+    {
+      "name": "dependency_model.py",
+      "bytes": 6976,
+      "sha256": "cd8f9dab7fb5c379c0236f19917c2738f63630dcfcee58b93e01bf3571c11ae2"
+    },
+    {
+      "name": "dispatch_coupling_references.json",
+      "bytes": 2109,
+      "sha256": "4c0b6a569724a04dbee3900ce473838c85e665b7c88d3b724a4dddef08384f92"
+    },
+    {
+      "name": "dispatch_yield_candidate.py",
+      "bytes": 3678,
+      "sha256": "8cf3d0c4eb809af9cd14e6ab735c583b5a680865fa5de3471c39ef7968c78058"
+    },
+    {
+      "name": "dispatch_yield_cpu_environment.json",
+      "bytes": 373,
+      "sha256": "dda9501b51fde37e6aa915ad23fa09327c3ea3da58beab28c171f614c169320b"
+    },
+    {
+      "name": "extend_pipeline_energetic_closure.py",
+      "bytes": 4426,
+      "sha256": "ec850bbd03038baf108ad27889070f334a4272d3787da6a66638e3dea9482d48"
+    },
+    {
+      "name": "fp8_f2fp_yield_all_raw0.cubin",
+      "bytes": 134448,
+      "sha256": "9f74f80697ea4b12d8ee7cfaf7e2ad47820144254d00757cb0198eb6fd4fd732"
+    },
+    {
+      "name": "fp8_f2fp_yield_all_raw0.sass",
+      "bytes": 334292,
+      "sha256": "b115ee153c5eb907cecd0f2bcbdf412f14b605ca274fe6ed5a557ed5561444d2"
+    },
+    {
+      "name": "fp8_f2fp_yield_all_raw1.cubin",
+      "bytes": 134448,
+      "sha256": "7befac512161b011afb4441d150dd4aa45e42e698673c545aaac41fe6d687f43"
+    },
+    {
+      "name": "fp8_f2fp_yield_all_raw1.sass",
+      "bytes": 334292,
+      "sha256": "74ee309e597b04a557d1794a02155db61654d6f317d84059f1544e2d5d250a51"
+    },
+    {
+      "name": "fp8_f2fp_yield_audit.json",
+      "bytes": 21579,
+      "sha256": "c6c589e9de1d6f62e563880d28a8d95eb8faa5807489bb89ec73efcc28506e79"
+    },
+    {
+      "name": "fp8_f2fp_yield_static_audit.json",
+      "bytes": 3808,
+      "sha256": "20da9bf95716731552cda6219c540f184829b4cae6c516d60f66efda37017c6f"
+    },
+    {
+      "name": "issue_resource_bound.json",
+      "bytes": 3438,
+      "sha256": "fc61cccf94edc4c7a2f4a4988f70dae7e67ad710dacddcebdaf1471a85695ca8"
+    },
+    {
+      "name": "ldred32.sass",
+      "bytes": 1540698,
+      "sha256": "31a34dc7caa842882440efbe8b34d1f12d045935a09fa2d3cd452bb53533a785"
+    },
+    {
+      "name": "one_cycle_only_yield_rejection.json",
+      "bytes": 28042,
+      "sha256": "dac32444a1cc2cf57aa71e740749efea7420d050f08e31ef284bb262e4ff2372"
+    },
+    {
+      "name": "pipeline_closure_extension_summary.json",
+      "bytes": 547,
+      "sha256": "65a4b86e817a57f8907e7560c8f3ad7e65703549f57dcd5327436a81453cc3d9"
+    },
+    {
+      "name": "pipeline_closure_fixed_point_audit.json",
+      "bytes": 973,
+      "sha256": "09c955bac7dda3ce197e064e85d136c06a18fe3ec224e094eab79410c38d4742"
+    },
+    {
+      "name": "pipeline_cycle_bound.py",
+      "bytes": 16942,
+      "sha256": "d02fa972d8e79cffeb0fa298c67bbdcaa04af98c5143e867b32ebc0e03773923"
+    },
+    {
+      "name": "pipeline_cycle_ex2_result.json",
+      "bytes": 29000,
+      "sha256": "8c74edde7635de032dc760843c31d30ef1173c22d7a55928db5b24b4163430fb"
+    },
+    {
+      "name": "pipeline_energetic_closure.py",
+      "bytes": 5689,
+      "sha256": "8e5ab94785ce957a0489a7e75b88a4cadf39a328d49b4277ee73e65c0d9fb8cc"
+    },
+    {
+      "name": "pipeline_energetic_closure_round1.json",
+      "bytes": 5589701,
+      "sha256": "f6151b283d763de51c2d59d552842bcbdf5e6cb750fcbfa4b80d20ec27735ecc"
+    },
+    {
+      "name": "pipeline_energetic_closure_round2.json",
+      "bytes": 1141543,
+      "sha256": "73c7b795fe8f496b823d42a754807e234935bfa0e998100b3aacf5aa253417a4"
+    },
+    {
+      "name": "pipeline_energetic_closure_round3.json",
+      "bytes": 23820,
+      "sha256": "9e636bc2c344408b4481d62470c56ec8345dba7a3e23c9d2ac3a4b3d88bb7ee4"
+    },
+    {
+      "name": "pipeline_energetic_structural.json",
+      "bytes": 11652860,
+      "sha256": "4c6fc31835fdb0b82bfdb6c79b3b4c03d8da9715a80dfe2eb8f9243a56e1f2eb"
+    },
+    {
+      "name": "pipeline_energetic_windows.py",
+      "bytes": 9081,
+      "sha256": "e6f0835f33f9669eb8bcbaf3483b1d822ea0da79bbfb3cb3dae36b5f61e4b7f8"
+    },
+    {
+      "name": "pipeline_issue_solver.py",
+      "bytes": 7361,
+      "sha256": "1570934f4919abc816ce8f3b9897fcff2497db71c6c36fc395717492ded32a51"
+    },
+    {
+      "name": "pipeline_modulo_solver.py",
+      "bytes": 5821,
+      "sha256": "f45e2710d405faf9c98a03437e35e4fd0cbbb16fd080a3182fe70b91ffbf9cd7"
+    },
+    {
+      "name": "pipeline_resource_window_certificate.json",
+      "bytes": 7117,
+      "sha256": "1d21e16bb84caaf8dbe9988e22d4691060bee479c2ce22062fab4536d228d219"
+    },
+    {
+      "name": "pipeline_resource_window_cuts.py",
+      "bytes": 9730,
+      "sha256": "15e035ccef5c0c8bc6f8da4b84e59e39bf09144260589ff9878525e799c02e1b"
+    },
+    {
+      "name": "reject_one_cycle_only_yield.py",
+      "bytes": 5428,
+      "sha256": "d74895f2c6df46ea39cb983a3d22c22140ef1c82a6515f008902f79e3c1ca6c0"
+    },
+    {
+      "name": "sass_schedule.py",
+      "bytes": 1199,
+      "sha256": "44369e16759a8d587ba24d68df90a69d9349edb5902b7893f372a1800c7b5f40"
+    }
+  ],
+  "dependencies": [
+    "pipeline_energetic_structural.json",
+    "pipeline_energetic_closure_round1.json",
+    "pipeline_energetic_closure_round2.json",
+    "pipeline_resource_window_certificate.json",
+    "pipeline_cycle_ex2_result.json",
+    "pipeline_energetic_closure.py",
+    "pipeline_energetic_windows.py",
+    "pipeline_resource_window_cuts.py",
+    "pipeline_cycle_bound.py",
+    "pipeline_modulo_solver.py",
+    "pipeline_issue_solver.py",
+    "dependency_model.py",
+    "sass_schedule.py",
+    "ldred32.sass",
+    "issue_resource_bound.json",
+    "dispatch_yield_candidate.py",
+    "dispatch_yield_cpu_environment.json",
+    "fp8_f2fp_yield_audit.json",
+    "fp8_f2fp_yield_static_audit.json",
+    "fp8_f2fp_yield_all_raw1.cubin",
+    "fp8_f2fp_yield_all_raw0.cubin",
+    "fp8_f2fp_yield_all_raw1.sass",
+    "fp8_f2fp_yield_all_raw0.sass"
+  ],
+  "raw_bytes_before_normalization": true,
+  "all_raw_entries_verified": true,
+  "full_FA_timing_used": false,
+  "goal_complete": false
+}

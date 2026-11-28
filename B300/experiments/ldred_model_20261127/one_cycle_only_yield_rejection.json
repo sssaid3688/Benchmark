@@ -1,0 +1,1078 @@
+{
+  "status": "REJECTED: next-cycle-only yield exclusion cannot explain independent mixed holdout",
+  "dominance_proof": "All126 modified instructions already impose successor delay2; adding next-cycle exclusion cannot alter any eligible set, hence deterministic schedule stays identical for the same other policy inputs",
+  "changed_instruction_checks": [
+    {
+      "pc": "0xb00",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xb30",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xb40",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xb50",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xb60",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xb70",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xc00",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xc10",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xc20",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xc30",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xc40",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xc50",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xc60",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xc70",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xd00",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xd10",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xd20",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xd30",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xd40",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xd50",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xd60",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xd70",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xe00",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xe10",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xe20",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xe30",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xe40",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xe50",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xe60",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xe70",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xf00",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xf10",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xf20",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xf30",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xf40",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xf50",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xf60",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0xf70",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1000",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1010",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1020",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1030",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1040",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1050",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1060",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1070",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1100",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1110",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1120",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1130",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1140",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1150",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1160",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1170",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1200",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1210",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1220",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1230",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1240",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1250",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1260",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1270",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1300",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1310",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1320",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1330",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1340",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1350",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1360",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1370",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1400",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1410",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1420",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1430",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1440",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1450",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1460",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1470",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1500",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1510",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1520",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1530",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1540",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1550",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1560",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1570",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1600",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1610",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1620",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1630",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1640",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1650",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1660",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1670",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1700",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1710",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1720",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1730",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1740",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1750",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1760",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1770",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1800",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1810",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1820",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1830",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1840",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1850",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1860",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1870",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1900",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1910",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1920",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1930",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1940",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1950",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1960",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1970",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1a00",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1a10",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1a20",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1a30",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1a40",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1a50",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1a60",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    },
+    {
+      "pc": "0x1a70",
+      "encoded_successor_delay": 2,
+      "proposed_yield_exclusion": 2,
+      "additional_constraint": 0
+    }
+  ],
+  "simulation_checks": [
+    {
+      "roles": [
+        "cvt"
+      ],
+      "fallback": "round_robin",
+      "initial_offset": 0,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "68fe3081be0957eb64c19c04148d61afb7f53d1caeae760120a09e57d8ff264d",
+      "finish_cycle": 24955
+    },
+    {
+      "roles": [
+        "cvt"
+      ],
+      "fallback": "round_robin",
+      "initial_offset": 7,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "277bb6fc2e930bacd8f0467fb58356398ea2ada6a0c89005899f763266c979f7",
+      "finish_cycle": 24962
+    },
+    {
+      "roles": [
+        "cvt"
+      ],
+      "fallback": "round_robin",
+      "initial_offset": 31,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "a6c4318a29034598021b93e0b31f1e709fa10c5b75dfb7b0293cc0322f5fb7d7",
+      "finish_cycle": 24986
+    },
+    {
+      "roles": [
+        "cvt"
+      ],
+      "fallback": "youngest",
+      "initial_offset": 0,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "68fe3081be0957eb64c19c04148d61afb7f53d1caeae760120a09e57d8ff264d",
+      "finish_cycle": 24955
+    },
+    {
+      "roles": [
+        "cvt"
+      ],
+      "fallback": "youngest",
+      "initial_offset": 7,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "277bb6fc2e930bacd8f0467fb58356398ea2ada6a0c89005899f763266c979f7",
+      "finish_cycle": 24962
+    },
+    {
+      "roles": [
+        "cvt"
+      ],
+      "fallback": "youngest",
+      "initial_offset": 31,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "a6c4318a29034598021b93e0b31f1e709fa10c5b75dfb7b0293cc0322f5fb7d7",
+      "finish_cycle": 24986
+    },
+    {
+      "roles": [
+        "fma"
+      ],
+      "fallback": "round_robin",
+      "initial_offset": 0,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "4e773322b18a9d3344041edbb17741afd1e18fb5c3b23ffa09fe3d8a539e5086",
+      "finish_cycle": 17083
+    },
+    {
+      "roles": [
+        "fma"
+      ],
+      "fallback": "round_robin",
+      "initial_offset": 7,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "bffc66c1e6e9e4b0676e4dad9d47c25c14c5455ca7c05e406ed05bf8db4a0ea2",
+      "finish_cycle": 17090
+    },
+    {
+      "roles": [
+        "fma"
+      ],
+      "fallback": "round_robin",
+      "initial_offset": 31,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "2427cb757d35568c3cb10e1fb612cc507f543ee33513714ec1013e2a956fe302",
+      "finish_cycle": 17114
+    },
+    {
+      "roles": [
+        "fma"
+      ],
+      "fallback": "youngest",
+      "initial_offset": 0,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "4e773322b18a9d3344041edbb17741afd1e18fb5c3b23ffa09fe3d8a539e5086",
+      "finish_cycle": 17083
+    },
+    {
+      "roles": [
+        "fma"
+      ],
+      "fallback": "youngest",
+      "initial_offset": 7,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "bffc66c1e6e9e4b0676e4dad9d47c25c14c5455ca7c05e406ed05bf8db4a0ea2",
+      "finish_cycle": 17090
+    },
+    {
+      "roles": [
+        "fma"
+      ],
+      "fallback": "youngest",
+      "initial_offset": 31,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "2427cb757d35568c3cb10e1fb612cc507f543ee33513714ec1013e2a956fe302",
+      "finish_cycle": 17114
+    },
+    {
+      "roles": [
+        "cvt",
+        "fma"
+      ],
+      "fallback": "round_robin",
+      "initial_offset": 0,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "4ed675aca8cc9fdab773aaa996f6efe0d883e8899824fc46f03c83ec4a3baaae",
+      "finish_cycle": 25483
+    },
+    {
+      "roles": [
+        "cvt",
+        "fma"
+      ],
+      "fallback": "round_robin",
+      "initial_offset": 7,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "e8b1977994f98f0a1fd53ccec47faa148d3d6a2062f48dbe6896d92a36b6f4b6",
+      "finish_cycle": 25489
+    },
+    {
+      "roles": [
+        "cvt",
+        "fma"
+      ],
+      "fallback": "round_robin",
+      "initial_offset": 31,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "57d33881fa810990673e8ab3aaed876af95405e4c8ef8426c33272c1fbbdd452",
+      "finish_cycle": 25505
+    },
+    {
+      "roles": [
+        "cvt",
+        "fma"
+      ],
+      "fallback": "youngest",
+      "initial_offset": 0,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "d5c9c42b4763fa78fec618f69d8f2388ab2796b3a2952ea9678b522f4ac1e7e8",
+      "finish_cycle": 25483
+    },
+    {
+      "roles": [
+        "cvt",
+        "fma"
+      ],
+      "fallback": "youngest",
+      "initial_offset": 7,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "e8b1977994f98f0a1fd53ccec47faa148d3d6a2062f48dbe6896d92a36b6f4b6",
+      "finish_cycle": 25489
+    },
+    {
+      "roles": [
+        "cvt",
+        "fma"
+      ],
+      "fallback": "youngest",
+      "initial_offset": 31,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "57d33881fa810990673e8ab3aaed876af95405e4c8ef8426c33272c1fbbdd452",
+      "finish_cycle": 25505
+    },
+    {
+      "roles": [
+        "fma",
+        "cvt"
+      ],
+      "fallback": "round_robin",
+      "initial_offset": 0,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "30c0014dddd60cd4363c0471881ad06aed158501dec31875db63848d0e10ae2c",
+      "finish_cycle": 25483
+    },
+    {
+      "roles": [
+        "fma",
+        "cvt"
+      ],
+      "fallback": "round_robin",
+      "initial_offset": 7,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "d0af2755c923f3d2c812f3de8ec515ea81779fa3eea1567ac0335678941c9f0c",
+      "finish_cycle": 25481
+    },
+    {
+      "roles": [
+        "fma",
+        "cvt"
+      ],
+      "fallback": "round_robin",
+      "initial_offset": 31,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "e879cc2392e2c8f30d55d65cbaa7325f647b7dc004ccd60f0bf16b62daa67332",
+      "finish_cycle": 25479
+    },
+    {
+      "roles": [
+        "fma",
+        "cvt"
+      ],
+      "fallback": "youngest",
+      "initial_offset": 0,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "129bc9303e5e703c7d13233dc0a3bf27369bd86262d5419224d889bdb127580e",
+      "finish_cycle": 25483
+    },
+    {
+      "roles": [
+        "fma",
+        "cvt"
+      ],
+      "fallback": "youngest",
+      "initial_offset": 7,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "d0af2755c923f3d2c812f3de8ec515ea81779fa3eea1567ac0335678941c9f0c",
+      "finish_cycle": 25481
+    },
+    {
+      "roles": [
+        "fma",
+        "cvt"
+      ],
+      "fallback": "youngest",
+      "initial_offset": 31,
+      "iterations": 64,
+      "timelines_identical": true,
+      "timeline_sha256": "e879cc2392e2c8f30d55d65cbaa7325f647b7dc004ccd60f0bf16b62daa67332",
+      "finish_cycle": 25479
+    }
+  ],
+  "sources": [
+    {
+      "mode": "all_raw1",
+      "cubin": "fp8_f2fp_yield_all_raw1.cubin",
+      "cubin_sha256": "7befac512161b011afb4441d150dd4aa45e42e698673c545aaac41fe6d687f43",
+      "sass": "fp8_f2fp_yield_all_raw1.sass",
+      "sass_sha256": "74ee309e597b04a557d1794a02155db61654d6f317d84059f1544e2d5d250a51"
+    },
+    {
+      "mode": "all_raw0",
+      "cubin": "fp8_f2fp_yield_all_raw0.cubin",
+      "cubin_sha256": "9f74f80697ea4b12d8ee7cfaf7e2ad47820144254d00757cb0198eb6fd4fd732",
+      "sass": "fp8_f2fp_yield_all_raw0.sass",
+      "sass_sha256": "b115ee153c5eb907cecd0f2bcbdf412f14b605ca274fe6ed5a557ed5561444d2"
+    }
+  ],
+  "runtime_audit": {
+    "file": "fp8_f2fp_yield_audit.json",
+    "sha256": "c6c589e9de1d6f62e563880d28a8d95eb8faa5807489bb89ec73efcc28506e79"
+  },
+  "predicted_mixed_delta_cycles_per_loop": 0,
+  "measured_mixed_delta_range": [
+    78.73489583333338,
+    81.56562500000001
+  ],
+  "measured_single_warp_delta_range": [
+    -0.07499999999998863,
+    0.03645833333337123
+  ],
+  "full_FA_timing_used": false,
+  "new_GPU_run": false,
+  "affected_candidate": "dispatch_yield_candidate.py next-cycle-only exclusion plus raw-independent fallback",
+  "conclusion": "Native candidate schedules from this rule cannot be accepted as a calibrated hardware policy or theoretical ceiling",
+  "limits": [
+    "Does not disprove raw0 single-cycle exclusion in single-warp delay1 controls",
+    "Does not identify whether missing effect is priority state, upstream dispatch, reservation timing or another control mechanism",
+    "Physical operand-read/cache effects still unmodeled; do not choose an alternative by matching FA time"
+  ]
+}

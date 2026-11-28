@@ -22,6 +22,15 @@ fp8_fma_duty=json.loads((p/'fp8_fma_duty_audit.json').read_text())
 fp8_read_controls=json.loads((p/'fp8_read_controls_extended_audit.json').read_text())
 fp8_read_hardware=json.loads((p/'fp8_read_hardware_audit.json').read_text())
 resource_windows=json.loads((p/'pipeline_resource_window_certificate.json').read_text())
+closure_fixed=json.loads((p/'pipeline_closure_fixed_point_audit.json').read_text())
+yield_rejection=json.loads((p/'one_cycle_only_yield_rejection.json').read_text())
+dispatch_duty=json.loads((p/'fp8_dispatch_duty_audit.json').read_text())
+yield_reuse=json.loads((p/'fp8_yield_reuse_audit.json').read_text())
+assert closure_fixed['selected_window_operator_fixed_point'] and not closure_fixed['full_FA_timing_used']
+assert closure_fixed['conditional_recurrence_cycles']==resource_windows['conditional_recurrence_cycles']
+assert not yield_rejection['full_FA_timing_used'] and yield_rejection['predicted_mixed_delta_cycles_per_loop']==0
+assert all(not d['full_FA_timing_used'] and not d['accepted_new_FA_cycle_parameter'] for d in (dispatch_duty,yield_reuse))
+assert dispatch_duty['configurations']+yield_reuse['configurations']==234
 dispatch_controls=[json.loads((p/(stem+'_audit.json')).read_text()) for stem in
     ('fp8_fma_source_swap','fp8_nop_yield','fp8_f2fp_yield')]
 assert not resource_windows['full_FA_timing_used'] and not resource_windows['new_hardware_parameter']
@@ -68,8 +77,13 @@ model={
     'FP8_read_reuse_note':'Exact source-field and reuse-bit controls establish interaction; prospective simple C-slot eviction hypothesis not supported by R4 control. Equal hardware work counts, differing dispatch stalls are diagnostic only. No accepted new cycle parameter',
     'FP8_dispatch_controls_validated_configurations':450,
     'FP8_dispatch_controls_note':'NOP raw0 delay1 adds one cycle in the single-warp probe; delay2 F2FP hides this local bubble but substantially changes mixed scheduling. Source-position swap reverses R5-R4 sign; reuse-off closeness prediction fails. No universal arbitration or RF model accepted',
+    'FP8_dispatch_coupling_validated_configurations':234,
+    'FP8_dispatch_coupling_note':'Independent full arithmetic yield gap80.814..82.587 cycles/loop collapses to -1.069..1.698 with FMA reuse disabled; numerical identity and all launch digests independently reconstructed. This is interaction evidence, not a per-FA-operation latency',
+    'next_cycle_only_yield_model_rejected':True,
     'causal_resource_window_recurrence_cycles':resource_windows['conditional_recurrence_cycles'],
     'causal_resource_window_cuts_verified':resource_windows['total_cuts_verified'],
+    'causal_resource_window_selected_operator_fixed_point':True,
+    'causal_resource_window_fixed_point_windows_verified':closure_fixed['windows_verified'],
     'causal_resource_window_note':'Frozen-parent induction of same-resource release/work/completion windows; exact cycle ratio only for the relaxed recurrence graph. No period-one or dispatch-policy assumption; full bottleneck/tightness unproved',
     'independent_tensor_stream_with_two_scale_copies_cycles':copy_stream['conditional_cycles_per_pair'],
     'finite_pipeline_window_conditional_cycles':window_bound,

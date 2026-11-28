@@ -1,0 +1,16 @@
+{
+  "status": "FIXED POINT for selected anchors/three-layer resource-window operator",
+  "records": [
+    {
+      "file": "pipeline_energetic_closure_round3.json",
+      "sha256": "9e636bc2c344408b4481d62470c56ec8345dba7a3e23c9d2ac3a4b3d88bb7ee4",
+      "new_cuts": 0,
+      "recurrence_exact": "2410/3"
+    }
+  ],
+  "selected_window_operator_fixed_point": true,
+  "conditional_recurrence_cycles": 803.3333333333334,
+  "conditional_recurrence_exact": "2410/3",
+  "full_FA_timing_used": false,
+  "full_bottleneck_complete": false
+}
