@@ -1,0 +1,157 @@
+{
+  "status": "Correctness-spacing diagnostic only",
+  "results": [
+    {
+      "delay": 2,
+      "pass_all_outputs": true,
+      "attempted_launches": 2,
+      "configs": [
+        {
+          "key": "m1_n2_c0",
+          "mask": 1,
+          "windows": 2,
+          "complete": 0,
+          "postwarm_windows": 2,
+          "minimum": 7762,
+          "median": 7762.0,
+          "maximum": 7762,
+          "histogram": {
+            "7762": 2
+          },
+          "launches": [
+            {
+              "rep": 0,
+              "warmup": false,
+              "minimum": 7762,
+              "median": 7762.0,
+              "maximum": 7762
+            }
+          ],
+          "by_warp": {
+            "0": {
+              "minimum": 7762,
+              "median": 7762.0,
+              "maximum": 7762
+            }
+          },
+          "raw_file": "ready_spacing_d2_smoke_outputs/m1_n2_c0.bin",
+          "raw_sha256": "fe475fd4709aff33298d7fe4d743743e2509fcd7e5fb335d4972439dc6d2444a",
+          "all_output_bytes_verified": true
+        },
+        {
+          "key": "m1_n2_c1",
+          "mask": 1,
+          "windows": 2,
+          "complete": 1,
+          "postwarm_windows": 2,
+          "minimum": 40,
+          "median": 40.0,
+          "maximum": 40,
+          "histogram": {
+            "40": 2
+          },
+          "launches": [
+            {
+              "rep": 0,
+              "warmup": false,
+              "minimum": 40,
+              "median": 40.0,
+              "maximum": 40
+            }
+          ],
+          "by_warp": {
+            "0": {
+              "minimum": 40,
+              "median": 40.0,
+              "maximum": 40
+            }
+          },
+          "raw_file": "ready_spacing_d2_smoke_outputs/m1_n2_c1.bin",
+          "raw_sha256": "8415cc4502e68fe8f61c2e67b8db56ab0fca167f242ea06900f0ac152d607b94",
+          "all_output_bytes_verified": true
+        }
+      ],
+      "raw_sha256": {
+        "ready_spacing_d2_smoke_outputs/m1_n2_c0.bin": "fe475fd4709aff33298d7fe4d743743e2509fcd7e5fb335d4972439dc6d2444a",
+        "ready_spacing_d2_smoke_outputs/m1_n2_c1.bin": "8415cc4502e68fe8f61c2e67b8db56ab0fca167f242ea06900f0ac152d607b94"
+      }
+    },
+    {
+      "delay": 3,
+      "pass_all_outputs": true,
+      "attempted_launches": 2,
+      "configs": [
+        {
+          "key": "m1_n2_c0",
+          "mask": 1,
+          "windows": 2,
+          "complete": 0,
+          "postwarm_windows": 2,
+          "minimum": 7762,
+          "median": 7762.0,
+          "maximum": 7762,
+          "histogram": {
+            "7762": 2
+          },
+          "launches": [
+            {
+              "rep": 0,
+              "warmup": false,
+              "minimum": 7762,
+              "median": 7762.0,
+              "maximum": 7762
+            }
+          ],
+          "by_warp": {
+            "0": {
+              "minimum": 7762,
+              "median": 7762.0,
+              "maximum": 7762
+            }
+          },
+          "raw_file": "ready_spacing_d3_smoke_outputs/m1_n2_c0.bin",
+          "raw_sha256": "181e947d4369abb2bbcf77c2fe384b550e406bf373d01b5d27b47915e1129374",
+          "all_output_bytes_verified": true
+        },
+        {
+          "key": "m1_n2_c1",
+          "mask": 1,
+          "windows": 2,
+          "complete": 1,
+          "postwarm_windows": 2,
+          "minimum": 40,
+          "median": 40.0,
+          "maximum": 40,
+          "histogram": {
+            "40": 2
+          },
+          "launches": [
+            {
+              "rep": 0,
+              "warmup": false,
+              "minimum": 40,
+              "median": 40.0,
+              "maximum": 40
+            }
+          ],
+          "by_warp": {
+            "0": {
+              "minimum": 40,
+              "median": 40.0,
+              "maximum": 40
+            }
+          },
+          "raw_file": "ready_spacing_d3_smoke_outputs/m1_n2_c1.bin",
+          "raw_sha256": "ce9cbec2434bf9bcd15c3ac97b5193b88d608f5a92df3ac7adee3b25d7dc3f53",
+          "all_output_bytes_verified": true
+        }
+      ],
+      "raw_sha256": {
+        "ready_spacing_d3_smoke_outputs/m1_n2_c0.bin": "181e947d4369abb2bbcf77c2fe384b550e406bf373d01b5d27b47915e1129374",
+        "ready_spacing_d3_smoke_outputs/m1_n2_c1.bin": "ce9cbec2434bf9bcd15c3ac97b5193b88d608f5a92df3ac7adee3b25d7dc3f53"
+      }
+    }
+  ],
+  "full_FA_timing_used": false,
+  "new_hardware_parameter_accepted": false
+}

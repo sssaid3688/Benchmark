@@ -1,0 +1,365 @@
+{
+  "status": "Frozen independent training; heldouts have not launched",
+  "candidate_result_cycles": 1.0,
+  "early_clock_baseline_pass": true,
+  "prediction": {
+    "g1_early": 2,
+    "g1_wait": 2.0,
+    "g3_early": 4,
+    "g3_wait": 4.0,
+    "g7_early": 8,
+    "g7_wait": 8.0
+  },
+  "training": {
+    "g1_early": {
+      "key": "m1_n32_c1",
+      "mask": 1,
+      "windows": 32,
+      "complete": 1,
+      "postwarm_windows": 320,
+      "minimum": 2,
+      "median": 2.0,
+      "maximum": 2,
+      "histogram": {
+        "2": 320
+      },
+      "launches": [
+        {
+          "rep": 0,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 1,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 2,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 3,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 4,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 5,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 6,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 7,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 8,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 9,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 10,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 11,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 12,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 13,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 14,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 15,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 16,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 17,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 18,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 19,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        }
+      ],
+      "by_warp": {
+        "0": {
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        }
+      },
+      "raw_file": "ready_single_train_g1_early_outputs/m1_n32_c1.bin",
+      "raw_sha256": "d474e32d05120f85858bdc8e3a61dbdf799fe05266fff29d34b58411ef25adc5",
+      "all_output_bytes_verified": true
+    },
+    "g1_wait": {
+      "key": "m1_n32_c1",
+      "mask": 1,
+      "windows": 32,
+      "complete": 1,
+      "postwarm_windows": 320,
+      "minimum": 2,
+      "median": 2.0,
+      "maximum": 2,
+      "histogram": {
+        "2": 320
+      },
+      "launches": [
+        {
+          "rep": 0,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 1,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 2,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 3,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 4,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 5,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 6,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 7,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 8,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 9,
+          "warmup": true,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 10,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 11,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 12,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 13,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 14,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 15,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 16,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 17,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 18,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        },
+        {
+          "rep": 19,
+          "warmup": false,
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        }
+      ],
+      "by_warp": {
+        "0": {
+          "minimum": 2,
+          "median": 2.0,
+          "maximum": 2
+        }
+      },
+      "raw_file": "ready_single_train_g1_wait_outputs/m1_n32_c1.bin",
+      "raw_sha256": "9c413e38065e57d23a6df8478a3d860cb287f7bdf4342446894e32c49d45d1f2",
+      "all_output_bytes_verified": true
+    }
+  },
+  "verified_training_and_smoke_raw_sha256": {
+    "ready_single_smoke_g1_early_outputs/m1_n2_c0.bin": "0627692f302701e270afe93315713cf02c8a4574f0116224c9adcb26c7e416ce",
+    "ready_single_smoke_g1_early_outputs/m1_n2_c1.bin": "5d294847245978d7c4efbd55d95554d4f91c328b97649f4863682f15e9c88f88",
+    "ready_single_smoke_g1_wait_outputs/m1_n2_c0.bin": "cdf92e532900af0f91a1f2529eba918fe6450c4d916c99763e5fa3942eef8edb",
+    "ready_single_smoke_g1_wait_outputs/m1_n2_c1.bin": "bbaa89857cdd54be67939365322f935dc4efb37bcad40c5df62dbad724dd3b39",
+    "ready_single_smoke_g3_early_outputs/m1_n2_c0.bin": "22b6e22a2371f846ea441a4d8e17afff7fdb142497f926da450e78bcb248b2e2",
+    "ready_single_smoke_g3_early_outputs/m1_n2_c1.bin": "24297a7f923a2ce7aa56743920daaa0f4fdd1c5c29ec20df5db050c667296b65",
+    "ready_single_smoke_g3_wait_outputs/m1_n2_c0.bin": "1b47a9b70036fe70d3df0e64b98fa0e71d662a58ab326dff73859472fbd7897a",
+    "ready_single_smoke_g3_wait_outputs/m1_n2_c1.bin": "1693132635f46769629c7f4f812872eb2c4c3a72ab0c6d946175562ec2478c5a",
+    "ready_single_smoke_g7_early_outputs/m1_n2_c0.bin": "77a7dd4f0df9f263a67fabc9a6a27991cdf7c20fd37e41c6c09f3e21c5332f97",
+    "ready_single_smoke_g7_early_outputs/m1_n2_c1.bin": "2aaf5902e0e1d2fa61f4f3d7b1b6819043a8785336410ec87c1b033bc1083707",
+    "ready_single_smoke_g7_wait_outputs/m1_n2_c0.bin": "7cbf815fd656540340f60de71d5d3b50fd2df2066d16edf1d57243712b931436",
+    "ready_single_smoke_g7_wait_outputs/m1_n2_c1.bin": "5f305ab56b25357867f4d40b901b6338d105559da2c07f654af0b75a126e07a3",
+    "ready_single_train_g1_early_outputs/m1_n32_c1.bin": "d474e32d05120f85858bdc8e3a61dbdf799fe05266fff29d34b58411ef25adc5",
+    "ready_single_train_g1_wait_outputs/m1_n32_c1.bin": "9c413e38065e57d23a6df8478a3d860cb287f7bdf4342446894e32c49d45d1f2"
+  },
+  "plan_sha256": "9691b4e67c331791d4779105ce3bae11bc12949f94162ac30dc0a9beb74a891d",
+  "candidate_accepted_for_FA": false,
+  "full_FA_timing_used": false,
+  "no_new_gpu_launch_after_training_before_this_record": true
+}

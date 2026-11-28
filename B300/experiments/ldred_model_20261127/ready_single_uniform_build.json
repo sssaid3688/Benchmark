@@ -1,0 +1,13 @@
+{
+  "status": "COMPILED ONLY; no GPU launches",
+  "command": [
+    "/usr/local/cuda-13.0/bin/nvcc",
+    "-std=c++17",
+    "-O3",
+    "-gencode=arch=compute_103a,code=sm_103a",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ready_single_uniform.cu",
+    "-o",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ready_single_uniform_source"
+  ],
+  "executable_sha256": "c3c02bf1a20768744bd621e6b512b6685d8974f04f99d429fc09d0dafa542736"
+}

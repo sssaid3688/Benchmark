@@ -1,0 +1,36 @@
+{
+  "status": "REJECTED before any performance sample: first false-state launch has incorrect predicate",
+  "launched_variant": "g1_check_fallthrough",
+  "ordinary_launches_attempted": 1,
+  "complete_configurations": 0,
+  "valid_performance_samples": 0,
+  "first_failure": {
+    "window": 0,
+    "thread": 0,
+    "actual": 1,
+    "expected": 0
+  },
+  "raw_output_bytes": 0,
+  "full_failed_buffer_not_saved": true,
+  "reason_for_no_buffer": "Host checked predicates before writing its raw output file; only first mismatch was logged.",
+  "runtime_resource_line": "REGS=20 LOCAL=0 STATIC=0 DYNAMIC=179632",
+  "hypothesis": "Moving SEL earlier and removing the compiler spacing may expose an unmodelled predicate/scoreboard constraint; exact cause is not isolated.",
+  "not_proven": [
+    "This failure does not establish the ready-state single-instruction latency.",
+    "No claim that ready L1 is physically impossible: the failed check used an incomplete barrier.",
+    "No claim of a production FA correctness problem."
+  ],
+  "variants_not_launched": [
+    "g1_check_taken",
+    "g3_check_fallthrough",
+    "g3_check_taken",
+    "g7_check_fallthrough",
+    "g7_check_taken",
+    "g1_bypass_fallthrough",
+    "g1_bypass_taken"
+  ],
+  "training_plan_not_executed": true,
+  "no_implicit_retry": true,
+  "full_FA_timing_used": false,
+  "gpu_apps_at_archive": ""
+}

@@ -1,14 +1,40 @@
 {
   "model": {
-    "status": "Current conditional optimistic bound after61-cycle calibration retraction; actual bottleneck and tightness unproved",
+    "status": "Current conditional bound with independently calibrated uniform checks; actual bottleneck and tightness unproved",
     "scope": "native A ResidualMask steady unmasked body, D128, equal heads,2SM",
     "flops_per_sm_tile": 8388608,
     "tensor_resource_cycles": 512.0,
     "score_ex2_resource_cycles": 416.0,
     "mapping_independent_issue_cycles": 653.25,
     "conditional_issue_bound_cycles": 786,
-    "ready_check_cycles_used": 0,
-    "ready_check_status": "unknown;0 is an optimistic relaxation, not an accepted measured latency",
+    "ready_check_cycles_used": {
+      "uniform": 36,
+      "vector_or_mixed": 0
+    },
+    "ready_check_status": "Uniform ready-result calibrated under independent probe conditions; vector/mixed unknown and relaxed to0",
+    "uniform_ready_calibration": {
+      "launches": 1024,
+      "formal_holdout_configurations": 48,
+      "matched_native_nodes": [
+        "g0:ad20",
+        "mma:2870",
+        "mma:2e00",
+        "mma:2f60",
+        "mma:2fa0"
+      ],
+      "unknown_nodes": [
+        "corr:7c80",
+        "corr:7d20",
+        "g0:9b30",
+        "g0:9c60",
+        "g1:9b30",
+        "g1:aca0"
+      ],
+      "instruction_latency_scope": "Ready-state, uniform address, producer delay2/3, same-SM clock64 and single active warp; native mixed-context transfer not proven"
+    },
+    "uniform_ready_graph_exact": "2231/3",
+    "uniform_ready_graph_cycles": 743.6666666666666,
+    "current_graph_resource_closure_fixed_point": false,
     "withdrawn_ready_check_cycles": 61,
     "prospective38_cycle_model_accepted": false,
     "independent_recurrence_parameters": {
@@ -32,11 +58,11 @@
       "commit_operand_read": 12,
       "ex2_result": 14
     },
-    "fresh_resource_window_graph_exact": "2197/3",
-    "fresh_resource_window_graph_cycles": 732.3333333333334,
-    "fresh_resource_window_rounds": 4,
-    "fresh_resource_window_fixed_point": true,
-    "fresh_resource_window_independent_audit": {
+    "zero_ready_resource_window_graph_exact": "2197/3",
+    "zero_ready_resource_window_graph_cycles": 732.3333333333334,
+    "zero_ready_resource_window_rounds": 4,
+    "zero_ready_resource_window_fixed_point": true,
+    "zero_ready_resource_window_independent_audit": {
       "windows": 35192,
       "resource_windows": {
         "issue": 35132,
@@ -77,7 +103,9 @@
       "61-derived controller/phase/loader/window certificates are historical and not used here.",
       "Remaining native handoff/completion/resource parameters retain their independently documented transfer assumptions.",
       "Shared issue capacity, selected path and modulo-four grouping are conditional.",
-      "Unknown arbitration,RF contention,TMA completion and late-producer waits remain omitted.",
+      "Unknown arbitration,RF contention,TMA completion,vector-address check latency and late-producer waits remain omitted.",
+      "Uniform36 transfer to mixed native load and the NCU base-clock regime is conditional, not independently established.",
+      "Ready0 closure was fixed; fresh closure of the stronger uniform-ready graph has not been computed.",
       "The strongest established constraint is not proved to be the actual dominant hardware bottleneck."
     ],
     "finite_shape_note": "Asymptotic steady-state ceiling; NoMask aligned kernel not covered.",
@@ -88,7 +116,10 @@
       "native_register_dependency_ready_relaxed.json": "70abee32c9bf750a5ed46f6e6abfcb67a7ef57f33534b5021fb3241152c73b10",
       "issue_resource_bound.json": "fc61cccf94edc4c7a2f4a4988f70dae7e67ad710dacddcebdaf1471a85695ca8",
       "pipeline_ready_relaxed_extension_summary.json": "dc1fd22027e93c02d0fb7a7311c1211b8bfcc0996b6cc34d96c667472cb221a0",
-      "pipeline_ready_relaxed_fixed_point_audit.json": "cc34b7b59ed23effb49fdef879719d67ccba0703e1ea374d02cb694ebfbf958d"
+      "pipeline_ready_relaxed_fixed_point_audit.json": "cc34b7b59ed23effb49fdef879719d67ccba0703e1ea374d02cb694ebfbf958d",
+      "pipeline_uniform_ready_extension.json": "be5be32aa2d08c1cd351ca0edaa34195593d9731e8333a4057daa64c3dea4c6f",
+      "ready_result_summary.json": "c303154a10b290db7f152ccea8d901b9904acd871ea5d761a8848a53f9d6420e",
+      "native_ready_spacing_audit.json": "5e9632998d84be868f4d5fb911428781df68fb151baf05bef27b1c2997144d7c"
     }
   },
   "main_performance_comparison": [

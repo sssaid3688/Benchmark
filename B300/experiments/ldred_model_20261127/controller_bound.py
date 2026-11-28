@@ -2,7 +2,7 @@
 """Conditional, optimistic MMA-controller cycle lower bound; no FA timing input.
 
 Uses encoded issue delays and single-command operand-read release parameters.
-Ready-check delay is relaxed to zero after the old calibration withdrawal. This is not
+Ready-check uses the independent uniform-address result calibration. This is not
 a full-pipeline simulator or a tight ceiling.
 """
 import json
@@ -10,9 +10,9 @@ from pathlib import Path
 from sass_schedule import read
 
 root = Path(__file__).resolve().parent
-current = json.loads((root / 'pipeline_ready_relaxed_summary.json').read_text())
-ready_latency = current['parameters']['ready_check']
-assert ready_latency == 0 and not current['ready_check_parameter_accepted']
+current = json.loads((root / 'pipeline_uniform_ready_extension.json').read_text())
+ready_latency = current['uniform_ready_cycles']
+assert ready_latency > 0 and not current['full_FA_timing_used']
 read_model = json.loads((root / 'operand_read_model.json').read_text())
 mma_read = read_model['mma']['conditional_single_command_read_release_cycles']
 cp_read = read_model['cp']['conditional_single_command_read_release_cycles']
@@ -50,12 +50,12 @@ for ins in instructions:
 
 flops = 4 * 128**3
 result = dict(
-    status='conditional optimistic bound after61-cycle parameter withdrawal, not a complete model',
+    status='conditional optimistic bound with uniform-address calibration, not a complete model',
     unit='one M256 N128 D128 cooperative iteration, two SMs',
     instructions=len(instructions),
     encoded_issue_cycles=sum(max(1, i['stall']) for i in instructions),
     ready_barrier_latency=ready_latency,
-    ready_check_status='unknown;0 is an optimistic relaxation, not measured latency',
+    ready_check_status='Independent uniform-address ready result; native mixed-context transfer conditional',
     mma_operand_read=mma_read,
     cp_operand_read=cp_read,
     extra_waits=waits,
@@ -66,7 +66,7 @@ result = dict(
     ceiling_using_nominal_4_5_PFLOPS=4.5 * 512/t,
     assumptions=[
         'ResidualMask steady unmasked SASS path and decoded stall bits',
-        'old61-cycle ready parameter withdrawn; unknown result delay relaxed to0',
+        'old61-cycle parameter withdrawn; all four controller checks use independently calibrated uniform-address ready result',
         'predicated instructions retain encoded issue delays',
         'single-command MMA/copy read release 15/12 from independent control-bit probes',
         'earliest issuer used for mutually exclusive copy alternatives',

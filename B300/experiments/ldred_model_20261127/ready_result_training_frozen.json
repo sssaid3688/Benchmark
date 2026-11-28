@@ -1,0 +1,344 @@
+{
+  "status": "Frozen before formal heldouts",
+  "candidate_result_cycles": 36.0,
+  "training": {
+    "d2_g1_early": {
+      "key": "m1_n32_c1",
+      "mask": 1,
+      "windows": 32,
+      "complete": 1,
+      "postwarm_windows": 320,
+      "minimum": 3,
+      "median": 3.0,
+      "maximum": 3,
+      "histogram": {
+        "3": 320
+      },
+      "launches": [
+        {
+          "rep": 0,
+          "warmup": true,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 1,
+          "warmup": true,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 2,
+          "warmup": true,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 3,
+          "warmup": true,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 4,
+          "warmup": true,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 5,
+          "warmup": true,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 6,
+          "warmup": true,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 7,
+          "warmup": true,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 8,
+          "warmup": true,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 9,
+          "warmup": true,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 10,
+          "warmup": false,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 11,
+          "warmup": false,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 12,
+          "warmup": false,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 13,
+          "warmup": false,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 14,
+          "warmup": false,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 15,
+          "warmup": false,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 16,
+          "warmup": false,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 17,
+          "warmup": false,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 18,
+          "warmup": false,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        },
+        {
+          "rep": 19,
+          "warmup": false,
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        }
+      ],
+      "by_warp": {
+        "0": {
+          "minimum": 3,
+          "median": 3.0,
+          "maximum": 3
+        }
+      },
+      "raw_file": "ready_result_train_d2_g1_early_outputs/m1_n32_c1.bin",
+      "raw_sha256": "859a825932136934cd6a569f0025a37d5e75b6e11c1fed2bba2b3297bb65269c",
+      "all_output_bytes_verified": true
+    },
+    "d2_g1_wait": {
+      "key": "m1_n32_c1",
+      "mask": 1,
+      "windows": 32,
+      "complete": 1,
+      "postwarm_windows": 320,
+      "minimum": 37,
+      "median": 37.0,
+      "maximum": 37,
+      "histogram": {
+        "37": 320
+      },
+      "launches": [
+        {
+          "rep": 0,
+          "warmup": true,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 1,
+          "warmup": true,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 2,
+          "warmup": true,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 3,
+          "warmup": true,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 4,
+          "warmup": true,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 5,
+          "warmup": true,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 6,
+          "warmup": true,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 7,
+          "warmup": true,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 8,
+          "warmup": true,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 9,
+          "warmup": true,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 10,
+          "warmup": false,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 11,
+          "warmup": false,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 12,
+          "warmup": false,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 13,
+          "warmup": false,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 14,
+          "warmup": false,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 15,
+          "warmup": false,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 16,
+          "warmup": false,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 17,
+          "warmup": false,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 18,
+          "warmup": false,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        },
+        {
+          "rep": 19,
+          "warmup": false,
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        }
+      ],
+      "by_warp": {
+        "0": {
+          "minimum": 37,
+          "median": 37.0,
+          "maximum": 37
+        }
+      },
+      "raw_file": "ready_result_train_d2_g1_wait_outputs/m1_n32_c1.bin",
+      "raw_sha256": "3d4201d01b99830e74c295612784141534680c0dcc79be696e2e1d9e28df59bd",
+      "all_output_bytes_verified": true
+    }
+  },
+  "raw_sha256": {
+    "ready_result_train_d2_g1_early_outputs/m1_n32_c1.bin": "859a825932136934cd6a569f0025a37d5e75b6e11c1fed2bba2b3297bb65269c",
+    "ready_result_train_d2_g1_wait_outputs/m1_n32_c1.bin": "3d4201d01b99830e74c295612784141534680c0dcc79be696e2e1d9e28df59bd"
+  },
+  "early_baseline_pass": true,
+  "plan_sha256": "f624ada079a04c8e4f9783b6d76ae55970cb6f2e82f1f0a944674b562149c4cb",
+  "candidate_accepted_for_FA": false,
+  "full_FA_timing_used": false
+}

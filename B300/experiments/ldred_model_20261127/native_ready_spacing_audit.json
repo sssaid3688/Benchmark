@@ -1,0 +1,266 @@
+{
+  "status": "PASS first wait distance>=2; only5of11 modeled checks match the uniform-address probe",
+  "source_sha256": "31a34dc7caa842882440efbe8b34d1f12d045935a09fa2d3cd452bb53533a785",
+  "modeled_checks": [
+    {
+      "node": "g0:9b30",
+      "producer": {
+        "pc": 39728,
+        "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P1, [R84+URZ+0x2bce0], R5",
+        "stall": 2,
+        "yield": 1,
+        "wrbar": 1,
+        "rdbar": 7,
+        "wait": 0
+      },
+      "first_waiter": {
+        "pc": 39824,
+        "asm": "@!P1 BRA 0x12480",
+        "stall": 5,
+        "yield": 1,
+        "wrbar": 7,
+        "rdbar": 7,
+        "wait": 30
+      },
+      "minimum_encoded_distance": 14,
+      "address_class": "vector_or_mixed"
+    },
+    {
+      "node": "g0:9c60",
+      "producer": {
+        "pc": 40032,
+        "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [R71+UR6+0x2bd70], R85",
+        "stall": 2,
+        "yield": 1,
+        "wrbar": 1,
+        "rdbar": 7,
+        "wait": 0
+      },
+      "first_waiter": {
+        "pc": 40048,
+        "asm": "@!P0 BRA 0x124d0",
+        "stall": 5,
+        "yield": 1,
+        "wrbar": 7,
+        "rdbar": 7,
+        "wait": 2
+      },
+      "minimum_encoded_distance": 2,
+      "address_class": "vector_or_mixed"
+    },
+    {
+      "node": "g0:ad20",
+      "producer": {
+        "pc": 44320,
+        "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR6+0x2bd28], R5",
+        "stall": 2,
+        "yield": 1,
+        "wrbar": 1,
+        "rdbar": 7,
+        "wait": 0
+      },
+      "first_waiter": {
+        "pc": 44336,
+        "asm": "@!P0 BRA 0x125c0",
+        "stall": 5,
+        "yield": 1,
+        "wrbar": 7,
+        "rdbar": 7,
+        "wait": 2
+      },
+      "minimum_encoded_distance": 2,
+      "address_class": "uniform"
+    },
+    {
+      "node": "g1:9b30",
+      "producer": {
+        "pc": 39728,
+        "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P1, [R84+URZ+0x2bce0], R5",
+        "stall": 2,
+        "yield": 1,
+        "wrbar": 1,
+        "rdbar": 7,
+        "wait": 0
+      },
+      "first_waiter": {
+        "pc": 39824,
+        "asm": "@!P1 BRA 0x12480",
+        "stall": 5,
+        "yield": 1,
+        "wrbar": 7,
+        "rdbar": 7,
+        "wait": 30
+      },
+      "minimum_encoded_distance": 14,
+      "address_class": "vector_or_mixed"
+    },
+    {
+      "node": "g1:aca0",
+      "producer": {
+        "pc": 44192,
+        "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [R71+UR6+0x2bd70], R4",
+        "stall": 2,
+        "yield": 1,
+        "wrbar": 1,
+        "rdbar": 7,
+        "wait": 0
+      },
+      "first_waiter": {
+        "pc": 44208,
+        "asm": "@!P0 BRA 0x12570",
+        "stall": 5,
+        "yield": 1,
+        "wrbar": 7,
+        "rdbar": 7,
+        "wait": 2
+      },
+      "minimum_encoded_distance": 2,
+      "address_class": "vector_or_mixed"
+    },
+    {
+      "node": "corr:7c80",
+      "producer": {
+        "pc": 31872,
+        "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [R0+URZ+0x2bd20], R5",
+        "stall": 2,
+        "yield": 1,
+        "wrbar": 3,
+        "rdbar": 7,
+        "wait": 0
+      },
+      "first_waiter": {
+        "pc": 31888,
+        "asm": "@!P0 BRA 0x12290",
+        "stall": 7,
+        "yield": 1,
+        "wrbar": 7,
+        "rdbar": 7,
+        "wait": 28
+      },
+      "minimum_encoded_distance": 2,
+      "address_class": "vector_or_mixed"
+    },
+    {
+      "node": "corr:7d20",
+      "producer": {
+        "pc": 32032,
+        "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P1, [R0+URZ+0x2bd40], R7",
+        "stall": 1,
+        "yield": 1,
+        "wrbar": 3,
+        "rdbar": 7,
+        "wait": 0
+      },
+      "first_waiter": {
+        "pc": 32080,
+        "asm": "@!P1 BRA 0x122e0",
+        "stall": 12,
+        "yield": 0,
+        "wrbar": 7,
+        "rdbar": 7,
+        "wait": 12
+      },
+      "minimum_encoded_distance": 15,
+      "address_class": "vector_or_mixed"
+    },
+    {
+      "node": "mma:2870",
+      "producer": {
+        "pc": 10352,
+        "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8",
+        "stall": 2,
+        "yield": 1,
+        "wrbar": 1,
+        "rdbar": 7,
+        "wait": 0
+      },
+      "first_waiter": {
+        "pc": 10368,
+        "asm": "@!P0 BRA 0x11fb0",
+        "stall": 9,
+        "yield": 1,
+        "wrbar": 7,
+        "rdbar": 7,
+        "wait": 22
+      },
+      "minimum_encoded_distance": 2,
+      "address_class": "uniform"
+    },
+    {
+      "node": "mma:2e00",
+      "producer": {
+        "pc": 11776,
+        "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12",
+        "stall": 3,
+        "yield": 1,
+        "wrbar": 2,
+        "rdbar": 7,
+        "wait": 0
+      },
+      "first_waiter": {
+        "pc": 11808,
+        "asm": "@!P0 BRA 0x12010",
+        "stall": 6,
+        "yield": 1,
+        "wrbar": 7,
+        "rdbar": 7,
+        "wait": 6
+      },
+      "minimum_encoded_distance": 4,
+      "address_class": "uniform"
+    },
+    {
+      "node": "mma:2f60",
+      "producer": {
+        "pc": 12128,
+        "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8",
+        "stall": 2,
+        "yield": 1,
+        "wrbar": 2,
+        "rdbar": 7,
+        "wait": 0
+      },
+      "first_waiter": {
+        "pc": 12144,
+        "asm": "@!P0 BRA 0x12070",
+        "stall": 5,
+        "yield": 1,
+        "wrbar": 7,
+        "rdbar": 7,
+        "wait": 4
+      },
+      "minimum_encoded_distance": 2,
+      "address_class": "uniform"
+    },
+    {
+      "node": "mma:2fa0",
+      "producer": {
+        "pc": 12192,
+        "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8",
+        "stall": 2,
+        "yield": 1,
+        "wrbar": 1,
+        "rdbar": 7,
+        "wait": 0
+      },
+      "first_waiter": {
+        "pc": 12208,
+        "asm": "@!P0 BRA 0x120d0",
+        "stall": 5,
+        "yield": 1,
+        "wrbar": 7,
+        "rdbar": 7,
+        "wait": 2
+      },
+      "minimum_encoded_distance": 2,
+      "address_class": "uniform"
+    }
+  ],
+  "uniform_address_nodes": 5,
+  "vector_or_mixed_address_nodes": 6,
+  "all_trywait": true,
+  "all_first_waits_at_least2": true,
+  "full_FA_timing_used": false,
+  "new_latency_parameter_accepted": false,
+  "limitation": "Static spacing compatibility only; no proof of mixed-context latency or arbitration. A uniform-only result cannot be assigned to all11 checks."
+}

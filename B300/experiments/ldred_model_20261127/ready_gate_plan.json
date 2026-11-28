@@ -1,0 +1,123 @@
+{
+  "status": "STATIC PASS; prospective branch/bypass validation before new GPU launches",
+  "variants": [
+    {
+      "arm": "g1_check_fallthrough",
+      "gap": 1,
+      "bypass": false,
+      "taken": false,
+      "file": "ready_gate_g1_check_fallthrough",
+      "sha256": "490fd67801713911212cb10d68ce794993d14ac0527a6bf28cfd5dd0383f6e97"
+    },
+    {
+      "arm": "g1_check_taken",
+      "gap": 1,
+      "bypass": false,
+      "taken": true,
+      "file": "ready_gate_g1_check_taken",
+      "sha256": "c88840cd527511d5a53154a55a8c799be49df81673d5b3286550b63ab55970ce"
+    },
+    {
+      "arm": "g3_check_fallthrough",
+      "gap": 3,
+      "bypass": false,
+      "taken": false,
+      "file": "ready_gate_g3_check_fallthrough",
+      "sha256": "c361d904754b96dfc54dc7940680e16c58935e4843bbdee943399bed7d7ad889"
+    },
+    {
+      "arm": "g3_check_taken",
+      "gap": 3,
+      "bypass": false,
+      "taken": true,
+      "file": "ready_gate_g3_check_taken",
+      "sha256": "bd1226d7077743f340c2dc22e1cdda0cfe866dfb0e29771e7195f69c4943d208"
+    },
+    {
+      "arm": "g7_check_fallthrough",
+      "gap": 7,
+      "bypass": false,
+      "taken": false,
+      "file": "ready_gate_g7_check_fallthrough",
+      "sha256": "96ccaaab710490fb144d4e38bf252dc017bc6af11f10e5638423de4b50c6e22a"
+    },
+    {
+      "arm": "g7_check_taken",
+      "gap": 7,
+      "bypass": false,
+      "taken": true,
+      "file": "ready_gate_g7_check_taken",
+      "sha256": "dc6509db9f89cf720e65f107515b24301209504938dfce8f39a99ca4b79905d1"
+    },
+    {
+      "arm": "g1_bypass_fallthrough",
+      "gap": 1,
+      "bypass": true,
+      "taken": false,
+      "file": "ready_gate_g1_bypass_fallthrough",
+      "sha256": "5fbe03761aaedf344ae9c1ba57ebdfab6dafe74e3016c6f2bdd9d384d6451e41"
+    },
+    {
+      "arm": "g1_bypass_taken",
+      "gap": 1,
+      "bypass": true,
+      "taken": true,
+      "file": "ready_gate_g1_bypass_taken",
+      "sha256": "a8e40d5eaa35ae33fb69b34b27a501826296011ebd834012a54856bdc4a4da60"
+    }
+  ],
+  "source_sha256": "2dfbe16652c511a05c9bc1dc671529fcc54e41493c31a71c00eb98456a2ea252",
+  "resource_usage": "\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n Function _Z18ready_single_checkPjPyijij:\n  REG:20 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[0]:928 TEXTURE:0 SURFACE:0 SAMPLER:0\n",
+  "common_changes": "Move start after phase setup; TEST->TRY; move original SEL before branch; replace NANOSLEEP with BRA.U to next clock; branch delay1",
+  "only_branch_pair_change": "one bit27 in lower64word switches UPT and !UPT; identical target and all other bytes",
+  "bypass": "Explicit diagnostic removes PHASECHK and its output dependency; not a single-mode ablation. Only ready-state is valid for bypass.",
+  "protected_runtime_offsets": [
+    192,
+    352,
+    384,
+    432,
+    656,
+    464,
+    896
+  ],
+  "text_relocations_empty": true,
+  "branch_encoding_native_examples": 34,
+  "loop_entry": "Existing @P0 BRA0x270 enters reordered SHF then CS2R; both run each iteration, no entry into interior",
+  "warmups": 10,
+  "samples": 10,
+  "forward_order": [
+    "g1_check_fallthrough",
+    "g1_check_taken",
+    "g3_check_fallthrough",
+    "g3_check_taken",
+    "g7_check_fallthrough",
+    "g7_check_taken",
+    "g1_bypass_fallthrough",
+    "g1_bypass_taken"
+  ],
+  "reverse_order": [
+    "g1_bypass_taken",
+    "g1_bypass_fallthrough",
+    "g7_check_taken",
+    "g7_check_fallthrough",
+    "g3_check_taken",
+    "g3_check_fallthrough",
+    "g1_check_taken",
+    "g1_check_fallthrough"
+  ],
+  "prediction_from_prior_candidate": {
+    "L": 1,
+    "fallthrough": "gap+L+2+1",
+    "taken": "gap+L+2+10",
+    "bypass_fallthrough": 5,
+    "bypass_taken": 14,
+    "median_tolerance_cycles": 1,
+    "minimum_tolerance_cycles": 1
+  },
+  "heldout": "all single-warp32/128window forward/reverse cases; no refitting of prior L1; retain multiwarp diagnostics",
+  "interpretation": "If target and bypass do not agree as L1 predicts, reject simple one-cycle identification. A new latency is not automatically accepted by subtracting without control-transfer checks.",
+  "full_FA_timing_used": false,
+  "no_PTX_fallback": true,
+  "SourceCounters": false,
+  "globaltimer": false
+}

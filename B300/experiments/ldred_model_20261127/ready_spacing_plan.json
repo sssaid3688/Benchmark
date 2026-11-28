@@ -1,0 +1,28 @@
+{
+  "status": "Frozen before spacing-control launches",
+  "source": "ready_phase_stable",
+  "source_sha256": "6ff8eec68bd4d42c9baa4e4a808dae774de963275645abb9782c40db9cc08a69",
+  "variants": [
+    {
+      "delay": 2,
+      "file": "ready_spacing_d2",
+      "sha256": "b1205ffa745c1b3dc34f8fb38bd53ce38553fa9036fbe6d3858a3ed04207b2e5",
+      "changed_byte": 602141
+    },
+    {
+      "delay": 3,
+      "file": "ready_spacing_d3",
+      "sha256": "dad324380769099b3ca1ff26707ec5819ff17f075af6200d858713669f98fb5a",
+      "changed_byte": 602141
+    }
+  ],
+  "only_change": "PHASECHK encoded delay1->2 or3; all other device/host bytes and resource usage identical",
+  "order": [
+    2,
+    3
+  ],
+  "mode": "smoke: incomplete then completed state; stop each process on first failure",
+  "interpretation": "A passing spacing diagnoses this scaffold only; not sufficient for a universal latency or FA parameter.",
+  "expected_failure_policy": "Record only exact host predicate failure; no automatic rerun, no performance inference",
+  "full_FA_timing_used": false
+}

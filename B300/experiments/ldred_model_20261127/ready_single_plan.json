@@ -1,0 +1,141 @@
+{
+  "status": "STATIC PASS; protocol frozen BEFORE GPU launches",
+  "code_instructions": 72,
+  "clock_start": {
+    "pc": 656,
+    "asm": "CS2R R6, SR_CLOCKLO",
+    "lo": 423941,
+    "hi": 8974213905993728
+  },
+  "check": {
+    "pc": 672,
+    "asm": "SYNCS.PHASECHK.TRANS64 P0, [UR4+0x2bc20], R14",
+    "lo": 197067732477310375,
+    "hi": 3978033203515396
+  },
+  "clock_end": {
+    "pc": 688,
+    "asm": "CS2R R8, SR_CLOCKLO",
+    "lo": 555013,
+    "hi": 4470614278623232
+  },
+  "result_consumer": {
+    "pc": 720,
+    "asm": "SEL R19, RZ, 0x1, !P0",
+    "lo": 8574433287,
+    "hi": 8974213973016576
+  },
+  "tag": 0,
+  "resource_usage": "\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n Function _Z18ready_single_checkPjPyijij:\n  REG:22 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[0]:928 TEXTURE:0 SURFACE:0 SAMPLER:0\n",
+  "host_only_driver_device_words_identical": true,
+  "no_PTX_fallback": true,
+  "no_spills": true,
+  "source_sha256": "0d7b941cdeaa2816c6ab86ed13541c2cef6ee1336632327730b04a1423e817dd",
+  "variants": [
+    {
+      "arm": "g1_early",
+      "gap": 1,
+      "wait": false,
+      "file": "ready_single_g1_early",
+      "sha256": "05f4c3b867cc2dedeec8403d1552e9261ad9cc3f02e4f6f02015d17ada92937c"
+    },
+    {
+      "arm": "g1_wait",
+      "gap": 1,
+      "wait": true,
+      "file": "ready_single_g1_wait",
+      "sha256": "36842026e9adcb7648488d9b3e7259e41aac9bf4b091ba604715c9b03743189b"
+    },
+    {
+      "arm": "g3_early",
+      "gap": 3,
+      "wait": false,
+      "file": "ready_single_g3_early",
+      "sha256": "22123dc5a9b927d50dba0e29c544b56c1c569f5ed22431065dc0d3da47965833"
+    },
+    {
+      "arm": "g3_wait",
+      "gap": 3,
+      "wait": true,
+      "file": "ready_single_g3_wait",
+      "sha256": "f86f1d7d56921b955cbf9c2d4461f878e58abc135816e056aec428306c99a139"
+    },
+    {
+      "arm": "g7_early",
+      "gap": 7,
+      "wait": false,
+      "file": "ready_single_g7_early",
+      "sha256": "daeb6c0796b46904fad3f21ce7898c93b384c7643576cab5ab776f66222a7641"
+    },
+    {
+      "arm": "g7_wait",
+      "gap": 7,
+      "wait": true,
+      "file": "ready_single_g7_wait",
+      "sha256": "67b9c3296f3b502def6938bdc771a01ed617a4756a01a30bcb9ac914d4267e0f"
+    }
+  ],
+  "main_pair_only_changed_bit": "end-clock scoreboard wait bit52+tag in upper64word",
+  "common_change": "single TEST to TRY mode bit8; gap controls change only start-clock delay bits41:44",
+  "warmups": 10,
+  "samples": 10,
+  "smoke": "both ready and false states for each of6 variants; all predicates checked",
+  "training": {
+    "gap": 1,
+    "mask": 1,
+    "windows": 32,
+    "order": [
+      "g1_early",
+      "g1_wait"
+    ],
+    "statistic": "median of per-window spans from10 postwarm launches, including first internal window",
+    "candidate_formula": "L = median(wait)-median(early)+1; diagnostic only unless all predeclared clock/holdout checks pass",
+    "required_early_span_cycles": 2
+  },
+  "heldout": {
+    "gaps": [
+      1,
+      3,
+      7
+    ],
+    "masks": [
+      1,
+      3,
+      17
+    ],
+    "windows": [
+      32,
+      128
+    ],
+    "forward_order": [
+      "g1_early",
+      "g1_wait",
+      "g3_early",
+      "g3_wait",
+      "g7_early",
+      "g7_wait"
+    ],
+    "reverse_order": [
+      "g7_wait",
+      "g7_early",
+      "g3_wait",
+      "g3_early",
+      "g1_wait",
+      "g1_early"
+    ],
+    "one_warp_prediction": "early=gap+1; wait=gap+L, using frozen training L",
+    "median_tolerance_cycles": 1,
+    "minimum_tolerance_cycles": 1,
+    "no_outlier_discard": true,
+    "multiwarp": "diagnostic transfer only; no blanket equal-latency assertion under contention"
+  },
+  "gate": "Reject simple instruction-latency identification if early clock baseline is inconsistent or any one-warp heldout median/minimum exceeds tolerance; preserve all failures without retuning.",
+  "limits": [
+    "Clock issue/read semantics must pass controls before identifying PHASECHK result latency.",
+    "Uniform address class and shared resource footprint match tested native form, not complete native load/arbitration.",
+    "A surviving parameter is conditional, not universal nor proof of actual FA bottleneck."
+  ],
+  "full_FA_timing_used": false,
+  "SourceCounters": false,
+  "globaltimer": false
+}

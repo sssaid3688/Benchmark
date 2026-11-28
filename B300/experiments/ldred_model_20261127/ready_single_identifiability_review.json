@@ -1,0 +1,49 @@
+{
+  "status": "Initial delay1 clock probe non-identifying; later delay2/3 calibration supports uniform ready36 conditionally",
+  "valid_single_check_launches": 1492,
+  "all_single_check_outputs_verified": true,
+  "wait_bit_pair_observed_change_cycles": 0,
+  "clock_spans_by_start_gap": {
+    "1": 2,
+    "3": 4,
+    "7": 8
+  },
+  "candidate_from_clock_formula": 1,
+  "candidate_accepted_for_FA": false,
+  "reason": "Matching clock spans do not by themselves prove that the added clock scoreboard wait gates predicate-result availability. The successful predicate consumer is later in the instruction stream.",
+  "initial_audit_label_scope": "The archived single_instruction_identification_supported=true field only reflects the frozen clock-window numerical checks; this review supersedes that label as a physical latency identification.",
+  "gate_validation": {
+    "attempted_launches": 1,
+    "valid_performance_samples": 0,
+    "status": "First incomplete-barrier smoke failed, no training/heldouts launched"
+  },
+  "not_proven": [
+    "No assertion that L1 is physically impossible for an already-ready uniform-address check.",
+    "No isolated cause for the gate prototype correctness failure.",
+    "No inference about production FA correctness from this failed independent prototype."
+  ],
+  "additional_static_risk": "Gate producer uses R2 as phase, later overwritten by IMAD.WIDE. The common rearrangement shortens both predicate-consumer spacing and the phase-register lifetime. Either output readiness or operand-read timing must be isolated; do not assume the first.",
+  "current_FA_bound_cycles": 786,
+  "full_FA_timing_used": false,
+  "prior_model_ready_parameter": 0,
+  "prior_model_ready_parameter_status": "unknown optimistic relaxation, unchanged",
+  "current_FA_ready_parameter": {
+    "uniform": 36,
+    "vector_or_mixed": 0
+  },
+  "current_FA_ready_parameter_status": "Only5 matching uniform nodes conditionally use36;6 vector/mixed nodes remain relaxed to0",
+  "later_spacing_controls": {
+    "phase_source_only": "first incomplete smoke still failed",
+    "producer_delay2_and3": "both smoke states passed in4launches",
+    "ready_path_span": 40,
+    "incomplete_path_span": 7762,
+    "universal_scoreboard_rule_established": false
+  },
+  "later_uniform_calibration": {
+    "cycles": 36,
+    "launches": 1024,
+    "frozen_heldout_conditions": 48,
+    "all_predictions_passed": true,
+    "model_scope": "uniform ready state, single active warp, matching address form"
+  }
+}

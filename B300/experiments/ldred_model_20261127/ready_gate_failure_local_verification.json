@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "files": 44,
+  "snapshot_files": 33,
+  "archive_sha256": "06829a5e0bfa8ceb03a013c44678e56218441d473161a3a3907233791cf2d489",
+  "all_raw_bytes_verified": true,
+  "valid_performance_samples": 0
+}

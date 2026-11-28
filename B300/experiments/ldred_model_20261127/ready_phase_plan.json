@@ -1,0 +1,29 @@
+{
+  "status": "STATIC PASS; one-variable phase-source control before launch",
+  "source": "ready_gate_g1_check_fallthrough",
+  "source_sha256": "490fd67801713911212cb10d68ce794993d14ac0527a6bf28cfd5dd0383f6e97",
+  "variant": "ready_phase_stable",
+  "variant_sha256": "6ff8eec68bd4d42c9baa4e4a808dae774de963275645abb9782c40db9cc08a69",
+  "only_change": "PHASECHK phase operand R2 -> R12; one byte; both values0 at issue for all host launches",
+  "unchanged": "All other instructions/control bits, host code, resources, branch and consumer spacing",
+  "phase_source_uses": [
+    {
+      "pc": 576,
+      "asm": "LDC R12, c[0x0][0x39c]",
+      "lo": 253991465024386,
+      "hi": 4134163720439808
+    },
+    {
+      "pc": 624,
+      "asm": "SHF.L.U32 R2, R12, 0x1f, RZ",
+      "lo": 133345474585,
+      "hi": 22456425485698815
+    }
+  ],
+  "phase_source_lifetime": "R12 written once by phase kernel argument LDC and never overwritten",
+  "planned_launches": 2,
+  "mode": "smoke: incomplete and completed barrier",
+  "prespecified_interpretation": "If incomplete smoke still fails, this isolated phase-source change is insufficient; do not infer a new latency. If it passes, investigate phase operand lifetime separately before measuring.",
+  "full_FA_timing_used": false,
+  "candidate_accepted_for_FA": false
+}

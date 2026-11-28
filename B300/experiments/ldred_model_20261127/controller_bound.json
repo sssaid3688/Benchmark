@@ -1,22 +1,42 @@
 {
-  "status": "conditional optimistic bound after61-cycle parameter withdrawal, not a complete model",
+  "status": "conditional optimistic bound with uniform-address calibration, not a complete model",
   "unit": "one M256 N128 D128 cooperative iteration, two SMs",
   "instructions": 206,
   "encoded_issue_cycles": 470,
-  "ready_barrier_latency": 0,
-  "ready_check_status": "unknown;0 is an optimistic relaxation, not measured latency",
+  "ready_barrier_latency": 36,
+  "ready_check_status": "Independent uniform-address ready result; native mixed-context transfer conditional",
   "mma_operand_read": 15,
   "cp_operand_read": 12,
   "extra_waits": [
+    {
+      "pc": "0x2880",
+      "extra_cycles": 34,
+      "instruction": "@!P0 BRA 0x11fb0"
+    },
     {
       "pc": "0x29d0",
       "extra_cycles": 7,
       "instruction": "BSYNC.RECONVERGENT B0"
     },
     {
+      "pc": "0x2e20",
+      "extra_cycles": 32,
+      "instruction": "@!P0 BRA 0x12010"
+    },
+    {
       "pc": "0x2f40",
       "extra_cycles": 7,
       "instruction": "BSYNC.RECONVERGENT B0"
+    },
+    {
+      "pc": "0x2f70",
+      "extra_cycles": 34,
+      "instruction": "@!P0 BRA 0x12070"
+    },
+    {
+      "pc": "0x2fb0",
+      "extra_cycles": 34,
+      "instruction": "@!P0 BRA 0x120d0"
     },
     {
       "pc": "0x3410",
@@ -39,14 +59,14 @@
       "instruction": "USEL UR12, UR39, URZ, UP1"
     }
   ],
-  "controller_cycles": 533,
+  "controller_cycles": 667,
   "tensor_core_resource_cycles": 512,
-  "same_clock_dense_peak_fraction_ceiling": 0.9606003752345216,
-  "ceiling_at_2032_MHz_PFLOPS": 4.733126483091932,
-  "ceiling_using_nominal_4_5_PFLOPS": 4.322701688555347,
+  "same_clock_dense_peak_fraction_ceiling": 0.767616191904048,
+  "ceiling_at_2032_MHz_PFLOPS": 3.7822435014812594,
+  "ceiling_using_nominal_4_5_PFLOPS": 3.454272863568216,
   "assumptions": [
     "ResidualMask steady unmasked SASS path and decoded stall bits",
-    "old61-cycle ready parameter withdrawn; unknown result delay relaxed to0",
+    "old61-cycle parameter withdrawn; all four controller checks use independently calibrated uniform-address ready result",
     "predicated instructions retain encoded issue delays",
     "single-command MMA/copy read release 15/12 from independent control-bit probes",
     "earliest issuer used for mutually exclusive copy alternatives",

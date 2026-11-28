@@ -1,0 +1,42 @@
+{
+  "status": "Frozen before any gated GPU launch",
+  "static_plan_sha256": "e9ad44913734bfcf4fb3654099a1d271e5b8a0337b0e1610d384de0781dd1ac9",
+  "training_order": [
+    "g1_bypass_fallthrough",
+    "g1_bypass_taken",
+    "g1_check_fallthrough",
+    "g1_check_taken"
+  ],
+  "training_condition": {
+    "mask": 1,
+    "windows": 32,
+    "warmups": 10,
+    "samples": 10
+  },
+  "formula": "L_branch = median(check)-median(bypass)+1, independently for taken/fallthrough; candidate is their arithmetic mean only if they agree within1cycle",
+  "baseline_predictions": {
+    "fallthrough": 5,
+    "taken": 14
+  },
+  "acceptance": "Both bypass minimum/median match fixed baseline within1cycle; two L estimates agree within1cycle; every formal single-warp minimum/median matches frozen gap+L+2+branch within1cycle. Do not retune.",
+  "formal_conditions": {
+    "gaps": [
+      1,
+      3,
+      7
+    ],
+    "masks": [
+      1,
+      3,
+      17
+    ],
+    "windows": [
+      32,
+      128
+    ],
+    "forward_reverse": true
+  },
+  "prediction_scope": "Conditional PHASECHK-to-SEL chain with uniform address, not complete FA timing",
+  "ordinary_launches": 2012,
+  "full_FA_timing_used": false
+}

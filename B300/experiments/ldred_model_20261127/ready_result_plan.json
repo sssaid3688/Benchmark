@@ -1,0 +1,179 @@
+{
+  "status": "STATIC PASS; frozen before result-spacing GPU calibration",
+  "variants": [
+    {
+      "arm": "d2_g1_early",
+      "delay": 2,
+      "gap": 1,
+      "wait": false,
+      "file": "ready_result_d2_g1_early",
+      "sha256": "99c1a84de3ee9a5ac65231a300f7363569fb23fd3257346cb338461be9581271"
+    },
+    {
+      "arm": "d2_g1_wait",
+      "delay": 2,
+      "gap": 1,
+      "wait": true,
+      "file": "ready_result_d2_g1_wait",
+      "sha256": "ae9f21ee7b69f07711631ab8d8181df0c0c666449635521c0f2292366e361335"
+    },
+    {
+      "arm": "d2_g3_early",
+      "delay": 2,
+      "gap": 3,
+      "wait": false,
+      "file": "ready_result_d2_g3_early",
+      "sha256": "a41696b99bce834162de0048c5da5abd8aaba79eb18c912305f007802eea20be"
+    },
+    {
+      "arm": "d2_g3_wait",
+      "delay": 2,
+      "gap": 3,
+      "wait": true,
+      "file": "ready_result_d2_g3_wait",
+      "sha256": "648c331e703129510d48b69bff9b9bb60b40cf32179e31de6e6360099cc232cf"
+    },
+    {
+      "arm": "d2_g7_early",
+      "delay": 2,
+      "gap": 7,
+      "wait": false,
+      "file": "ready_result_d2_g7_early",
+      "sha256": "2f16254cc6aee3da2d076598adc35268abfd8ed666f40968dd7658cf367ab2af"
+    },
+    {
+      "arm": "d2_g7_wait",
+      "delay": 2,
+      "gap": 7,
+      "wait": true,
+      "file": "ready_result_d2_g7_wait",
+      "sha256": "abe3c118ca49059b668604b8e4bd18ddc016fde2db851de956d982544e1c591e"
+    },
+    {
+      "arm": "d3_g1_early",
+      "delay": 3,
+      "gap": 1,
+      "wait": false,
+      "file": "ready_result_d3_g1_early",
+      "sha256": "2f859656e914a842d21c50193340ffa71fb0d0967bda048acad1187c1446517b"
+    },
+    {
+      "arm": "d3_g1_wait",
+      "delay": 3,
+      "gap": 1,
+      "wait": true,
+      "file": "ready_result_d3_g1_wait",
+      "sha256": "6d984effed40f59a1d6ee8638f7c65341fa017621823034bfcda66c7d3ac9067"
+    },
+    {
+      "arm": "d3_g3_early",
+      "delay": 3,
+      "gap": 3,
+      "wait": false,
+      "file": "ready_result_d3_g3_early",
+      "sha256": "3f57ef70a7c6abe4e2b1235fb8807887fca7d1e53631bb653df965ca621c4512"
+    },
+    {
+      "arm": "d3_g3_wait",
+      "delay": 3,
+      "gap": 3,
+      "wait": true,
+      "file": "ready_result_d3_g3_wait",
+      "sha256": "de4772a332b54b504521afde8645dd9703bd6d3d57ca5dc19dc0a53eda938cfe"
+    },
+    {
+      "arm": "d3_g7_early",
+      "delay": 3,
+      "gap": 7,
+      "wait": false,
+      "file": "ready_result_d3_g7_early",
+      "sha256": "fcf52e64f24b001ee9655c90f723acf8e23775d933f57112aebf449e2a456a7e"
+    },
+    {
+      "arm": "d3_g7_wait",
+      "delay": 3,
+      "gap": 7,
+      "wait": true,
+      "file": "ready_result_d3_g7_wait",
+      "sha256": "a4f8a073936c465736a90249c38dcbdce317193466fe75e5c5df190e4b0d7323"
+    }
+  ],
+  "host_only_driver_device_words_identical": true,
+  "no_PTX_fallback": true,
+  "resource_usage": "\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n Function _Z18ready_single_checkPjPyijij:\n  REG:22 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[0]:928 TEXTURE:0 SURFACE:0 SAMPLER:0\n",
+  "only_pair_change": "one end-clock wait bit; producer-delay and start-gap controls are separate explicit fields",
+  "source_sha256": "c04b573287555e050869e0717a80ec74165a00d19036929daebd18d936abf112",
+  "start_pc": "0x290",
+  "check_pc": "0x2a0",
+  "end_pc": "0x2b0",
+  "warmups": 10,
+  "samples": 10,
+  "training_order": [
+    "d2_g1_early",
+    "d2_g1_wait"
+  ],
+  "training": {
+    "mask": 1,
+    "windows": 32,
+    "formula": "L=median(wait)-median(early)+2",
+    "required_early_span": 3
+  },
+  "prediction": "early=gap+producer_delay; wait=gap+max(L,producer_delay)",
+  "heldout": {
+    "producer_delays": [
+      2,
+      3
+    ],
+    "start_gaps": [
+      1,
+      3,
+      7
+    ],
+    "windows": [
+      32,
+      128
+    ],
+    "mask": 1,
+    "forward_reverse": true,
+    "median_tolerance": 1,
+    "minimum_tolerance": 1,
+    "no_outlier_discard": true
+  },
+  "acceptance": "Training early minimum/median must equal3; all formal single-warp minimum/median predictions within1cycle; no retuning.",
+  "forward_order": [
+    "d2_g1_early",
+    "d2_g1_wait",
+    "d2_g3_early",
+    "d2_g3_wait",
+    "d2_g7_early",
+    "d2_g7_wait",
+    "d3_g1_early",
+    "d3_g1_wait",
+    "d3_g3_early",
+    "d3_g3_wait",
+    "d3_g7_early",
+    "d3_g7_wait"
+  ],
+  "reverse_order": [
+    "d3_g7_wait",
+    "d3_g7_early",
+    "d3_g3_wait",
+    "d3_g3_early",
+    "d3_g1_wait",
+    "d3_g1_early",
+    "d2_g7_wait",
+    "d2_g7_early",
+    "d2_g3_wait",
+    "d2_g3_early",
+    "d2_g1_wait",
+    "d2_g1_early"
+  ],
+  "ordinary_launches": 1024,
+  "full_FA_timing_used": false,
+  "SourceCounters": false,
+  "globaltimer": false,
+  "limitations": [
+    "Conditional ready-state uniform-address check; no full native mixed-context transfer proof.",
+    "Delay1 write-tag observation was non-identifying; it is not reused as a hardware latency."
+  ]
+}

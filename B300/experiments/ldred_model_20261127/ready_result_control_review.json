@@ -1,0 +1,31 @@
+{
+  "status": "Phase-source-only change failed; only producer spacing2/3 restored both smoke states",
+  "stable_phase_attempted_launches": 1,
+  "stable_phase_first_failure": "i0/t0 actual1 expected0 in incomplete state",
+  "stable_phase_full_buffer_saved": false,
+  "spacing_attempted_launches": 4,
+  "spacing_full_outputs_verified": true,
+  "ready_smoke_spans": [
+    {
+      "delay": 2,
+      "span": 40.0
+    },
+    {
+      "delay": 3,
+      "span": 40.0
+    }
+  ],
+  "incomplete_smoke_spans": [
+    {
+      "delay": 2,
+      "span": 7762.0
+    },
+    {
+      "delay": 3,
+      "span": 7762.0
+    }
+  ],
+  "conclusion": "Phase-source change alone was insufficient. Producer spacing is causally relevant in this tested scaffold; no universal scoreboard activation rule established.",
+  "new_hardware_parameter_from_smoke": false,
+  "full_FA_timing_used": false
+}

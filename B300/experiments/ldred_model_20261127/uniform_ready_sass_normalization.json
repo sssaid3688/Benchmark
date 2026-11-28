@@ -1,0 +1,175 @@
+{
+  "status": "PASS normalization only after all raw archives verified",
+  "files": [
+    {
+      "file": "ready_gate_g1_bypass_fallthrough.sass",
+      "raw_sha256": "85f63faefdd83886689dfe112fcb339317beef6e31a09fcf5e2489ea29520e4a",
+      "canonical_sha256": "cc3d03cac4582259b4d732d0cb283dc5e81ca2d31d0ab8cf69507711aaaffb25"
+    },
+    {
+      "file": "ready_gate_g1_bypass_taken.sass",
+      "raw_sha256": "597cc5e6149fec921e96114d4e02d2ee2f89650b4fbc7c98a48b1ef9f31f3ad1",
+      "canonical_sha256": "f3b1875bbf56e4f569ceeec1a699524e75bfb769ee323a406144efaad426d1bd"
+    },
+    {
+      "file": "ready_gate_g1_check_fallthrough.sass",
+      "raw_sha256": "a3a0643ca1eaa1ed8ecce9060897dc457bb914723682e9fb89c29bd70e74e0a8",
+      "canonical_sha256": "cafd2edd776ec8c08353ecff9daef902763a83187ee55329ab8d7b0b33bc8684"
+    },
+    {
+      "file": "ready_gate_g1_check_taken.sass",
+      "raw_sha256": "df818031cbd90ec85c349e3f7009ddf8e523c2c328792f938ae468e8c14b98df",
+      "canonical_sha256": "987d420890e3a34edc17056552a307055e12b90db5b09cffc45c8871637fc91e"
+    },
+    {
+      "file": "ready_gate_g3_check_fallthrough.sass",
+      "raw_sha256": "b9b3c943c793a53d0ad07c6bbb754d8731bb34e2a6e9c383483ae946a2a5e15d",
+      "canonical_sha256": "1fa013e4e65ce6d221bae751b1dc53688e5cfc2fa3e4513ccac73fbdedf11897"
+    },
+    {
+      "file": "ready_gate_g3_check_taken.sass",
+      "raw_sha256": "4a4aac5c10417fcb8726b35289ace7b807211c52a80c0795fd171a8fb870d9bc",
+      "canonical_sha256": "e9ea0a17d4c4efa135a2b19ed7abbb15d5b1d16171bbf7247c6f8a01aac6c566"
+    },
+    {
+      "file": "ready_gate_g7_check_fallthrough.sass",
+      "raw_sha256": "e5d10fd6fa6500bcb09b03fe862362d6bd9f9721a3d8f8709bb88aca792d6505",
+      "canonical_sha256": "deeea51553486e8b431b59a61fdd5f2257a79232d7d304438a1690d5dfcf2a7c"
+    },
+    {
+      "file": "ready_gate_g7_check_taken.sass",
+      "raw_sha256": "5c05983d062bf65acc66d437c78fc56dcb2e4cb93ab01484cdfe9166f1b81aa1",
+      "canonical_sha256": "b44694defd4e0a50c551aba7a79eeca92d7b1f009092e99c6dc6bd03e1066efa"
+    },
+    {
+      "file": "ready_gate_source.sass",
+      "raw_sha256": "3ed500e58a027fb8c11892d7fd62947b075186b53fe7ec3dc4b3ed2a3c2fc764",
+      "canonical_sha256": "0cd598bee5636ed0654e91466bdd9a54182f55bca446c3eacfaaa84effb44cf2"
+    },
+    {
+      "file": "ready_phase_stable.sass",
+      "raw_sha256": "6476501d4edeff5013efef23fbd14f65692134cb8c8b112c823fdf9aec68286c",
+      "canonical_sha256": "be19c62dc9c22d12ee601487c101425d0329f7f30e5cdecb6a693e92f8e60fc3"
+    },
+    {
+      "file": "ready_result_d2_g1_early.sass",
+      "raw_sha256": "0cba6c852be9fd8db48cc5cc74de5abef42b863b06cbee1e9dfca9053f73dda0",
+      "canonical_sha256": "664d476e009b44bfcc57454118aeafe92eca2d4a447ca764c30ed60f4ba4c05a"
+    },
+    {
+      "file": "ready_result_d2_g1_wait.sass",
+      "raw_sha256": "a88f0f9b0bb17630fdbfe9c7304c20ee06164794fdb59b38f8f76de255d75364",
+      "canonical_sha256": "cbbeb5dd6926b404e659f810fd81035e3e9abefde46fa4bcee45cd1d26af1209"
+    },
+    {
+      "file": "ready_result_d2_g3_early.sass",
+      "raw_sha256": "60e2632c47a40ad88ded4063af4fcdf84dad1e4c1b9d493e0b4fcea9dd9a94a6",
+      "canonical_sha256": "a738ae6848627547a72b7608d5e29895e61c5e0feba26628ad66a02fb558eaee"
+    },
+    {
+      "file": "ready_result_d2_g3_wait.sass",
+      "raw_sha256": "7053e1094ab706bbd570106bb1ca965dc2acee4311aa8fa690bcd87ed1526c3e",
+      "canonical_sha256": "23b1fb5613fb6385ab8af671b028426229c0077b1a4999368b0128e0f8ed2c71"
+    },
+    {
+      "file": "ready_result_d2_g7_early.sass",
+      "raw_sha256": "6f56965b38a2760af2e097fd53d47cf1a628569c35ce495aa699f07bf382bb68",
+      "canonical_sha256": "0b12a10fbbf55a54fa6514529aa1c896dac1abfa893b5c465811bb5d9fc44e77"
+    },
+    {
+      "file": "ready_result_d2_g7_wait.sass",
+      "raw_sha256": "9e504188cde7d864917fc833d1c61f4cdc4ca82c2fb5df0b0ed0244076b213fb",
+      "canonical_sha256": "02e4b6917b47159cc5e143e7588b7c7e7316778b9df63e78b368f5813047e6b7"
+    },
+    {
+      "file": "ready_result_d3_g1_early.sass",
+      "raw_sha256": "de14a2916e0bf6fd192b4ebaccb278bcce25cb670160c5536a8dbafa5bd7c0eb",
+      "canonical_sha256": "b539ae6d756cec2f938dbb03c08752aba6778af76ec82ab0ccc60f75d53c712e"
+    },
+    {
+      "file": "ready_result_d3_g1_wait.sass",
+      "raw_sha256": "435d4893961d2c6ccb4ac6b726fb071e655089198ed4fa5aa43fb436c7e5fec1",
+      "canonical_sha256": "5c270385324deccd61c10fa129f437d1bb51a291acb495a30ef35d37c5656ee6"
+    },
+    {
+      "file": "ready_result_d3_g3_early.sass",
+      "raw_sha256": "d377175de30a85ee4a9c709ced0cd72b318a3bae19a0c60a19f7a42779bce586",
+      "canonical_sha256": "585aa3c4c12b5159dedddae4e2f3a5951488bc4573abf211a4c3403e69e67182"
+    },
+    {
+      "file": "ready_result_d3_g3_wait.sass",
+      "raw_sha256": "5a62e485f5109de008c8308c0ce99b59adcab5a06639b3a873fb54cf6855be0b",
+      "canonical_sha256": "cb921b2af2a05c163868836ada9a5389bc63b1e1dcd9bf944ea7fd7aab7e3d34"
+    },
+    {
+      "file": "ready_result_d3_g7_early.sass",
+      "raw_sha256": "244725de8d3c0279594024808c0c12385b7105b5e326f7aaf184c9e028d79713",
+      "canonical_sha256": "25b4e10ba10b568b6d6c8e46a85dca8b8d068857566c05a663843cfe53faa29e"
+    },
+    {
+      "file": "ready_result_d3_g7_wait.sass",
+      "raw_sha256": "78592f106a475f4338040555bcc9f863d525981a250d99b70f82f537276c97cc",
+      "canonical_sha256": "5096f86677d5f1e75c9f2f1787179055d87f354afb9e7b76f5e6939a58f6db0d"
+    },
+    {
+      "file": "ready_result_source.sass",
+      "raw_sha256": "46082289fb06d0e28ddb27da47b42461667f8b7250c03cc20386b2d8f9656247",
+      "canonical_sha256": "0d8e9826c7da1ebb74e7f6ca4be10f73bcd5f75a45f39ebc5d702b9c4b8fa4be"
+    },
+    {
+      "file": "ready_single_check_source.sass",
+      "raw_sha256": "c175a6f99279d3c80f95a5b6e00eb77f01b7fe94c5666164f69ccee4db63115c",
+      "canonical_sha256": "a0016964a9888441ea42aeef7ff3920c8ed18e04df144e634c73827cde4f9a37"
+    },
+    {
+      "file": "ready_single_driver_source.sass",
+      "raw_sha256": "46082289fb06d0e28ddb27da47b42461667f8b7250c03cc20386b2d8f9656247",
+      "canonical_sha256": "0d8e9826c7da1ebb74e7f6ca4be10f73bcd5f75a45f39ebc5d702b9c4b8fa4be"
+    },
+    {
+      "file": "ready_single_g1_early.sass",
+      "raw_sha256": "df8baee31e8a6173877f365f7a0685f2b494a4afe84e520494f13f86955b044f",
+      "canonical_sha256": "acef481827b3b1d6e1c5709a17ffb4ec4145d366eda99905ed1e57e4bd0e236d"
+    },
+    {
+      "file": "ready_single_g1_wait.sass",
+      "raw_sha256": "ce28a61d53da392d1097c441ee0b6ccaad9aa7a7f4fd8063065ab1e0cdc6b3af",
+      "canonical_sha256": "2617ee542b380961f2d35c48cc77ce991bb2e8ef16031d705845bc2c730f66d9"
+    },
+    {
+      "file": "ready_single_g3_early.sass",
+      "raw_sha256": "251e1eee479740d6144713be295ec21cfd471a5a41fe94fcfe3da72fdafd1942",
+      "canonical_sha256": "a59440c3c3cd4d52b8ad23dc030d0ec413ffa9f39ed923057be2c7baf7daa37e"
+    },
+    {
+      "file": "ready_single_g3_wait.sass",
+      "raw_sha256": "5d432b5c108fc56ae786575bf454bb343a3b757ad93b4a8eaf8545b9dfc74ef0",
+      "canonical_sha256": "877201bc63b1b98821a3948c22a15e3d70189cb3ee30593bfbf15b8ff0e9cc20"
+    },
+    {
+      "file": "ready_single_g7_early.sass",
+      "raw_sha256": "1037b769ed59ff2b894e5837de1677c25cc19cfea7d91deb9e48cf4f65c696fd",
+      "canonical_sha256": "ccf9218c7b19022fffda19a5e84ead51ddaccd970df97b1e1cbb49c77d34f189"
+    },
+    {
+      "file": "ready_single_g7_wait.sass",
+      "raw_sha256": "2c316a5461152e680e251548899eeb5496d65a6cb234c3cac2dbc1776859baf1",
+      "canonical_sha256": "b846d7b0d2c1a9075edb2787fb09ef2344dffeaa66e34b843cffdaac934300fe"
+    },
+    {
+      "file": "ready_single_uniform_source.sass",
+      "raw_sha256": "46082289fb06d0e28ddb27da47b42461667f8b7250c03cc20386b2d8f9656247",
+      "canonical_sha256": "0d8e9826c7da1ebb74e7f6ca4be10f73bcd5f75a45f39ebc5d702b9c4b8fa4be"
+    },
+    {
+      "file": "ready_spacing_d2.sass",
+      "raw_sha256": "882da322097c80da0690788d299cdee452f5c831ae0906dca5f3125eed873bf2",
+      "canonical_sha256": "6837993f47c718a694705822ca3fa97b63958ba9a0b10343ba1c9dfee3d8dc06"
+    },
+    {
+      "file": "ready_spacing_d3.sass",
+      "raw_sha256": "dda3b1c229e2b8713aae8d528c83407a5e933586383ad4e990d204bc3e1b7fda",
+      "canonical_sha256": "e2d88444acdb0bfe1c5525a1c11fa46bb25a44a0447dac927a9a3f88bdd01c89"
+    }
+  ]
+}
