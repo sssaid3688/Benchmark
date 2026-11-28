@@ -1,5 +1,7 @@
 # B300 MXFP8 FA：理论 cycles、条件上限与实测对比
 
+最新原生迁移对照：仅清除 steady softmax 的 27 个 FFMA2 复用位，H16/S170100 时延增加 0.528%，基础频率对照为 0.505%；全部精度检查通过，四份 NCU 模块完整机器码含控制位均匹配。旧独立探针的大幅 yield/reuse 差异不能直接移植为 FA 固定开销，理论数值不变。见 `NATIVE_REUSE_TRANSFER.md`。
+
 最新机制检查：当前选定的资源窗口算子已在 **803.333 cycles/KV** 收敛，35,192 个窗口由独立算法复核。新增 234 个 GPU 配置表明，转换＋FMA 探针的约 81–83-cycle yield 差异在关闭 FMA 操作数复用后缩小到约 ±2 cycles。仅模拟“下一周期排除”的调度模型已被独立对照排除，不能将其 1018–1161-cycle 候选时序作为理论值。没有添加新的 FA 延迟常数，数值上限不变。见 `DISPATCH_COUPLING_AND_FIXED_POINT.md`。
 
 **最新有效结论：条件下界已由 786 提高到 803.333 cycles/KV。** 新的资源窗口归纳证明独立核验了 47,689 条约束，未读取 FA 实测时间。对应同频稠密 FP8 比例上限 63.7344%，标称 4.5 PFLOPS 归一化为 2.868050 PFLOPS。完整推导见 `PIPELINE_RESOURCE_WINDOWS.md`；当前比较数据以 `ceiling_comparison.json` 为准。实际最大瓶颈及上限紧度仍未证明。

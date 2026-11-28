@@ -1,0 +1,220 @@
+{
+  "status": "STATIC PASS; runtime golden pending",
+  "baseline_sha256": "c7d7ece104b2cb8d755bcaa6c5c3e6472d2447df6fb816374c9b705b9facddb7",
+  "function": "_ZN7cutlass13device_kernelINS_4fmha6kernel36Sm100FmhaFwdKernelTmaWarpspecializedIN4cute5tupleIJiiiNS5_IJNS5_IJiiEEEiEEEEEENS1_10collective43Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8INS_12float_e4m3_tEffNS5_IJNS4_1CILi128EEESD_SD_EEENS5_IJlNSC_ILi1EEENS5_IJNS5_IJllEEElEEEEEENS5_IJlSF_NS5_IJNS5_IJNSC_ILi0EEElEEElEEEEEESM_NS9_12ResidualMaskENS5_IJSF_SF_SF_EEENSC_ILb0EEEEENS9_38Sm100FmhaFwdEpilogueTmaWarpspecializedINS_6half_tEfSE_SI_NS5_IJSF_SH_EEESP_EENS2_23IndividualTileSchedulerENS2_52Sm100FmhaCtxKernelWarpspecializedScheduleSingleStageEEEEEvNT_6ParamsE",
+  "modified_range": "ResidualMask steady softmax PCs 0x9b00 <= PC < 0xae80",
+  "changes": [
+    {
+      "pc": "0x9dc0",
+      "before": "FFMA2 R44, R44.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R44, R44.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0x9dd0",
+      "before": "FFMA2 R52, R52.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R52, R52.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0x9de0",
+      "before": "FFMA2 R60, R60.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R60, R60.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0x9e00",
+      "before": "FFMA2 R4, R4.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R4, R4.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0x9e40",
+      "before": "FFMA2 R12, R12.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R12, R12.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0x9e90",
+      "before": "FFMA2 R20, R20.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R20, R20.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0x9ef0",
+      "before": "FFMA2 R38, R38.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R38, R38.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0x9f00",
+      "before": "FFMA2 R40, R40.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R40, R40.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0x9f20",
+      "before": "FFMA2 R42, R42.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R42, R42.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0x9f30",
+      "before": "FFMA2 R46, R46.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R46, R46.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa010",
+      "before": "FFMA2 R50, R50.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R50, R50.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa030",
+      "before": "FFMA2 R54, R54.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R54, R54.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa060",
+      "before": "FFMA2 R58, R58.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R58, R58.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa080",
+      "before": "FFMA2 R62, R62.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R62, R62.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa090",
+      "before": "FFMA2 R64, R64.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R64, R64.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa150",
+      "before": "FFMA2 R8, R8.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R8, R8.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa170",
+      "before": "FFMA2 R10, R10.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R10, R10.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa180",
+      "before": "FFMA2 R14, R14.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R14, R14.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa1a0",
+      "before": "FFMA2 R16, R16.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R16, R16.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa1b0",
+      "before": "FFMA2 R18, R18.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R18, R18.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa1e0",
+      "before": "FFMA2 R24, R24.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R24, R24.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa200",
+      "before": "FFMA2 R26, R26.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R26, R26.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa210",
+      "before": "FFMA2 R28, R28.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R28, R28.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa230",
+      "before": "FFMA2 R30, R30.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R30, R30.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa240",
+      "before": "FFMA2 R32, R32.F32x2.HI_LO, UR7.F32, R85.reuse.F32",
+      "after": "FFMA2 R32, R32.F32x2.HI_LO, UR7.F32, R85.F32",
+      "xor_high": "0x1000000000000000"
+    },
+    {
+      "pc": "0xa760",
+      "before": "FFMA2.FTZ R8, R96.F32x2.HI_LO, R85.reuse.F32, 0.22756439447402954102",
+      "after": "FFMA2.FTZ R8, R96.F32x2.HI_LO, R85.F32, 0.22756439447402954102",
+      "xor_high": "0x800000000000000"
+    },
+    {
+      "pc": "0xa7a0",
+      "before": "FFMA2.FTZ R10, R92.F32x2.HI_LO, R85.reuse.F32, 0.22756439447402954102",
+      "after": "FFMA2.FTZ R10, R92.F32x2.HI_LO, R85.F32, 0.22756439447402954102",
+      "xor_high": "0x800000000000000"
+    }
+  ],
+  "changed_bits": 27,
+  "changed_bytes": 27,
+  "all_other_file_bytes_identical": true,
+  "all_other_functions_identical": true,
+  "all_resources_and_PTX_identical": true,
+  "variants": [
+    {
+      "arm": "original",
+      "filename": "native_reuse_original",
+      "sha256": "c7d7ece104b2cb8d755bcaa6c5c3e6472d2447df6fb816374c9b705b9facddb7"
+    },
+    {
+      "arm": "softmax_fma_reuse_off",
+      "filename": "native_reuse_softmax_fma_reuse_off",
+      "sha256": "3adf1f51515c40c47138a1a2ce2f6842ca876b22f753bcb6cfcf0960617777d3"
+    }
+  ],
+  "runtime_environment": {
+    "CUDA_DISABLE_PTX_JIT": "1",
+    "CUDA_FORCE_PTX_JIT": "unset"
+  },
+  "plan": {
+    "golden_shapes": [
+      129,
+      8193,
+      8193
+    ],
+    "h": 16,
+    "d": 128,
+    "performance_shape": 170100,
+    "order": [
+      "original",
+      "softmax_fma_reuse_off",
+      "softmax_fma_reuse_off",
+      "original"
+    ],
+    "warmups": 10,
+    "samples": 10,
+    "timing": [
+      "NSYS kernel only",
+      "ordinary NCU hardware metrics base-clock diagnostic"
+    ]
+  },
+  "prospective_interpretation": [
+    "This directly tests whether existing steady-softmax FFMA2 reuse hints matter to native FA.",
+    "A small native effect limits transferring the large isolated CVT/FMA yield/reuse gap; it does not rule out RF contention.",
+    "A material effect motivates independent operand-read calibration; no elapsed native cycles become theory inputs.",
+    "This is not a yield ablation, not a removal of every reuse hint, and not a general register-file bandwidth measurement.",
+    "Unchanged arithmetic should preserve O/LSE output digests; golden is mandatory before timing."
+  ]
+}

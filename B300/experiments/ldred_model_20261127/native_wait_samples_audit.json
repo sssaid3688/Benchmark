@@ -1,0 +1,72 @@
+{
+  "status": "PASS: archived source hash matched",
+  "source_file": "ncu_model_instruction_source.csv",
+  "sha256": "eee3cade789d2dd9aadd9fd10d77938377f00072d50b44f088498b8c5d9b72e0",
+  "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)",
+  "exported_totals": {
+    "stall_long_sb": 1469744,
+    "stall_long_sb (Not Issued)": 813125,
+    "stall_dispatch": 155119,
+    "stall_dispatch (Not Issued)": 5573,
+    "stall_short_sb": 142621,
+    "stall_short_sb (Not Issued)": 104572,
+    "stall_barrier": 73869,
+    "stall_barrier (Not Issued)": 67627
+  },
+  "selected_wait_sites": {
+    "0x7c90": {
+      "role": "correction: wait for softmax stats C",
+      "source": "@!P0  BRA 0x7abb9b5c2f90",
+      "counts": {
+        "stall_long_sb": 672817,
+        "stall_long_sb (Not Issued)": 289551,
+        "stall_dispatch": 10114,
+        "stall_dispatch (Not Issued)": 5,
+        "stall_short_sb": 0,
+        "stall_short_sb (Not Issued)": 0,
+        "stall_barrier": 0,
+        "stall_barrier (Not Issued)": 0
+      },
+      "fraction_of_exported_long_sb": 0.4577783614017135
+    },
+    "0x9b90": {
+      "role": "softmax: wait for QK score S",
+      "source": "@!P1  BRA 0x7abb9b5c3180",
+      "counts": {
+        "stall_long_sb": 296287,
+        "stall_long_sb (Not Issued)": 261115,
+        "stall_dispatch": 64,
+        "stall_dispatch (Not Issued)": 10,
+        "stall_short_sb": 1003,
+        "stall_short_sb (Not Issued)": 839,
+        "stall_barrier": 0,
+        "stall_barrier (Not Issued)": 0
+      },
+      "fraction_of_exported_long_sb": 0.20159088929772803
+    },
+    "0x132c0": {
+      "role": "epilogue: retry while awaiting final O (not a per-KV stage)",
+      "source": "@!P0  NANOSLEEP.SYNCS 0x989680",
+      "counts": {
+        "stall_long_sb": 199321,
+        "stall_long_sb (Not Issued)": 90004,
+        "stall_dispatch": 68,
+        "stall_dispatch (Not Issued)": 0,
+        "stall_short_sb": 0,
+        "stall_short_sb (Not Issued)": 0,
+        "stall_barrier": 0,
+        "stall_barrier (Not Issued)": 0
+      },
+      "fraction_of_exported_long_sb": 0.13561613451049978
+    }
+  },
+  "wait_site_combined_fraction": 0.6593692506994415,
+  "limitations": [
+    "Warp state sample counts are not per-instruction latency or elapsed cycles.",
+    "Roles have different numbers of warps; sample ranking is not critical-path ranking.",
+    "Source instrumentation can perturb synchronization; use only to choose hypotheses.",
+    "Exported per-PC totals need not equal whole-kernel totals; do not mix denominators.",
+    "No quarantined globaltimer report was read; no profiler was run."
+  ],
+  "new_theoretical_parameters": []
+}

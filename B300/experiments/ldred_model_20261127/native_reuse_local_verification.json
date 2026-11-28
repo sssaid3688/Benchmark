@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "members_verified": 71,
+  "raw_archive_sha256": "fee4f14ca068f6c772b9462674d232500147b844ae013d64a917663569c46f5e",
+  "snapshot": "C:\\F\\Project\\BenchMark\\B300\\FA\\ldred_model_20261127\\native_reuse_raw_snapshot",
+  "all_members_verified_before_normalization": true,
+  "preserved_equivalent_local_files": [
+    {
+      "file": "native_wait_samples_audit.json",
+      "raw_sha256": "1c1018f3ed79585fb4f72d4ae4e64046eb0fb4d7779ee7cbab32acee1bb04a36",
+      "canonical_sha256": "898a297456136af7625611adf22f9f1bb606350a78655776fc1f2beef4fcf0ff",
+      "json_equal": true
+    }
+  ]
+}

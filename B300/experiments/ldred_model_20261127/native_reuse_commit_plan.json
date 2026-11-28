@@ -1,0 +1,122 @@
+{
+  "parent": "5a9daf3296b4f9fb6c0478890ea6a3110d3716f7",
+  "files": {
+    "prepare_native_reuse_control.py": "0e3d469cf64712916a07e58e16fd15be7eea25a3b5ffc746e9b1baff7775d1b0",
+    "run_native_reuse_control.py": "e5fecea8b237fe838080534868f23b5f58bdfc59ea70f29561bf3eca0ef97056",
+    "continue_native_reuse_ncu.py": "97dd8123c1dcaf49e0e13c1987422d91744cf01c9cde30148b78b704f9b094b0",
+    "audit_native_reuse_control.py": "b910443d36053f4a69fba52777f28b6e6f4f6824c8149fec5d53047294333e3c",
+    "audit_native_wait_samples.py": "522e1969c196ecfd41240fa9bbc7a06c7dea2b5e33605955031eaedd2f290073",
+    "archive_native_reuse_control.py": "44417a93504a31935b382ced8bb8b499fe53253548f83ee33ff7b30ee5713d62",
+    "verify_native_reuse_archive.py": "5666d4261505fb4703009d40d8ddc063db5a32a925eedc6b0d6e31f33ab33fda",
+    "create_native_reuse_checkpoint.py": "a37c7e8b6ca7820ce0cd52ca285ddb6936f76a149406d27f8ed6dc2c636b8823",
+    "commit_native_reuse_control.py": "d078baa6db3838e30bf2ace941a02f1cd994205e35e110ed30bc31cedb502459",
+    "native_reuse_static_audit.json": "f6614efface2df989f59946f91af4d1b1b7bc43eaa30c6eb44b7d66e2b83621c",
+    "native_reuse_runs.json": "cab9750721f28a002dbec422ffdc098058d93c3a248b0fcaaf5213f94e98cffc",
+    "native_reuse_result_audit.json": "9b8700b837316b59c683b48e8d01a13324b3cee7eca0caa6c647f9c771577f8a",
+    "native_reuse_ncu_recovery.json": "be620bd57cc41d5579dffebda46f610799c1433ae50be3f047d767fc70347d3a",
+    "native_reuse_control_raw_manifest.json": "2323e590778b8a140745604a8e749351448c6946010f0d73c75c509f7b6efe06",
+    "native_reuse_local_verification.json": "e7ff2808744c140231e8ab175f7349dfe5accd98efd5f6786796310f78524a9f",
+    "native_wait_samples_audit.json": "1c1018f3ed79585fb4f72d4ae4e64046eb0fb4d7779ee7cbab32acee1bb04a36",
+    "NATIVE_REUSE_TRANSFER.md": "bdaaea71adf6c1eeac724da2d5be083778c5ffd3077c36398962577147c8289c",
+    "THEORETICAL_CEILING.md": "300a73ca762aa4b1e3f5c163df51921d3b7f0a134133c6213d77422e9e4bf21a",
+    "CONTINUATION.md": "28f2422ade8a8fdac2437956299c289e8054a3867db7aff1be4ac6081f7d5a2c"
+  },
+  "normalizations": [
+    {
+      "file": "native_reuse_local_verification.json",
+      "before_sha256": "c566681d2355188df203d80256dd51601396a008e471b8cd38f63159382b5195",
+      "after_sha256": "e7ff2808744c140231e8ab175f7349dfe5accd98efd5f6786796310f78524a9f"
+    },
+    {
+      "file": "native_wait_samples_audit.json",
+      "before_sha256": "898a297456136af7625611adf22f9f1bb606350a78655776fc1f2beef4fcf0ff",
+      "after_sha256": "1c1018f3ed79585fb4f72d4ae4e64046eb0fb4d7779ee7cbab32acee1bb04a36"
+    },
+    {
+      "file": "native_reuse_nsys_o0_original.log",
+      "before_sha256": "9c393b85e3ba5de8eb642a3450749b41bc06abb19d560c9ce31589188fa494df",
+      "after_sha256": "c88b158a7b23d3676697990739ee7a88ebf4a03639d0c4a28225045b2d6acf33"
+    },
+    {
+      "file": "native_reuse_nsys_o1_softmax_fma_reuse_off.log",
+      "before_sha256": "753ebf372dd262a7ee208fe682a2184c713d5d9a370d742e6442c2abad308cdf",
+      "after_sha256": "572c0e2ffa65cde50a9c4fc27a6e6ca0d53494fc1393e281794800fa33bcc80d"
+    },
+    {
+      "file": "native_reuse_nsys_o2_softmax_fma_reuse_off.log",
+      "before_sha256": "9ad56db8126fa63457f80cba866be24a8a3641d48621510bc4ded2452cc00f96",
+      "after_sha256": "d61e99e9a9996e7893f1ffb3e5890a7922f84373d090ffe0e4be39fb9d51ba95"
+    },
+    {
+      "file": "native_reuse_nsys_o3_original.log",
+      "before_sha256": "2b5b579982cb18645b5281f0e5bc086ec9d0fab836665d009285242652d39d98",
+      "after_sha256": "55313307a8ac03ba41ec4a4911466c26a29f2564b01b36831b8448bbd73d8aa2"
+    }
+  ],
+  "raw_archive": "native_reuse_control_raw.tar.gz",
+  "raw_archive_sha256": "fee4f14ca068f6c772b9462674d232500147b844ae013d64a917663569c46f5e",
+  "logs_omitted_from_git_retained_in_raw_archive": [
+    {
+      "file": "native_reuse_golden_r0_q129_original.log",
+      "canonical_sha256": "0b259fecd444dea1a9e943722a6b72123d28598457e8aa276b7e446698379371"
+    },
+    {
+      "file": "native_reuse_golden_r0_q129_softmax_fma_reuse_off.log",
+      "canonical_sha256": "1c18d73ad1c94e651dcb51dbe61125a959ce079ee6643acb73c3b5768a81cbd7"
+    },
+    {
+      "file": "native_reuse_golden_r1_q8193_original.log",
+      "canonical_sha256": "a6ef1138a464100111584c4532630b1263b3db424566b0a7fecf8011c9d2b04b"
+    },
+    {
+      "file": "native_reuse_golden_r1_q8193_softmax_fma_reuse_off.log",
+      "canonical_sha256": "a827a6e67577df7101832df01305d594f28f6c3169ef93659d09ba1aae3620fd"
+    },
+    {
+      "file": "native_reuse_golden_r2_q8193_original.log",
+      "canonical_sha256": "cac48b13270ba3e178d5314a1306c73dcdc22bd14f631edb4c70690401e78b57"
+    },
+    {
+      "file": "native_reuse_golden_r2_q8193_softmax_fma_reuse_off.log",
+      "canonical_sha256": "5e0b88a9c0b0bc65ad54a26110aaa5001ede9b9a7910e22c8abfc2844410cf19"
+    },
+    {
+      "file": "native_reuse_ncu_jitallowed_o0_original.log",
+      "canonical_sha256": "ff6302bc0037221ccb29e3c3310898341aeef7c3798e5b32aefcab3099768b41"
+    },
+    {
+      "file": "native_reuse_ncu_jitallowed_o1_softmax_fma_reuse_off.log",
+      "canonical_sha256": "5d62fdda30962870ba2a224a11553b9bf4341cb913852d39432d530bc9ae1903"
+    },
+    {
+      "file": "native_reuse_ncu_jitallowed_o2_softmax_fma_reuse_off.log",
+      "canonical_sha256": "9c85566c9d526bac91adde253df87507ac53f128f6e544cf1d21f81c9ffa3381"
+    },
+    {
+      "file": "native_reuse_ncu_jitallowed_o3_original.log",
+      "canonical_sha256": "9e36c09e1fa2a285553b7dbda20034115f70b42f23888815445b91277dfdb7fb"
+    },
+    {
+      "file": "native_reuse_ncu_o0_original.log",
+      "canonical_sha256": "5ce6444542b88661115801bdeea6d59fb914d54faa153303ace2d84e6b75c544"
+    },
+    {
+      "file": "native_reuse_nsys_o0_original.log",
+      "canonical_sha256": "c88b158a7b23d3676697990739ee7a88ebf4a03639d0c4a28225045b2d6acf33"
+    },
+    {
+      "file": "native_reuse_nsys_o1_softmax_fma_reuse_off.log",
+      "canonical_sha256": "572c0e2ffa65cde50a9c4fc27a6e6ca0d53494fc1393e281794800fa33bcc80d"
+    },
+    {
+      "file": "native_reuse_nsys_o2_softmax_fma_reuse_off.log",
+      "canonical_sha256": "d61e99e9a9996e7893f1ffb3e5890a7922f84373d090ffe0e4be39fb9d51ba95"
+    },
+    {
+      "file": "native_reuse_nsys_o3_original.log",
+      "canonical_sha256": "55313307a8ac03ba41ec4a4911466c26a29f2564b01b36831b8448bbd73d8aa2"
+    }
+  ],
+  "commit_recovery": "Initial git add respected ignored logs and staged only owned text; continuation preserves staged owned files and omits logs from commit",
+  "commit_identity": "Prior user-provided sssaid3688 / 2783410803@qq.com supplied per git invocation; repository/global config unchanged"
+}

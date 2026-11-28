@@ -1,0 +1,374 @@
+[
+  {
+    "key": "native_reuse_golden_r0_q129_original",
+    "kind": "golden",
+    "arm": "original",
+    "q": 129,
+    "rep": 0,
+    "digests": [
+      [
+        "O",
+        "528384",
+        "5426716043130539271"
+      ],
+      [
+        "LSE",
+        "8256",
+        "1411468106168826465"
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "key": "native_reuse_golden_r0_q129_softmax_fma_reuse_off",
+    "kind": "golden",
+    "arm": "softmax_fma_reuse_off",
+    "q": 129,
+    "rep": 0,
+    "digests": [
+      [
+        "O",
+        "528384",
+        "5426716043130539271"
+      ],
+      [
+        "LSE",
+        "8256",
+        "1411468106168826465"
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "key": "native_reuse_golden_r1_q8193_original",
+    "kind": "golden",
+    "arm": "original",
+    "q": 8193,
+    "rep": 1,
+    "digests": [
+      [
+        "O",
+        "33558528",
+        "7354502833396419628"
+      ],
+      [
+        "LSE",
+        "524352",
+        "3649420959449971914"
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "key": "native_reuse_golden_r1_q8193_softmax_fma_reuse_off",
+    "kind": "golden",
+    "arm": "softmax_fma_reuse_off",
+    "q": 8193,
+    "rep": 1,
+    "digests": [
+      [
+        "O",
+        "33558528",
+        "7354502833396419628"
+      ],
+      [
+        "LSE",
+        "524352",
+        "3649420959449971914"
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "key": "native_reuse_golden_r2_q8193_original",
+    "kind": "golden",
+    "arm": "original",
+    "q": 8193,
+    "rep": 2,
+    "digests": [
+      [
+        "O",
+        "33558528",
+        "7354502833396419628"
+      ],
+      [
+        "LSE",
+        "524352",
+        "3649420959449971914"
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "key": "native_reuse_golden_r2_q8193_softmax_fma_reuse_off",
+    "kind": "golden",
+    "arm": "softmax_fma_reuse_off",
+    "q": 8193,
+    "rep": 2,
+    "digests": [
+      [
+        "O",
+        "33558528",
+        "7354502833396419628"
+      ],
+      [
+        "LSE",
+        "524352",
+        "3649420959449971914"
+      ]
+    ],
+    "passed": true
+  },
+  {
+    "key": "native_reuse_nsys_o0_original",
+    "kind": "nsys",
+    "arm": "original",
+    "q": 170100,
+    "order": 0,
+    "digests": [
+      [
+        "O",
+        "696729600",
+        "2316189917014991417"
+      ],
+      [
+        "LSE",
+        "10886400",
+        "204711289664833720"
+      ]
+    ],
+    "ms": [
+      136.304421,
+      136.335525,
+      136.042659,
+      136.700135,
+      136.681479,
+      136.427589,
+      136.397222,
+      137.082313,
+      136.766343,
+      136.238788
+    ],
+    "best_ms": 136.042659,
+    "median_ms": 136.4124055,
+    "attributes": [
+      1330,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)"
+  },
+  {
+    "key": "native_reuse_nsys_o1_softmax_fma_reuse_off",
+    "kind": "nsys",
+    "arm": "softmax_fma_reuse_off",
+    "q": 170100,
+    "order": 1,
+    "digests": [
+      [
+        "O",
+        "696729600",
+        "2316189917014991417"
+      ],
+      [
+        "LSE",
+        "10886400",
+        "204711289664833720"
+      ]
+    ],
+    "ms": [
+      137.063496,
+      136.903655,
+      136.933959,
+      136.9818,
+      136.83639,
+      137.057191,
+      137.082441,
+      137.054504,
+      137.431498,
+      137.1898
+    ],
+    "best_ms": 136.83639,
+    "median_ms": 137.0558475,
+    "attributes": [
+      1330,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)"
+  },
+  {
+    "key": "native_reuse_nsys_o2_softmax_fma_reuse_off",
+    "kind": "nsys",
+    "arm": "softmax_fma_reuse_off",
+    "q": 170100,
+    "order": 2,
+    "digests": [
+      [
+        "O",
+        "696729600",
+        "2316189917014991417"
+      ],
+      [
+        "LSE",
+        "10886400",
+        "204711289664833720"
+      ]
+    ],
+    "ms": [
+      136.853399,
+      137.133048,
+      136.881175,
+      137.135384,
+      136.76143,
+      137.129049,
+      136.942839,
+      137.120504,
+      137.132985,
+      136.845334
+    ],
+    "best_ms": 136.76143,
+    "median_ms": 137.03167150000002,
+    "attributes": [
+      1330,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)"
+  },
+  {
+    "key": "native_reuse_nsys_o3_original",
+    "kind": "nsys",
+    "arm": "original",
+    "q": 170100,
+    "order": 3,
+    "digests": [
+      [
+        "O",
+        "696729600",
+        "2316189917014991417"
+      ],
+      [
+        "LSE",
+        "10886400",
+        "204711289664833720"
+      ]
+    ],
+    "ms": [
+      136.416256,
+      136.116863,
+      136.929731,
+      136.301055,
+      136.366368,
+      136.449185,
+      136.738434,
+      136.936963,
+      136.413761,
+      136.755554
+    ],
+    "best_ms": 136.116863,
+    "median_ms": 136.43272050000002,
+    "attributes": [
+      1330,
+      16,
+      1,
+      512,
+      128,
+      0,
+      179632
+    ],
+    "kernel": "void cutlass::device_kernel<cutlass::fmha::kernel::Sm100FmhaFwdKernelTmaWarpspecialized<cute::tuple<int, int, int, cute::tuple<cute::tuple<int, int>, int>>, cutlass::fmha::collective::Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8<cutlass::float_e4m3_t, float, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<cute::C<(int)0>, long>, long>>, cutlass::fmha::collective::ResidualMask, cute::tuple<cute::C<(int)1>, cute::C<(int)1>, cute::C<(int)1>>, cute::C<(bool)0>>, cutlass::fmha::collective::Sm100FmhaFwdEpilogueTmaWarpspecialized<cutlass::half_t, float, cute::tuple<cute::C<(int)128>, cute::C<(int)128>, cute::C<(int)128>>, cute::tuple<long, cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::tuple<cute::C<(int)1>, cute::tuple<cute::tuple<long, long>, long>>, cute::C<(bool)0>>, cutlass::fmha::kernel::IndividualTileScheduler, cutlass::fmha::kernel::Sm100FmhaCtxKernelWarpspecializedScheduleSingleStage>>(T1::Params)"
+  },
+  {
+    "key": "native_reuse_ncu_jitallowed_o0_original",
+    "kind": "ncu",
+    "arm": "original",
+    "q": 170100,
+    "order": 0,
+    "digests": [
+      [
+        "O",
+        "696729600",
+        "2316189917014991417"
+      ],
+      [
+        "LSE",
+        "10886400",
+        "204711289664833720"
+      ]
+    ],
+    "CUDA_DISABLE_PTX_JIT": "unset for profiler; loaded SASS must match"
+  },
+  {
+    "key": "native_reuse_ncu_jitallowed_o1_softmax_fma_reuse_off",
+    "kind": "ncu",
+    "arm": "softmax_fma_reuse_off",
+    "q": 170100,
+    "order": 1,
+    "digests": [
+      [
+        "O",
+        "696729600",
+        "2316189917014991417"
+      ],
+      [
+        "LSE",
+        "10886400",
+        "204711289664833720"
+      ]
+    ],
+    "CUDA_DISABLE_PTX_JIT": "unset for profiler; loaded SASS must match"
+  },
+  {
+    "key": "native_reuse_ncu_jitallowed_o2_softmax_fma_reuse_off",
+    "kind": "ncu",
+    "arm": "softmax_fma_reuse_off",
+    "q": 170100,
+    "order": 2,
+    "digests": [
+      [
+        "O",
+        "696729600",
+        "2316189917014991417"
+      ],
+      [
+        "LSE",
+        "10886400",
+        "204711289664833720"
+      ]
+    ],
+    "CUDA_DISABLE_PTX_JIT": "unset for profiler; loaded SASS must match"
+  },
+  {
+    "key": "native_reuse_ncu_jitallowed_o3_original",
+    "kind": "ncu",
+    "arm": "original",
+    "q": 170100,
+    "order": 3,
+    "digests": [
+      [
+        "O",
+        "696729600",
+        "2316189917014991417"
+      ],
+      [
+        "LSE",
+        "10886400",
+        "204711289664833720"
+      ]
+    ],
+    "CUDA_DISABLE_PTX_JIT": "unset for profiler; loaded SASS must match"
+  }
+]

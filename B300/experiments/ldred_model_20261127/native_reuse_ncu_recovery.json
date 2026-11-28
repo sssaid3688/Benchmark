@@ -1,0 +1,10 @@
+{
+  "status": "planned finite continuation; cause not yet established",
+  "failed_log": "native_reuse_ncu_o0_original.log",
+  "failed_log_sha256": "5ce6444542b88661115801bdeea6d59fb914d54faa153303ace2d84e6b75c544",
+  "failed_runs_used_for_performance": false,
+  "completed_golden_and_nsys_not_rerun": true,
+  "only_environment_change": "unset CUDA_DISABLE_PTX_JIT for profiling both arms",
+  "reason": "Test whether disabled JIT prevents profiler preparation; successful continuation alone is suggestive, not a complete mechanism proof",
+  "loaded_SASS_check_required": true
+}
