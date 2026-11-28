@@ -1,0 +1,63 @@
+{
+  "status": "STATIC PASS; runtime pending",
+  "variants": [
+    {
+      "mode": "cs1_tail1",
+      "clock_stall": 1,
+      "tail_raw_yield": 1,
+      "filename": "scheduler_clock_trace_cs1_tail1.cubin",
+      "sha256": "b01ac78319339293339e6ca51dddfe562efd34e1b0aedfdcef7a33ba8830431c"
+    },
+    {
+      "mode": "cs1_tail0",
+      "clock_stall": 1,
+      "tail_raw_yield": 0,
+      "filename": "scheduler_clock_trace_cs1_tail0.cubin",
+      "sha256": "95004526dbb2d8b547217626aecafc007fa56f3e91a1d3141702ad250623a2b5"
+    },
+    {
+      "mode": "cs4_tail1",
+      "clock_stall": 4,
+      "tail_raw_yield": 1,
+      "filename": "scheduler_clock_trace_cs4_tail1.cubin",
+      "sha256": "d2251a15bb6468e9343ecefd25832003040a246fb166860f9758046e645edf65"
+    },
+    {
+      "mode": "cs4_tail0",
+      "clock_stall": 4,
+      "tail_raw_yield": 0,
+      "filename": "scheduler_clock_trace_cs4_tail0.cubin",
+      "sha256": "3151a3fc2e49ce9966a0cc2c501edb4f0fbfcf6ee406e45673cb3eacad24d90c"
+    }
+  ],
+  "clocks": 32,
+  "NOPs": 288,
+  "instructions_per_clock_group": 10,
+  "trace_region": [
+    256,
+    5360
+  ],
+  "registers": 78,
+  "local_spill_bytes": 0,
+  "no_GPU_run_of_NANOSLEEP_scaffold": true,
+  "all_stores_after_trace": true,
+  "source_reference": "https://arxiv.org/html/2503.20481v1#S5.SS1",
+  "prospective_predictions": {
+    "single_warp": "For issue-only clocks, consecutive snapshots should differ by clock_stall+9+int(tail_raw0): 10/11/13/14 cycles.",
+    "greedy_candidate": "Clock_stall1/tail1 permits uninterrupted current-warp progress; round-robin differs when several warps are ready.",
+    "priority_candidates": [
+      "greedy then min physical warpID",
+      "greedy then max physical warpID",
+      "greedy then rotating priority",
+      "always rotating priority"
+    ],
+    "holdout": "Use single-warps for timestamp/clock scaffold checks and two same-partition warps for discrimination; three/four and different-partition configurations are held out.",
+    "reject_if": "Mismatch must remain visible; never pick a policy by closeness to complete FA performance."
+  },
+  "limitations": [
+    "Clock reads and instruction fetch can themselves constrain issue.",
+    "No observations yet establish equal readiness at a release barrier.",
+    "Even a passing synthetic trace model needs separate validation for mixed async FA instructions.",
+    "No arithmetic/reuse/bank model is inferred from NOP traces."
+  ]
+}

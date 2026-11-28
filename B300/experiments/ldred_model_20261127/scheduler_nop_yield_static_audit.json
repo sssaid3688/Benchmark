@@ -1,0 +1,63 @@
+{
+  "status": "STATIC PASS; runtime pending",
+  "baseline": {
+    "mode": "cs1_nop4_y1",
+    "filename": "scheduler_clock_trace_cs1_nop4_y1.cubin",
+    "sha256": "baf6c59455febf5f76500030cb40dcae47fe481edc40a59c5e7ecfef93652323"
+  },
+  "variant": {
+    "mode": "cs1_nop4_y0",
+    "filename": "scheduler_clock_trace_cs1_nop4_y0.cubin",
+    "sha256": "c64d40d7b3b9714f234e65da46e1854dcbb0aba13f735f920a73d2b77b3c01c4"
+  },
+  "target_Nop_pcs": [
+    "0x130",
+    "0x1d0",
+    "0x270",
+    "0x310",
+    "0x3b0",
+    "0x450",
+    "0x4f0",
+    "0x590",
+    "0x630",
+    "0x6d0",
+    "0x770",
+    "0x810",
+    "0x8b0",
+    "0x950",
+    "0x9f0",
+    "0xa90",
+    "0xb30",
+    "0xbd0",
+    "0xc70",
+    "0xd10",
+    "0xdb0",
+    "0xe50",
+    "0xef0",
+    "0xf90",
+    "0x1030",
+    "0x10d0",
+    "0x1170",
+    "0x1210",
+    "0x12b0",
+    "0x1350",
+    "0x13f0",
+    "0x1490"
+  ],
+  "all_target_stalls": 4,
+  "only32_bit109_pair_changes": true,
+  "all_clock_instructions_and_other_fields_identical": true,
+  "order": [
+    "baseline",
+    "variant",
+    "variant",
+    "baseline"
+  ],
+  "prospective_predictions": [
+    "Next-cycle-only exclusion predicts identical behavior; existing NOP delay4 dominates it.",
+    "Single-warp basic clock spacing should be13 in both arms.",
+    "A multiwarp difference transfers the effect from CS2R to a no-source/no-destination NOP, rejecting clock-specific RF read/write behavior as its sole explanation.",
+    "If no difference, retain the clock-specific possibility; do not generalize the earlier clock result."
+  ],
+  "full_FA_time_used": false
+}

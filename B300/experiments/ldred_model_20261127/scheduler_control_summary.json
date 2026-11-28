@@ -1,0 +1,3031 @@
+{
+  "status": "AUDITED DIAGNOSTIC; no complete B300 scheduling policy accepted",
+  "full_audit_sha256": "a578b85b0a33376a06d45ace61f7211b204db0c793ee42ee4e29011a153e7bd5",
+  "configurations": 312,
+  "launches": 6240,
+  "single_warp_primary_spacing_checks": [
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail1_run",
+      "mask": 1,
+      "sweep": 0,
+      "prediction": 10,
+      "minimum": 10,
+      "exact_count": 280,
+      "total": 310,
+      "all_extra_gaps": {
+        "11": 10,
+        "13": 10,
+        "16": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail1_run",
+      "mask": 16,
+      "sweep": 0,
+      "prediction": 10,
+      "minimum": 10,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "13": 9,
+        "14": 1,
+        "19": 1,
+        "20": 9
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail1_run",
+      "mask": 256,
+      "sweep": 0,
+      "prediction": 10,
+      "minimum": 10,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "19": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail1_run",
+      "mask": 4096,
+      "sweep": 0,
+      "prediction": 10,
+      "minimum": 10,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "13": 10,
+        "20": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail1_run",
+      "mask": 4096,
+      "sweep": 1,
+      "prediction": 10,
+      "minimum": 10,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "13": 10,
+        "20": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail1_run",
+      "mask": 256,
+      "sweep": 1,
+      "prediction": 10,
+      "minimum": 10,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "19": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail1_run",
+      "mask": 16,
+      "sweep": 1,
+      "prediction": 10,
+      "minimum": 10,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "13": 9,
+        "14": 1,
+        "19": 1,
+        "20": 9
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail1_run",
+      "mask": 1,
+      "sweep": 1,
+      "prediction": 10,
+      "minimum": 10,
+      "exact_count": 280,
+      "total": 310,
+      "all_extra_gaps": {
+        "11": 10,
+        "13": 10,
+        "16": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail0_run",
+      "mask": 1,
+      "sweep": 0,
+      "prediction": 14,
+      "minimum": 14,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 10,
+        "16": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail0_run",
+      "mask": 16,
+      "sweep": 0,
+      "prediction": 14,
+      "minimum": 14,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 10,
+        "16": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail0_run",
+      "mask": 256,
+      "sweep": 0,
+      "prediction": 14,
+      "minimum": 14,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 9,
+        "16": 11
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail0_run",
+      "mask": 4096,
+      "sweep": 0,
+      "prediction": 14,
+      "minimum": 14,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 1,
+        "16": 19
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail0_run",
+      "mask": 4096,
+      "sweep": 1,
+      "prediction": 14,
+      "minimum": 14,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "16": 20
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail0_run",
+      "mask": 256,
+      "sweep": 1,
+      "prediction": 14,
+      "minimum": 14,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 9,
+        "16": 11
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail0_run",
+      "mask": 16,
+      "sweep": 1,
+      "prediction": 14,
+      "minimum": 14,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 10,
+        "16": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail0_run",
+      "mask": 1,
+      "sweep": 1,
+      "prediction": 14,
+      "minimum": 14,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 10,
+        "16": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail1_run",
+      "mask": 1,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "15": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail1_run",
+      "mask": 16,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 9,
+        "15": 1
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail1_run",
+      "mask": 256,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 299,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 1,
+        "15": 9,
+        "18": 1
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail1_run",
+      "mask": 4096,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail1_run",
+      "mask": 4096,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail1_run",
+      "mask": 256,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 2,
+        "15": 8
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail1_run",
+      "mask": 16,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs4_tail1_run",
+      "mask": 1,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "15": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail0_run",
+      "mask": 1,
+      "sweep": 0,
+      "prediction": 11,
+      "minimum": 11,
+      "exact_count": 280,
+      "total": 310,
+      "all_extra_gaps": {
+        "13": 10,
+        "14": 10,
+        "15": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail0_run",
+      "mask": 16,
+      "sweep": 0,
+      "prediction": 11,
+      "minimum": 11,
+      "exact_count": 280,
+      "total": 310,
+      "all_extra_gaps": {
+        "13": 10,
+        "14": 20
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail0_run",
+      "mask": 256,
+      "sweep": 0,
+      "prediction": 11,
+      "minimum": 11,
+      "exact_count": 280,
+      "total": 310,
+      "all_extra_gaps": {
+        "13": 10,
+        "14": 10,
+        "15": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail0_run",
+      "mask": 4096,
+      "sweep": 0,
+      "prediction": 11,
+      "minimum": 11,
+      "exact_count": 280,
+      "total": 310,
+      "all_extra_gaps": {
+        "12": 10,
+        "15": 10,
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail0_run",
+      "mask": 4096,
+      "sweep": 1,
+      "prediction": 11,
+      "minimum": 11,
+      "exact_count": 280,
+      "total": 310,
+      "all_extra_gaps": {
+        "12": 7,
+        "13": 3,
+        "14": 3,
+        "15": 10,
+        "18": 7
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail0_run",
+      "mask": 256,
+      "sweep": 1,
+      "prediction": 11,
+      "minimum": 11,
+      "exact_count": 280,
+      "total": 310,
+      "all_extra_gaps": {
+        "13": 10,
+        "14": 10,
+        "15": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail0_run",
+      "mask": 16,
+      "sweep": 1,
+      "prediction": 11,
+      "minimum": 11,
+      "exact_count": 280,
+      "total": 310,
+      "all_extra_gaps": {
+        "13": 10,
+        "14": 19,
+        "15": 1
+      }
+    },
+    {
+      "prefix": "scheduler_clock_trace_cs1_tail0_run",
+      "mask": 1,
+      "sweep": 1,
+      "prediction": 11,
+      "minimum": 11,
+      "exact_count": 280,
+      "total": 310,
+      "all_extra_gaps": {
+        "13": 10,
+        "14": 10,
+        "15": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o0_baseline",
+      "mask": 1,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "15": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o0_baseline",
+      "mask": 16,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o0_baseline",
+      "mask": 256,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 1,
+        "15": 9
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o0_baseline",
+      "mask": 4096,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o0_baseline",
+      "mask": 4096,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 291,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 9,
+        "15": 1,
+        "18": 9
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o0_baseline",
+      "mask": 256,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 299,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 1,
+        "15": 9,
+        "18": 1
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o0_baseline",
+      "mask": 16,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 9,
+        "15": 1
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o0_baseline",
+      "mask": 1,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "15": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o1_variant",
+      "mask": 1,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "16": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o1_variant",
+      "mask": 16,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 9,
+        "15": 1
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o1_variant",
+      "mask": 256,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 299,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 2,
+        "18": 9
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o1_variant",
+      "mask": 4096,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o1_variant",
+      "mask": 4096,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o1_variant",
+      "mask": 256,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o1_variant",
+      "mask": 16,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 9,
+        "15": 1
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o1_variant",
+      "mask": 1,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "16": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o2_variant",
+      "mask": 1,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "16": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o2_variant",
+      "mask": 16,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o2_variant",
+      "mask": 256,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 299,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 1,
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o2_variant",
+      "mask": 4096,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o2_variant",
+      "mask": 4096,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o2_variant",
+      "mask": 256,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 299,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 1,
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o2_variant",
+      "mask": 16,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 8,
+        "15": 2
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o2_variant",
+      "mask": 1,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "16": 9,
+        "19": 1
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o3_baseline",
+      "mask": 1,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "15": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o3_baseline",
+      "mask": 16,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o3_baseline",
+      "mask": 256,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o3_baseline",
+      "mask": 4096,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o3_baseline",
+      "mask": 4096,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o3_baseline",
+      "mask": 256,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o3_baseline",
+      "mask": 16,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10
+      }
+    },
+    {
+      "prefix": "scheduler_clock_yield_o3_baseline",
+      "mask": 1,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10,
+        "15": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o0_baseline",
+      "mask": 1,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 20
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o0_baseline",
+      "mask": 16,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 9,
+        "15": 1
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o0_baseline",
+      "mask": 256,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o0_baseline",
+      "mask": 4096,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o0_baseline",
+      "mask": 4096,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o0_baseline",
+      "mask": 256,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 1,
+        "15": 9
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o0_baseline",
+      "mask": 16,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o0_baseline",
+      "mask": 1,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 20
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o1_variant",
+      "mask": 1,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 20
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o1_variant",
+      "mask": 16,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o1_variant",
+      "mask": 256,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 291,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 9,
+        "17": 9,
+        "18": 1
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o1_variant",
+      "mask": 4096,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o1_variant",
+      "mask": 4096,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o1_variant",
+      "mask": 256,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 10,
+        "17": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o1_variant",
+      "mask": 16,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o1_variant",
+      "mask": 1,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 20
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o2_variant",
+      "mask": 1,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 20
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o2_variant",
+      "mask": 16,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "17": 1,
+        "18": 9
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o2_variant",
+      "mask": 256,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 291,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 9,
+        "17": 9,
+        "18": 1
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o2_variant",
+      "mask": 4096,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o2_variant",
+      "mask": 4096,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o2_variant",
+      "mask": 256,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 291,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 9,
+        "17": 9,
+        "18": 1
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o2_variant",
+      "mask": 16,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o2_variant",
+      "mask": 1,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 20
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o3_baseline",
+      "mask": 1,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 20
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o3_baseline",
+      "mask": 16,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 9,
+        "15": 1
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o3_baseline",
+      "mask": 256,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 9,
+        "18": 1
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o3_baseline",
+      "mask": 4096,
+      "sweep": 0,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o3_baseline",
+      "mask": 4096,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "18": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o3_baseline",
+      "mask": 256,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "15": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o3_baseline",
+      "mask": 16,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 300,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 10
+      }
+    },
+    {
+      "prefix": "scheduler_nop_yield_o3_baseline",
+      "mask": 1,
+      "sweep": 1,
+      "prediction": 13,
+      "minimum": 13,
+      "exact_count": 290,
+      "total": 310,
+      "all_extra_gaps": {
+        "14": 20
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 0,
+      "mask": 1,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            406,
+            406
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            406,
+            406
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        3,
+        3
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 0,
+      "mask": 3,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            408,
+            408
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            408,
+            409
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        3,
+        6
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        3
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 0,
+      "mask": 16,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            404,
+            404
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            404,
+            405
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        2
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        2
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 0,
+      "mask": 17,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        14
+      ],
+      "within_arm_deviation_from_first": [
+        14,
+        2
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 0,
+      "mask": 256,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            404,
+            405
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            404,
+            409
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        5
+      ],
+      "within_arm_deviation_from_first": [
+        1,
+        5
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 0,
+      "mask": 257,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        14
+      ],
+      "within_arm_deviation_from_first": [
+        14,
+        4
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 0,
+      "mask": 272,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        12,
+        12
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 0,
+      "mask": 273,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            936,
+            936
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            936,
+            936
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        22,
+        22
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 0,
+      "mask": 4096,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            409,
+            409
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            409,
+            409
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        0
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 0,
+      "mask": 4097,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        14
+      ],
+      "within_arm_deviation_from_first": [
+        14,
+        2
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 0,
+      "mask": 4352,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        0
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 0,
+      "mask": 4368,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            936,
+            936
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            936,
+            936
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        11,
+        11
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 0,
+      "mask": 4369,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            1267,
+            1267
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            1364,
+            1364
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        630,
+        630
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 1,
+      "mask": 1,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            406,
+            406
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            406,
+            409
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        3,
+        6
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        3
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 1,
+      "mask": 3,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            408,
+            408
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            408,
+            409
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        3,
+        6
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        3
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 1,
+      "mask": 16,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            404,
+            405
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            404,
+            405
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        2
+      ],
+      "within_arm_deviation_from_first": [
+        1,
+        2
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 1,
+      "mask": 17,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        14
+      ],
+      "within_arm_deviation_from_first": [
+        14,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 1,
+      "mask": 256,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            405,
+            409
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            408,
+            409
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        5
+      ],
+      "within_arm_deviation_from_first": [
+        4,
+        5
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 1,
+      "mask": 257,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        14
+      ],
+      "within_arm_deviation_from_first": [
+        14,
+        4
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 1,
+      "mask": 272,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        1,
+        12
+      ],
+      "within_arm_deviation_from_first": [
+        13,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 1,
+      "mask": 273,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            936,
+            936
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            936,
+            936
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        11,
+        22
+      ],
+      "within_arm_deviation_from_first": [
+        23,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 1,
+      "mask": 4096,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            405,
+            409
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            409,
+            409
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        4
+      ],
+      "within_arm_deviation_from_first": [
+        4,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 1,
+      "mask": 4097,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        1
+      ],
+      "within_arm_deviation_from_first": [
+        1,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 1,
+      "mask": 4352,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            627,
+            627
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        0
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 1,
+      "mask": 4368,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            936,
+            936
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            936,
+            936
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        11,
+        11
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_clock_yield",
+      "sweep": 1,
+      "mask": 4369,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            1267,
+            1267
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            1364,
+            1364
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        630,
+        630
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 0,
+      "mask": 1,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            405,
+            405
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            405,
+            405
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        0
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 0,
+      "mask": 3,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            407,
+            407
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            407,
+            407
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        0
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 0,
+      "mask": 16,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            404,
+            405
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            407,
+            408
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        4,
+        5
+      ],
+      "within_arm_deviation_from_first": [
+        1,
+        1
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 0,
+      "mask": 17,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        10,
+        10
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 0,
+      "mask": 256,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            405,
+            408
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            408,
+            409
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        6
+      ],
+      "within_arm_deviation_from_first": [
+        3,
+        6
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 0,
+      "mask": 257,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        10,
+        12
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        2
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 0,
+      "mask": 272,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        11,
+        12
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        1
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 0,
+      "mask": 273,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            940,
+            940
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            940,
+            940
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        1
+      ],
+      "within_arm_deviation_from_first": [
+        1,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 0,
+      "mask": 4096,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            408,
+            408
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            408,
+            408
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        0
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 0,
+      "mask": 4097,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        10,
+        12
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        2
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 0,
+      "mask": 4352,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        12,
+        12
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 0,
+      "mask": 4368,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            940,
+            940
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            940,
+            940
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        0
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 0,
+      "mask": 4369,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            1292,
+            1292
+          ],
+          "peak_overlap_histogram": {
+            "4": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            1293,
+            1293
+          ],
+          "peak_overlap_histogram": {
+            "4": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        1,
+        1
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 1,
+      "mask": 1,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            405,
+            405
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            405,
+            405
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        0
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 1,
+      "mask": 3,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            407,
+            407
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            407,
+            407
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        0
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 1,
+      "mask": 16,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            404,
+            404
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            408,
+            408
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        5,
+        5
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 1,
+      "mask": 17,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        10,
+        10
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 1,
+      "mask": 256,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            404,
+            405
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            408,
+            409
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        5,
+        6
+      ],
+      "within_arm_deviation_from_first": [
+        1,
+        1
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 1,
+      "mask": 257,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        10,
+        10
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 1,
+      "mask": 272,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        8,
+        11
+      ],
+      "within_arm_deviation_from_first": [
+        10,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 1,
+      "mask": 273,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            940,
+            940
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            940,
+            940
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        11
+      ],
+      "within_arm_deviation_from_first": [
+        10,
+        1
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 1,
+      "mask": 4096,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            408,
+            408
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            408,
+            408
+          ],
+          "peak_overlap_histogram": {
+            "1": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        0
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 1,
+      "mask": 4097,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        12,
+        12
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 1,
+      "mask": 4352,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            628,
+            628
+          ],
+          "peak_overlap_histogram": {
+            "2": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        12,
+        12
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 1,
+      "mask": 4368,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            940,
+            940
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            940,
+            940
+          ],
+          "peak_overlap_histogram": {
+            "3": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        0,
+        0
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    },
+    {
+      "family": "scheduler_nop_yield",
+      "sweep": 1,
+      "mask": 4369,
+      "arms": {
+        "baseline": {
+          "observed_span_range": [
+            1292,
+            1292
+          ],
+          "peak_overlap_histogram": {
+            "4": 20
+          }
+        },
+        "variant": {
+          "observed_span_range": [
+            1293,
+            1293
+          ],
+          "peak_overlap_histogram": {
+            "4": 20
+          }
+        }
+      },
+      "cross_arm_canonical_trace_max_deviation_range": [
+        1,
+        1
+      ],
+      "within_arm_deviation_from_first": [
+        0,
+        0
+      ],
+      "interpretation": "Canonical row ordering ignores identical-warps permutation. Deviations are observed clock-timestamp differences, not instruction latency."
+    }
+  ],
+  "conclusions": [
+    "The stall4 clock yield comparison changes multiwarp progress despite redundant next-cycle exclusion and no arithmetic source-register reads.",
+    "The same stall4 yield-bit comparison on NOP does not reproduce the large clock effect; small residual differences remain and are reported.",
+    "Opcode-independent persistent-priority claims are not justified. Clock/front-end/write-allocation specific behavior remains possible.",
+    "Neither a fixed extra cost per yield nor a native-FA scheduler model is accepted."
+  ],
+  "whole_FA_time_used": false,
+  "FA_theoretical_parameters_changed": false,
+  "prospective_next": "Use identical clock controls while changing a non-clock, register-producing instruction; distinguish clock-specific from general result/dispatch behavior before modeling FA.",
+  "references": [
+    {
+      "url": "https://arxiv.org/html/2503.20481v1#S5.SS1",
+      "use": "Prior-architecture methodology and candidate hypotheses only; not B300 constants"
+    },
+    {
+      "url": "https://docs.nvidia.com/nsight-compute/ProfilingGuide/",
+      "use": "Diagnostic warp-state interpretation; no new profiling performed"
+    }
+  ]
+}

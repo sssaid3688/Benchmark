@@ -1,0 +1,777 @@
+{
+  "status": "PASS: 96 complete timeline equality controls",
+  "checks": [
+    {
+      "target": "clock4",
+      "warps": 1,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 1,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 1,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 1,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 1,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 1,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 1,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 1,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 1,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 1,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 1,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 1,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 2,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 2,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 2,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 2,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 2,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 2,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 2,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 2,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 2,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 2,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 2,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 2,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 3,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 3,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 3,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 3,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 3,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 3,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 3,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 3,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 3,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 3,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 3,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 3,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 4,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 4,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 4,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 4,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 4,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 4,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 4,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 4,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 4,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 4,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 4,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "clock4",
+      "warps": 4,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 1,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 1,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 1,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 1,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 1,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 1,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 1,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 1,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 1,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 1,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 1,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 1,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 2,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 2,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 2,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 2,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 2,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 2,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 2,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 2,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 2,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 2,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 2,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 2,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 3,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 3,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 3,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 3,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 3,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 3,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 3,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 3,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 3,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 3,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 3,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 3,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 4,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 4,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 4,
+      "fallback": "youngest",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 4,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 4,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 4,
+      "fallback": "youngest",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 4,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 4,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 4,
+      "fallback": "round_robin",
+      "clock_port_candidate": 1,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 4,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 0,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 4,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 3,
+      "identical_complete_timeline": true
+    },
+    {
+      "target": "nop4",
+      "warps": 4,
+      "fallback": "round_robin",
+      "clock_port_candidate": 2,
+      "initial_gap": 11,
+      "identical_complete_timeline": true
+    }
+  ],
+  "proof": "At every changed site, encoded delay4 implies successor issue>=t+4, which subsumes the additional next-cycle-only exclusion >=t+2. Any unchanged policy with no other use of raw yield sees identical candidates.",
+  "implication": "The model must predict no changed trace under identical initial conditions. Real trace comparison remains separate and includes unknown front-end/clock effects.",
+  "full_FA_time_used": false,
+  "accepted_FA_parameter": false
+}

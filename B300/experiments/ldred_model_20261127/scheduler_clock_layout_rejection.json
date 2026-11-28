@@ -1,0 +1,7 @@
+{
+  "status": "STATIC REJECT before GPU; expected 288-instruction layout but ptxas inserted one NOP per group",
+  "initial_build_script_sha256": "59866571efcd2abfb1a5fd11c4c6bc20b10012638e133f28f8587b58aa3774b3",
+  "cubin_sha256": "fb9b7d123bf2d2663c63c2f42406be7949fa3197d34fd4ac472e89b47bb16ecf",
+  "new_audit": "Recognize actual 32 groups of CS2R+8NANOSLEEP+NOP; retain same cubin; do not recompile",
+  "GPU_runs": 0
+}

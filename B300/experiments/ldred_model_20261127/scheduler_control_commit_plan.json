@@ -1,0 +1,90 @@
+{
+  "parent": "7099e262765ff93f2c1aab44aae3cb134f445920",
+  "files": {
+    "build_scheduler_clock_trace.py": "b041118c31decea8e32e4a0cb9cd18ffb2fe76d87754d25e497ae826170c8244",
+    "prepare_scheduler_clock_trace.py": "58e41e654c314ffb7b5b5e887c6a1b5cd593755a3146f3f29a14f4a7cd77fc9c",
+    "prepare_scheduler_clock_yield.py": "701b439d3198a3eb5c53894a378ef64ce74c653f1045d4bea761748ea514910f",
+    "prepare_scheduler_nop_yield.py": "08dd5311999232bdc69382701ea22e5fa822308a18e77b471b714641e0c4151e",
+    "run_scheduler_clock_trace.py": "6822d2b49c84e432b7e745921f78743bcc238ab3232cc50616d982671c5d0f7d",
+    "run_scheduler_clock_yield.py": "3e7a143c35f6d7e8d1d83aa39dad428b057e78dd9bfb12fb6d0c7793112fc264",
+    "run_scheduler_nop_yield.py": "1b93ebfa9588b9cf4577d7a34f74746b8ba892d956a12cffdd145fcc78be55ec",
+    "scheduler_clock_trace_driver.cpp": "1b621607ce7e598f87cfbdd8f61eec4a7e22f12f20edde70c57a5999bde9eef3",
+    "scheduler_clock_trace.ptx": "c6860b4146b375482d3c64a60c82f96d3dd6c2d53235fe441432cf2c8085cc8d",
+    "audit_scheduler_clock_trace.py": "4afbf5f23237792b92dfa5a612d25f0053e5edc1ebb542d648c27cf8b95505e5",
+    "check_clock_yield_redundancy.py": "0a71c30d2a05ca0dda8473d6e259ad30523ff2e845c8f8c1f8a3d200a0d00e83",
+    "summarize_scheduler_control.py": "37986ce26a45655ca51e0b8e98367cfa1dfd201833922a9d5da4dba448c872d9",
+    "archive_scheduler_control.py": "c18a3bc56ba23beb1365bda04dc89edc7c9898e7de6b9e6cba915de7eecb2456",
+    "verify_scheduler_control_archive.py": "535ddfa1f96a780101971f85ea3fe6b55677db5714739530397d50957bd70295",
+    "create_scheduler_control_checkpoint.py": "74bd0b3f2699c482262833e5ddd9bfe993bfb7765297ca615d3af1e98de64eb4",
+    "commit_scheduler_control.py": "95e6de1f811df30dc085db1f0a58c43607db2ca59d78fa43f248043af7e0435e",
+    "scheduler_clock_layout_rejection.json": "71334171c1631fe95862b100c20e62592d91a03ace6f70ff02e526a8337e286e",
+    "scheduler_clock_trace_scaffold_audit.json": "417bc85d4065a70034ca1af0d5cb9bd04f3cf90e5fb179fd80ee80f30fc594da",
+    "scheduler_clock_trace_static_audit.json": "0213c110d93397f3967bc8def4c6c059684fe2f8006073d8cfd4daf838c07523",
+    "scheduler_clock_yield_static_audit.json": "d49865f13fe9180d4ed0acbb2e1d4732634cbfd72720b3ee78dacfec6b5530fd",
+    "scheduler_nop_yield_static_audit.json": "25841f326256f8b0040b25cc87aeeb3fad6087c37e0cb6267c283794334544e2",
+    "scheduler_yield_redundancy_check.json": "3a480979204a8c988a87a34564d232a8c9cdd0d7c4d44b2f6406a424ace76dda",
+    "scheduler_clock_trace_runs.json": "cd0f0e21877070f1e47338bbff00006d40c3e26ecce42149b77570eca841008b",
+    "scheduler_clock_yield_runs.json": "4af5d17afd850f3778c11bc8d8b9def18b01bfb938eeb3de8b0ad1d988e8c990",
+    "scheduler_nop_yield_runs.json": "c4d50771556a7ad2fa925a2bf69066009aa4f0461273c0d47e3ea5e61e7000bb",
+    "scheduler_control_summary.json": "1a68591b6a935e740a581aecc6bc327eb0c66e05106ccf17eb602373ddd58e69",
+    "scheduler_control_raw_manifest.json": "0908b89cd264b9b53d67e886889d5cce037297f35e67b4f27b7e22e0ed7c3cff",
+    "scheduler_control_local_verification.json": "8fa493040246e41bbd8b7c721ba19ba86b74f2dcb9ff3a06beabf4580b5381b6",
+    "SCHEDULER_CLOCK_CONTROLS.md": "b3c726c6952aeb1074c45e7a008bb0a8b0098696d42187a9eb9525540fe1a044",
+    "THEORETICAL_CEILING.md": "926129779e70d0529fb788803a8a163bf40ebe48286c85fc1e4c32b21029c950",
+    "CONTINUATION.md": "d1f9113bb7505f94c5ab1ed028e44d81d90c3faef2044910c58fd5117ddde655",
+    "scheduler_clock_trace_cs1_nop4_y0.sass": "6f076e2de7769465495b442218eb9e80fd73a954b44973c5aedac5e5895dc680",
+    "scheduler_clock_trace_cs1_nop4_y1.sass": "a124e5204510e5b080c3e68f560e4b83c931145e132d5571d8e7e8e8796d3b0f",
+    "scheduler_clock_trace_cs1_tail0.sass": "56caa4d437e53ee9eb97f2f63a3402ba91c037db41e4a340bde9430756d761df",
+    "scheduler_clock_trace_cs1_tail1.sass": "4ca5350e098cedb4a3ee9ffa7671c5cb6f59890f320ebc5b4af723f1d0b7aa29",
+    "scheduler_clock_trace_cs4_clock0_tail1.sass": "851510d6a354904e8951df5e2887da58aaba59b723d4b5c6feb95882959d562e",
+    "scheduler_clock_trace_cs4_tail0.sass": "aac211279e2197e997ab7a7cda78fefa031d9291a6661bb0f101b51e6d860614",
+    "scheduler_clock_trace_cs4_tail1.sass": "96f45c3ce33a04ed189b607a746a3ff740e0299458241c91d994258e1983478f",
+    "scheduler_clock_trace_scaffold.sass": "2c0fb1613ad671bcdb00f79e3f994191de3534848c8e05b50576aafcebd6cece"
+  },
+  "normalizations": [
+    {
+      "file": "scheduler_clock_trace_cs1_nop4_y0.sass",
+      "raw_sha256": "2cd54938a3420bcd5b87471a42bc2fa54b696c5a9c19dffecbf3e51cfa610a42",
+      "canonical_sha256": "6f076e2de7769465495b442218eb9e80fd73a954b44973c5aedac5e5895dc680"
+    },
+    {
+      "file": "scheduler_clock_trace_cs1_nop4_y1.sass",
+      "raw_sha256": "92c1e8e797038fa3e96f88fc6a6cd4bf78af3983bba7f04438492c2ac1434f11",
+      "canonical_sha256": "a124e5204510e5b080c3e68f560e4b83c931145e132d5571d8e7e8e8796d3b0f"
+    },
+    {
+      "file": "scheduler_clock_trace_cs1_tail0.sass",
+      "raw_sha256": "d38d492c377f0e3cac76e0bf644d1b6e12c0b4fd659f55ece2398a13097aa9c6",
+      "canonical_sha256": "56caa4d437e53ee9eb97f2f63a3402ba91c037db41e4a340bde9430756d761df"
+    },
+    {
+      "file": "scheduler_clock_trace_cs1_tail1.sass",
+      "raw_sha256": "a2c725f46a604e280a0b838527d88e212bf3b97d93f12bb1cd42112e7a431272",
+      "canonical_sha256": "4ca5350e098cedb4a3ee9ffa7671c5cb6f59890f320ebc5b4af723f1d0b7aa29"
+    },
+    {
+      "file": "scheduler_clock_trace_cs4_clock0_tail1.sass",
+      "raw_sha256": "bb99007ae5a7f8e5ec077e459593c8e334faa3c4279f985f8f0a4d1aff25a124",
+      "canonical_sha256": "851510d6a354904e8951df5e2887da58aaba59b723d4b5c6feb95882959d562e"
+    },
+    {
+      "file": "scheduler_clock_trace_cs4_tail0.sass",
+      "raw_sha256": "e6487011a41c03af6c05797a08a71412c517736275f2eaa614c7c1461a558fdf",
+      "canonical_sha256": "aac211279e2197e997ab7a7cda78fefa031d9291a6661bb0f101b51e6d860614"
+    },
+    {
+      "file": "scheduler_clock_trace_cs4_tail1.sass",
+      "raw_sha256": "ca61a7d4f29d2a1f86b43655d16daafda271d40e872ccddf29b859407153abd2",
+      "canonical_sha256": "96f45c3ce33a04ed189b607a746a3ff740e0299458241c91d994258e1983478f"
+    },
+    {
+      "file": "scheduler_clock_trace_scaffold.sass",
+      "raw_sha256": "1fe7696974b5f4e3e9e6eca62c7eeaef0c99024bc46fac0492d785740ed0c06a",
+      "canonical_sha256": "2c0fb1613ad671bcdb00f79e3f994191de3534848c8e05b50576aafcebd6cece"
+    }
+  ],
+  "raw_archive": "scheduler_control_raw.tar.gz",
+  "raw_archive_sha256": "a6c1b51d636af6be979de657a8593a561901a8dfb0ecca785bff053b7416efba",
+  "large_full_output_audit_and_logs": "Retained in verified raw archive; not duplicated as Git text",
+  "generated_text_policy": "Explicit nine owned PTX/SASS text fixtures are intentionally force-added for review; no binaries, raw arrays or unrelated paths"
+}

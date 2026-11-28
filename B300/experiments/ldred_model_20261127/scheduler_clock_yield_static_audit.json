@@ -1,0 +1,65 @@
+{
+  "status": "STATIC PASS; prospective runtime comparison not yet collected",
+  "baseline": {
+    "mode": "cs4_tail1",
+    "clock_stall": 4,
+    "tail_raw_yield": 1,
+    "filename": "scheduler_clock_trace_cs4_tail1.cubin",
+    "sha256": "d2251a15bb6468e9343ecefd25832003040a246fb166860f9758046e645edf65"
+  },
+  "variant": {
+    "mode": "cs4_clock0_tail1",
+    "filename": "scheduler_clock_trace_cs4_clock0_tail1.cubin",
+    "sha256": "7cba69fe28bca80b64ffdf6231c0a0f8674a6577f2717caa80d241cf0eea53e9"
+  },
+  "only32_bit109_changes": [
+    "0x100",
+    "0x1a0",
+    "0x240",
+    "0x2e0",
+    "0x380",
+    "0x420",
+    "0x4c0",
+    "0x560",
+    "0x600",
+    "0x6a0",
+    "0x740",
+    "0x7e0",
+    "0x880",
+    "0x920",
+    "0x9c0",
+    "0xa60",
+    "0xb00",
+    "0xba0",
+    "0xc40",
+    "0xce0",
+    "0xd80",
+    "0xe20",
+    "0xec0",
+    "0xf60",
+    "0x1000",
+    "0x10a0",
+    "0x1140",
+    "0x11e0",
+    "0x1280",
+    "0x1320",
+    "0x13c0",
+    "0x1460"
+  ],
+  "all_target_stalls": 4,
+  "no_reuse_or_special_mark_fields": true,
+  "common_trace_instructions": "32 CS2R clock reads plus 288 NOP; no general-purpose source-register read or arithmetic in trace",
+  "prospective_predictions": [
+    "Next-cycle-only exclusion predicts no change: the original four-cycle delay already excludes the next three cycles.",
+    "Single-warp primary spacing remains 13 cycles, apart from unmodeled front-end bubbles.",
+    "If multiwarp progress changes, a model with only next-cycle exclusion and fixed resources is rejected even without arithmetic source reuse.",
+    "A changed trace can establish a persistent scheduling/allocation effect, but not alone identify youngest/oldest/rotating priority or physical circuitry."
+  ],
+  "order": [
+    "baseline",
+    "variant",
+    "variant",
+    "baseline"
+  ],
+  "full_FA_time_used": false
+}

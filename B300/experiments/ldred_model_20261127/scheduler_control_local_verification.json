@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "archive_sha256": "a6c1b51d636af6be979de657a8593a561901a8dfb0ecca785bff053b7416efba",
+  "raw_members_verified": 389,
+  "small_members_unpacked": 77,
+  "output_bin_files_kept_in_verified_raw_archive": 312,
+  "all_verified_before_canonical_copy": true,
+  "preserved_local_files": [
+    {
+      "file": "archive_scheduler_control.py",
+      "raw_sha256": "c18a3bc56ba23beb1365bda04dc89edc7c9898e7de6b9e6cba915de7eecb2456",
+      "canonical_sha256": "c18a3bc56ba23beb1365bda04dc89edc7c9898e7de6b9e6cba915de7eecb2456"
+    },
+    {
+      "file": "audit_scheduler_clock_trace.py",
+      "raw_sha256": "4afbf5f23237792b92dfa5a612d25f0053e5edc1ebb542d648c27cf8b95505e5",
+      "canonical_sha256": "4afbf5f23237792b92dfa5a612d25f0053e5edc1ebb542d648c27cf8b95505e5"
+    },
+    {
+      "file": "build_scheduler_clock_trace.py",
+      "raw_sha256": "b041118c31decea8e32e4a0cb9cd18ffb2fe76d87754d25e497ae826170c8244",
+      "canonical_sha256": "b041118c31decea8e32e4a0cb9cd18ffb2fe76d87754d25e497ae826170c8244"
+    },
+    {
+      "file": "check_clock_yield_redundancy.py",
+      "raw_sha256": "0a71c30d2a05ca0dda8473d6e259ad30523ff2e845c8f8c1f8a3d200a0d00e83",
+      "canonical_sha256": "0a71c30d2a05ca0dda8473d6e259ad30523ff2e845c8f8c1f8a3d200a0d00e83"
+    },
+    {
+      "file": "prepare_scheduler_clock_trace.py",
+      "raw_sha256": "58e41e654c314ffb7b5b5e887c6a1b5cd593755a3146f3f29a14f4a7cd77fc9c",
+      "canonical_sha256": "58e41e654c314ffb7b5b5e887c6a1b5cd593755a3146f3f29a14f4a7cd77fc9c"
+    },
+    {
+      "file": "prepare_scheduler_clock_yield.py",
+      "raw_sha256": "701b439d3198a3eb5c53894a378ef64ce74c653f1045d4bea761748ea514910f",
+      "canonical_sha256": "701b439d3198a3eb5c53894a378ef64ce74c653f1045d4bea761748ea514910f"
+    },
+    {
+      "file": "prepare_scheduler_nop_yield.py",
+      "raw_sha256": "08dd5311999232bdc69382701ea22e5fa822308a18e77b471b714641e0c4151e",
+      "canonical_sha256": "08dd5311999232bdc69382701ea22e5fa822308a18e77b471b714641e0c4151e"
+    },
+    {
+      "file": "run_scheduler_clock_trace.py",
+      "raw_sha256": "6822d2b49c84e432b7e745921f78743bcc238ab3232cc50616d982671c5d0f7d",
+      "canonical_sha256": "6822d2b49c84e432b7e745921f78743bcc238ab3232cc50616d982671c5d0f7d"
+    },
+    {
+      "file": "run_scheduler_clock_yield.py",
+      "raw_sha256": "3e7a143c35f6d7e8d1d83aa39dad428b057e78dd9bfb12fb6d0c7793112fc264",
+      "canonical_sha256": "3e7a143c35f6d7e8d1d83aa39dad428b057e78dd9bfb12fb6d0c7793112fc264"
+    },
+    {
+      "file": "scheduler_clock_trace_driver.cpp",
+      "raw_sha256": "1b621607ce7e598f87cfbdd8f61eec4a7e22f12f20edde70c57a5999bde9eef3",
+      "canonical_sha256": "1b621607ce7e598f87cfbdd8f61eec4a7e22f12f20edde70c57a5999bde9eef3"
+    },
+    {
+      "file": "summarize_scheduler_control.py",
+      "raw_sha256": "37986ce26a45655ca51e0b8e98367cfa1dfd201833922a9d5da4dba448c872d9",
+      "canonical_sha256": "37986ce26a45655ca51e0b8e98367cfa1dfd201833922a9d5da4dba448c872d9"
+    }
+  ]
+}
