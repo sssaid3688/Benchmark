@@ -49,6 +49,8 @@ T_memory = 17408 × 148 × f_SM / BW_HBM
 
 `instruction_dispatch_model.py` 在已声明依赖和资源约束下试验 round-robin / yield-aware 策略，逐边验证所有生成时刻。FA 探索结果约 920–1002 cycles，**不是理论下界，也不是可用于算力上限的数值**。真实调度策略、启动相位和其他 SMSP 的耦合尚未验证。
 
+后续审计提示：这里历史 `yield_aware` 仅是基于原始控制位的启发式，不能按字面当作已验证的 yield 语义。它在 raw0 时保留当前 warp，并未实现无其他就绪 warp 时的排除周期。已有独立单 warp 数据已排除“raw1 强制排除下一周期”的假设；显式极性候选与待运行的 NOP 单变量验证见 `FP8_SOURCE_SWAP_AND_YIELD.md`。旧结果保留用于复现，不参与正式理论上限。
+
 独立 67 指令算术循环的模拟扩展至 4096 轮：2 warp 随初始相位给出 134–142 cycles，4 warp 为 268 或 274。四 warp 的短窗口里曾出现单 warp 平均小于 268，是其他 warp 落后带来的有限窗口现象；覆盖所有 warp 工作的时间包络始终满足 268 的发射容量界。延长观察窗口后，各 warp 收敛到 268。该检查修正了解释边界，没有证明哪种仲裁策略与 B300 一致，因此没有挑选接近 FA 实测的策略加入模型。
 
 复核入口：`memory_resource_audit.py/json`、`dispatch_convergence_check.py/json`、`global_handoff_profile_*recovery.json`、`global_handoff_profile_reset_clients.json`、`global_handoff_profile_quarantine.json`。优先要求的 LD.RED 消融结果不受本轮失败影响，见 `ABLATION_RESULTS.md`。

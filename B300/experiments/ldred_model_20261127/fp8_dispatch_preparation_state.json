@@ -1,0 +1,19 @@
+{
+  "time": 1795836777.4207947,
+  "controllers": [
+    {
+      "pid": 292837,
+      "identity": {
+        "parent": 292295,
+        "group": 292837,
+        "start_ticks": 44666523
+      },
+      "cmdline": "python3 /workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/run_fp8_fma_source_swap.py "
+    }
+  ],
+  "source_swap_results_present": 0,
+  "nop_yield_results_present": 0,
+  "gpu_apps": [
+    "399727, /workspace/dyy/op2/five_input_84a_tuned_20261128/op2_eq_timing_worker, 15576 MiB"
+  ]
+}

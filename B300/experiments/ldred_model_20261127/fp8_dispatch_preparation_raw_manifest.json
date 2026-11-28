@@ -1,0 +1,497 @@
+{
+  "archive": "fp8_dispatch_preparation_raw.tar.gz",
+  "bytes": 1394945,
+  "sha256": "250a06dd4a35b541f84055500ff34a18825227cf7d2b717e6f0e5caa71f4e9d1",
+  "files": [
+    {
+      "name": "FP8_SOURCE_SWAP_AND_YIELD.md",
+      "bytes": 6170,
+      "sha256": "b132d93c49de2e987872de2d9a81a49ddaf371a5253733a985950bbbf61beec9"
+    },
+    {
+      "name": "archive_fp8_dispatch_preparation.py",
+      "bytes": 3920,
+      "sha256": "a75379b257f7fce2481f0e5d9266ffaf77e864f9b3b43e6b6057ac4e6870a84e"
+    },
+    {
+      "name": "audit_yield_polarity_holdout.py",
+      "bytes": 2834,
+      "sha256": "929491515d6d0ca0ef7e738e2bf4435183283aca48b2e806d9064a6972fc6ce6"
+    },
+    {
+      "name": "check_dispatch_yield_candidates.py",
+      "bytes": 3971,
+      "sha256": "18b2a51a1d916a5db628032d3559b6173867f88dbff2a7f385963d9ae6482ccc"
+    },
+    {
+      "name": "dependency_model.py",
+      "bytes": 6976,
+      "sha256": "cd8f9dab7fb5c379c0236f19917c2738f63630dcfcee58b93e01bf3571c11ae2"
+    },
+    {
+      "name": "dispatch_yield_candidate.py",
+      "bytes": 3678,
+      "sha256": "8cf3d0c4eb809af9cd14e6ab735c583b5a680865fa5de3471c39ef7968c78058"
+    },
+    {
+      "name": "dispatch_yield_candidates.json",
+      "bytes": 25010,
+      "sha256": "33ba2f2efbf1def8375dd7da2e322e84fc9e1cc75645e47a460aa062ebb74145"
+    },
+    {
+      "name": "dispatch_yield_cpu_environment.json",
+      "bytes": 379,
+      "sha256": "2478ceb90c3f31c3c622ec6f5233f06a26c8efc8ba3fcdf8b5bde83044d8406c"
+    },
+    {
+      "name": "fp8_dispatch_preparation_state.json",
+      "bytes": 530,
+      "sha256": "7abcfd1f29b95f0e4045f6f4c53893395ef1ace10d948af34a9b515cc6959b85"
+    },
+    {
+      "name": "fp8_fma_duty_driver",
+      "bytes": 1015264,
+      "sha256": "1657e27a624ba9539b6f675aa851163f16f2f10252c85c1067e41d71404742b4"
+    },
+    {
+      "name": "fp8_fma_duty_driver.cu",
+      "bytes": 8146,
+      "sha256": "10b255bd3a8152106a93e444312ba924462f33bc23487e420fd23cb2d003fb9c"
+    },
+    {
+      "name": "fp8_fma_source_swap_r4_b_off.cubin",
+      "bytes": 134448,
+      "sha256": "3e26e1ff3a7227b4a28a2ae751d5f76e1e042b12ce42848b58086899b5537923"
+    },
+    {
+      "name": "fp8_fma_source_swap_r4_b_off.sass",
+      "bytes": 331558,
+      "sha256": "e6a2eebcd8daa1b5b777d03bcac79866ce6c7d6c7ffeab12c580b28f98253d6d"
+    },
+    {
+      "name": "fp8_fma_source_swap_r4_c_off.cubin",
+      "bytes": 134448,
+      "sha256": "3450c7b530cdda06f7f1dd64d453540a41d3a0d37a7c53406cd6cced69a7a89b"
+    },
+    {
+      "name": "fp8_fma_source_swap_r4_c_off.sass",
+      "bytes": 331558,
+      "sha256": "1c37f365f943a9641e24fd4e343b531f8f890baecfe1b95119d32594948f33b9"
+    },
+    {
+      "name": "fp8_fma_source_swap_r4_off.cubin",
+      "bytes": 134448,
+      "sha256": "654dad71d47273885b35c8bead87887a43c8c32a43dee457367bcf608eecebc9"
+    },
+    {
+      "name": "fp8_fma_source_swap_r4_off.sass",
+      "bytes": 331558,
+      "sha256": "d7fdf684faf3a15cf83f937047e4d1014c8781ff7df789ecce2e19fbcd4c0035"
+    },
+    {
+      "name": "fp8_fma_source_swap_r4_original.cubin",
+      "bytes": 134448,
+      "sha256": "962a35fc8ac423ed230bbd80f69a79f30e8fdbd5e303676b8563b0e22f72945f"
+    },
+    {
+      "name": "fp8_fma_source_swap_r4_original.sass",
+      "bytes": 334294,
+      "sha256": "72b68069ac24b835f13cd2f1d4314f5c9f4a4df1960f630969abcb83b9e3cf01"
+    },
+    {
+      "name": "fp8_fma_source_swap_r5_b_off.cubin",
+      "bytes": 134448,
+      "sha256": "8e84e4f0015ee6eb31d5b96921ea08bff216a097eee0041a2d1d2536636919f1"
+    },
+    {
+      "name": "fp8_fma_source_swap_r5_b_off.sass",
+      "bytes": 331558,
+      "sha256": "c1171b7d2efd7138ed12293e88c55bd75312f6056b8f87b645d6a803db8903a0"
+    },
+    {
+      "name": "fp8_fma_source_swap_r5_c_off.cubin",
+      "bytes": 134448,
+      "sha256": "fc4de54026da8a1e543b59e9c2c56b652967de9766f1285714bd980998727e64"
+    },
+    {
+      "name": "fp8_fma_source_swap_r5_c_off.sass",
+      "bytes": 331558,
+      "sha256": "e934d067887f0e501464cbab1485b365048741d9b30c1d2f22e1375bb0d854f4"
+    },
+    {
+      "name": "fp8_fma_source_swap_r5_off.cubin",
+      "bytes": 134448,
+      "sha256": "66b55479d7007fc3f897abfea98ce9cebb8a2d416e3eed4c11a9fa2da4b082ea"
+    },
+    {
+      "name": "fp8_fma_source_swap_r5_off.sass",
+      "bytes": 331558,
+      "sha256": "89a2d236a7856e771f77ceb99bc8dace56d49196741ea0fef7a28a4cfe24f840"
+    },
+    {
+      "name": "fp8_fma_source_swap_r5_original.cubin",
+      "bytes": 134448,
+      "sha256": "4a4d3987c85fb664b95cf9249c4df69348311c8b6a98341540f4d83e69237ce4"
+    },
+    {
+      "name": "fp8_fma_source_swap_r5_original.sass",
+      "bytes": 334294,
+      "sha256": "6ed6dff8049ece0cf97fddd038e8304a08902b7b6bee16ec77c97a621f23e2f7"
+    },
+    {
+      "name": "fp8_fma_source_swap_rz_b_off.cubin",
+      "bytes": 134448,
+      "sha256": "599a781a0c7bc2a546d356cbb6cbfab8285550dadb7357de5819ca2435b4354c"
+    },
+    {
+      "name": "fp8_fma_source_swap_rz_b_off.sass",
+      "bytes": 331558,
+      "sha256": "eeb9a7a0635df172dcebfb6f4f17d5f88187dc527169312339abbc314b024f6d"
+    },
+    {
+      "name": "fp8_fma_source_swap_rz_c_off.cubin",
+      "bytes": 134448,
+      "sha256": "21354f61df91a617dd1a9a6b9f08a129d8556d677c89ee7dd8849523992a8efe"
+    },
+    {
+      "name": "fp8_fma_source_swap_rz_c_off.sass",
+      "bytes": 331558,
+      "sha256": "d43a8871aa31eb2ea45ff225049c8576dceba64809d85a04836b907d9ba62758"
+    },
+    {
+      "name": "fp8_fma_source_swap_rz_off.cubin",
+      "bytes": 134448,
+      "sha256": "98a748113d62e64aff7beca632b3809ef9098efc139a43908a0cb7ace332abee"
+    },
+    {
+      "name": "fp8_fma_source_swap_rz_off.sass",
+      "bytes": 331558,
+      "sha256": "8ddb876dcde2de1adc8baa4354befa84047d6559224dcb0fe0c513c82ed168f8"
+    },
+    {
+      "name": "fp8_fma_source_swap_rz_original.cubin",
+      "bytes": 134448,
+      "sha256": "f514f70b298d3c65f38720b268a53e442968160b565621894f71c30d595e982e"
+    },
+    {
+      "name": "fp8_fma_source_swap_rz_original.sass",
+      "bytes": 334294,
+      "sha256": "d96c653d49a03679450b1dcc5d09bccb934fab8b1ed794a70748acaf76b79cd4"
+    },
+    {
+      "name": "fp8_fma_source_swap_static_audit.json",
+      "bytes": 39760,
+      "sha256": "52cd13414f9aab3efcd68068dc8fcb457849a95d3c4b366374f7fb740a765c35"
+    },
+    {
+      "name": "fp8_nop_yield_all_raw0.cubin",
+      "bytes": 134448,
+      "sha256": "90ec167f9b1f665bd12cec6425a9341cfc699160dfd9971a2929ab1ad718ad27"
+    },
+    {
+      "name": "fp8_nop_yield_all_raw0.sass",
+      "bytes": 334294,
+      "sha256": "1755f87d52b1b9a5aa3f8b458572f6b5fe4af01d2bd98a530abcf35140c8a00d"
+    },
+    {
+      "name": "fp8_nop_yield_all_raw1.cubin",
+      "bytes": 134448,
+      "sha256": "8057085855fc293b64f6881129b27af57f1b831490dfbc4b6342a9276bef6577"
+    },
+    {
+      "name": "fp8_nop_yield_all_raw1.sass",
+      "bytes": 334294,
+      "sha256": "71bec166b983d686e8c7f4389f1476c88f28efd387dd2a3e214ba72f32751d22"
+    },
+    {
+      "name": "fp8_nop_yield_quarter_raw0.cubin",
+      "bytes": 134448,
+      "sha256": "d83531056833e9c19448482ed04d5a68e5b87e240397224e75baf907fe337fd7"
+    },
+    {
+      "name": "fp8_nop_yield_quarter_raw0.sass",
+      "bytes": 334294,
+      "sha256": "33ff055ad0643a40172da5fdc43eecf3237d2f388cdbf1a835331dd3cd9d9fd8"
+    },
+    {
+      "name": "fp8_nop_yield_static_audit.json",
+      "bytes": 5860,
+      "sha256": "f1a5136be9008a382f83d8bb599f27249c35b56a38f6081be7ffdfa4d7518f6c"
+    },
+    {
+      "name": "fp8_read_controls_r4_b_off.cubin",
+      "bytes": 134448,
+      "sha256": "665d29bed754b5cf274cca3800ce4ab45486cb38c814b1b6d418236f6d567854"
+    },
+    {
+      "name": "fp8_read_controls_r4_b_off.sass",
+      "bytes": 331556,
+      "sha256": "3ac270f8389742398df6981e0bdc3a2d22f2bd258a66af0404d847b6f0feb0dc"
+    },
+    {
+      "name": "fp8_read_controls_r4_c_off.cubin",
+      "bytes": 134448,
+      "sha256": "dd72aeb2641975d1d3c4c3d254ff731e0fd6a965f9dc595d8c4723ac0ea50dc8"
+    },
+    {
+      "name": "fp8_read_controls_r4_c_off.sass",
+      "bytes": 331556,
+      "sha256": "de0c179eabd7ef5c472276c32e97b6648cfa2a30975d1988c5cbb194ee9d1dd7"
+    },
+    {
+      "name": "fp8_read_controls_r4_off.cubin",
+      "bytes": 134448,
+      "sha256": "e641c5980ed2ecfaabed7a9101a2bd9c47114f9ad6ff753feed89a345d18737c"
+    },
+    {
+      "name": "fp8_read_controls_r4_off.sass",
+      "bytes": 331556,
+      "sha256": "b8c3cd9f5acb44d531bfca663662e171684053f412df5c08a8f2889049fa1495"
+    },
+    {
+      "name": "fp8_read_controls_r4_original.cubin",
+      "bytes": 134448,
+      "sha256": "322ed0a1046e798d7b40c52704a127577e4442c9425b24bae3dd3d5ee9b19248"
+    },
+    {
+      "name": "fp8_read_controls_r4_original.sass",
+      "bytes": 334292,
+      "sha256": "eceb8e67129594a243cf0fba32819b993a618f3d197cc023093ceb110ce0c8d1"
+    },
+    {
+      "name": "fp8_read_controls_r5_b_off.cubin",
+      "bytes": 134448,
+      "sha256": "c5309bdcb94f35ed455b32e8dcd7c387b858c8a5f79b0aeb362d1c7810216727"
+    },
+    {
+      "name": "fp8_read_controls_r5_b_off.sass",
+      "bytes": 331556,
+      "sha256": "435b3b50ae8a5b73959c1ed16f47c115d6b102f272fe37e057be9d9e3a0d7509"
+    },
+    {
+      "name": "fp8_read_controls_r5_c_off.cubin",
+      "bytes": 134448,
+      "sha256": "dd36d7baae5c93b05a2202c8ae916011a8fa499cce265acee7060a35b98afeae"
+    },
+    {
+      "name": "fp8_read_controls_r5_c_off.sass",
+      "bytes": 331556,
+      "sha256": "7201d7bd6be9c9d542f74372431a2476e542695bc27523d33cbed0eb09f3aa25"
+    },
+    {
+      "name": "fp8_read_controls_r5_off.cubin",
+      "bytes": 134448,
+      "sha256": "ffe210e57762022d284537b97916aaf58342e89c51c31762aa08b70a3deb269c"
+    },
+    {
+      "name": "fp8_read_controls_r5_off.sass",
+      "bytes": 331556,
+      "sha256": "1b65992e93cbbd491c594c92cd3fc3cf599ef9e80922370c72f7bc038ae61ef7"
+    },
+    {
+      "name": "fp8_read_controls_r5_original.cubin",
+      "bytes": 134448,
+      "sha256": "298f4b1aef00ef23807c64e63f997d048913a8d039a3fc7cf472a0da5dc12101"
+    },
+    {
+      "name": "fp8_read_controls_r5_original.sass",
+      "bytes": 334292,
+      "sha256": "bf71bdae699be42243a7df0528a6ec84aac68f81742703450600c0aa6a4358d8"
+    },
+    {
+      "name": "fp8_read_controls_rz_b_off.cubin",
+      "bytes": 134448,
+      "sha256": "1abf5d9dbc1ea082142b5b799fd4d078d350818dc4c92e09c4c4ed53355e31c4"
+    },
+    {
+      "name": "fp8_read_controls_rz_b_off.sass",
+      "bytes": 331556,
+      "sha256": "484daa9d8de5c1d6972ab2307ec14410224cb87e88bbd60be88c49fecba1614b"
+    },
+    {
+      "name": "fp8_read_controls_rz_c_off.cubin",
+      "bytes": 134448,
+      "sha256": "52a5dc969eab658d0b8b1a946668ec3ff6a1e0afad98ea99e90739dbc873bf65"
+    },
+    {
+      "name": "fp8_read_controls_rz_c_off.sass",
+      "bytes": 331556,
+      "sha256": "292dce53ca09471c7eb0bd1cfa1db4bdb07fbec3e00dbcf118bd9d2af6944360"
+    },
+    {
+      "name": "fp8_read_controls_rz_off.cubin",
+      "bytes": 134448,
+      "sha256": "a6b4efa7b6c342f3c7e3334754306b14c1d19a9ab3ea205277f51c7b9f4f2e7f"
+    },
+    {
+      "name": "fp8_read_controls_rz_off.sass",
+      "bytes": 331556,
+      "sha256": "d8dd8d6819def73bab83e1631972ab6841a6bfd6ccaa96b95646046c74458274"
+    },
+    {
+      "name": "fp8_read_controls_rz_original.cubin",
+      "bytes": 134448,
+      "sha256": "f1d6c0d99bea8bd240c6f40635fff54b97b5fd9dfd0d9c66d837cc541375ca4b"
+    },
+    {
+      "name": "fp8_read_controls_rz_original.sass",
+      "bytes": 334292,
+      "sha256": "5e1dbb286e3629a2574c5a86c0e0b55fee6709be510077ef508d3a3c76ff33fd"
+    },
+    {
+      "name": "fp8_read_controls_static_audit.json",
+      "bytes": 45297,
+      "sha256": "7c0b978c4796fc9757fe181817bd24337259f74e66b46ff6d21543c3c5323580"
+    },
+    {
+      "name": "fp8_read_slot_controls_static_audit.json",
+      "bytes": 14491,
+      "sha256": "3768c3aa6ef422c5d5d4ec8d719862c72f327ae88321c4ce794efe5c54556f29"
+    },
+    {
+      "name": "instruction_dispatch_model.py",
+      "bytes": 3310,
+      "sha256": "380d4ee61ea18ef2044c0da718fce218aeb24774d577841aed8736a5b0ee66d6"
+    },
+    {
+      "name": "issue_resource_bound.json",
+      "bytes": 3438,
+      "sha256": "fc61cccf94edc4c7a2f4a4988f70dae7e67ad710dacddcebdaf1471a85695ca8"
+    },
+    {
+      "name": "ldred32.sass",
+      "bytes": 1540698,
+      "sha256": "31a34dc7caa842882440efbe8b34d1f12d045935a09fa2d3cd452bb53533a785"
+    },
+    {
+      "name": "pipeline_cycle_bound.py",
+      "bytes": 16942,
+      "sha256": "d02fa972d8e79cffeb0fa298c67bbdcaa04af98c5143e867b32ebc0e03773923"
+    },
+    {
+      "name": "pipeline_cycle_ex2_result.json",
+      "bytes": 29000,
+      "sha256": "8c74edde7635de032dc760843c31d30ef1173c22d7a55928db5b24b4163430fb"
+    },
+    {
+      "name": "pipeline_issue_solver.py",
+      "bytes": 7361,
+      "sha256": "1570934f4919abc816ce8f3b9897fcff2497db71c6c36fc395717492ded32a51"
+    },
+    {
+      "name": "pipeline_modulo_solver.py",
+      "bytes": 5821,
+      "sha256": "f45e2710d405faf9c98a03437e35e4fd0cbbb16fd080a3182fe70b91ffbf9cd7"
+    },
+    {
+      "name": "prepare_fp8_fma_source_swap.py",
+      "bytes": 4578,
+      "sha256": "e690944ee60228a7d8894de46b4ca2c6c52b27e36b41f3f1cb7f84bc4a82c5a8"
+    },
+    {
+      "name": "prepare_fp8_nop_yield.py",
+      "bytes": 4214,
+      "sha256": "1d93ab997ea478fc72d61f9b111e1103cd4d3c6e09a3776f3fc5a49cfc6eb4d6"
+    },
+    {
+      "name": "run_ablation.py",
+      "bytes": 8878,
+      "sha256": "049a50bace3cd816a808bae2aa78a5bb3d5fdb2b0cabbd0b47a8ec6d21267cd0"
+    },
+    {
+      "name": "run_fp8_fma_source_swap.py",
+      "bytes": 3135,
+      "sha256": "25821927e11530f647dabf13ddb2ac92c2b8c82d6e37028f9906facbec79c2f6"
+    },
+    {
+      "name": "run_fp8_nop_yield.py",
+      "bytes": 2817,
+      "sha256": "8de66630a47b7f5858cd703af42c0e785ee08da17ca48483ffc93163d30b79b1"
+    },
+    {
+      "name": "sass_schedule.py",
+      "bytes": 1199,
+      "sha256": "44369e16759a8d587ba24d68df90a69d9349edb5902b7893f372a1800c7b5f40"
+    },
+    {
+      "name": "warp_partition_probe.sass",
+      "bytes": 34019,
+      "sha256": "7d532702891ca8b38a8c179c813582ea49b4a96b8a01b20a2d167cc2bd1e2b82"
+    },
+    {
+      "name": "warp_partition_try0.fit.json",
+      "bytes": 98245,
+      "sha256": "f715cfadb80b6c736af5a0c9bbbb48573666d6462dc2ef6a2ce41324ed5b0e08"
+    },
+    {
+      "name": "yield_polarity_holdout_audit.json",
+      "bytes": 1529,
+      "sha256": "e9e3348e3326f8f1f7234e80d654c75d1b3901ccc43b5f666667af1e4640deaf"
+    }
+  ],
+  "dependencies": [
+    "dependency_model.py",
+    "fp8_fma_duty_driver",
+    "fp8_fma_duty_driver.cu",
+    "fp8_read_controls_r4_b_off.cubin",
+    "fp8_read_controls_r4_b_off.sass",
+    "fp8_read_controls_r4_c_off.cubin",
+    "fp8_read_controls_r4_c_off.sass",
+    "fp8_read_controls_r4_off.cubin",
+    "fp8_read_controls_r4_off.sass",
+    "fp8_read_controls_r4_original.cubin",
+    "fp8_read_controls_r4_original.sass",
+    "fp8_read_controls_r5_b_off.cubin",
+    "fp8_read_controls_r5_b_off.sass",
+    "fp8_read_controls_r5_c_off.cubin",
+    "fp8_read_controls_r5_c_off.sass",
+    "fp8_read_controls_r5_off.cubin",
+    "fp8_read_controls_r5_off.sass",
+    "fp8_read_controls_r5_original.cubin",
+    "fp8_read_controls_r5_original.sass",
+    "fp8_read_controls_rz_b_off.cubin",
+    "fp8_read_controls_rz_b_off.sass",
+    "fp8_read_controls_rz_c_off.cubin",
+    "fp8_read_controls_rz_c_off.sass",
+    "fp8_read_controls_rz_off.cubin",
+    "fp8_read_controls_rz_off.sass",
+    "fp8_read_controls_rz_original.cubin",
+    "fp8_read_controls_rz_original.sass",
+    "fp8_read_controls_static_audit.json",
+    "fp8_read_slot_controls_static_audit.json",
+    "instruction_dispatch_model.py",
+    "issue_resource_bound.json",
+    "ldred32.sass",
+    "pipeline_cycle_bound.py",
+    "pipeline_cycle_ex2_result.json",
+    "pipeline_issue_solver.py",
+    "pipeline_modulo_solver.py",
+    "run_ablation.py",
+    "sass_schedule.py",
+    "warp_partition_probe.sass",
+    "warp_partition_try0.fit.json"
+  ],
+  "byte_preserving": true,
+  "pre_normalization": true,
+  "preparation_only": true,
+  "runtime_results_not_included": true,
+  "state": {
+    "time": 1795836777.4207947,
+    "controllers": [
+      {
+        "pid": 292837,
+        "identity": {
+          "parent": 292295,
+          "group": 292837,
+          "start_ticks": 44666523
+        },
+        "cmdline": "python3 /workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/run_fp8_fma_source_swap.py "
+      }
+    ],
+    "source_swap_results_present": 0,
+    "nop_yield_results_present": 0,
+    "gpu_apps": [
+      "399727, /workspace/dyy/op2/five_input_84a_tuned_20261128/op2_eq_timing_worker, 15576 MiB"
+    ]
+  }
+}

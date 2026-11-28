@@ -1,0 +1,49 @@
+{
+  "status": "RAW1 one-cycle yield hypothesis rejected by independent single-warp holdout",
+  "predictions": [
+    {
+      "yield_raw_bit": 0,
+      "conditional_cycles_per_loop_at_least": 72,
+      "inconsistent_with_observed_slope": false
+    },
+    {
+      "yield_raw_bit": 1,
+      "conditional_cycles_per_loop_at_least": 138,
+      "inconsistent_with_observed_slope": true
+    }
+  ],
+  "observed_cycles_per_loop_range": [
+    76.0,
+    76.0
+  ],
+  "encoded_loop_cycles": 72,
+  "instruction_classes": [
+    {
+      "raw": 1,
+      "stall": 1,
+      "count": 66
+    },
+    {
+      "raw": 1,
+      "stall": 6,
+      "count": 1
+    }
+  ],
+  "source": {
+    "name": "warp_partition_probe.sass",
+    "sha256": "7d532702891ca8b38a8c179c813582ea49b4a96b8a01b20a2d167cc2bd1e2b82"
+  },
+  "independent_observed_source": {
+    "name": "warp_partition_try0.fit.json",
+    "sha256": "f715cfadb80b6c736af5a0c9bbbb48573666d6462dc2ef6a2ce41324ed5b0e08"
+  },
+  "full_FA_timing_used": false,
+  "new_GPU_run": false,
+  "accepted_new_FA_cycle_parameter": false,
+  "interpretation": "Compatibility of raw0 is not proof of its exact semantics; the prepared NOP-only control tests polarity and additive exclusion directly",
+  "limits": [
+    "Uses two prior single-warp minimum-slope sweeps, not a statistical confidence interval",
+    "No inference of youngest-ready or round-robin arbitration",
+    "Formal FA bound unchanged; native raw0-marked instructions already have encoded delay>=2"
+  ]
+}
