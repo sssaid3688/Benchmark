@@ -1,0 +1,233 @@
+{
+  "status": "PASS independently verified conditional resource-window lower bound; full bottleneck/tightness unproved",
+  "scope": "Native A ResidualMask steady unmasked body, equal heads D128, 2SM; one critical SMSP",
+  "parameters": {
+    "ready_check": 61,
+    "shuffle": 26,
+    "k32_service": 64,
+    "qk_completion_tail": 134,
+    "pv_completion_tail": 102,
+    "cross_role_handoff": 0,
+    "named_barrier_tail": 0,
+    "tmem_load_result": 28,
+    "stats_load_result": 11,
+    "score_pair_result": 46,
+    "mma_operand_read": 15,
+    "cp_operand_read": 12,
+    "store_wait_result": 0,
+    "assume_immediate_named_join": false,
+    "named_branch_gate": true,
+    "forward_uniform_branch_issue": 10,
+    "local_role_handoff": 38,
+    "commit_operand_read": 12,
+    "ex2_result": 14
+  },
+  "nodes": 794,
+  "original_edges": 889,
+  "original_causal_cuts_verified": 30747,
+  "structural_recurrence_exact": "1549/2",
+  "structural_critical_resource_cuts": [
+    {
+      "edge": {
+        "src": "g0:9c40",
+        "dst": "g0:a3a0",
+        "lag": 0,
+        "cycles": 255,
+        "reason": "energetic_window:packed_max_shared"
+      },
+      "original_path_cycles": 236,
+      "cycles": 255,
+      "release_threshold": 98,
+      "completion_margin_threshold": 39,
+      "work": 118,
+      "jobs": 59,
+      "resource": "packed_max_shared"
+    },
+    {
+      "edge": {
+        "src": "g0:a3a0",
+        "dst": "g0:9c40",
+        "lag": 2,
+        "cycles": 1294,
+        "reason": "energetic_window:issue"
+      },
+      "original_path_cycles": 1148,
+      "cycles": 1294,
+      "release_threshold": 454,
+      "completion_margin_threshold": 264,
+      "work": 576,
+      "jobs": 576,
+      "resource": "issue"
+    }
+  ],
+  "closure_rounds": [
+    {
+      "file": "pipeline_energetic_closure_round1.json",
+      "sha256": "f6151b283d763de51c2d59d552842bcbdf5e6cb750fcbfa4b80d20ec27735ecc",
+      "all_cuts_verified": 14113,
+      "verification_sha256": "1983aad6b2afc297afbddfc06e7bd6e6fe2428672c115bfdbeb1c68aa7b4ade6",
+      "recurrence_exact": "802",
+      "recurrence_cycles": 802.0,
+      "lower_cycle": [
+        {
+          "src": "mma:3520",
+          "dst": "mma:2820",
+          "lag": 1,
+          "cycles": 10,
+          "reason": "encoded_issue_delay"
+        },
+        {
+          "src": "mma:2820",
+          "dst": "mma:3500",
+          "lag": 2,
+          "cycles": 2394,
+          "reason": "energetic_closure:issue"
+        },
+        {
+          "src": "mma:3500",
+          "dst": "mma:3510",
+          "lag": 0,
+          "cycles": 1,
+          "reason": "encoded_issue_delay"
+        },
+        {
+          "src": "mma:3510",
+          "dst": "mma:3520",
+          "lag": 0,
+          "cycles": 1,
+          "reason": "encoded_issue_delay"
+        }
+      ],
+      "critical_new_cuts": [
+        {
+          "edge": {
+            "src": "mma:2820",
+            "dst": "mma:3500",
+            "lag": 2,
+            "cycles": 2394,
+            "reason": "energetic_closure:issue"
+          },
+          "previous_graph_path_cycles": 2304,
+          "cycles": 2394,
+          "release_threshold": 725,
+          "completion_margin_threshold": 1097,
+          "work": 572,
+          "jobs": 572,
+          "resource": "issue"
+        }
+      ]
+    },
+    {
+      "file": "pipeline_energetic_closure_round2.json",
+      "sha256": "73c7b795fe8f496b823d42a754807e234935bfa0e998100b3aacf5aa253417a4",
+      "all_cuts_verified": 2829,
+      "verification_sha256": "c76f47596bff3c168dd059c30181edb09e0fb33bad6a026247d8db66f18bcf44",
+      "recurrence_exact": "2410/3",
+      "recurrence_cycles": 803.3333333333334,
+      "lower_cycle": [
+        {
+          "src": "mma:3520",
+          "dst": "mma:2820",
+          "lag": 1,
+          "cycles": 10,
+          "reason": "encoded_issue_delay"
+        },
+        {
+          "src": "mma:2820",
+          "dst": "mma:3500",
+          "lag": 2,
+          "cycles": 2398,
+          "reason": "energetic_closure:issue"
+        },
+        {
+          "src": "mma:3500",
+          "dst": "mma:3510",
+          "lag": 0,
+          "cycles": 1,
+          "reason": "encoded_issue_delay"
+        },
+        {
+          "src": "mma:3510",
+          "dst": "mma:3520",
+          "lag": 0,
+          "cycles": 1,
+          "reason": "encoded_issue_delay"
+        }
+      ],
+      "critical_new_cuts": [
+        {
+          "edge": {
+            "src": "mma:2820",
+            "dst": "mma:3500",
+            "lag": 2,
+            "cycles": 2398,
+            "reason": "energetic_closure:issue"
+          },
+          "previous_graph_path_cycles": 2394,
+          "cycles": 2398,
+          "release_threshold": 725,
+          "completion_margin_threshold": 1101,
+          "work": 572,
+          "jobs": 572,
+          "resource": "issue"
+        }
+      ]
+    }
+  ],
+  "total_cuts_verified": 47689,
+  "conditional_recurrence_cycles": 803.3333333333334,
+  "raw_sources": [
+    {
+      "name": "pipeline_resource_window_cuts.json",
+      "bytes": 506280,
+      "sha256": "260aa2659ac3d1e192e085c2817be8331a6a23d79f1c08e594a33b0a22123237"
+    },
+    {
+      "name": "pipeline_energetic_windows.json",
+      "bytes": 167370,
+      "sha256": "0bcaf597ec7b9116ccd49604bc139e87d99e47ca9df1f83702786f04f0a03881"
+    },
+    {
+      "name": "pipeline_energetic_structural.json",
+      "bytes": 11652860,
+      "sha256": "4c6fc31835fdb0b82bfdb6c79b3b4c03d8da9715a80dfe2eb8f9243a56e1f2eb"
+    },
+    {
+      "name": "pipeline_energetic_structural_refinement.json",
+      "bytes": 19784,
+      "sha256": "7e329fb4831d6491d584d8ec5eb654cb368f24a519bacaac621d82e222d49b05"
+    },
+    {
+      "name": "pipeline_resource_windows_audit.json",
+      "bytes": 2329,
+      "sha256": "4ff3af0505d02d9f571a90c78fdbc6b670845afe8eadd1806921d821911e80fa"
+    },
+    {
+      "name": "pipeline_energetic_closure_round1.json",
+      "bytes": 5589701,
+      "sha256": "f6151b283d763de51c2d59d552842bcbdf5e6cb750fcbfa4b80d20ec27735ecc"
+    },
+    {
+      "name": "pipeline_energetic_closure_round2.json",
+      "bytes": 1141543,
+      "sha256": "73c7b795fe8f496b823d42a754807e234935bfa0e998100b3aacf5aa253417a4"
+    },
+    {
+      "name": "pipeline_energetic_closure_audit.json",
+      "bytes": 228127,
+      "sha256": "e24a130629758646618fa98a193446338de4b0a94b28acd80b6459624a7fafae"
+    }
+  ],
+  "full_FA_timing_used": false,
+  "new_hardware_parameter": false,
+  "period_one_assumed": false,
+  "dispatch_policy_assumed": false,
+  "full_hardware_scheduling_feasibility_claimed": false,
+  "proof_method": "Same-resource work enclosed between causal release/completion margins; frozen-parent induction; cycle lower certificate equals rational potential upper certificate for selected graph",
+  "limits": [
+    "Resource widths and native mod4 mapping remain conditional independent-probe assumptions",
+    "The exact value is for a relaxed recurrence graph, not full resource scheduling",
+    "Unknown operand-read, forwarding, queue, data-ready and peer delays remain optimistic",
+    "Finite structural anchors and two closure rounds do not prove convergence or actual greatest bottleneck"
+  ]
+}

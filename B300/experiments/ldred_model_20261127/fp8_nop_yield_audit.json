@@ -1,0 +1,770 @@
+{
+  "status": "PASS complete goldens, individual samples, full output bytes, hashes and sampled telemetry",
+  "kind": "yield",
+  "configurations": 90,
+  "ordinary_launches_including_warmup": 1800,
+  "final_output_files": 90,
+  "all_equivalent_output_bytes_identical": true,
+  "summary": [
+    {
+      "mode": "all_raw0",
+      "prefix": "fp8_nop_yield_all_raw0_try0",
+      "CVT_alone": [
+        522.9994791666667,
+        523.0255208333333
+      ],
+      "CVT_alone_512_residuals": [
+        55.20000000001164,
+        -10.80000000000291
+      ],
+      "FMA_alone": [
+        289.9145833333333,
+        289.95208333333335
+      ],
+      "FMA_alone_512_residuals": [
+        -67.60000000000582,
+        67.80000000000291
+      ],
+      "mixed": [
+        546.2302083333333,
+        546.4286458333333
+      ],
+      "mixed_512_residuals": [
+        -137.39999999997963,
+        -163.60000000000582
+      ]
+    },
+    {
+      "mode": "all_raw1",
+      "prefix": "fp8_nop_yield_all_raw1_try0",
+      "CVT_alone": [
+        394.9817708333333,
+        395.02239583333335
+      ],
+      "CVT_alone_512_residuals": [
+        50.39999999999418,
+        -72.99999999999272
+      ],
+      "FMA_alone": [
+        290.0,
+        290.0265625
+      ],
+      "FMA_alone_512_residuals": [
+        -40.0,
+        40.799999999995634
+      ],
+      "mixed": [
+        449.64947916666665,
+        451.01458333333335
+      ],
+      "mixed_512_residuals": [
+        -234.60000000000582,
+        -84.39999999999418
+      ]
+    },
+    {
+      "mode": "original",
+      "prefix": "fp8_nop_yield_original_try0",
+      "CVT_alone": [
+        415.99375,
+        416.03489583333334
+      ],
+      "CVT_alone_512_residuals": [
+        -37.59999999999127,
+        -8.400000000001455
+      ],
+      "FMA_alone": [
+        289.9770833333333,
+        289.99322916666665
+      ],
+      "FMA_alone_512_residuals": [
+        -48.39999999999418,
+        -43.19999999999709
+      ],
+      "mixed": [
+        461.40260416666666,
+        461.421875
+      ],
+      "mixed_512_residuals": [
+        -216.0,
+        444.40000000000146
+      ]
+    },
+    {
+      "mode": "original",
+      "prefix": "fp8_nop_yield_original_try1",
+      "CVT_alone": [
+        416.01770833333336,
+        416.0296875
+      ],
+      "CVT_alone_512_residuals": [
+        -37.800000000010186,
+        -11.400000000008731
+      ],
+      "FMA_alone": [
+        289.9625,
+        290.003125
+      ],
+      "FMA_alone_512_residuals": [
+        4.799999999995634,
+        1.4000000000087311
+      ],
+      "mixed": [
+        461.3015625,
+        461.77135416666664
+      ],
+      "mixed_512_residuals": [
+        84.80000000001019,
+        148.20000000000437
+      ]
+    },
+    {
+      "mode": "quarter_raw0",
+      "prefix": "fp8_nop_yield_quarter_raw0_try0",
+      "CVT_alone": [
+        426.984375,
+        427.00989583333336
+      ],
+      "CVT_alone_512_residuals": [
+        -4.0,
+        -43.800000000010186
+      ],
+      "FMA_alone": [
+        290.0229166666667,
+        290.03125
+      ],
+      "FMA_alone_512_residuals": [
+        40.0,
+        48.19999999999709
+      ],
+      "mixed": [
+        461.48020833333334,
+        461.50208333333336
+      ],
+      "mixed_512_residuals": [
+        225.1999999999898,
+        149.59999999999854
+      ]
+    }
+  ],
+  "prospective_assessment": {
+    "relative_to_all_raw1": [
+      {
+        "mode": "original",
+        "raw0_nops": 21,
+        "measured_delta_range": [
+          20.97135416666663,
+          21.053125000000023
+        ],
+        "prospective_raw0_prediction": 21,
+        "residual_range": [
+          -0.02864583333337123,
+          0.05312500000002274
+        ]
+      },
+      {
+        "mode": "quarter_raw0",
+        "raw0_nops": 32,
+        "measured_delta_range": [
+          31.96197916666665,
+          32.028125000000045
+        ],
+        "prospective_raw0_prediction": 32,
+        "residual_range": [
+          -0.03802083333334849,
+          0.028125000000045475
+        ]
+      },
+      {
+        "mode": "all_raw0",
+        "raw0_nops": 128,
+        "measured_delta_range": [
+          127.97708333333333,
+          128.04375
+        ],
+        "prospective_raw0_prediction": 128,
+        "residual_range": [
+          -0.022916666666674246,
+          0.04374999999998863
+        ]
+      }
+    ],
+    "statistical_confidence_interval_claimed": false,
+    "acceptance_note": "Report residuals and controls; do not automatically turn this into universal arbitration semantics"
+  },
+  "artifacts": [
+    {
+      "prefix": "fp8_nop_yield_all_raw0_try0",
+      "files": [
+        {
+          "name": "fp8_nop_yield_all_raw0_try0.results.json",
+          "sha256": "1ccb538589fb154bf2fd9fb26bdff8f64ef685df595d2b2ec54b01bba33c9390",
+          "bytes": 29249
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0.log",
+          "sha256": "30794db179283ae48467712367413aa4a8a6023baebd8444be5e6e3f709c6447",
+          "bytes": 14744
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0.telemetry.jsonl",
+          "sha256": "d2e118f556b2735bacf5eeb34e4324eb668b03333198d8d74c6da70549f0ed92",
+          "bytes": 311
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s0_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s0_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s0_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s0_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s0_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s0_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s0_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s0_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s0_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s1_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s1_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s1_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s1_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s1_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s1_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s1_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s1_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw0_try0_outputs/b1_s1_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        }
+      ],
+      "telemetry_samples": 2,
+      "no_foreign_observed": true
+    },
+    {
+      "prefix": "fp8_nop_yield_all_raw1_try0",
+      "files": [
+        {
+          "name": "fp8_nop_yield_all_raw1_try0.results.json",
+          "sha256": "ebbc82ee4d6e453d6214699c96b241e7d3a2711be2c75eddd2e93450a2273647",
+          "bytes": 29114
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0.log",
+          "sha256": "ae6c278a2b220cf3c76e1e2e98f63ad28060baf6d36db150b16ca8fd39a81aef",
+          "bytes": 14652
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0.telemetry.jsonl",
+          "sha256": "0c4f55536fd82ccccd76b1266a8370c5779a548b8c356d7db4f9696b6d7fe7da",
+          "bytes": 313
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s0_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s0_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s0_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s0_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s0_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s0_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s0_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s0_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s0_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s1_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s1_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s1_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s1_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s1_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s1_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s1_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s1_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_all_raw1_try0_outputs/b1_s1_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        }
+      ],
+      "telemetry_samples": 2,
+      "no_foreign_observed": true
+    },
+    {
+      "prefix": "fp8_nop_yield_original_try0",
+      "files": [
+        {
+          "name": "fp8_nop_yield_original_try0.results.json",
+          "sha256": "64ec8305b847e767a877979c242fc12ee1f2ea8ff74edaf9171a47a7941ca1cc",
+          "bytes": 29117
+        },
+        {
+          "name": "fp8_nop_yield_original_try0.log",
+          "sha256": "053986764ee39fddec6669d54bfc210e61f27f0e36df585740d769eb4719ea0f",
+          "bytes": 14659
+        },
+        {
+          "name": "fp8_nop_yield_original_try0.telemetry.jsonl",
+          "sha256": "3edaa14eb06aacaa0f568ef6516bf489c0a3ceb0550e5a6f62cc0ad8d2bd927a",
+          "bytes": 313
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s0_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s0_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s0_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s0_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s0_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s0_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s0_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s0_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s0_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s1_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s1_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s1_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s1_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s1_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s1_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s1_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s1_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try0_outputs/b1_s1_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        }
+      ],
+      "telemetry_samples": 2,
+      "no_foreign_observed": true
+    },
+    {
+      "prefix": "fp8_nop_yield_original_try1",
+      "files": [
+        {
+          "name": "fp8_nop_yield_original_try1.results.json",
+          "sha256": "f3975281997d28b5de5e30fd2ad7e3d759192e0768871b950d65b5f0540999d0",
+          "bytes": 29126
+        },
+        {
+          "name": "fp8_nop_yield_original_try1.log",
+          "sha256": "aed926b663ff35910a306315fadf4ddaf5a14de228f8b9fc9b689f3daa0b50f4",
+          "bytes": 14659
+        },
+        {
+          "name": "fp8_nop_yield_original_try1.telemetry.jsonl",
+          "sha256": "f7da34645865f69350bb54635c4b1bec4cb1349c51ba620eb90cfe2e942bfd26",
+          "bytes": 311
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s0_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s0_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s0_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s0_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s0_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s0_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s0_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s0_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s0_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s1_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s1_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s1_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s1_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s1_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s1_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s1_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s1_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_original_try1_outputs/b1_s1_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        }
+      ],
+      "telemetry_samples": 2,
+      "no_foreign_observed": true
+    },
+    {
+      "prefix": "fp8_nop_yield_quarter_raw0_try0",
+      "files": [
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0.results.json",
+          "sha256": "79a18b12b21d6e679ccfeb09fce7bacd0444c5ccc1e8795fea7635b64c77b6c8",
+          "bytes": 29164
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0.log",
+          "sha256": "4fc3722fc6d2b3fb48975183b44c9cc75364dee18ca57cb0599698ae0db3ad6a",
+          "bytes": 14656
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0.telemetry.jsonl",
+          "sha256": "a61b3981b3a05b9e173e5685ba621931c3433bd0f3f85a7651c08e752c31c3df",
+          "bytes": 313
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s0_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s0_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s0_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s0_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s0_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s0_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s0_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s0_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s0_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s1_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s1_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s1_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s1_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s1_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s1_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s1_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s1_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_nop_yield_quarter_raw0_try0_outputs/b1_s1_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        }
+      ],
+      "telemetry_samples": 2,
+      "no_foreign_observed": true
+    }
+  ],
+  "full_FA_timing_used": false,
+  "NCU_used": false,
+  "accepted_new_FA_cycle_parameter": false
+}

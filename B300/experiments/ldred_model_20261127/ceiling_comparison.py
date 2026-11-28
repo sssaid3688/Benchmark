@@ -21,6 +21,13 @@ fp8_c_rotation=json.loads((p/'fp8_c_rotation_audit.json').read_text())
 fp8_fma_duty=json.loads((p/'fp8_fma_duty_audit.json').read_text())
 fp8_read_controls=json.loads((p/'fp8_read_controls_extended_audit.json').read_text())
 fp8_read_hardware=json.loads((p/'fp8_read_hardware_audit.json').read_text())
+resource_windows=json.loads((p/'pipeline_resource_window_certificate.json').read_text())
+dispatch_controls=[json.loads((p/(stem+'_audit.json')).read_text()) for stem in
+    ('fp8_fma_source_swap','fp8_nop_yield','fp8_f2fp_yield')]
+assert not resource_windows['full_FA_timing_used'] and not resource_windows['new_hardware_parameter']
+assert not resource_windows['period_one_assumed'] and not resource_windows['dispatch_policy_assumed']
+assert all(not d['full_FA_timing_used'] and not d['accepted_new_FA_cycle_parameter'] for d in dispatch_controls)
+assert sum(d['configurations'] for d in dispatch_controls)==450
 assert not fp8_read_controls['full_fa_timing_used'] and not fp8_read_controls['accepted_new_FA_cycle_parameter']
 assert not fp8_read_hardware['full_FA_timing_used'] and not fp8_read_hardware['accepted_new_FA_cycle_parameter']
 assert not fp8_c_rotation['full_FA_timing_used'] and not fp8_fma_duty['full_FA_timing_used']
@@ -42,7 +49,8 @@ period=max(issue['conditional_mod4_mapping_issue_cycles_at_least'],
            commit_read['recurrence_cycles'],phase['conditional_lower_bound'],
            ex2['recurrence_cycles'],ex2_phase['conditional_lower_bound'],
            loader['conditional_cycles_per_kv_tile'],slot_feedback['baseline']['cycles_per_kv'],
-           window_bound,copy_stream['conditional_cycles_per_pair'],tensor_cycles)
+           window_bound,copy_stream['conditional_cycles_per_pair'],tensor_cycles,
+           resource_windows['conditional_recurrence_cycles'])
 fraction=tensor_cycles/period
 nominal=4.5*fraction
 def peak_at_mhz(mhz):return sm_count*flops_per_sm_tile/period*mhz*1e6/1e15
@@ -58,6 +66,11 @@ model={
     'FP8_read_reuse_validated_configurations':fp8_read_controls['configurations'],
     'FP8_read_reuse_hardware_profiles':fp8_read_hardware['hardware_profile_count'],
     'FP8_read_reuse_note':'Exact source-field and reuse-bit controls establish interaction; prospective simple C-slot eviction hypothesis not supported by R4 control. Equal hardware work counts, differing dispatch stalls are diagnostic only. No accepted new cycle parameter',
+    'FP8_dispatch_controls_validated_configurations':450,
+    'FP8_dispatch_controls_note':'NOP raw0 delay1 adds one cycle in the single-warp probe; delay2 F2FP hides this local bubble but substantially changes mixed scheduling. Source-position swap reverses R5-R4 sign; reuse-off closeness prediction fails. No universal arbitration or RF model accepted',
+    'causal_resource_window_recurrence_cycles':resource_windows['conditional_recurrence_cycles'],
+    'causal_resource_window_cuts_verified':resource_windows['total_cuts_verified'],
+    'causal_resource_window_note':'Frozen-parent induction of same-resource release/work/completion windows; exact cycle ratio only for the relaxed recurrence graph. No period-one or dispatch-policy assumption; full bottleneck/tightness unproved',
     'independent_tensor_stream_with_two_scale_copies_cycles':copy_stream['conditional_cycles_per_pair'],
     'finite_pipeline_window_conditional_cycles':window_bound,
     'finite_pipeline_window_note':'Causally enclosed 1/2/4-phase windows; lower bounds only, no period-one assumption',

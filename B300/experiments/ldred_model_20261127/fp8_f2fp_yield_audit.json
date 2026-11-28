@@ -1,0 +1,604 @@
+{
+  "status": "PASS complete goldens, individual samples, full output bytes, hashes and sampled telemetry",
+  "kind": "f2fp_delay2",
+  "configurations": 72,
+  "ordinary_launches_including_warmup": 1440,
+  "final_output_files": 72,
+  "all_equivalent_output_bytes_identical": true,
+  "summary": [
+    {
+      "mode": "all_raw0",
+      "prefix": "fp8_f2fp_yield_all_raw0_try0",
+      "CVT_alone": [
+        394.9869791666667,
+        395.03333333333336
+      ],
+      "CVT_alone_512_residuals": [
+        -26.800000000010186,
+        -7.000000000007276
+      ],
+      "FMA_alone": [
+        289.97447916666664,
+        290.0375
+      ],
+      "FMA_alone_512_residuals": [
+        -26.40000000000873,
+        -52.199999999989814
+      ],
+      "mixed": [
+        515.1541666666667,
+        517.0708333333333
+      ],
+      "mixed_512_residuals": [
+        537.7999999999884,
+        374.8000000000029
+      ]
+    },
+    {
+      "mode": "all_raw1",
+      "prefix": "fp8_f2fp_yield_all_raw1_try0",
+      "CVT_alone": [
+        394.996875,
+        395.0619791666667
+      ],
+      "CVT_alone_512_residuals": [
+        42.19999999999709,
+        -36.799999999995634
+      ],
+      "FMA_alone": [
+        289.9760416666667,
+        290.00989583333336
+      ],
+      "FMA_alone_512_residuals": [
+        -3.8000000000101863,
+        -3.8000000000029104
+      ],
+      "mixed": [
+        435.5052083333333,
+        436.4192708333333
+      ],
+      "mixed_512_residuals": [
+        91.00000000000728,
+        382.0000000000073
+      ]
+    },
+    {
+      "mode": "original",
+      "prefix": "fp8_f2fp_yield_original_try0",
+      "CVT_alone": [
+        394.9375,
+        394.98333333333335
+      ],
+      "CVT_alone_512_residuals": [
+        -61.60000000000582,
+        -11.0
+      ],
+      "FMA_alone": [
+        289.96458333333334,
+        290.02760416666666
+      ],
+      "FMA_alone_512_residuals": [
+        107.59999999999854,
+        22.400000000001455
+      ],
+      "mixed": [
+        452.465625,
+        452.5234375
+      ],
+      "mixed_512_residuals": [
+        15.200000000004366,
+        -828.0
+      ]
+    },
+    {
+      "mode": "original",
+      "prefix": "fp8_f2fp_yield_original_try1",
+      "CVT_alone": [
+        394.959375,
+        395.0083333333333
+      ],
+      "CVT_alone_512_residuals": [
+        -25.19999999999709,
+        31.59999999999127
+      ],
+      "FMA_alone": [
+        289.9875,
+        290.0208333333333
+      ],
+      "FMA_alone_512_residuals": [
+        -46.200000000004366,
+        69.00000000000728
+      ],
+      "mixed": [
+        449.53697916666664,
+        449.8677083333333
+      ],
+      "mixed_512_residuals": [
+        1015.8000000000102,
+        1261.800000000003
+      ]
+    }
+  ],
+  "prospective_assessment": {
+    "relative_to_all_raw1": [
+      {
+        "mode": "original",
+        "measured_delta_range": [
+          -0.12447916666667425,
+          0.011458333333337123
+        ],
+        "prospective_prediction": 0
+      },
+      {
+        "mode": "all_raw0",
+        "measured_delta_range": [
+          -0.07499999999998863,
+          0.03645833333337123
+        ],
+        "prospective_prediction": 0
+      }
+    ],
+    "scope": "Encoded delay2 F2FP, one eligible warp per SMSP; no complete arbitration policy established"
+  },
+  "artifacts": [
+    {
+      "prefix": "fp8_f2fp_yield_all_raw0_try0",
+      "files": [
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0.results.json",
+          "sha256": "08377a846acb4c930175dc2114df7ed1cd3c0adbfa8f06db1dfbe115493cc968",
+          "bytes": 29238
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0.log",
+          "sha256": "5c3f4d1fd8db07ef717e6624907fface68b5d8de7ae5498032ce20a8293df5e4",
+          "bytes": 14722
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0.telemetry.jsonl",
+          "sha256": "f39ffef6cb0810d2ad0a0637d03ab7e1b3b69244cf6e767a8ddb0bf7cfc7c8d9",
+          "bytes": 311
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s0_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s0_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s0_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s0_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s0_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s0_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s0_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s0_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s0_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s1_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s1_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s1_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s1_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s1_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s1_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s1_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s1_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw0_try0_outputs/b1_s1_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        }
+      ],
+      "telemetry_samples": 2,
+      "no_foreign_observed": true
+    },
+    {
+      "prefix": "fp8_f2fp_yield_all_raw1_try0",
+      "files": [
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0.results.json",
+          "sha256": "1307440f7b31c29db07e5804d8bcdf34edf848706726312f9eadd957816a4564",
+          "bytes": 29171
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0.log",
+          "sha256": "929931ab1aaccd2cdb518f2d12c92adf66e49642d21e45a8d99fe2694867aee9",
+          "bytes": 14654
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0.telemetry.jsonl",
+          "sha256": "5cdde44d111bb841a765c29a0f7bb2a3652b8110f5dbcb2bbad0cd252322ab59",
+          "bytes": 312
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s0_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s0_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s0_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s0_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s0_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s0_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s0_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s0_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s0_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s1_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s1_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s1_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s1_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s1_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s1_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s1_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s1_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_all_raw1_try0_outputs/b1_s1_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        }
+      ],
+      "telemetry_samples": 2,
+      "no_foreign_observed": true
+    },
+    {
+      "prefix": "fp8_f2fp_yield_original_try0",
+      "files": [
+        {
+          "name": "fp8_f2fp_yield_original_try0.results.json",
+          "sha256": "b62d35942749a8b5b69b88397fe342fcc3b255d3cc41dd59895a75d87934870e",
+          "bytes": 29111
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0.log",
+          "sha256": "80402e084d4d504d69609ee7bcc406b25e0a91de77623e076b9290a541717daf",
+          "bytes": 14653
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0.telemetry.jsonl",
+          "sha256": "fdd244a78c06135127c0eb4dd56a4f9497b00d9c49fa8a92e624ce8a5143b4f9",
+          "bytes": 312
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s0_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s0_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s0_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s0_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s0_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s0_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s0_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s0_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s0_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s1_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s1_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s1_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s1_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s1_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s1_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s1_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s1_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try0_outputs/b1_s1_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        }
+      ],
+      "telemetry_samples": 2,
+      "no_foreign_observed": true
+    },
+    {
+      "prefix": "fp8_f2fp_yield_original_try1",
+      "files": [
+        {
+          "name": "fp8_f2fp_yield_original_try1.results.json",
+          "sha256": "d2340cd51bc95b2b3031976c8fd5f844208676db5fbb5e61808789931cbce46d",
+          "bytes": 29161
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1.log",
+          "sha256": "d999e582d02b4b2ed4b7b97fefb6f7f867b191736a8a00d534561331f10f6da8",
+          "bytes": 14653
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1.telemetry.jsonl",
+          "sha256": "57772f4075bea1ccd21b57a470da17dd53395dd996c12ab937705d93ab42c5e5",
+          "bytes": 312
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s0_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s0_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s0_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s0_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s0_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s0_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s0_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s0_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s0_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s1_m3_n128.bin",
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s1_m3_n512.bin",
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s1_m3_n2048.bin",
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s1_m2_n128.bin",
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s1_m2_n512.bin",
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s1_m2_n2048.bin",
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s1_m1_n128.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s1_m1_n512.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        },
+        {
+          "name": "fp8_f2fp_yield_original_try1_outputs/b1_s1_m1_n2048.bin",
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249",
+          "bytes": 32768
+        }
+      ],
+      "telemetry_samples": 2,
+      "no_foreign_observed": true
+    }
+  ],
+  "full_FA_timing_used": false,
+  "NCU_used": false,
+  "accepted_new_FA_cycle_parameter": false
+}

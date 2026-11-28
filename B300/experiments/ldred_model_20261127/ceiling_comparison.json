@@ -11,6 +11,11 @@
     "FP8_read_reuse_validated_configurations": 378,
     "FP8_read_reuse_hardware_profiles": 6,
     "FP8_read_reuse_note": "Exact source-field and reuse-bit controls establish interaction; prospective simple C-slot eviction hypothesis not supported by R4 control. Equal hardware work counts, differing dispatch stalls are diagnostic only. No accepted new cycle parameter",
+    "FP8_dispatch_controls_validated_configurations": 450,
+    "FP8_dispatch_controls_note": "NOP raw0 delay1 adds one cycle in the single-warp probe; delay2 F2FP hides this local bubble but substantially changes mixed scheduling. Source-position swap reverses R5-R4 sign; reuse-off closeness prediction fails. No universal arbitration or RF model accepted",
+    "causal_resource_window_recurrence_cycles": 803.3333333333334,
+    "causal_resource_window_cuts_verified": 47689,
+    "causal_resource_window_note": "Frozen-parent induction of same-resource release/work/completion windows; exact cycle ratio only for the relaxed recurrence graph. No period-one or dispatch-policy assumption; full bottleneck/tightness unproved",
     "independent_tensor_stream_with_two_scale_copies_cycles": 512,
     "finite_pipeline_window_conditional_cycles": 779.0,
     "finite_pipeline_window_note": "Causally enclosed 1/2/4-phase windows; lower bounds only, no period-one assumption",
@@ -47,10 +52,10 @@
     },
     "mapping_independent_issue_cycles": 653.25,
     "conditional_issue_bound_cycles": 786,
-    "conditional_combined_bound_cycles": 786,
-    "same_clock_dense_peak_fraction_at_most": 0.6513994910941476,
-    "nominal_4_5_pflops_normalized_ceiling": 2.9312977099236646,
-    "ceiling_at_2032_mhz_pflops": 3.20961376016285,
+    "conditional_combined_bound_cycles": 803.3333333333334,
+    "same_clock_dense_peak_fraction_at_most": 0.6373443983402489,
+    "nominal_4_5_pflops_normalized_ceiling": 2.86804979253112,
+    "ceiling_at_2032_mhz_pflops": 3.140360683180083,
     "measured_fa_inputs_used_for_model": false,
     "assumptions": [
       "ResidualMask steady unmasked native A path, same audited binary",
@@ -71,8 +76,8 @@
       "s": 170100,
       "observed_pflops": 1.7422650460486944,
       "fraction_of_nominal_dense_peak": 0.3871700102330432,
-      "ratio_to_nominal_normalized_bound": 0.5943664610218201,
-      "ratio_to_2032_mhz_bound": 0.5428270116714277,
+      "ratio_to_nominal_normalized_bound": 0.6074737790765847,
+      "ratio_to_2032_mhz_bound": 0.5547977515386517,
       "clock_warning": "Main benchmark clocks vary. These ratios use explicitly named reference clocks, not measured same-clock utilization."
     },
     {
@@ -80,8 +85,8 @@
       "s": 510300,
       "observed_pflops": 1.748664392966889,
       "fraction_of_nominal_dense_peak": 0.38859208732597533,
-      "ratio_to_nominal_normalized_bound": 0.5965495715590168,
-      "ratio_to_2032_mhz_bound": 0.5448208175921345,
+      "ratio_to_nominal_normalized_bound": 0.6097050328486984,
+      "ratio_to_2032_mhz_bound": 0.5568355260377625,
       "clock_warning": "Main benchmark clocks vary. These ratios use explicitly named reference clocks, not measured same-clock utilization."
     },
     {
@@ -89,8 +94,8 @@
       "s": 170100,
       "observed_pflops": 1.737318044529023,
       "fraction_of_nominal_dense_peak": 0.3860706765620051,
-      "ratio_to_nominal_normalized_bound": 0.5926788120658906,
-      "ratio_to_2032_mhz_bound": 0.5412857042465056,
+      "ratio_to_nominal_normalized_bound": 0.6057489130953336,
+      "ratio_to_2032_mhz_bound": 0.5532224542977432,
       "clock_warning": "Main benchmark clocks vary. These ratios use explicitly named reference clocks, not measured same-clock utilization."
     },
     {
@@ -98,8 +103,8 @@
       "s": 510300,
       "observed_pflops": 1.7165860099619394,
       "fraction_of_nominal_dense_peak": 0.3814635577693199,
-      "ratio_to_nominal_normalized_bound": 0.5856061648568074,
-      "ratio_to_2032_mhz_bound": 0.5348263492847323,
+      "ratio_to_nominal_normalized_bound": 0.5985202957187897,
+      "ratio_to_2032_mhz_bound": 0.5466206538491115,
       "clock_warning": "Main benchmark clocks vary. These ratios use explicitly named reference clocks, not measured same-clock utilization."
     }
   ],
@@ -113,12 +118,12 @@
       1083.7944273800001
     ],
     "conditional_ceiling_pflops_range": [
-      1.705878359327819,
-      1.7118905055643034
+      1.6690710254336087,
+      1.6749534490127085
     ],
     "ratio_range": [
-      0.6127849915770718,
-      0.6149446725184116
+      0.6262984858781777,
+      0.6285057933712349
     ],
     "interpretation": "Separate NCU base-clock diagnostic. Frequency range covers all accepted runs; no unpaired best-cycle/best-time combination. Full-FA timing is comparison-only."
   }

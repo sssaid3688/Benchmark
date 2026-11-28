@@ -1,0 +1,159 @@
+{
+  "archive": "pipeline_resource_windows_raw.tar.gz",
+  "bytes": 1004789,
+  "sha256": "de7f192b43fc92693c2f3619ba138fea97c3d245efe8857d9b5b9eca00424799",
+  "files": [
+    {
+      "name": "archive_pipeline_resource_windows.py",
+      "bytes": 2475,
+      "sha256": "82d1675ee2461c63bba769ea8d3da285abc130c9fdca1471ca4f57fb42209ea5"
+    },
+    {
+      "name": "audit_energetic_closure.py",
+      "bytes": 5754,
+      "sha256": "493b07e584aae05b6f90090cac4ae14d289b981c4b3538447e8f04b3b2721b08"
+    },
+    {
+      "name": "audit_pipeline_resource_windows.py",
+      "bytes": 5538,
+      "sha256": "752b73d7cb14e93fb724cea197d039d83ecbe8baf545fde8c22e5f6cc33588f8"
+    },
+    {
+      "name": "dependency_model.py",
+      "bytes": 6976,
+      "sha256": "cd8f9dab7fb5c379c0236f19917c2738f63630dcfcee58b93e01bf3571c11ae2"
+    },
+    {
+      "name": "dispatch_yield_cpu_environment.json",
+      "bytes": 373,
+      "sha256": "dda9501b51fde37e6aa915ad23fa09327c3ea3da58beab28c171f614c169320b"
+    },
+    {
+      "name": "issue_resource_bound.json",
+      "bytes": 3438,
+      "sha256": "fc61cccf94edc4c7a2f4a4988f70dae7e67ad710dacddcebdaf1471a85695ca8"
+    },
+    {
+      "name": "ldred32.sass",
+      "bytes": 1540698,
+      "sha256": "31a34dc7caa842882440efbe8b34d1f12d045935a09fa2d3cd452bb53533a785"
+    },
+    {
+      "name": "pipeline_cycle_bound.py",
+      "bytes": 16942,
+      "sha256": "d02fa972d8e79cffeb0fa298c67bbdcaa04af98c5143e867b32ebc0e03773923"
+    },
+    {
+      "name": "pipeline_cycle_ex2_result.json",
+      "bytes": 29000,
+      "sha256": "8c74edde7635de032dc760843c31d30ef1173c22d7a55928db5b24b4163430fb"
+    },
+    {
+      "name": "pipeline_energetic_closure.py",
+      "bytes": 5689,
+      "sha256": "8e5ab94785ce957a0489a7e75b88a4cadf39a328d49b4277ee73e65c0d9fb8cc"
+    },
+    {
+      "name": "pipeline_energetic_closure_audit.json",
+      "bytes": 228127,
+      "sha256": "e24a130629758646618fa98a193446338de4b0a94b28acd80b6459624a7fafae"
+    },
+    {
+      "name": "pipeline_energetic_closure_round1.json",
+      "bytes": 5589701,
+      "sha256": "f6151b283d763de51c2d59d552842bcbdf5e6cb750fcbfa4b80d20ec27735ecc"
+    },
+    {
+      "name": "pipeline_energetic_closure_round2.json",
+      "bytes": 1141543,
+      "sha256": "73c7b795fe8f496b823d42a754807e234935bfa0e998100b3aacf5aa253417a4"
+    },
+    {
+      "name": "pipeline_energetic_structural.json",
+      "bytes": 11652860,
+      "sha256": "4c6fc31835fdb0b82bfdb6c79b3b4c03d8da9715a80dfe2eb8f9243a56e1f2eb"
+    },
+    {
+      "name": "pipeline_energetic_structural_refinement.json",
+      "bytes": 19784,
+      "sha256": "7e329fb4831d6491d584d8ec5eb654cb368f24a519bacaac621d82e222d49b05"
+    },
+    {
+      "name": "pipeline_energetic_windows.json",
+      "bytes": 167370,
+      "sha256": "0bcaf597ec7b9116ccd49604bc139e87d99e47ca9df1f83702786f04f0a03881"
+    },
+    {
+      "name": "pipeline_energetic_windows.py",
+      "bytes": 9081,
+      "sha256": "e6f0835f33f9669eb8bcbaf3483b1d822ea0da79bbfb3cb3dae36b5f61e4b7f8"
+    },
+    {
+      "name": "pipeline_issue_solver.py",
+      "bytes": 7361,
+      "sha256": "1570934f4919abc816ce8f3b9897fcff2497db71c6c36fc395717492ded32a51"
+    },
+    {
+      "name": "pipeline_modulo_solver.py",
+      "bytes": 5821,
+      "sha256": "f45e2710d405faf9c98a03437e35e4fd0cbbb16fd080a3182fe70b91ffbf9cd7"
+    },
+    {
+      "name": "pipeline_resource_window_certificate.json",
+      "bytes": 7350,
+      "sha256": "b5fc1c2702a678a17531748a3075fbc9ae517b08b0f90d3cf0e9c0cdabe93faa"
+    },
+    {
+      "name": "pipeline_resource_window_cuts.json",
+      "bytes": 506280,
+      "sha256": "260aa2659ac3d1e192e085c2817be8331a6a23d79f1c08e594a33b0a22123237"
+    },
+    {
+      "name": "pipeline_resource_window_cuts.py",
+      "bytes": 9730,
+      "sha256": "15e035ccef5c0c8bc6f8da4b84e59e39bf09144260589ff9878525e799c02e1b"
+    },
+    {
+      "name": "pipeline_resource_windows_audit.json",
+      "bytes": 2329,
+      "sha256": "4ff3af0505d02d9f571a90c78fdbc6b670845afe8eadd1806921d821911e80fa"
+    },
+    {
+      "name": "refine_energetic_structural.py",
+      "bytes": 1630,
+      "sha256": "d2dc8a8436bafa94816cc2a5dfb5f6253f8ee0b9049c58a38d9a01c9cb411845"
+    },
+    {
+      "name": "sass_schedule.py",
+      "bytes": 1199,
+      "sha256": "44369e16759a8d587ba24d68df90a69d9349edb5902b7893f372a1800c7b5f40"
+    },
+    {
+      "name": "summarize_pipeline_resource_windows.py",
+      "bytes": 3212,
+      "sha256": "a2ca012c04ce5c76988a8616dff1a0549c30e105081ac22a60410087fc6ef494"
+    }
+  ],
+  "dependencies": [
+    "pipeline_cycle_bound.py",
+    "pipeline_modulo_solver.py",
+    "pipeline_issue_solver.py",
+    "dependency_model.py",
+    "sass_schedule.py",
+    "ldred32.sass",
+    "issue_resource_bound.json",
+    "pipeline_cycle_ex2_result.json",
+    "dispatch_yield_cpu_environment.json"
+  ],
+  "large_proof_files": [
+    "pipeline_resource_window_cuts.json",
+    "pipeline_energetic_windows.json",
+    "pipeline_energetic_structural.json",
+    "pipeline_energetic_closure_round1.json",
+    "pipeline_energetic_closure_round2.json"
+  ],
+  "all_raw_entries_verified": true,
+  "raw_bytes_before_normalization": true,
+  "full_FA_timing_used": false,
+  "goal_complete": false
+}

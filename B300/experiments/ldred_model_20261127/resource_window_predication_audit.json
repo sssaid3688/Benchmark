@@ -1,0 +1,47 @@
+{
+  "status": "PASS every winning cut uses issue or unconditional packed/max work only",
+  "files": [
+    {
+      "file": "pipeline_resource_window_cuts.json",
+      "sha256": "260aa2659ac3d1e192e085c2817be8331a6a23d79f1c08e594a33b0a22123237",
+      "resources": {
+        "issue": 4,
+        "packed_max_shared": 1042
+      }
+    },
+    {
+      "file": "pipeline_energetic_windows.json",
+      "sha256": "0bcaf597ec7b9116ccd49604bc139e87d99e47ca9df1f83702786f04f0a03881",
+      "resources": {
+        "issue": 133,
+        "packed_max_shared": 152
+      }
+    },
+    {
+      "file": "pipeline_energetic_structural.json",
+      "sha256": "4c6fc31835fdb0b82bfdb6c79b3b4c03d8da9715a80dfe2eb8f9243a56e1f2eb",
+      "resources": {
+        "issue": 17096,
+        "packed_max_shared": 12320
+      }
+    },
+    {
+      "file": "pipeline_energetic_closure_round1.json",
+      "sha256": "f6151b283d763de51c2d59d552842bcbdf5e6cb750fcbfa4b80d20ec27735ecc",
+      "resources": {
+        "issue": 14113
+      }
+    },
+    {
+      "file": "pipeline_energetic_closure_round2.json",
+      "sha256": "73c7b795fe8f496b823d42a754807e234935bfa0e998100b3aacf5aa253417a4",
+      "resources": {
+        "issue": 2829
+      }
+    }
+  ],
+  "unconditional_packed_max_nodes": 233,
+  "no_predicated_execution_resource_work_in_new_cuts": true,
+  "remaining_assumption": "Predicated instructions still consume issue slots; original dependency/latency assumptions are inherited",
+  "full_FA_timing_used": false
+}

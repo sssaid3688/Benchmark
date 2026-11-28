@@ -1,0 +1,64 @@
+{
+  "status": "PASS every resource cut, original-graph paths, selected job identities, cycle witnesses and energetic upper potentials",
+  "records": [
+    {
+      "file": "pipeline_resource_window_cuts.json",
+      "sha256": "260aa2659ac3d1e192e085c2817be8331a6a23d79f1c08e594a33b0a22123237",
+      "all_cuts_verified": 1046,
+      "verification_sha256": "3e58cf7c6b4f7b878f12e38a78fa527ff72fc41bff0b4e31331ba240c8a9bffe",
+      "critical_cut_verification": [],
+      "proven_recurrence_lower": 772.0
+    },
+    {
+      "file": "pipeline_energetic_windows.json",
+      "sha256": "0bcaf597ec7b9116ccd49604bc139e87d99e47ca9df1f83702786f04f0a03881",
+      "all_cuts_verified": 285,
+      "verification_sha256": "837227cc07435bf4775a270c2dad41fafa8622d7ea62a9cee3ecd3340ab28894",
+      "critical_cut_verification": [],
+      "proven_recurrence_lower": 772.0,
+      "recurrence_upper": 772,
+      "exact": true
+    },
+    {
+      "file": "pipeline_energetic_structural.json",
+      "sha256": "4c6fc31835fdb0b82bfdb6c79b3b4c03d8da9715a80dfe2eb8f9243a56e1f2eb",
+      "all_cuts_verified": 29416,
+      "verification_sha256": "7c8f787b732ae6c3356cdc50f94fe93b1170609ce5e2bb21c92154f234a05179",
+      "critical_cut_verification": [
+        {
+          "edge": {
+            "src": "g0:9c40",
+            "dst": "g0:a3a0",
+            "lag": 0,
+            "cycles": 255,
+            "reason": "energetic_window:packed_max_shared"
+          },
+          "jobs": 59,
+          "work": 118,
+          "selected_jobs_sha256": "e439f39c2be323bd617488b1f5329d2bdcf5d13e33432d576a26dcf057b85595"
+        },
+        {
+          "edge": {
+            "src": "g0:a3a0",
+            "dst": "g0:9c40",
+            "lag": 2,
+            "cycles": 1294,
+            "reason": "energetic_window:issue"
+          },
+          "jobs": 576,
+          "work": 576,
+          "selected_jobs_sha256": "ebad2063190c1392960c887a39da7033e7d2c71c404acef6e8e9657d00d6acb7"
+        }
+      ],
+      "proven_recurrence_lower": 774.5,
+      "recurrence_upper": 775,
+      "exact": false
+    }
+  ],
+  "total_verified_cuts": 30747,
+  "full_FA_timing_used": false,
+  "new_hardware_parameter": false,
+  "dispatch_policy_assumed": false,
+  "period_one_assumed": false,
+  "wall_seconds": 11.470225500059314
+}

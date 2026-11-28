@@ -1,0 +1,15 @@
+{
+  "stage": "BOTH_EXPERIMENTS_COMPLETE",
+  "time": 1795838331.2800596,
+  "controller_pid": 515433,
+  "controller_identity": {
+    "parent": 514921,
+    "group": 515433,
+    "start_ticks": 44865472
+  },
+  "watched_pid": 292837,
+  "watched_start_ticks": 44666523,
+  "source_swap_configurations": 288,
+  "nop_yield_configurations": 90,
+  "full_FA_bottleneck_complete": false
+}
