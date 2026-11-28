@@ -1,0 +1,25 @@
+{
+  "archive": "mma_grid_ncu_failure_raw.tar.gz",
+  "bytes": 602490,
+  "sha256": "baf65927efeb5ecf487facb33165cc9d0abaa17c0f932545dc75e0b099ce3cac",
+  "files": {
+    "archive_mma_grid_ncu_failure.py": "a46f90a1a6c7f7476bac530ce4dee645e44fede9688aea41b14313db979e7ab8",
+    "mma_grid_ncu": "5c4a5aa2095bb1653d9922a00238ba5c8acde2d69489572967469c2f16bc4d15",
+    "mma_grid_ncu.cu": "5cd97b7e7675189fc17cee77855e29f312367676be822fe9db5f4129705097cf",
+    "mma_grid_ncu.sass": "26f58d7d1d8cb835229ebff44109bd0bb4ffd1bbf62aa8eeb32f66684aff4dd8",
+    "mma_grid_ncu_build.log": "50bc294fffb2ce831719eddd27d4e4c1e8397d46da197e87021938896a5f392f",
+    "mma_grid_ncu_failure.json": "ad506ef75c0b90541bbd3aaf226270c105c2d0887082a01f128eaa34e512c34f",
+    "mma_grid_ncu_o0_n64.log": "e0bd5634af0ecc5f7dd2889642a838b55b1b62cf84877bb50924b90f6367e36e",
+    "mma_grid_ncu_o0_n64.ncu-rep": "55accea4d6c01df61dc26b0366bbbb5fde626639e58e322a6d7d2c12453cf31b",
+    "mma_grid_ncu_o0_n64.telemetry.jsonl": "2dc89bda72b304af6f349f5ee81ef40265a94677ac8438571995db9ae6a48ae1",
+    "mma_grid_ncu_o0_n64_outputs/s0_c74_n64_trace.bin": "3a59cc2c6c420c49d9ed5350cd40eefd9959a1a097349dbc30fd84d4d8652169",
+    "mma_grid_ncu_plan.json": "0d2fd1713189f2561ea41c8c361c3594ec7e443c051ded3cd391bf6b60d00eb2",
+    "mma_grid_ncu_static_audit.json": "0f256bc97c96e8e6f20003c1acab20920571e2cbfa5ce77c0e8fc8b77abbff0c",
+    "mma_grid_scale_static_audit.json": "aac5f72a1a20b071a564c3ccbbb120023a149c2f9038a1b253c8c893d30333fd",
+    "prepare_mma_grid_ncu.py": "410152f3cf5b2b3dc8a2242172fbe0e5a9a7262b6f89d8a7b05c7ac561907273",
+    "run_ablation.py": "049a50bace3cd816a808bae2aa78a5bb3d5fdb2b0cabbd0b47a8ec6d21267cd0",
+    "run_mma_grid_ncu.py": "fab5c639ad4bd80e50bf8249a70f58ab0a8a3ef1c0895eb89f246f4f1baf2792"
+  },
+  "raw_entries_verified": true,
+  "parent": "0bcb2407b761d77e7a42b2825ee9b0db4cad2e7a"
+}

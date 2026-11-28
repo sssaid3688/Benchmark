@@ -1,0 +1,66 @@
+{
+  "status": "FROZEN BEFORE BASE-CLOCK GPU DATA",
+  "clusters": 74,
+  "rounds": 32,
+  "warmups": 10,
+  "samples": 10,
+  "order": [
+    64,
+    256,
+    128,
+    512,
+    512,
+    128,
+    256,
+    64
+  ],
+  "training_lengths": [
+    64,
+    256
+  ],
+  "heldout_lengths": [
+    128,
+    512
+  ],
+  "conditions": {
+    "clock_control": "base",
+    "pipeline_boost_state": "stable",
+    "cache_control": "none",
+    "replay_mode": "kernel"
+  },
+  "metrics": [
+    "gpu__time_duration.sum",
+    "gpc__cycles_elapsed.avg.per_second",
+    "sm__cycles_elapsed.avg"
+  ],
+  "hardware_only": true,
+  "SourceCounters": false,
+  "globaltimer": false,
+  "require_one_pass_per_profiled_launch": true,
+  "require_loaded_complete_machine_code_match": true,
+  "expected_service_cycles_per_pair": 512,
+  "relative_slope_tolerance": 0.01,
+  "holdout_all_window_tolerance_cycles": 256,
+  "inference_limits": [
+    "This tests the base/stable profiler regime jointly; it does not isolate clock from boost-state effects.",
+    "No full-FA timing/cycle input and no fitted FA overhead.",
+    "Whole-kernel hardware counters provide clock/regime context; stream slope uses local same-SM timestamps."
+  ],
+  "references": [
+    "https://docs.nvidia.com/nsight-compute/NsightComputeCli/#profiling",
+    "https://docs.nvidia.com/nsight-compute/ProfilingGuide/#replay"
+  ],
+  "installed_ncu_version": "NVIDIA (R) Nsight Compute Command Line Profiler\nCopyright (c) 2018-2025 NVIDIA Corporation\nVersion 2025.3.1.0 (build 36398880) (public-release)\n",
+  "build_command": [
+    "/usr/local/cuda-13.0/bin/nvcc",
+    "-std=c++17",
+    "-O3",
+    "--expt-relaxed-constexpr",
+    "-gencode",
+    "arch=compute_103a,code=sm_103a",
+    "-I/workspace/oyhj/Bench/Benchmark_b300_ldred_model/cutlass/include",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_grid_ncu.cu",
+    "-o",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_grid_ncu"
+  ]
+}

@@ -75,6 +75,7 @@ T\ge803.333,\quad\eta_{dense}\le512/T=63.7344\%,
 
 - 单簇到全卡的独立容量验证已完成：同一内核运行 1/8/37/74 个计算簇，74 簇覆盖全部 148 SM。全卡的两个顺序均得到 512 cycles/QK-PV 对，所有留出窗口最大误差 50 cycles；未增加固定 TC 开销。见 [TENSOR_FULL_DEVICE_CAPACITY.md](TENSOR_FULL_DEVICE_CAPACITY.md)。
 - 持续负载补充的 80 次启动、768000 个测量窗口也通过独立核验，先前预测的最大误差为 12 cycles。采样最高功耗 634.9 W、SM 时钟 2032 MHz；未覆盖 1100 W 功耗封顶或 NCU 基础频率状态。一个过长累加的失败原型已排除，不参与计时结论。
+- 后续基础频率探针在首次 NCU 硬件采集时返回 LaunchFailed，未形成有效性能结果；失败原始材料已封存，不扩大此前容量结论的适用范围。完整往返迁移复核与 24 组返回延迟敏感性均通过 CPU 证书检查，但没有识别出新的硬件参数，理论值保持不变。见 [FEEDBACK_TRANSFER_AND_BASE_CLOCK.md](FEEDBACK_TRANSFER_AND_BASE_CLOCK.md)。
 - LD.RED 的端到端收益只有 0.54%–1.40%；不能将孤立 max 指令节省的周期直接加到主 kernel。
 - 只清除原生 steady softmax 27 个 FFMA2 reuse 位，时延增加约 0.5%；独立算术探针的大幅 reuse/yield 差异不能直接移植为 FA 固定开销。见 [NATIVE_REUSE_TRANSFER.md](NATIVE_REUSE_TRANSFER.md)。
 - 保持全部时钟和目标位置不变，非时钟常数 writer 的 yield 对照没有复现旧时钟探针的 97-cycle 差异。234 配置、4680 次完整输出核验通过，未产生新 FA 周期参数。见 [SCHEDULER_WRITER_CONTROLS.md](SCHEDULER_WRITER_CONTROLS.md)。

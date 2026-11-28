@@ -1,0 +1,19 @@
+{
+  "status": "REJECTED: first hardware-only NCU profile returned LaunchFailed",
+  "no_controller_or_profiler_process": true,
+  "completed_configurations": 0,
+  "valid_profiled_samples": 0,
+  "automatic_retry": false,
+  "source_counters": false,
+  "globaltimer": false,
+  "log_sha256": "e0bd5634af0ecc5f7dd2889642a838b55b1b62cf84877bb50924b90f6367e36e",
+  "report_sha256": "55accea4d6c01df61dc26b0366bbbb5fde626639e58e322a6d7d2c12453cf31b",
+  "incomplete_trace_bytes": 790528,
+  "telemetry_samples": 8,
+  "foreign_apps_observed": false,
+  "failure_cause": "Not established; do not infer a kernel correctness defect or NCU limitation from this failure alone.",
+  "new_FA_parameters": [],
+  "base_clock_capacity_validated": false,
+  "prior_unprofiled_grid_results_invalidated": false,
+  "gpu_apps_at_archive": ""
+}

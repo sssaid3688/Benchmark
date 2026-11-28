@@ -1,0 +1,9 @@
+{
+  "status": "STATIC PASS; all1624deviceinstructionsandcontrolsidentical",
+  "executable_sha256": "5c4a5aa2095bb1653d9922a00238ba5c8acde2d69489572967469c2f16bc4d15",
+  "source_sha256": "5cd97b7e7675189fc17cee77855e29f312367676be822fe9db5f4129705097cf",
+  "parent_executable_sha256": "b1d47a319bdc0a2c643ee6745c4115d7dc709ec5c55b93357b091b7d66bc7270",
+  "only_host_configuration_selection_changed": true,
+  "no_PTX_fallback": true,
+  "device_instruction_count": 1624
+}
