@@ -1,0 +1,105 @@
+{
+  "status": "FOUR PROFILES PASS; attribution analysis pending",
+  "records": [
+    {
+      "iterations": 16,
+      "enabled": 0,
+      "prefix": "ncu_fp8_conversion_counter_n16_e0_try0",
+      "counters": {
+        "smsp__inst_executed_pipe_alu.sum": 32928.0,
+        "smsp__inst_executed_pipe_fma.sum": 132.0,
+        "smsp__inst_executed_pipe_fmaheavy.sum": 132.0,
+        "smsp__inst_executed_pipe_fmalite.sum": 0.0,
+        "smsp__inst_executed_pipe_xu.sum": 0.0,
+        "smsp__inst_executed_pipe_adu.sum": 80.0,
+        "smsp__inst_executed_pipe_cbu.sum": 48.0,
+        "smsp__inst_executed_pipe_uniform.sum": 0.0,
+        "smsp__inst_executed_pipe_lsu.sum": 400.0
+      },
+      "golden": {
+        "iterations": 16,
+        "enabled": 0,
+        "checked": 4096,
+        "pass": true,
+        "digest": 10125883212697756547
+      },
+      "target_warp_instructions": 0
+    },
+    {
+      "iterations": 16,
+      "enabled": 1,
+      "prefix": "ncu_fp8_conversion_counter_n16_e1_try0",
+      "counters": {
+        "smsp__inst_executed_pipe_alu.sum": 32928.0,
+        "smsp__inst_executed_pipe_fma.sum": 132.0,
+        "smsp__inst_executed_pipe_fmaheavy.sum": 132.0,
+        "smsp__inst_executed_pipe_fmalite.sum": 0.0,
+        "smsp__inst_executed_pipe_xu.sum": 0.0,
+        "smsp__inst_executed_pipe_adu.sum": 80.0,
+        "smsp__inst_executed_pipe_cbu.sum": 48.0,
+        "smsp__inst_executed_pipe_uniform.sum": 0.0,
+        "smsp__inst_executed_pipe_lsu.sum": 400.0
+      },
+      "golden": {
+        "iterations": 16,
+        "enabled": 1,
+        "checked": 4096,
+        "pass": true,
+        "digest": 5854475407551380355
+      },
+      "target_warp_instructions": 8192
+    },
+    {
+      "iterations": 64,
+      "enabled": 1,
+      "prefix": "ncu_fp8_conversion_counter_n64_e1_try0",
+      "counters": {
+        "smsp__inst_executed_pipe_alu.sum": 131616.0,
+        "smsp__inst_executed_pipe_fma.sum": 324.0,
+        "smsp__inst_executed_pipe_fmaheavy.sum": 324.0,
+        "smsp__inst_executed_pipe_fmalite.sum": 0.0,
+        "smsp__inst_executed_pipe_xu.sum": 0.0,
+        "smsp__inst_executed_pipe_adu.sum": 80.0,
+        "smsp__inst_executed_pipe_cbu.sum": 48.0,
+        "smsp__inst_executed_pipe_uniform.sum": 0.0,
+        "smsp__inst_executed_pipe_lsu.sum": 400.0
+      },
+      "golden": {
+        "iterations": 64,
+        "enabled": 1,
+        "checked": 4096,
+        "pass": true,
+        "digest": 5854475407551380355
+      },
+      "target_warp_instructions": 32768
+    },
+    {
+      "iterations": 64,
+      "enabled": 0,
+      "prefix": "ncu_fp8_conversion_counter_n64_e0_try0",
+      "counters": {
+        "smsp__inst_executed_pipe_alu.sum": 131616.0,
+        "smsp__inst_executed_pipe_fma.sum": 324.0,
+        "smsp__inst_executed_pipe_fmaheavy.sum": 324.0,
+        "smsp__inst_executed_pipe_fmalite.sum": 0.0,
+        "smsp__inst_executed_pipe_xu.sum": 0.0,
+        "smsp__inst_executed_pipe_adu.sum": 80.0,
+        "smsp__inst_executed_pipe_cbu.sum": 48.0,
+        "smsp__inst_executed_pipe_uniform.sum": 0.0,
+        "smsp__inst_executed_pipe_lsu.sum": 400.0
+      },
+      "golden": {
+        "iterations": 64,
+        "enabled": 0,
+        "checked": 4096,
+        "pass": true,
+        "digest": 10125883212697756547
+      },
+      "target_warp_instructions": 0
+    }
+  ],
+  "hardware_counter_only": true,
+  "SourceCounters_used": false,
+  "timing_used": false,
+  "executable_sha256": "3fb389007aa190e66d9431596c6a74a75af499361be73ec6f21e6d868a1cbf89"
+}

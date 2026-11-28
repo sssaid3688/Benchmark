@@ -1,0 +1,5 @@
+{"time": 1795830744.7242534, "foreign": [], "gpu": "0, 120, 3996, 127.78, 27, 0", "apps": [], "owned_process_start_ticks": {"3874065": 44142535}}
+{"time": 1795830745.028205, "foreign": [], "gpu": "0, 2032, 3996, 128.47, 27, 28", "apps": ["3874070, /tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_fp8_conversion_nop"], "owned_process_start_ticks": {"3874065": 44142535, "3874070": 44142538}}
+{"time": 1795830745.4079537, "foreign": [], "gpu": "1, 2032, 3996, 152.03, 27, 1", "apps": [], "owned_process_start_ticks": {"3874065": 44142535, "3874070": 44142538}}
+{"time": 1795830745.866504, "foreign": [], "gpu": "2, 2032, 3996, 173.82, 28, 1", "apps": [], "owned_process_start_ticks": {"3874065": 44142535, "3874070": 44142538}}
+{"time": 1795830746.2546716, "foreign": [], "gpu": "0, 2032, 3996, 184.13, 28, 0", "apps": [], "owned_process_start_ticks": {"3874065": 44142535, "3874070": 44142538}}

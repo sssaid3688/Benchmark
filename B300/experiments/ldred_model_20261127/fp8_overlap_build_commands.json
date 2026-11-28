@@ -1,0 +1,31 @@
+[
+  [
+    "/usr/local/cuda-13.0/bin/nvcc",
+    "-O3",
+    "-arch=sm_103a",
+    "-lineinfo",
+    "--ptx",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fp8_overlap_probe.cu",
+    "-o",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fp8_overlap_probe.raw.ptx"
+  ],
+  [
+    "/usr/local/cuda-13.0/bin/ptxas",
+    "-O3",
+    "-arch=sm_103a",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fp8_overlap_probe.ptx",
+    "-o",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fp8_overlap_probe.cubin"
+  ],
+  [
+    "/usr/local/cuda-13.0/bin/nvcc",
+    "-O3",
+    "-gencode",
+    "arch=compute_103a,code=sm_103a",
+    "-DPORT_DRIVER=1",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fp8_overlap_probe.cu",
+    "-lcuda",
+    "-o",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fp8_overlap_probe_driver"
+  ]
+]

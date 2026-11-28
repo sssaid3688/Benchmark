@@ -16,6 +16,9 @@ ex2_phase=json.loads((p/'softmax_phase_ex2_result.json').read_text())
 loader=json.loads((p/'loader_cycle_bound.json').read_text())
 slot_feedback=json.loads((p/'loader_slot_feedback.json').read_text())
 copy_stream=json.loads((p/'copy_mma_stream_ordered_result_model.json').read_text())
+fp8_resources=json.loads((p/'fp8_resource_audit.json').read_text())
+assert not fp8_resources['full_fa_timing_used']
+assert all(r['alu_peak_warp_instructions_per_smsp_cycle']==0.5 for r in fp8_resources['loop_count_audits'])
 assert copy_stream['active_for_hardware_inference'] and copy_stream['explicit_tcgen05_sync_pairs']==5
 assert not copy_stream['full_fa_timing_used'] and copy_stream['conditional_cycles_per_pair']==512
 window_results=[json.loads((p/name).read_text()) for name in
@@ -40,6 +43,9 @@ model={
     'scope':'native A ResidualMask steady unmasked body, D=128, equal heads, 2-SM',
     'flops_per_sm_tile':flops_per_sm_tile,
     'tensor_resource_cycles':tensor_cycles,
+    'FP8_conversion_ALU_peak_warp_instructions_per_SMSP_cycle':0.5,
+    'FP8_conversion_capacity_cycles_per_warp_instruction':2,
+    'FP8_C_source_contention_note':'Same-input operand-only A/B/A probe finds extra mixed-FMA contention; universal hardware reservation or latency not yet established',
     'independent_tensor_stream_with_two_scale_copies_cycles':copy_stream['conditional_cycles_per_pair'],
     'finite_pipeline_window_conditional_cycles':window_bound,
     'finite_pipeline_window_note':'Causally enclosed 1/2/4-phase windows; lower bounds only, no period-one assumption',

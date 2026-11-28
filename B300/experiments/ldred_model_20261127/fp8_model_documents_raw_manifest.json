@@ -1,0 +1,29 @@
+{
+  "files": [
+    {
+      "name": "CONTINUATION.md",
+      "bytes": 77728,
+      "sha256": "cfe5d94c0e57f18650feeac417a837f3cf09fc93d4fb7b76a95d079e7ae5a18b"
+    },
+    {
+      "name": "THEORETICAL_CEILING.md",
+      "bytes": 13907,
+      "sha256": "cda7bc018dc05e0f69db18091512244e6291decdb8dde23d8efe04aa0fd34df2"
+    },
+    {
+      "name": "ceiling_comparison.py",
+      "bytes": 6756,
+      "sha256": "f90d6a213ee5b9d25be323f46d747e2fceebc543e864db461cd65c10ff81909f"
+    },
+    {
+      "name": "ceiling_comparison.json",
+      "bytes": 5775,
+      "sha256": "91cdfc59b355502020583f01a9d6677c5c49929714f1bd9839ab430cc6302c20"
+    }
+  ],
+  "archive": {
+    "name": "fp8_model_documents_raw.tar.gz",
+    "bytes": 45967,
+    "sha256": "033fc46c1122110cb6ad1b8a5c29270798de403f795c4b89e3cdd15216261cc8"
+  }
+}

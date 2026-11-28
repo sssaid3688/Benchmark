@@ -1,0 +1,61 @@
+COMMAND ["/opt/nvidia/nsight-compute/2025.3.1/ncu", "--clock-control", "none", "--cache-control", "none", "--kernel-name-base", "mangled", "--kernel-name", "regex:^_Z11fp8_overlapILi3ELi0EE", "--launch-skip", "20", "--launch-count", "1", "--metrics", "smsp__inst_executed_pipe_alu.sum,smsp__inst_executed_pipe_fma.sum,smsp__inst_executed_pipe_fmaheavy.sum,smsp__inst_executed_pipe_fmalite.sum,smsp__inst_executed_pipe_xu.sum,smsp__inst_executed_pipe_uniform.sum,smsp__inst_executed_pipe_alu.avg.peak_sustained,smsp__inst_executed.sum", "--export", "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ncu_fp8_overlap_cvt_n512_try0", "/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_fp8_overlap", "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/fp8_overlap_pure.cubin"]
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 3970539 (/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_fp8_overlap)
+{"a":3,"b":0,"sweep":0,"mask":1,"iterations":128,"min_cycles":54085,"median_cycles":54264,"a_min":54085,"b_min":0,"max_abs_error":0}
+==PROF== Profiling "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff": 0%....50%....100% - 3 passes
+{"a":3,"b":0,"sweep":0,"mask":1,"iterations":512,"min_cycles":213273,"median_cycles":213546,"a_min":213273,"b_min":0,"max_abs_error":0}
+{"a":3,"b":0,"sweep":0,"mask":1,"iterations":2048,"min_cycles":850900,"median_cycles":851010,"a_min":850900,"b_min":0,"max_abs_error":0}
+{"a":3,"b":0,"sweep":0,"mask":2,"iterations":128,"min_cycles":36092,"median_cycles":36194,"a_min":0,"b_min":36092,"max_abs_error":0}
+{"a":3,"b":0,"sweep":0,"mask":2,"iterations":512,"min_cycles":138222,"median_cycles":138301,"a_min":0,"b_min":138222,"max_abs_error":0}
+{"a":3,"b":0,"sweep":0,"mask":2,"iterations":2048,"min_cycles":546604,"median_cycles":546918,"a_min":0,"b_min":546604,"max_abs_error":0}
+{"a":3,"b":0,"sweep":0,"mask":3,"iterations":128,"min_cycles":54700,"median_cycles":55740,"a_min":54700,"b_min":42616,"max_abs_error":0}
+{"a":3,"b":0,"sweep":0,"mask":3,"iterations":512,"min_cycles":215080,"median_cycles":215496,"a_min":215080,"b_min":163396,"max_abs_error":0}
+{"a":3,"b":0,"sweep":0,"mask":3,"iterations":2048,"min_cycles":857939,"median_cycles":858192,"a_min":857939,"b_min":646844,"max_abs_error":0}
+{"a":3,"b":0,"sweep":1,"mask":3,"iterations":128,"min_cycles":54527,"median_cycles":54810,"a_min":54527,"b_min":42695,"max_abs_error":0}
+{"a":3,"b":0,"sweep":1,"mask":3,"iterations":512,"min_cycles":215175,"median_cycles":216059,"a_min":215175,"b_min":163333,"max_abs_error":0}
+{"a":3,"b":0,"sweep":1,"mask":3,"iterations":2048,"min_cycles":857952,"median_cycles":858097,"a_min":857952,"b_min":646422,"max_abs_error":0}
+{"a":3,"b":0,"sweep":1,"mask":2,"iterations":128,"min_cycles":36110,"median_cycles":36203,"a_min":0,"b_min":36110,"max_abs_error":0}
+{"a":3,"b":0,"sweep":1,"mask":2,"iterations":512,"min_cycles":138232,"median_cycles":138363,"a_min":0,"b_min":138232,"max_abs_error":0}
+{"a":3,"b":0,"sweep":1,"mask":2,"iterations":2048,"min_cycles":546871,"median_cycles":546930,"a_min":0,"b_min":546871,"max_abs_error":0}
+{"a":3,"b":0,"sweep":1,"mask":1,"iterations":128,"min_cycles":53888,"median_cycles":54114,"a_min":53888,"b_min":0,"max_abs_error":0}
+{"a":3,"b":0,"sweep":1,"mask":1,"iterations":512,"min_cycles":213373,"median_cycles":213569,"a_min":213373,"b_min":0,"max_abs_error":0}
+{"a":3,"b":0,"sweep":1,"mask":1,"iterations":2048,"min_cycles":850681,"median_cycles":850931,"a_min":850681,"b_min":0,"max_abs_error":0}
+{"a":3,"b":1,"sweep":0,"mask":1,"iterations":128,"min_cycles":54055,"median_cycles":54334,"a_min":54055,"b_min":0,"max_abs_error":0}
+{"a":3,"b":1,"sweep":0,"mask":1,"iterations":512,"min_cycles":213731,"median_cycles":213931,"a_min":213731,"b_min":0,"max_abs_error":0}
+{"a":3,"b":1,"sweep":0,"mask":1,"iterations":2048,"min_cycles":852790,"median_cycles":853035,"a_min":852790,"b_min":0,"max_abs_error":0}
+{"a":3,"b":1,"sweep":0,"mask":2,"iterations":128,"min_cycles":39129,"median_cycles":39268,"a_min":0,"b_min":39129,"max_abs_error":0}
+{"a":3,"b":1,"sweep":0,"mask":2,"iterations":512,"min_cycles":150502,"median_cycles":150632,"a_min":0,"b_min":150502,"max_abs_error":0}
+{"a":3,"b":1,"sweep":0,"mask":2,"iterations":2048,"min_cycles":595962,"median_cycles":596085,"a_min":0,"b_min":595962,"max_abs_error":0}
+{"a":3,"b":1,"sweep":0,"mask":3,"iterations":128,"min_cycles":59878,"median_cycles":60586,"a_min":59878,"b_min":55651,"max_abs_error":0}
+{"a":3,"b":1,"sweep":0,"mask":3,"iterations":512,"min_cycles":236288,"median_cycles":237625,"a_min":236288,"b_min":215257,"max_abs_error":0}
+{"a":3,"b":1,"sweep":0,"mask":3,"iterations":2048,"min_cycles":946180,"median_cycles":946897,"a_min":946180,"b_min":853343,"max_abs_error":0}
+{"a":3,"b":1,"sweep":1,"mask":3,"iterations":128,"min_cycles":59673,"median_cycles":60366,"a_min":59673,"b_min":55706,"max_abs_error":0}
+{"a":3,"b":1,"sweep":1,"mask":3,"iterations":512,"min_cycles":236572,"median_cycles":237856,"a_min":236572,"b_min":214982,"max_abs_error":0}
+{"a":3,"b":1,"sweep":1,"mask":3,"iterations":2048,"min_cycles":946734,"median_cycles":947552,"a_min":946734,"b_min":853145,"max_abs_error":0}
+{"a":3,"b":1,"sweep":1,"mask":2,"iterations":128,"min_cycles":39136,"median_cycles":39286,"a_min":0,"b_min":39136,"max_abs_error":0}
+{"a":3,"b":1,"sweep":1,"mask":2,"iterations":512,"min_cycles":150539,"median_cycles":150612,"a_min":0,"b_min":150539,"max_abs_error":0}
+{"a":3,"b":1,"sweep":1,"mask":2,"iterations":2048,"min_cycles":596007,"median_cycles":596049,"a_min":0,"b_min":596007,"max_abs_error":0}
+{"a":3,"b":1,"sweep":1,"mask":1,"iterations":128,"min_cycles":54055,"median_cycles":54299,"a_min":54055,"b_min":0,"max_abs_error":0}
+{"a":3,"b":1,"sweep":1,"mask":1,"iterations":512,"min_cycles":213838,"median_cycles":213976,"a_min":213838,"b_min":0,"max_abs_error":0}
+{"a":3,"b":1,"sweep":1,"mask":1,"iterations":2048,"min_cycles":852814,"median_cycles":853031,"a_min":852814,"b_min":0,"max_abs_error":0}
+{"a":3,"b":2,"sweep":0,"mask":1,"iterations":128,"min_cycles":53712,"median_cycles":53745,"a_min":53712,"b_min":0,"max_abs_error":0}
+{"a":3,"b":2,"sweep":0,"mask":1,"iterations":512,"min_cycles":213092,"median_cycles":213101,"a_min":213092,"b_min":0,"max_abs_error":0}
+{"a":3,"b":2,"sweep":0,"mask":1,"iterations":2048,"min_cycles":850523,"median_cycles":850532,"a_min":850523,"b_min":0,"max_abs_error":0}
+{"a":3,"b":2,"sweep":0,"mask":2,"iterations":128,"min_cycles":38726,"median_cycles":38811,"a_min":0,"b_min":38726,"max_abs_error":0}
+{"a":3,"b":2,"sweep":0,"mask":2,"iterations":512,"min_cycles":150104,"median_cycles":150174,"a_min":0,"b_min":150104,"max_abs_error":0}
+{"a":3,"b":2,"sweep":0,"mask":2,"iterations":2048,"min_cycles":595543,"median_cycles":595748,"a_min":0,"b_min":595543,"max_abs_error":0}
+{"a":3,"b":2,"sweep":0,"mask":3,"iterations":128,"min_cycles":83373,"median_cycles":84247,"a_min":83373,"b_min":64837,"max_abs_error":0}
+{"a":3,"b":2,"sweep":0,"mask":3,"iterations":512,"min_cycles":330365,"median_cycles":331221,"a_min":330365,"b_min":252187,"max_abs_error":0}
+{"a":3,"b":2,"sweep":0,"mask":3,"iterations":2048,"min_cycles":1321229,"median_cycles":1322219,"a_min":1321229,"b_min":985349,"max_abs_error":0}
+{"a":3,"b":2,"sweep":1,"mask":3,"iterations":128,"min_cycles":83285,"median_cycles":83490,"a_min":83285,"b_min":64691,"max_abs_error":0}
+{"a":3,"b":2,"sweep":1,"mask":3,"iterations":512,"min_cycles":330833,"median_cycles":331669,"a_min":330833,"b_min":251979,"max_abs_error":0}
+{"a":3,"b":2,"sweep":1,"mask":3,"iterations":2048,"min_cycles":1314849,"median_cycles":1321379,"a_min":1314849,"b_min":987703,"max_abs_error":0}
+{"a":3,"b":2,"sweep":1,"mask":2,"iterations":128,"min_cycles":38777,"median_cycles":39130,"a_min":0,"b_min":38777,"max_abs_error":0}
+{"a":3,"b":2,"sweep":1,"mask":2,"iterations":512,"min_cycles":150049,"median_cycles":150136,"a_min":0,"b_min":150049,"max_abs_error":0}
+{"a":3,"b":2,"sweep":1,"mask":2,"iterations":2048,"min_cycles":595575,"median_cycles":595649,"a_min":0,"b_min":595575,"max_abs_error":0}
+{"a":3,"b":2,"sweep":1,"mask":1,"iterations":128,"min_cycles":53727,"median_cycles":53741,"a_min":53727,"b_min":0,"max_abs_error":0}
+{"a":3,"b":2,"sweep":1,"mask":1,"iterations":512,"min_cycles":213082,"median_cycles":213093,"a_min":213082,"b_min":0,"max_abs_error":0}
+{"a":3,"b":2,"sweep":1,"mask":1,"iterations":2048,"min_cycles":850526,"median_cycles":850547,"a_min":850526,"b_min":0,"max_abs_error":0}
+==PROF== Disconnected from process 3970539
+==PROF== Report: /workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ncu_fp8_overlap_cvt_n512_try0.ncu-rep

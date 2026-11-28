@@ -18,6 +18,8 @@
 
 最新连续 scale-copy 与联合窗口补充：显式 tcgen05 跨线程 fence 的同二进制三模式实验通过全部校验和禁用 copy 的反向控制，48 配置及新长度验证均支持每对 512 cycles，没有新增 copy 附加服务参数。另把全部因果上处于 1/2/4 个 phase 窗口中的角色纳入联合调度，不要求单 tile 周期；当前可证明下界均为平均 779，仍低于 786。可行窗口不能当理论下界。详见 `COPY_STREAM_AND_FINITE_WINDOWS.md`。
 
+最新转换资源补充：硬件 counter 差分确认 F2FP 计入 ALU，NCU 给出 0.5 warp 指令/SMSP/cycle，支持现有 2-cycle 吞吐约束。216 组混合配置通过数值检查；保持输入输出不变，仅将转换的第三源从 RZ 改为寄存器，与 packed FMA 同跑的独立探针慢 13.7%–14.0%，换回 RZ 后恢复。原生 FA 有 32/64 条转换读取独立寄存器 C，尚未形成通用竞争模型。假设追加共享资源得到的 810-cycle phase 界不是已接受参数；正式整体界仍为 786。详见 `FP8_RESOURCE_AND_OPERAND_CONTENTION.md`。
+
 ## 1. 统计单位与适用代码
 
 参考 FAG 文档的“指令工作量除以资源吞吐”方法，再加入循环依赖。FAG 原文提取在 `reference_extract/BenchMark性能分析报告_二阶段.txt` 第 604 行起。旧 FA 文档从性能反推的 1428 cycles **没有作为参数使用**。

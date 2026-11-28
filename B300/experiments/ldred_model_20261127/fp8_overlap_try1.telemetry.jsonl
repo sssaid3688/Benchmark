@@ -1,0 +1,3 @@
+{"time": 1795831896.3154452, "foreign": [], "gpu": "0, 120, 3996, 127.13, 26, 1", "apps": [], "owned_process_start_ticks": {"4016766": 44257677}}
+{"time": 1795831896.6027415, "foreign": [], "gpu": "49, 2032, 3996, 139.41, 27, 628", "apps": ["4016766, /tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_fp8_overlap"], "owned_process_start_ticks": {"4016766": 44257677}}
+{"time": 1795831896.9826872, "foreign": [], "gpu": "1, 2032, 3996, 161.89, 27, 0", "apps": [], "owned_process_start_ticks": {"4016766": 44257677}}

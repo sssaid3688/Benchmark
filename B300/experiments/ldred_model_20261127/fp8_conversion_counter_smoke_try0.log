@@ -1,0 +1,7 @@
+COMMAND ["/usr/bin/python3", "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/run_fp8_conversion_counter.py", "payload"]
+{"iterations":1,"enabled":0,"checked":4096,"pass":true,"digest":10125883212697756547}
+{"iterations":1,"enabled":1,"checked":4096,"pass":true,"digest":5854475407551380355}
+{"iterations":16,"enabled":0,"checked":4096,"pass":true,"digest":10125883212697756547}
+{"iterations":16,"enabled":1,"checked":4096,"pass":true,"digest":5854475407551380355}
+{"iterations":64,"enabled":0,"checked":4096,"pass":true,"digest":10125883212697756547}
+{"iterations":64,"enabled":1,"checked":4096,"pass":true,"digest":5854475407551380355}

@@ -1,0 +1,21 @@
+{
+  "status": "HYPOTHETICAL ONLY; no parameter accepted",
+  "selected_count": 32,
+  "results": [
+    {
+      "hypothetical_extra_shared_resource_width": 1,
+      "status": "FEASIBLE",
+      "conditional_lower_bound": 779.0,
+      "combined_conditional_phase_lower_bound": 779.0,
+      "feasible_phase_cycles": 841.0
+    },
+    {
+      "hypothetical_extra_shared_resource_width": 2,
+      "status": "FEASIBLE",
+      "conditional_lower_bound": 810.0,
+      "combined_conditional_phase_lower_bound": 810.0,
+      "feasible_phase_cycles": 862.0
+    }
+  ],
+  "full_fa_timing_used": false
+}

@@ -1,0 +1,817 @@
+{
+  "status": "PASS counters, numerical controls, source-only A/B/A effect; physical contention model still unproved",
+  "counter_attribution": [
+    {
+      "iterations": 16,
+      "delta_ALU_warp_instructions": 8192,
+      "all_other_selected_counters_identical": true,
+      "predicate_off_still_counted": true
+    },
+    {
+      "iterations": 64,
+      "delta_ALU_warp_instructions": 32768,
+      "all_other_selected_counters_identical": true,
+      "predicate_off_still_counted": true
+    }
+  ],
+  "loop_count_audits": [
+    {
+      "family": "fp8_overlap",
+      "delta_alu": 196608.0,
+      "expected": 196608,
+      "delta_all_instructions": 397824.0,
+      "delta_uniform": 3072.0,
+      "alu_peak_warp_instructions_per_smsp_cycle": 0.5,
+      "extrapolated_service_lower_constraint_per_CVT_warp_instruction": 2,
+      "note": "A throughput capacity constraint, not dependency latency or a fixed per-instruction runtime"
+    },
+    {
+      "family": "fp8_overlap_normal",
+      "delta_alu": 196608.0,
+      "expected": 196608,
+      "delta_all_instructions": 397824.0,
+      "delta_uniform": 3072.0,
+      "alu_peak_warp_instructions_per_smsp_cycle": 0.5,
+      "extrapolated_service_lower_constraint_per_CVT_warp_instruction": 2,
+      "note": "A throughput capacity constraint, not dependency latency or a fixed per-instruction runtime"
+    }
+  ],
+  "overlap_summary": [
+    {
+      "arm": "RZ_before",
+      "other": 0,
+      "source": "fp8_overlap_try0.results.json",
+      "conversion_alone": [
+        414.996875,
+        415.0421875
+      ],
+      "other_alone": [
+        265.94895833333334,
+        265.95416666666665
+      ],
+      "together": [
+        418.2369791666667,
+        418.3255208333333
+      ]
+    },
+    {
+      "arm": "RZ_before",
+      "other": 1,
+      "source": "fp8_overlap_try0.results.json",
+      "conversion_alone": [
+        415.984375,
+        416.00989583333336
+      ],
+      "other_alone": [
+        289.9875,
+        289.9921875
+      ],
+      "together": [
+        460.3375,
+        460.7552083333333
+      ]
+    },
+    {
+      "arm": "RZ_before",
+      "other": 2,
+      "source": "fp8_overlap_try0.results.json",
+      "conversion_alone": [
+        415.00416666666666,
+        415.0052083333333
+      ],
+      "other_alone": [
+        289.9947916666667,
+        289.99895833333335
+      ],
+      "together": [
+        643.91875,
+        644.4604166666667
+      ]
+    },
+    {
+      "arm": "register_normal_values",
+      "other": 0,
+      "source": "fp8_overlap_normal_try0.results.json",
+      "conversion_alone": [
+        414.9859375,
+        415.00572916666664
+      ],
+      "other_alone": [
+        266.00208333333336,
+        266.0072916666667
+      ],
+      "together": [
+        418.28541666666666,
+        418.33958333333334
+      ]
+    },
+    {
+      "arm": "register_normal_values",
+      "other": 1,
+      "source": "fp8_overlap_normal_try0.results.json",
+      "conversion_alone": [
+        415.9734375,
+        415.9875
+      ],
+      "other_alone": [
+        289.99322916666665,
+        290.00104166666665
+      ],
+      "together": [
+        524.2390625,
+        524.5697916666667
+      ]
+    },
+    {
+      "arm": "register_normal_values",
+      "other": 2,
+      "source": "fp8_overlap_normal_try0.results.json",
+      "conversion_alone": [
+        414.9947916666667,
+        415.00364583333334
+      ],
+      "other_alone": [
+        289.9703125,
+        290.07395833333334
+      ],
+      "together": [
+        644.6786458333333,
+        644.865625
+      ]
+    },
+    {
+      "arm": "register_same_values",
+      "other": 0,
+      "source": "fp8_overlap_c_register_try0.results.json",
+      "conversion_alone": [
+        414.9765625,
+        415.02447916666665
+      ],
+      "other_alone": [
+        265.9765625,
+        266.04270833333334
+      ],
+      "together": [
+        418.403125,
+        418.4526041666667
+      ]
+    },
+    {
+      "arm": "register_same_values",
+      "other": 1,
+      "source": "fp8_overlap_c_register_try0.results.json",
+      "conversion_alone": [
+        416.0072916666667,
+        416.01458333333335
+      ],
+      "other_alone": [
+        290.0140625,
+        290.0229166666667
+      ],
+      "together": [
+        524.6067708333334,
+        524.7604166666666
+      ]
+    },
+    {
+      "arm": "register_same_values",
+      "other": 2,
+      "source": "fp8_overlap_c_register_try0.results.json",
+      "conversion_alone": [
+        414.99895833333335,
+        414.9994791666667
+      ],
+      "other_alone": [
+        289.9661458333333,
+        290.04322916666666
+      ],
+      "together": [
+        644.2609375,
+        644.7458333333333
+      ]
+    },
+    {
+      "arm": "RZ_after",
+      "other": 0,
+      "source": "fp8_overlap_try1.results.json",
+      "conversion_alone": [
+        414.9192708333333,
+        415.00364583333334
+      ],
+      "other_alone": [
+        266.0296875,
+        266.04322916666666
+      ],
+      "together": [
+        418.3833333333333,
+        418.4614583333333
+      ]
+    },
+    {
+      "arm": "RZ_after",
+      "other": 1,
+      "source": "fp8_overlap_try1.results.json",
+      "conversion_alone": [
+        415.96458333333334,
+        415.9927083333333
+      ],
+      "other_alone": [
+        289.99583333333334,
+        290.01666666666665
+      ],
+      "together": [
+        461.2234375,
+        461.55104166666666
+      ]
+    },
+    {
+      "arm": "RZ_after",
+      "other": 2,
+      "source": "fp8_overlap_try1.results.json",
+      "conversion_alone": [
+        414.99895833333335,
+        415.00625
+      ],
+      "other_alone": [
+        289.9614583333333,
+        290.003125
+      ],
+      "together": [
+        644.7385416666667,
+        645.0755208333334
+      ]
+    }
+  ],
+  "current_artifact_hashes": {
+    "fp8_conversion_counter_predicated": "3fb389007aa190e66d9431596c6a74a75af499361be73ec6f21e6d868a1cbf89",
+    "fp8_conversion_counter_nop": "7642cade9a0f053b32d0d5abb55969134e5ee7677da382202d7f34bf539e9fec",
+    "fp8_overlap_pure.cubin": "e5696a2ca32aaaade77289b9c255ec50f554467be50b1eadeb8bf86785971ccc",
+    "fp8_overlap_normal_pure.cubin": "c002929a0c702e03e0090bf7bbc0aa8adb7486c8a9a6d92089e199d493f41513",
+    "fp8_overlap_probe_driver": "fbe4a5b8595e0b43231863d8aee894b5bd47a120f875351521eb688ce8a981c6",
+    "fp8_overlap_normal_driver": "6787868247648c263fdb993bba48a98e56fb4534696be96c62fd54112a757a2c"
+  },
+  "C_source_effect": {
+    "rz_range": [
+      460.3375,
+      461.55104166666666
+    ],
+    "register_same_values_range": [
+      524.6067708333334,
+      524.7604166666666
+    ],
+    "extra_cycles_per_probe_loop_range": [
+      63.05572916666671,
+      64.42291666666665
+    ],
+    "slowdown_fraction_range": [
+      0.13661702276517818,
+      0.13994714023225718
+    ],
+    "accepted_per_instruction_delay": false,
+    "explanation": "Same driver/inputs/outputs, only F2FP C operand source bytes differ; A/B/A envelope persists"
+  },
+  "native_C_sources": [
+    {
+      "node": "g0:a460",
+      "src_a": "R39",
+      "src_b": "R38",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:a480",
+      "src_a": "R43",
+      "src_b": "R42",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:a4a0",
+      "src_a": "R47",
+      "src_b": "R46",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:a4c0",
+      "src_a": "R51",
+      "src_b": "R50",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:a500",
+      "src_a": "R55",
+      "src_b": "R54",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:a580",
+      "src_a": "R63",
+      "src_b": "R62",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:a5a0",
+      "src_a": "R59",
+      "src_b": "R58",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:a5c0",
+      "src_a": "R7",
+      "src_b": "R6",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:a600",
+      "src_a": "R11",
+      "src_b": "R10",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:a6f0",
+      "src_a": "R95",
+      "src_b": "R94",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:a730",
+      "src_a": "R37",
+      "src_b": "R36",
+      "src_c": "R101",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:a770",
+      "src_a": "R41",
+      "src_b": "R40",
+      "src_c": "R100",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:a7b0",
+      "src_a": "R49",
+      "src_b": "R48",
+      "src_c": "R102",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:a7f0",
+      "src_a": "R19",
+      "src_b": "R18",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:a870",
+      "src_a": "R57",
+      "src_b": "R56",
+      "src_c": "R59",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:a8e0",
+      "src_a": "R15",
+      "src_b": "R14",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:a900",
+      "src_a": "R17",
+      "src_b": "R16",
+      "src_c": "R6",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:a930",
+      "src_a": "R27",
+      "src_b": "R26",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:a960",
+      "src_a": "R23",
+      "src_b": "R22",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:aa40",
+      "src_a": "R31",
+      "src_b": "R30",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:aa60",
+      "src_a": "R35",
+      "src_b": "R34",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g0:aa80",
+      "src_a": "R65",
+      "src_b": "R64",
+      "src_c": "R94",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:aaa0",
+      "src_a": "R77",
+      "src_b": "R76",
+      "src_c": "R63",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:aac0",
+      "src_a": "R25",
+      "src_b": "R24",
+      "src_c": "R17",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:aae0",
+      "src_a": "R91",
+      "src_b": "R90",
+      "src_c": "R68",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:ab00",
+      "src_a": "R39",
+      "src_b": "R38",
+      "src_c": "R98",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:ab20",
+      "src_a": "R43",
+      "src_b": "R42",
+      "src_c": "R62",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:ab40",
+      "src_a": "R97",
+      "src_b": "R96",
+      "src_c": "R58",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:ab60",
+      "src_a": "R29",
+      "src_b": "R28",
+      "src_c": "R18",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:ab70",
+      "src_a": "R41",
+      "src_b": "R40",
+      "src_c": "R56",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:ab90",
+      "src_a": "R37",
+      "src_b": "R36",
+      "src_c": "R16",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g0:abb0",
+      "src_a": "R33",
+      "src_b": "R32",
+      "src_c": "R19",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:a460",
+      "src_a": "R39",
+      "src_b": "R38",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:a480",
+      "src_a": "R43",
+      "src_b": "R42",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:a4a0",
+      "src_a": "R47",
+      "src_b": "R46",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:a4c0",
+      "src_a": "R51",
+      "src_b": "R50",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:a500",
+      "src_a": "R55",
+      "src_b": "R54",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:a580",
+      "src_a": "R63",
+      "src_b": "R62",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:a5a0",
+      "src_a": "R59",
+      "src_b": "R58",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:a5c0",
+      "src_a": "R7",
+      "src_b": "R6",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:a600",
+      "src_a": "R11",
+      "src_b": "R10",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:a6f0",
+      "src_a": "R95",
+      "src_b": "R94",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:a730",
+      "src_a": "R37",
+      "src_b": "R36",
+      "src_c": "R101",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:a770",
+      "src_a": "R41",
+      "src_b": "R40",
+      "src_c": "R100",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:a7b0",
+      "src_a": "R49",
+      "src_b": "R48",
+      "src_c": "R102",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:a7f0",
+      "src_a": "R19",
+      "src_b": "R18",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:a870",
+      "src_a": "R57",
+      "src_b": "R56",
+      "src_c": "R59",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:a8e0",
+      "src_a": "R15",
+      "src_b": "R14",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:a900",
+      "src_a": "R17",
+      "src_b": "R16",
+      "src_c": "R6",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:a930",
+      "src_a": "R27",
+      "src_b": "R26",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:a960",
+      "src_a": "R23",
+      "src_b": "R22",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:aa40",
+      "src_a": "R31",
+      "src_b": "R30",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:aa60",
+      "src_a": "R35",
+      "src_b": "R34",
+      "src_c": "RZ",
+      "C_register": false,
+      "C_distinct": false
+    },
+    {
+      "node": "g1:aa80",
+      "src_a": "R65",
+      "src_b": "R64",
+      "src_c": "R94",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:aaa0",
+      "src_a": "R77",
+      "src_b": "R76",
+      "src_c": "R63",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:aac0",
+      "src_a": "R25",
+      "src_b": "R24",
+      "src_c": "R17",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:aae0",
+      "src_a": "R91",
+      "src_b": "R90",
+      "src_c": "R68",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:ab00",
+      "src_a": "R39",
+      "src_b": "R38",
+      "src_c": "R98",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:ab20",
+      "src_a": "R43",
+      "src_b": "R42",
+      "src_c": "R62",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:ab40",
+      "src_a": "R97",
+      "src_b": "R96",
+      "src_c": "R58",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:ab60",
+      "src_a": "R29",
+      "src_b": "R28",
+      "src_c": "R18",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:ab70",
+      "src_a": "R41",
+      "src_b": "R40",
+      "src_c": "R56",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:ab90",
+      "src_a": "R37",
+      "src_b": "R36",
+      "src_c": "R16",
+      "C_register": true,
+      "C_distinct": true
+    },
+    {
+      "node": "g1:abb0",
+      "src_a": "R33",
+      "src_b": "R32",
+      "src_c": "R19",
+      "C_register": true,
+      "C_distinct": true
+    }
+  ],
+  "performance_configs": 216,
+  "performance_launches_including_warmup": 4320,
+  "timing_samples_per_config": 10,
+  "raw_timing_distribution": "Only per-config min/median and group minima printed by this probe; individual 10 samples not exported",
+  "telemetry_files_checked": [
+    "fp8_conversion_counter_smoke_try0.telemetry.jsonl",
+    "fp8_conversion_nop_smoke_try0.telemetry.jsonl",
+    "fp8_overlap_c_register_try0.telemetry.jsonl",
+    "fp8_overlap_normal_try0.telemetry.jsonl",
+    "fp8_overlap_try0.telemetry.jsonl",
+    "fp8_overlap_try1.telemetry.jsonl",
+    "ncu_fp8_conversion_counter_n16_e0_try0.telemetry.jsonl",
+    "ncu_fp8_conversion_counter_n16_e1_try0.telemetry.jsonl",
+    "ncu_fp8_conversion_counter_n64_e0_try0.telemetry.jsonl",
+    "ncu_fp8_conversion_counter_n64_e1_try0.telemetry.jsonl",
+    "ncu_fp8_conversion_nop_n16_try0.telemetry.jsonl",
+    "ncu_fp8_conversion_nop_n64_try0.telemetry.jsonl",
+    "ncu_fp8_overlap_cvt_n128_try0.telemetry.jsonl",
+    "ncu_fp8_overlap_cvt_n512_try0.telemetry.jsonl",
+    "ncu_fp8_overlap_normal_cvt_n128_try0.telemetry.jsonl",
+    "ncu_fp8_overlap_normal_cvt_n512_try0.telemetry.jsonl"
+  ],
+  "full_fa_timing_used": false,
+  "model_change": "No universal C-source penalty/shared-pipe reservation accepted; current full-FA bound remains786",
+  "limits": [
+    "ALU pipeline attribution does not identify register-bank or operand-collector hardware",
+    "Normal-vs-tiny initial comparison changes both C operand and values; same-value C operand control is the causal test",
+    "Probe C register aliases B source; all 32 nonzero native C operands are distinct from A/B",
+    "128 NOP sites and loop/clock overhead remain in probe; its measured slope is not a FA per-tile parameter"
+  ]
+}

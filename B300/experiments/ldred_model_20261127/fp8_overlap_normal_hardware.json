@@ -1,0 +1,44 @@
+{
+  "status": "TWO PROFILES PASS; count analysis pending",
+  "records": [
+    {
+      "iterations": 128,
+      "launch_skip": 0,
+      "prefix": "ncu_fp8_overlap_normal_cvt_n128_try0",
+      "counters": {
+        "smsp__inst_executed_pipe_alu.sum": 65648.0,
+        "smsp__inst_executed_pipe_fma.sum": 104.0,
+        "smsp__inst_executed_pipe_fmaheavy.sum": 104.0,
+        "smsp__inst_executed_pipe_fmalite.sum": 0.0,
+        "smsp__inst_executed_pipe_xu.sum": 0.0,
+        "smsp__inst_executed_pipe_uniform.sum": 1032.0,
+        "smsp__inst_executed_pipe_alu.avg.peak_sustained": 0.5,
+        "smsp__inst_executed.sum": 133316.0
+      },
+      "expected_target_warp_instructions": 65536,
+      "golden_configurations": 54
+    },
+    {
+      "iterations": 512,
+      "launch_skip": 20,
+      "prefix": "ncu_fp8_overlap_normal_cvt_n512_try0",
+      "counters": {
+        "smsp__inst_executed_pipe_alu.sum": 262256.0,
+        "smsp__inst_executed_pipe_fma.sum": 104.0,
+        "smsp__inst_executed_pipe_fmaheavy.sum": 104.0,
+        "smsp__inst_executed_pipe_fmalite.sum": 0.0,
+        "smsp__inst_executed_pipe_xu.sum": 0.0,
+        "smsp__inst_executed_pipe_uniform.sum": 4104.0,
+        "smsp__inst_executed_pipe_alu.avg.peak_sustained": 0.5,
+        "smsp__inst_executed.sum": 531140.0
+      },
+      "expected_target_warp_instructions": 262144,
+      "golden_configurations": 54
+    }
+  ],
+  "driver_sha256": "6787868247648c263fdb993bba48a98e56fb4534696be96c62fd54112a757a2c",
+  "cubin_sha256": "c002929a0c702e03e0090bf7bbc0aa8adb7486c8a9a6d92089e199d493f41513",
+  "hardware_counter_only": true,
+  "SourceCounters_used": false,
+  "timing_used": false
+}

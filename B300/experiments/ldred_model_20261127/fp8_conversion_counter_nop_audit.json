@@ -1,0 +1,782 @@
+{
+  "status": "STATIC PASS; runtime checks pending",
+  "original_sha256": "3fb389007aa190e66d9431596c6a74a75af499361be73ec6f21e6d868a1cbf89",
+  "nop_sha256": "7642cade9a0f053b32d0d5abb55969134e5ee7677da382202d7f34bf539e9fec",
+  "changes": [
+    {
+      "pc": "0x240",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R23, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x250",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R21, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x260",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R25, R20, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x270",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R19, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x2b0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R16, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x310",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R14, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x340",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R24, R15, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x360",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R17, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x3a0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x3c0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x3e0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x410",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x4c0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R15, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x4d0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x500",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R17, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x520",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x5a0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x5c0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x620",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R18, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x660",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x680",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R15, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x6a0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x6f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x770",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x790",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x7f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R17, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x810",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R18, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x860",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x880",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R15, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x8a0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x8f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x970",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x990",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x9f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R17, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xa10",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R18, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xa60",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xa80",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R15, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xaa0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xaf0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xb70",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xb90",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xbf0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R17, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xc10",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R18, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xc60",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xc80",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R15, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xca0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xcf0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xd70",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xd90",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xdf0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R17, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xe10",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R18, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xe60",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xe80",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R15, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xea0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xef0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xf70",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xf90",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0xff0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R17, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1010",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R18, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1060",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1080",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R15, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x10a0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x10f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1170",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1190",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x11f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R17, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1210",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R18, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1260",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1280",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R15, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x12a0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x12f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1370",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1390",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x13f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R17, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1410",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R18, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1460",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1480",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R15, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x14a0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x14f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1570",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1590",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x15f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R17, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1610",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R18, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1660",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1680",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R15, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x16a0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x16f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1770",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1790",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x17f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R17, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1810",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R18, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1860",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1880",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R15, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x18a0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x18f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1970",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1990",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x19f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R17, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1a10",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R18, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1a60",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1a80",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R15, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1aa0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1af0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1b70",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1b90",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1bf0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R17, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1c10",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R18, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1c60",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1c80",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R15, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1ca0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1cf0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1d70",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1da0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1dc0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R17, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1e30",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R18, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1e60",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1ea0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R15, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1eb0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1ee0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1f70",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R17, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1f90",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R13, R0, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1fb0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R19, R4, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x1fe0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R22, R21, R6, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x2070",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R18, R5, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x2080",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R21, R12, R7, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x20e0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R15, R8, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x20f0",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R23, R20, R9, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    },
+    {
+      "pc": "0x2100",
+      "before": "@P0 F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R17, R10, RZ",
+      "after": "NOP",
+      "scheduling_bits_unchanged": true
+    }
+  ],
+  "only_target_instruction_words_changed": true,
+  "all_scheduling_bits_unchanged": true,
+  "no_code_motion": true,
+  "no_ptx_fallback": true,
+  "enabled_zero_expected": "Identical full output to conversion-predicated-off arm",
+  "enabled_one_expected": "Intentional missing-conversion control must fail host golden",
+  "timing_used": false
+}

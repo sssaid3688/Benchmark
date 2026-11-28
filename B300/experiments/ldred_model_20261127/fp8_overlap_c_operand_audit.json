@@ -1,0 +1,2317 @@
+{
+  "status": "STATIC PASS: exactly one C-source byte per F2FP, all other native words/PCs identical",
+  "changes": [
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xb20",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xb40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xb50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xb70",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xb80",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xb90",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xba0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xbb0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xc40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xc50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xc60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xc70",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xc80",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xc90",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xca0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xcb0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xd40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xd50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xd60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xd70",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xd80",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xd90",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xda0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xdb0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xe40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xe50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xe60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xe70",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xe80",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xe90",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xea0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xeb0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xf40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xf50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xf60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xf70",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xf80",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xf90",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xfa0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0xfb0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1040",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1050",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1060",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1070",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1080",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1090",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x10a0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x10b0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1140",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1150",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1160",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1170",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1180",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1190",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x11a0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x11b0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1240",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1250",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1260",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1270",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1280",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1290",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x12a0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x12b0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1340",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1350",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1360",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1370",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1380",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1390",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x13a0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x13b0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1440",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1450",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1460",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1470",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1480",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1490",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x14a0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x14b0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1540",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1550",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1560",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1570",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1580",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1590",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x15a0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x15b0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1640",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1650",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1660",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1670",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1680",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1690",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x16a0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x16b0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1740",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1750",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1760",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1770",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1780",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1790",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x17a0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x17b0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1840",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1850",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1860",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1870",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1880",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1890",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x18a0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x18b0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1940",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1950",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1960",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1970",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1980",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1990",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x19a0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x19b0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1a40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R20, R20, R21, R21"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1a50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1a60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1a70",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1a80",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1a90",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1aa0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff",
+      "pc": "0x1ab0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xae0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xb00",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xb10",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xb30",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xb40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xb50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xb60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xb70",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xc00",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xc10",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xc20",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xc30",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xc40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xc50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xc60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xc70",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xd00",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xd10",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xd20",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xd30",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xd40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xd50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xd60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xd70",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xe00",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xe10",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xe20",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xe30",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xe40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xe50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xe60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xe70",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xf00",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xf10",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xf20",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xf30",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xf40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xf50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xf60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0xf70",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1000",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1010",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1020",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1030",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1040",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1050",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1060",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1070",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1100",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1110",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1120",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1130",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1140",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1150",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1160",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1170",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1200",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1210",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1220",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1230",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1240",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1250",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1260",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1270",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1300",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1310",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1320",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1330",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1340",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1350",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1360",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1370",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1400",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1410",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1420",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1430",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1440",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1450",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1460",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1470",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1500",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1510",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1520",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1530",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1540",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1550",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1560",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1570",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1600",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1610",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1620",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1630",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1640",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1650",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1660",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1670",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1700",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1710",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1720",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1730",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1740",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1750",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1760",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1770",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1800",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1810",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1820",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1830",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1840",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1850",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1860",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1870",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1900",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1910",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1920",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1930",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1940",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1950",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1960",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1970",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1a00",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1a10",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1a20",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1a30",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1a40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1a50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1a60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff",
+      "pc": "0x1a70",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R2, R2, R3, R3"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x6d0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x6f0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x700",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x720",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x730",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x740",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x750",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x760",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x7f0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x800",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x810",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x820",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x830",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x840",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x850",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x860",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x8f0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x900",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x910",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x920",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x930",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x940",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x950",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x960",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x9f0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xa00",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xa10",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xa20",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xa30",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xa40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xa50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xa60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xaf0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xb00",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xb10",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xb20",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xb30",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xb40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xb50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xb60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xbf0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xc00",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xc10",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xc20",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xc30",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xc40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xc50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xc60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xcf0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xd00",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xd10",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xd20",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xd30",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xd40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xd50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xd60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xdf0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xe00",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xe10",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xe20",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xe30",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xe40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xe50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xe60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xef0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xf00",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xf10",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xf20",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xf30",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xf40",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xf50",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xf60",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0xff0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1000",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1010",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1020",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1030",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1040",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1050",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1060",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x10f0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1100",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1110",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1120",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1130",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1140",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1150",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1160",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x11f0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1200",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1210",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1220",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1230",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1240",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1250",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1260",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x12f0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1300",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1310",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1320",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1330",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1340",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1350",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1360",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x13f0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1400",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1410",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1420",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1430",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1440",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1450",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1460",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x14f0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1500",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1510",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1520",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1530",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1540",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1550",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1560",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x15f0",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R18, R18, R19, R19"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1600",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R16, R16, R17, R17"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1610",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R14, R14, R15, R15"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1620",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R12, R12, R13, R13"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1630",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R10, R10, R11, R11"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1640",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R8, R8, R9, R9"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1650",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R6, R6, R7, R7"
+    },
+    {
+      "kernel": "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff",
+      "pc": "0x1660",
+      "before": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, RZ",
+      "after": "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C R4, R4, R5, R5"
+    }
+  ],
+  "common_driver_sha256": "fbe4a5b8595e0b43231863d8aee894b5bd47a120f875351521eb688ce8a981c6",
+  "rz_cubin_sha256": "e5696a2ca32aaaade77289b9c255ec50f554467be50b1eadeb8bf86785971ccc",
+  "register_cubin_sha256": "c002929a0c702e03e0090bf7bbc0aa8adb7486c8a9a6d92089e199d493f41513",
+  "resource_usage_identical": true,
+  "all_native_control_words_identical_except_operand_byte": true,
+  "common_input": "Original driver: CVT group y=j+2, low16=0. RZ and register C contribute identical zero upper output half.",
+  "inference": "Isolate source-register operand cost, not normal versus subnormal value cost",
+  "timing_status": "See fp8_resource_audit.json for the separately validated runtime result"
+}
