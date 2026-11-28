@@ -12,6 +12,8 @@
 
 最新等待参与线程复核：同二进制的 80 组配置全部通过黄金输出、barrier phase 和 active-mask 检查。整 warp 等待消除了单 lane 模式下四次通知对应的较大流尾时差；长流服务仍约 512 cycles/对，未新增每 tile 延迟参数。另将独立 EX2 14-cycle 结果延迟加入 32 条无条件 scoreboard 边，循环界仍为 772、softmax phase 下界仍为 779，整体仍为 786。详见 `WAIT_PARTICIPATION_AND_EX2.md`。
 
+新增 loader 依赖复核：126 个独立配置全部通过，链长和循环次数的留出点验证了小工作集普通 `LDL.64` 的 30-cycle 条件结果参数。加入原生 loader 后，这些等待被已有间隔覆盖，内部循环界为 1033 cycles/四 KV，即 258.25 cycles/KV，未超过 786。TMA 完成及 slot 反馈仍未全部建模，不能据此排除完整 loader 瓶颈。详见 `LOADER_LOCAL_MEMORY.md`。
+
 ## 1. 统计单位与适用代码
 
 参考 FAG 文档的“指令工作量除以资源吞吐”方法，再加入循环依赖。FAG 原文提取在 `reference_extract/BenchMark性能分析报告_二阶段.txt` 第 604 行起。旧 FA 文档从性能反推的 1428 cycles **没有作为参数使用**。

@@ -1,0 +1,6 @@
+{
+  "status": "Rejected before any GPU execution",
+  "reason": "ptxas narrowed most u64 loads to LDL u32 because intermediate upper words were dead; cache modifiers not visible on those LDL instructions",
+  "archive_sha256": "18b48e2ff1a5cbdfe727f9f57d76439acdbb318ed3d1aa863a198d2978c8f6df",
+  "archive": "local_load_static_rejected.tar.gz"
+}

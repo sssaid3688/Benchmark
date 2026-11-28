@@ -1,0 +1,5281 @@
+{
+  "status": "Conditional intrinsic-loader bound only; not a complete loader/pipeline model",
+  "kv_unroll": 4,
+  "baseline": {
+    "cycles": 1033.0,
+    "exact": "1033",
+    "instructions": 348,
+    "encoded_issue_sum": 564,
+    "added_edges": [
+      {
+        "src": "0xe360",
+        "dst": "0xe370",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xe360",
+        "dst": "0xe3f0",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xe6f0",
+        "dst": "0xe730",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xe6f0",
+        "dst": "0xe740",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xe9f0",
+        "dst": "0xea00",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xe9f0",
+        "dst": "0xea60",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xed30",
+        "dst": "0xed40",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xef70",
+        "dst": "0xef80",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xf220",
+        "dst": "0xf230",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xf460",
+        "dst": "0xf470",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xf6b0",
+        "dst": "0xf6c0",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      }
+    ],
+    "certificate": [
+      {
+        "src": "0xe340",
+        "dst": "0xe350",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe350",
+        "dst": "0xe360",
+        "lag": 0,
+        "cycles": 8,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe360",
+        "dst": "0xe370",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xe370",
+        "dst": "0xe380",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe380",
+        "dst": "0xe390",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe390",
+        "dst": "0xe3a0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe3a0",
+        "dst": "0xe3b0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe3b0",
+        "dst": "0xe3c0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe3c0",
+        "dst": "0xe3d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe3d0",
+        "dst": "0xe3e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe3e0",
+        "dst": "0xe3f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe3f0",
+        "dst": "0xe400",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe400",
+        "dst": "0xe410",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe410",
+        "dst": "0xe420",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe420",
+        "dst": "0xe430",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe430",
+        "dst": "0xe440",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe440",
+        "dst": "0xe450",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe450",
+        "dst": "0xe460",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe460",
+        "dst": "0xe470",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe470",
+        "dst": "0xe480",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe480",
+        "dst": "0xe490",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe490",
+        "dst": "0xe4a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe4a0",
+        "dst": "0xe4b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe4b0",
+        "dst": "0xe4c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe4c0",
+        "dst": "0xe4d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe4d0",
+        "dst": "0xe4e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe4e0",
+        "dst": "0xe4f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe4f0",
+        "dst": "0xe500",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe500",
+        "dst": "0xe510",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe510",
+        "dst": "0xe520",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe520",
+        "dst": "0xe530",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe530",
+        "dst": "0xe540",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe540",
+        "dst": "0xe550",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe550",
+        "dst": "0xe560",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe560",
+        "dst": "0xe570",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe570",
+        "dst": "0xe580",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe580",
+        "dst": "0xe590",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe590",
+        "dst": "0xe5a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe5a0",
+        "dst": "0xe5b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe5b0",
+        "dst": "0xe5c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe5c0",
+        "dst": "0xe5d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe5d0",
+        "dst": "0xe5e0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe5e0",
+        "dst": "0xe5f0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe5f0",
+        "dst": "0xe600",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe600",
+        "dst": "0xe610",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe610",
+        "dst": "0xe620",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe620",
+        "dst": "0xe630",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe630",
+        "dst": "0xe640",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe640",
+        "dst": "0xe650",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe650",
+        "dst": "0xe660",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe660",
+        "dst": "0xe670",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe670",
+        "dst": "0xe680",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe680",
+        "dst": "0xe690",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe690",
+        "dst": "0xe6a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe6a0",
+        "dst": "0xe6b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe6b0",
+        "dst": "0xe6c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe6c0",
+        "dst": "0xe6d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe6d0",
+        "dst": "0xe6e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe6e0",
+        "dst": "0xe6f0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe6f0",
+        "dst": "0xe730",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xe730",
+        "dst": "0xe740",
+        "lag": 0,
+        "cycles": 14,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe740",
+        "dst": "0xe750",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe750",
+        "dst": "0xe760",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe760",
+        "dst": "0xe770",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe770",
+        "dst": "0xe780",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe780",
+        "dst": "0xe790",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe790",
+        "dst": "0xe7a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe7a0",
+        "dst": "0xe7b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe7b0",
+        "dst": "0xe7c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe7c0",
+        "dst": "0xe7d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe7d0",
+        "dst": "0xe7e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe7e0",
+        "dst": "0xe7f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe7f0",
+        "dst": "0xe800",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe800",
+        "dst": "0xe810",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe810",
+        "dst": "0xe820",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe820",
+        "dst": "0xe830",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe830",
+        "dst": "0xe840",
+        "lag": 0,
+        "cycles": 3,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe840",
+        "dst": "0xe850",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe850",
+        "dst": "0xe860",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe860",
+        "dst": "0xe870",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe870",
+        "dst": "0xe880",
+        "lag": 0,
+        "cycles": 3,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe880",
+        "dst": "0xe890",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe890",
+        "dst": "0xe8a0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe8a0",
+        "dst": "0xe8b0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe8b0",
+        "dst": "0xe8c0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe8c0",
+        "dst": "0xe8d0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe8d0",
+        "dst": "0xe8e0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe8e0",
+        "dst": "0xe8f0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe8f0",
+        "dst": "0xe900",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe900",
+        "dst": "0xe910",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe910",
+        "dst": "0xe920",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe920",
+        "dst": "0xe930",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe930",
+        "dst": "0xe940",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe940",
+        "dst": "0xe950",
+        "lag": 0,
+        "cycles": 7,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe950",
+        "dst": "0xe960",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe960",
+        "dst": "0xe970",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe970",
+        "dst": "0xe980",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe980",
+        "dst": "0xe990",
+        "lag": 0,
+        "cycles": 3,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe990",
+        "dst": "0xe9a0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe9a0",
+        "dst": "0xe9b0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe9b0",
+        "dst": "0xe9c0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe9c0",
+        "dst": "0xe9d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe9d0",
+        "dst": "0xe9e0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe9e0",
+        "dst": "0xe9f0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe9f0",
+        "dst": "0xea00",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xea00",
+        "dst": "0xea10",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea10",
+        "dst": "0xea20",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea20",
+        "dst": "0xea30",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea30",
+        "dst": "0xea40",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea40",
+        "dst": "0xea50",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea50",
+        "dst": "0xea60",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea60",
+        "dst": "0xea70",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea70",
+        "dst": "0xea80",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea80",
+        "dst": "0xea90",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea90",
+        "dst": "0xeaa0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeaa0",
+        "dst": "0xeab0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeab0",
+        "dst": "0xeac0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeac0",
+        "dst": "0xead0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xead0",
+        "dst": "0xeae0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeae0",
+        "dst": "0xeaf0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeaf0",
+        "dst": "0xeb00",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb00",
+        "dst": "0xeb10",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb10",
+        "dst": "0xeb20",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb20",
+        "dst": "0xeb30",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb30",
+        "dst": "0xeb40",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb40",
+        "dst": "0xeb50",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb50",
+        "dst": "0xeb60",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb60",
+        "dst": "0xeb70",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb70",
+        "dst": "0xeb80",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb80",
+        "dst": "0xeb90",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb90",
+        "dst": "0xeba0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeba0",
+        "dst": "0xebb0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xebb0",
+        "dst": "0xebc0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xebc0",
+        "dst": "0xebd0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xebd0",
+        "dst": "0xebe0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xebe0",
+        "dst": "0xebf0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xebf0",
+        "dst": "0xec00",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec00",
+        "dst": "0xec10",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec10",
+        "dst": "0xec20",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec20",
+        "dst": "0xec30",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec30",
+        "dst": "0xec40",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec40",
+        "dst": "0xec50",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec50",
+        "dst": "0xec60",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec60",
+        "dst": "0xec70",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec70",
+        "dst": "0xec80",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec80",
+        "dst": "0xec90",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec90",
+        "dst": "0xeca0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeca0",
+        "dst": "0xecb0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xecb0",
+        "dst": "0xecc0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xecc0",
+        "dst": "0xecd0",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xecd0",
+        "dst": "0xece0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xece0",
+        "dst": "0xecf0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xecf0",
+        "dst": "0xed00",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed00",
+        "dst": "0xed10",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed10",
+        "dst": "0xed20",
+        "lag": 0,
+        "cycles": 11,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed20",
+        "dst": "0xed30",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed30",
+        "dst": "0xed40",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xed40",
+        "dst": "0xed50",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed50",
+        "dst": "0xed60",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed60",
+        "dst": "0xed70",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed70",
+        "dst": "0xed80",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed80",
+        "dst": "0xed90",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed90",
+        "dst": "0xeda0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeda0",
+        "dst": "0xedb0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xedb0",
+        "dst": "0xedc0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xedc0",
+        "dst": "0xedd0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xedd0",
+        "dst": "0xede0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xede0",
+        "dst": "0xedf0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xedf0",
+        "dst": "0xee00",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee00",
+        "dst": "0xee10",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee10",
+        "dst": "0xee20",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee20",
+        "dst": "0xee30",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee30",
+        "dst": "0xee40",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee40",
+        "dst": "0xee50",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee50",
+        "dst": "0xee60",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee60",
+        "dst": "0xee70",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee70",
+        "dst": "0xee80",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee80",
+        "dst": "0xee90",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee90",
+        "dst": "0xeea0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeea0",
+        "dst": "0xeeb0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeeb0",
+        "dst": "0xeec0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeec0",
+        "dst": "0xeed0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeed0",
+        "dst": "0xeee0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeee0",
+        "dst": "0xeef0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeef0",
+        "dst": "0xef00",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef00",
+        "dst": "0xef10",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef10",
+        "dst": "0xef20",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef20",
+        "dst": "0xef30",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef30",
+        "dst": "0xef40",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef40",
+        "dst": "0xef50",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef50",
+        "dst": "0xef60",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef60",
+        "dst": "0xef70",
+        "lag": 0,
+        "cycles": 8,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef70",
+        "dst": "0xef80",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xef80",
+        "dst": "0xef90",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef90",
+        "dst": "0xefa0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xefa0",
+        "dst": "0xefb0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xefb0",
+        "dst": "0xefc0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xefc0",
+        "dst": "0xefd0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xefd0",
+        "dst": "0xefe0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xefe0",
+        "dst": "0xeff0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeff0",
+        "dst": "0xf000",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf000",
+        "dst": "0xf010",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf010",
+        "dst": "0xf020",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf020",
+        "dst": "0xf030",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf030",
+        "dst": "0xf040",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf040",
+        "dst": "0xf050",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf050",
+        "dst": "0xf060",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf060",
+        "dst": "0xf070",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf070",
+        "dst": "0xf080",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf080",
+        "dst": "0xf090",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf090",
+        "dst": "0xf0a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf0a0",
+        "dst": "0xf0b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf0b0",
+        "dst": "0xf0c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf0c0",
+        "dst": "0xf0d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf0d0",
+        "dst": "0xf0e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf0e0",
+        "dst": "0xf0f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf0f0",
+        "dst": "0xf100",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf100",
+        "dst": "0xf110",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf110",
+        "dst": "0xf120",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf120",
+        "dst": "0xf130",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf130",
+        "dst": "0xf140",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf140",
+        "dst": "0xf150",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf150",
+        "dst": "0xf160",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf160",
+        "dst": "0xf170",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf170",
+        "dst": "0xf180",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf180",
+        "dst": "0xf190",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf190",
+        "dst": "0xf1a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf1a0",
+        "dst": "0xf1b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf1b0",
+        "dst": "0xf1c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf1c0",
+        "dst": "0xf1d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf1d0",
+        "dst": "0xf1e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf1e0",
+        "dst": "0xf1f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf1f0",
+        "dst": "0xf200",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf200",
+        "dst": "0xf210",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf210",
+        "dst": "0xf220",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf220",
+        "dst": "0xf230",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xf230",
+        "dst": "0xf240",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf240",
+        "dst": "0xf250",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf250",
+        "dst": "0xf260",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf260",
+        "dst": "0xf270",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf270",
+        "dst": "0xf280",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf280",
+        "dst": "0xf290",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf290",
+        "dst": "0xf2a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf2a0",
+        "dst": "0xf2b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf2b0",
+        "dst": "0xf2c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf2c0",
+        "dst": "0xf2d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf2d0",
+        "dst": "0xf2e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf2e0",
+        "dst": "0xf2f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf2f0",
+        "dst": "0xf300",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf300",
+        "dst": "0xf310",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf310",
+        "dst": "0xf320",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf320",
+        "dst": "0xf330",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf330",
+        "dst": "0xf340",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf340",
+        "dst": "0xf350",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf350",
+        "dst": "0xf360",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf360",
+        "dst": "0xf370",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf370",
+        "dst": "0xf380",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf380",
+        "dst": "0xf390",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf390",
+        "dst": "0xf3a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf3a0",
+        "dst": "0xf3b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf3b0",
+        "dst": "0xf3c0",
+        "lag": 0,
+        "cycles": 6,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf3c0",
+        "dst": "0xf3d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf3d0",
+        "dst": "0xf3e0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf3e0",
+        "dst": "0xf3f0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf3f0",
+        "dst": "0xf400",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf400",
+        "dst": "0xf410",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf410",
+        "dst": "0xf420",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf420",
+        "dst": "0xf430",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf430",
+        "dst": "0xf440",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf440",
+        "dst": "0xf450",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf450",
+        "dst": "0xf460",
+        "lag": 0,
+        "cycles": 6,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf460",
+        "dst": "0xf470",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xf470",
+        "dst": "0xf480",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf480",
+        "dst": "0xf490",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf490",
+        "dst": "0xf4a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf4a0",
+        "dst": "0xf4b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf4b0",
+        "dst": "0xf4c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf4c0",
+        "dst": "0xf4d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf4d0",
+        "dst": "0xf4e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf4e0",
+        "dst": "0xf4f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf4f0",
+        "dst": "0xf500",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf500",
+        "dst": "0xf510",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf510",
+        "dst": "0xf520",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf520",
+        "dst": "0xf530",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf530",
+        "dst": "0xf540",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf540",
+        "dst": "0xf550",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf550",
+        "dst": "0xf560",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf560",
+        "dst": "0xf570",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf570",
+        "dst": "0xf580",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf580",
+        "dst": "0xf590",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf590",
+        "dst": "0xf5a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf5a0",
+        "dst": "0xf5b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf5b0",
+        "dst": "0xf5c0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf5c0",
+        "dst": "0xf5d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf5d0",
+        "dst": "0xf5e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf5e0",
+        "dst": "0xf5f0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf5f0",
+        "dst": "0xf600",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf600",
+        "dst": "0xf610",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf610",
+        "dst": "0xf620",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf620",
+        "dst": "0xf630",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf630",
+        "dst": "0xf640",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf640",
+        "dst": "0xf650",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf650",
+        "dst": "0xf660",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf660",
+        "dst": "0xf670",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf670",
+        "dst": "0xf680",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf680",
+        "dst": "0xf690",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf690",
+        "dst": "0xf6a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf6a0",
+        "dst": "0xf6b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf6b0",
+        "dst": "0xf6c0",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xf6c0",
+        "dst": "0xf6d0",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf6d0",
+        "dst": "0xf6e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf6e0",
+        "dst": "0xf6f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf6f0",
+        "dst": "0xf700",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf700",
+        "dst": "0xf710",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf710",
+        "dst": "0xf720",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf720",
+        "dst": "0xf730",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf730",
+        "dst": "0xf740",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf740",
+        "dst": "0xf750",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf750",
+        "dst": "0xf760",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf760",
+        "dst": "0xf770",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf770",
+        "dst": "0xf780",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf780",
+        "dst": "0xf790",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf790",
+        "dst": "0xf7a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf7a0",
+        "dst": "0xf7b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf7b0",
+        "dst": "0xf7c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf7c0",
+        "dst": "0xf7d0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf7d0",
+        "dst": "0xf7e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf7e0",
+        "dst": "0xf7f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf7f0",
+        "dst": "0xf800",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf800",
+        "dst": "0xf810",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf810",
+        "dst": "0xf820",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf820",
+        "dst": "0xf830",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf830",
+        "dst": "0xf840",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf840",
+        "dst": "0xf850",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf850",
+        "dst": "0xf860",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf860",
+        "dst": "0xf870",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf870",
+        "dst": "0xf880",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf880",
+        "dst": "0xf890",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf890",
+        "dst": "0xf8a0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf8a0",
+        "dst": "0xf8b0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf8b0",
+        "dst": "0xf8c0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf8c0",
+        "dst": "0xf8d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf8d0",
+        "dst": "0xf8e0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf8e0",
+        "dst": "0xf8f0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf8f0",
+        "dst": "0xe340",
+        "lag": 1,
+        "cycles": 8,
+        "reason": "encoded_issue_delay"
+      }
+    ],
+    "cycles_per_kv_tile": 258.25,
+    "parameters": {
+      "ready_check": 61,
+      "regular_ldl_result": 0,
+      "ldllu_result": 0,
+      "tma_operand_read": 0,
+      "unknown_other_delays": 0
+    }
+  },
+  "with_independent_ldl_result": {
+    "cycles": 1033.0,
+    "exact": "1033",
+    "instructions": 348,
+    "encoded_issue_sum": 564,
+    "added_edges": [
+      {
+        "src": "0xe360",
+        "dst": "0xe370",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xe360",
+        "dst": "0xe3f0",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xe3a0",
+        "dst": "0xe5d0",
+        "lag": 0,
+        "cycles": 30,
+        "reason": "wrbar:LDL.64"
+      },
+      {
+        "src": "0xe3b0",
+        "dst": "0xe600",
+        "lag": 0,
+        "cycles": 30,
+        "reason": "wrbar:LDL.64"
+      },
+      {
+        "src": "0xe6f0",
+        "dst": "0xe730",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xe6f0",
+        "dst": "0xe740",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xe740",
+        "dst": "0xe890",
+        "lag": 0,
+        "cycles": 30,
+        "reason": "wrbar:LDL.64"
+      },
+      {
+        "src": "0xe750",
+        "dst": "0xe8c0",
+        "lag": 0,
+        "cycles": 30,
+        "reason": "wrbar:LDL.64"
+      },
+      {
+        "src": "0xe9f0",
+        "dst": "0xea00",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xe9f0",
+        "dst": "0xea60",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xea10",
+        "dst": "0xec70",
+        "lag": 0,
+        "cycles": 30,
+        "reason": "wrbar:LDL.64"
+      },
+      {
+        "src": "0xed30",
+        "dst": "0xed40",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xef70",
+        "dst": "0xef80",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xf220",
+        "dst": "0xf230",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xf460",
+        "dst": "0xf470",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xf6b0",
+        "dst": "0xf6c0",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      }
+    ],
+    "certificate": [
+      {
+        "src": "0xe340",
+        "dst": "0xe350",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe350",
+        "dst": "0xe360",
+        "lag": 0,
+        "cycles": 8,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe360",
+        "dst": "0xe370",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xe370",
+        "dst": "0xe380",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe380",
+        "dst": "0xe390",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe390",
+        "dst": "0xe3a0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe3a0",
+        "dst": "0xe3b0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe3b0",
+        "dst": "0xe3c0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe3c0",
+        "dst": "0xe3d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe3d0",
+        "dst": "0xe3e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe3e0",
+        "dst": "0xe3f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe3f0",
+        "dst": "0xe400",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe400",
+        "dst": "0xe410",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe410",
+        "dst": "0xe420",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe420",
+        "dst": "0xe430",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe430",
+        "dst": "0xe440",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe440",
+        "dst": "0xe450",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe450",
+        "dst": "0xe460",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe460",
+        "dst": "0xe470",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe470",
+        "dst": "0xe480",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe480",
+        "dst": "0xe490",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe490",
+        "dst": "0xe4a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe4a0",
+        "dst": "0xe4b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe4b0",
+        "dst": "0xe4c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe4c0",
+        "dst": "0xe4d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe4d0",
+        "dst": "0xe4e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe4e0",
+        "dst": "0xe4f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe4f0",
+        "dst": "0xe500",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe500",
+        "dst": "0xe510",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe510",
+        "dst": "0xe520",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe520",
+        "dst": "0xe530",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe530",
+        "dst": "0xe540",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe540",
+        "dst": "0xe550",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe550",
+        "dst": "0xe560",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe560",
+        "dst": "0xe570",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe570",
+        "dst": "0xe580",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe580",
+        "dst": "0xe590",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe590",
+        "dst": "0xe5a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe5a0",
+        "dst": "0xe5b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe5b0",
+        "dst": "0xe5c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe5c0",
+        "dst": "0xe5d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe5d0",
+        "dst": "0xe5e0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe5e0",
+        "dst": "0xe5f0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe5f0",
+        "dst": "0xe600",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe600",
+        "dst": "0xe610",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe610",
+        "dst": "0xe620",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe620",
+        "dst": "0xe630",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe630",
+        "dst": "0xe640",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe640",
+        "dst": "0xe650",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe650",
+        "dst": "0xe660",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe660",
+        "dst": "0xe670",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe670",
+        "dst": "0xe680",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe680",
+        "dst": "0xe690",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe690",
+        "dst": "0xe6a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe6a0",
+        "dst": "0xe6b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe6b0",
+        "dst": "0xe6c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe6c0",
+        "dst": "0xe6d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe6d0",
+        "dst": "0xe6e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe6e0",
+        "dst": "0xe6f0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe6f0",
+        "dst": "0xe730",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xe730",
+        "dst": "0xe740",
+        "lag": 0,
+        "cycles": 14,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe740",
+        "dst": "0xe750",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe750",
+        "dst": "0xe760",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe760",
+        "dst": "0xe770",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe770",
+        "dst": "0xe780",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe780",
+        "dst": "0xe790",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe790",
+        "dst": "0xe7a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe7a0",
+        "dst": "0xe7b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe7b0",
+        "dst": "0xe7c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe7c0",
+        "dst": "0xe7d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe7d0",
+        "dst": "0xe7e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe7e0",
+        "dst": "0xe7f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe7f0",
+        "dst": "0xe800",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe800",
+        "dst": "0xe810",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe810",
+        "dst": "0xe820",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe820",
+        "dst": "0xe830",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe830",
+        "dst": "0xe840",
+        "lag": 0,
+        "cycles": 3,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe840",
+        "dst": "0xe850",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe850",
+        "dst": "0xe860",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe860",
+        "dst": "0xe870",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe870",
+        "dst": "0xe880",
+        "lag": 0,
+        "cycles": 3,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe880",
+        "dst": "0xe890",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe890",
+        "dst": "0xe8a0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe8a0",
+        "dst": "0xe8b0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe8b0",
+        "dst": "0xe8c0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe8c0",
+        "dst": "0xe8d0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe8d0",
+        "dst": "0xe8e0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe8e0",
+        "dst": "0xe8f0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe8f0",
+        "dst": "0xe900",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe900",
+        "dst": "0xe910",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe910",
+        "dst": "0xe920",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe920",
+        "dst": "0xe930",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe930",
+        "dst": "0xe940",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe940",
+        "dst": "0xe950",
+        "lag": 0,
+        "cycles": 7,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe950",
+        "dst": "0xe960",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe960",
+        "dst": "0xe970",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe970",
+        "dst": "0xe980",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe980",
+        "dst": "0xe990",
+        "lag": 0,
+        "cycles": 3,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe990",
+        "dst": "0xe9a0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe9a0",
+        "dst": "0xe9b0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe9b0",
+        "dst": "0xe9c0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe9c0",
+        "dst": "0xe9d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe9d0",
+        "dst": "0xe9e0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe9e0",
+        "dst": "0xe9f0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xe9f0",
+        "dst": "0xea00",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xea00",
+        "dst": "0xea10",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea10",
+        "dst": "0xea20",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea20",
+        "dst": "0xea30",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea30",
+        "dst": "0xea40",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea40",
+        "dst": "0xea50",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea50",
+        "dst": "0xea60",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea60",
+        "dst": "0xea70",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea70",
+        "dst": "0xea80",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea80",
+        "dst": "0xea90",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xea90",
+        "dst": "0xeaa0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeaa0",
+        "dst": "0xeab0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeab0",
+        "dst": "0xeac0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeac0",
+        "dst": "0xead0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xead0",
+        "dst": "0xeae0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeae0",
+        "dst": "0xeaf0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeaf0",
+        "dst": "0xeb00",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb00",
+        "dst": "0xeb10",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb10",
+        "dst": "0xeb20",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb20",
+        "dst": "0xeb30",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb30",
+        "dst": "0xeb40",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb40",
+        "dst": "0xeb50",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb50",
+        "dst": "0xeb60",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb60",
+        "dst": "0xeb70",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb70",
+        "dst": "0xeb80",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb80",
+        "dst": "0xeb90",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeb90",
+        "dst": "0xeba0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeba0",
+        "dst": "0xebb0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xebb0",
+        "dst": "0xebc0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xebc0",
+        "dst": "0xebd0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xebd0",
+        "dst": "0xebe0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xebe0",
+        "dst": "0xebf0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xebf0",
+        "dst": "0xec00",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec00",
+        "dst": "0xec10",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec10",
+        "dst": "0xec20",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec20",
+        "dst": "0xec30",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec30",
+        "dst": "0xec40",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec40",
+        "dst": "0xec50",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec50",
+        "dst": "0xec60",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec60",
+        "dst": "0xec70",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec70",
+        "dst": "0xec80",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec80",
+        "dst": "0xec90",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xec90",
+        "dst": "0xeca0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeca0",
+        "dst": "0xecb0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xecb0",
+        "dst": "0xecc0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xecc0",
+        "dst": "0xecd0",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xecd0",
+        "dst": "0xece0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xece0",
+        "dst": "0xecf0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xecf0",
+        "dst": "0xed00",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed00",
+        "dst": "0xed10",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed10",
+        "dst": "0xed20",
+        "lag": 0,
+        "cycles": 11,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed20",
+        "dst": "0xed30",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed30",
+        "dst": "0xed40",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xed40",
+        "dst": "0xed50",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed50",
+        "dst": "0xed60",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed60",
+        "dst": "0xed70",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed70",
+        "dst": "0xed80",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed80",
+        "dst": "0xed90",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xed90",
+        "dst": "0xeda0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeda0",
+        "dst": "0xedb0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xedb0",
+        "dst": "0xedc0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xedc0",
+        "dst": "0xedd0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xedd0",
+        "dst": "0xede0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xede0",
+        "dst": "0xedf0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xedf0",
+        "dst": "0xee00",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee00",
+        "dst": "0xee10",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee10",
+        "dst": "0xee20",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee20",
+        "dst": "0xee30",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee30",
+        "dst": "0xee40",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee40",
+        "dst": "0xee50",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee50",
+        "dst": "0xee60",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee60",
+        "dst": "0xee70",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee70",
+        "dst": "0xee80",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee80",
+        "dst": "0xee90",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xee90",
+        "dst": "0xeea0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeea0",
+        "dst": "0xeeb0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeeb0",
+        "dst": "0xeec0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeec0",
+        "dst": "0xeed0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeed0",
+        "dst": "0xeee0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeee0",
+        "dst": "0xeef0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeef0",
+        "dst": "0xef00",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef00",
+        "dst": "0xef10",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef10",
+        "dst": "0xef20",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef20",
+        "dst": "0xef30",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef30",
+        "dst": "0xef40",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef40",
+        "dst": "0xef50",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef50",
+        "dst": "0xef60",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef60",
+        "dst": "0xef70",
+        "lag": 0,
+        "cycles": 8,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef70",
+        "dst": "0xef80",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xef80",
+        "dst": "0xef90",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xef90",
+        "dst": "0xefa0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xefa0",
+        "dst": "0xefb0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xefb0",
+        "dst": "0xefc0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xefc0",
+        "dst": "0xefd0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xefd0",
+        "dst": "0xefe0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xefe0",
+        "dst": "0xeff0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xeff0",
+        "dst": "0xf000",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf000",
+        "dst": "0xf010",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf010",
+        "dst": "0xf020",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf020",
+        "dst": "0xf030",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf030",
+        "dst": "0xf040",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf040",
+        "dst": "0xf050",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf050",
+        "dst": "0xf060",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf060",
+        "dst": "0xf070",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf070",
+        "dst": "0xf080",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf080",
+        "dst": "0xf090",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf090",
+        "dst": "0xf0a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf0a0",
+        "dst": "0xf0b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf0b0",
+        "dst": "0xf0c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf0c0",
+        "dst": "0xf0d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf0d0",
+        "dst": "0xf0e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf0e0",
+        "dst": "0xf0f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf0f0",
+        "dst": "0xf100",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf100",
+        "dst": "0xf110",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf110",
+        "dst": "0xf120",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf120",
+        "dst": "0xf130",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf130",
+        "dst": "0xf140",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf140",
+        "dst": "0xf150",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf150",
+        "dst": "0xf160",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf160",
+        "dst": "0xf170",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf170",
+        "dst": "0xf180",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf180",
+        "dst": "0xf190",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf190",
+        "dst": "0xf1a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf1a0",
+        "dst": "0xf1b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf1b0",
+        "dst": "0xf1c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf1c0",
+        "dst": "0xf1d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf1d0",
+        "dst": "0xf1e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf1e0",
+        "dst": "0xf1f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf1f0",
+        "dst": "0xf200",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf200",
+        "dst": "0xf210",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf210",
+        "dst": "0xf220",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf220",
+        "dst": "0xf230",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xf230",
+        "dst": "0xf240",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf240",
+        "dst": "0xf250",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf250",
+        "dst": "0xf260",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf260",
+        "dst": "0xf270",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf270",
+        "dst": "0xf280",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf280",
+        "dst": "0xf290",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf290",
+        "dst": "0xf2a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf2a0",
+        "dst": "0xf2b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf2b0",
+        "dst": "0xf2c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf2c0",
+        "dst": "0xf2d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf2d0",
+        "dst": "0xf2e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf2e0",
+        "dst": "0xf2f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf2f0",
+        "dst": "0xf300",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf300",
+        "dst": "0xf310",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf310",
+        "dst": "0xf320",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf320",
+        "dst": "0xf330",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf330",
+        "dst": "0xf340",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf340",
+        "dst": "0xf350",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf350",
+        "dst": "0xf360",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf360",
+        "dst": "0xf370",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf370",
+        "dst": "0xf380",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf380",
+        "dst": "0xf390",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf390",
+        "dst": "0xf3a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf3a0",
+        "dst": "0xf3b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf3b0",
+        "dst": "0xf3c0",
+        "lag": 0,
+        "cycles": 6,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf3c0",
+        "dst": "0xf3d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf3d0",
+        "dst": "0xf3e0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf3e0",
+        "dst": "0xf3f0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf3f0",
+        "dst": "0xf400",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf400",
+        "dst": "0xf410",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf410",
+        "dst": "0xf420",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf420",
+        "dst": "0xf430",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf430",
+        "dst": "0xf440",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf440",
+        "dst": "0xf450",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf450",
+        "dst": "0xf460",
+        "lag": 0,
+        "cycles": 6,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf460",
+        "dst": "0xf470",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xf470",
+        "dst": "0xf480",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf480",
+        "dst": "0xf490",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf490",
+        "dst": "0xf4a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf4a0",
+        "dst": "0xf4b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf4b0",
+        "dst": "0xf4c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf4c0",
+        "dst": "0xf4d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf4d0",
+        "dst": "0xf4e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf4e0",
+        "dst": "0xf4f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf4f0",
+        "dst": "0xf500",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf500",
+        "dst": "0xf510",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf510",
+        "dst": "0xf520",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf520",
+        "dst": "0xf530",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf530",
+        "dst": "0xf540",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf540",
+        "dst": "0xf550",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf550",
+        "dst": "0xf560",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf560",
+        "dst": "0xf570",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf570",
+        "dst": "0xf580",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf580",
+        "dst": "0xf590",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf590",
+        "dst": "0xf5a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf5a0",
+        "dst": "0xf5b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf5b0",
+        "dst": "0xf5c0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf5c0",
+        "dst": "0xf5d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf5d0",
+        "dst": "0xf5e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf5e0",
+        "dst": "0xf5f0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf5f0",
+        "dst": "0xf600",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf600",
+        "dst": "0xf610",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf610",
+        "dst": "0xf620",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf620",
+        "dst": "0xf630",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf630",
+        "dst": "0xf640",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf640",
+        "dst": "0xf650",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf650",
+        "dst": "0xf660",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf660",
+        "dst": "0xf670",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf670",
+        "dst": "0xf680",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf680",
+        "dst": "0xf690",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf690",
+        "dst": "0xf6a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf6a0",
+        "dst": "0xf6b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf6b0",
+        "dst": "0xf6c0",
+        "lag": 0,
+        "cycles": 61,
+        "reason": "wrbar:SYNCS.PHASECHK.TRANS64.TRYWAIT"
+      },
+      {
+        "src": "0xf6c0",
+        "dst": "0xf6d0",
+        "lag": 0,
+        "cycles": 5,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf6d0",
+        "dst": "0xf6e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf6e0",
+        "dst": "0xf6f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf6f0",
+        "dst": "0xf700",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf700",
+        "dst": "0xf710",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf710",
+        "dst": "0xf720",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf720",
+        "dst": "0xf730",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf730",
+        "dst": "0xf740",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf740",
+        "dst": "0xf750",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf750",
+        "dst": "0xf760",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf760",
+        "dst": "0xf770",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf770",
+        "dst": "0xf780",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf780",
+        "dst": "0xf790",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf790",
+        "dst": "0xf7a0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf7a0",
+        "dst": "0xf7b0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf7b0",
+        "dst": "0xf7c0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf7c0",
+        "dst": "0xf7d0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf7d0",
+        "dst": "0xf7e0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf7e0",
+        "dst": "0xf7f0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf7f0",
+        "dst": "0xf800",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf800",
+        "dst": "0xf810",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf810",
+        "dst": "0xf820",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf820",
+        "dst": "0xf830",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf830",
+        "dst": "0xf840",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf840",
+        "dst": "0xf850",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf850",
+        "dst": "0xf860",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf860",
+        "dst": "0xf870",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf870",
+        "dst": "0xf880",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf880",
+        "dst": "0xf890",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf890",
+        "dst": "0xf8a0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf8a0",
+        "dst": "0xf8b0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf8b0",
+        "dst": "0xf8c0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf8c0",
+        "dst": "0xf8d0",
+        "lag": 0,
+        "cycles": 1,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf8d0",
+        "dst": "0xf8e0",
+        "lag": 0,
+        "cycles": 2,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf8e0",
+        "dst": "0xf8f0",
+        "lag": 0,
+        "cycles": 4,
+        "reason": "encoded_issue_delay"
+      },
+      {
+        "src": "0xf8f0",
+        "dst": "0xe340",
+        "lag": 1,
+        "cycles": 8,
+        "reason": "encoded_issue_delay"
+      }
+    ],
+    "cycles_per_kv_tile": 258.25,
+    "parameters": {
+      "ready_check": 61,
+      "regular_ldl_result": 30,
+      "ldllu_result": 0,
+      "tma_operand_read": 0,
+      "unknown_other_delays": 0
+    }
+  },
+  "conditional_cycles_per_kv_tile": 258.25,
+  "full_fa_timing_used": false,
+  "sensitivity_only": [
+    {
+      "HYPOTHETICAL_ldl_result": 0,
+      "HYPOTHETICAL_tma_read": 0,
+      "cycles_per_kv_tile": 258.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 0,
+      "HYPOTHETICAL_tma_read": 12,
+      "cycles_per_kv_tile": 269.0
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 0,
+      "HYPOTHETICAL_tma_read": 32,
+      "cycles_per_kv_tile": 300.0
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 0,
+      "HYPOTHETICAL_tma_read": 64,
+      "cycles_per_kv_tile": 356.0
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 0,
+      "HYPOTHETICAL_tma_read": 128,
+      "cycles_per_kv_tile": 498.0
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 0,
+      "HYPOTHETICAL_tma_read": 256,
+      "cycles_per_kv_tile": 786.0
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 30,
+      "HYPOTHETICAL_tma_read": 0,
+      "cycles_per_kv_tile": 258.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 30,
+      "HYPOTHETICAL_tma_read": 12,
+      "cycles_per_kv_tile": 269.0
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 30,
+      "HYPOTHETICAL_tma_read": 32,
+      "cycles_per_kv_tile": 300.0
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 30,
+      "HYPOTHETICAL_tma_read": 64,
+      "cycles_per_kv_tile": 356.0
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 30,
+      "HYPOTHETICAL_tma_read": 128,
+      "cycles_per_kv_tile": 498.0
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 30,
+      "HYPOTHETICAL_tma_read": 256,
+      "cycles_per_kv_tile": 786.0
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 64,
+      "HYPOTHETICAL_tma_read": 0,
+      "cycles_per_kv_tile": 276.5
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 64,
+      "HYPOTHETICAL_tma_read": 12,
+      "cycles_per_kv_tile": 287.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 64,
+      "HYPOTHETICAL_tma_read": 32,
+      "cycles_per_kv_tile": 318.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 64,
+      "HYPOTHETICAL_tma_read": 64,
+      "cycles_per_kv_tile": 374.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 64,
+      "HYPOTHETICAL_tma_read": 128,
+      "cycles_per_kv_tile": 516.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 64,
+      "HYPOTHETICAL_tma_read": 256,
+      "cycles_per_kv_tile": 804.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 128,
+      "HYPOTHETICAL_tma_read": 0,
+      "cycles_per_kv_tile": 324.5
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 128,
+      "HYPOTHETICAL_tma_read": 12,
+      "cycles_per_kv_tile": 335.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 128,
+      "HYPOTHETICAL_tma_read": 32,
+      "cycles_per_kv_tile": 366.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 128,
+      "HYPOTHETICAL_tma_read": 64,
+      "cycles_per_kv_tile": 422.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 128,
+      "HYPOTHETICAL_tma_read": 128,
+      "cycles_per_kv_tile": 564.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 128,
+      "HYPOTHETICAL_tma_read": 256,
+      "cycles_per_kv_tile": 852.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 256,
+      "HYPOTHETICAL_tma_read": 0,
+      "cycles_per_kv_tile": 420.5
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 256,
+      "HYPOTHETICAL_tma_read": 12,
+      "cycles_per_kv_tile": 431.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 256,
+      "HYPOTHETICAL_tma_read": 32,
+      "cycles_per_kv_tile": 462.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 256,
+      "HYPOTHETICAL_tma_read": 64,
+      "cycles_per_kv_tile": 518.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 256,
+      "HYPOTHETICAL_tma_read": 128,
+      "cycles_per_kv_tile": 660.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 256,
+      "HYPOTHETICAL_tma_read": 256,
+      "cycles_per_kv_tile": 948.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 512,
+      "HYPOTHETICAL_tma_read": 0,
+      "cycles_per_kv_tile": 612.5
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 512,
+      "HYPOTHETICAL_tma_read": 12,
+      "cycles_per_kv_tile": 623.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 512,
+      "HYPOTHETICAL_tma_read": 32,
+      "cycles_per_kv_tile": 654.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 512,
+      "HYPOTHETICAL_tma_read": 64,
+      "cycles_per_kv_tile": 710.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 512,
+      "HYPOTHETICAL_tma_read": 128,
+      "cycles_per_kv_tile": 852.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 512,
+      "HYPOTHETICAL_tma_read": 256,
+      "cycles_per_kv_tile": 1140.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 1024,
+      "HYPOTHETICAL_tma_read": 0,
+      "cycles_per_kv_tile": 996.5
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 1024,
+      "HYPOTHETICAL_tma_read": 12,
+      "cycles_per_kv_tile": 1007.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 1024,
+      "HYPOTHETICAL_tma_read": 32,
+      "cycles_per_kv_tile": 1038.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 1024,
+      "HYPOTHETICAL_tma_read": 64,
+      "cycles_per_kv_tile": 1094.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 1024,
+      "HYPOTHETICAL_tma_read": 128,
+      "cycles_per_kv_tile": 1236.25
+    },
+    {
+      "HYPOTHETICAL_ldl_result": 1024,
+      "HYPOTHETICAL_tma_read": 256,
+      "cycles_per_kv_tile": 1524.25
+    }
+  ],
+  "limitations": [
+    "Default LDL.64 conditional result parameter only; LDL.LU remains uncalibrated",
+    "TMA operand-read and completion, local-store reads, S2UR and cache misses remain uncalibrated",
+    "All asynchronous slots assumed already ready; no load/MMA slot feedback graph included",
+    "Earlier outstanding scoreboard setters omitted; latest-setter graph is optimistic",
+    "Predicated issue and ready-check transfer assumptions match existing native model",
+    "This small intrinsic bound does not prove loader cannot be the actual bottleneck"
+  ]
+}

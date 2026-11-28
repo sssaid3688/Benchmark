@@ -1,0 +1,43 @@
+{
+  "status": "STATIC PASS; runtime golden checks pending",
+  "executable_sha256": "9baa9729dccfe1e1627ad320a82241dc16033b2f5eed7d772ffc062d05fbc620",
+  "source_sha256": "670fe71c895d9c0f190ffa57a30c5d3d47be21d9cb122a8315e85a7aff9be1a8",
+  "no_ptx_fallback": true,
+  "width64_whole_device_kernel_matches_previous": true,
+  "kernels": [
+    {
+      "width": 128,
+      "body_start": "0x570",
+      "body_end_exclusive": "0x11b0",
+      "instructions": 196,
+      "ldl64": 128,
+      "checksum_iadd3": 64,
+      "prefix_copy": [
+        "IMAD.MOV.U32 R28, RZ, RZ, R32"
+      ],
+      "all_loads_form_one_loop_carried_address_chain": true
+    },
+    {
+      "width": 64,
+      "body_start": "0x570",
+      "body_end_exclusive": "0xba0",
+      "instructions": 99,
+      "ldl64": 64,
+      "checksum_iadd3": 32,
+      "prefix_copy": [],
+      "all_loads_form_one_loop_carried_address_chain": true
+    },
+    {
+      "width": 32,
+      "body_start": "0x570",
+      "body_end_exclusive": "0x8a0",
+      "instructions": 51,
+      "ldl64": 32,
+      "checksum_iadd3": 16,
+      "prefix_copy": [],
+      "all_loads_form_one_loop_carried_address_chain": true
+    }
+  ],
+  "audit_refinement": "Initial check expected loop-carried pointer in the same register; width128 has a verified extra copy before its first load. No failed GPU run.",
+  "limitation": "Different width instantiations use different schedules/register allocations; model all explicit instructions before interpreting slope/intercept"
+}

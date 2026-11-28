@@ -13,6 +13,8 @@
     "ex2_result_conditional_recurrence_cycles": 772.0,
     "ex2_result_phase_conditional_lower_bound": 779.0,
     "ex2_result_cycles": 14,
+    "loader_intrinsic_conditional_cycles": 258.25,
+    "loader_note": "Ready checks and small-working-set LDL.64 only; TMA/slot feedback remains incomplete",
     "branch_transfer_note": "10-cycle forward-uniform lower constraint extrapolates local measured targets; backward/P branches unchanged",
     "independent_recurrence_parameters": {
       "ready_check": 61,

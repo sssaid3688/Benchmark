@@ -1,0 +1,3648 @@
+{
+  "status": "PASS: conditional small-working-set LDL.64 dependency result = 30 cycles",
+  "result_cycles": 30,
+  "calibration_widths": [
+    32,
+    64
+  ],
+  "held_out_width": 128,
+  "width128_extra_copy_encoded_cycles": 6,
+  "width128_predicted_loop_cycles": 3857,
+  "fit_iterations": [
+    32,
+    512
+  ],
+  "held_out_iterations": [
+    128
+  ],
+  "fits": [
+    {
+      "sweep": 0,
+      "width": 32,
+      "slots": 2,
+      "loop_cycles": 971.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 0,
+      "width": 32,
+      "slots": 8,
+      "loop_cycles": 971.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 0,
+      "width": 32,
+      "slots": 16,
+      "loop_cycles": 971.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 0,
+      "width": 64,
+      "slots": 2,
+      "loop_cycles": 1931.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 0,
+      "width": 64,
+      "slots": 8,
+      "loop_cycles": 1931.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 0,
+      "width": 64,
+      "slots": 16,
+      "loop_cycles": 1931.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 0,
+      "width": 128,
+      "slots": 2,
+      "loop_cycles": 3857.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 0,
+      "width": 128,
+      "slots": 8,
+      "loop_cycles": 3857.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 0,
+      "width": 128,
+      "slots": 16,
+      "loop_cycles": 3857.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 1,
+      "width": 32,
+      "slots": 2,
+      "loop_cycles": 971.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 1,
+      "width": 32,
+      "slots": 8,
+      "loop_cycles": 971.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 1,
+      "width": 32,
+      "slots": 16,
+      "loop_cycles": 971.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 1,
+      "width": 64,
+      "slots": 2,
+      "loop_cycles": 1931.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 1,
+      "width": 64,
+      "slots": 8,
+      "loop_cycles": 1931.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 1,
+      "width": 64,
+      "slots": 16,
+      "loop_cycles": 1931.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 1,
+      "width": 128,
+      "slots": 2,
+      "loop_cycles": 3857.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 1,
+      "width": 128,
+      "slots": 8,
+      "loop_cycles": 3857.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    },
+    {
+      "sweep": 1,
+      "width": 128,
+      "slots": 16,
+      "loop_cycles": 3857.0,
+      "intercept": 101.0,
+      "held_out_128_residual": 0.0
+    }
+  ],
+  "calibrations": [
+    {
+      "sweep": 0,
+      "slots": 2,
+      "dependent_load_marginal_cycles": 30.0
+    },
+    {
+      "sweep": 0,
+      "slots": 8,
+      "dependent_load_marginal_cycles": 30.0
+    },
+    {
+      "sweep": 0,
+      "slots": 16,
+      "dependent_load_marginal_cycles": 30.0
+    },
+    {
+      "sweep": 1,
+      "slots": 2,
+      "dependent_load_marginal_cycles": 30.0
+    },
+    {
+      "sweep": 1,
+      "slots": 8,
+      "dependent_load_marginal_cycles": 30.0
+    },
+    {
+      "sweep": 1,
+      "slots": 16,
+      "dependent_load_marginal_cycles": 30.0
+    }
+  ],
+  "native_loop_graphs": {
+    "128": {
+      "graph": {
+        "cycles": 3853.0,
+        "exact": "3853",
+        "instructions": 196,
+        "encoded_issue_sum": 546,
+        "added_edges": [
+          {
+            "src": "0x580",
+            "dst": "0x590",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x590",
+            "dst": "0x5a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5a0",
+            "dst": "0x5b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5b0",
+            "dst": "0x5c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5c0",
+            "dst": "0x5d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5d0",
+            "dst": "0x5e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5e0",
+            "dst": "0x5f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5f0",
+            "dst": "0x600",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x600",
+            "dst": "0x610",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x610",
+            "dst": "0x620",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x620",
+            "dst": "0x630",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x630",
+            "dst": "0x640",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x640",
+            "dst": "0x650",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x650",
+            "dst": "0x660",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x660",
+            "dst": "0x670",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x670",
+            "dst": "0x690",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x690",
+            "dst": "0x6a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6a0",
+            "dst": "0x6c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6c0",
+            "dst": "0x6d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6d0",
+            "dst": "0x6f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6f0",
+            "dst": "0x700",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x700",
+            "dst": "0x720",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x720",
+            "dst": "0x730",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x730",
+            "dst": "0x750",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x750",
+            "dst": "0x760",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x760",
+            "dst": "0x780",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x780",
+            "dst": "0x790",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x790",
+            "dst": "0x7b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7b0",
+            "dst": "0x7c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7c0",
+            "dst": "0x7e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7e0",
+            "dst": "0x7f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7f0",
+            "dst": "0x810",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x810",
+            "dst": "0x820",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x820",
+            "dst": "0x840",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x840",
+            "dst": "0x850",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x850",
+            "dst": "0x870",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x870",
+            "dst": "0x880",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x880",
+            "dst": "0x8a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8a0",
+            "dst": "0x8b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8b0",
+            "dst": "0x8d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8d0",
+            "dst": "0x8e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8e0",
+            "dst": "0x900",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x900",
+            "dst": "0x910",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x910",
+            "dst": "0x930",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x930",
+            "dst": "0x940",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x940",
+            "dst": "0x960",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x960",
+            "dst": "0x970",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x970",
+            "dst": "0x990",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x990",
+            "dst": "0x9a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9a0",
+            "dst": "0x9c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9c0",
+            "dst": "0x9d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9d0",
+            "dst": "0x9f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9f0",
+            "dst": "0xa00",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa00",
+            "dst": "0xa20",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa20",
+            "dst": "0xa30",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa30",
+            "dst": "0xa50",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa50",
+            "dst": "0xa60",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa60",
+            "dst": "0xa80",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa80",
+            "dst": "0xa90",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa90",
+            "dst": "0xab0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xab0",
+            "dst": "0xac0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xac0",
+            "dst": "0xae0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xae0",
+            "dst": "0xaf0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xaf0",
+            "dst": "0xb10",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb10",
+            "dst": "0xb20",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb20",
+            "dst": "0xb40",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb40",
+            "dst": "0xb50",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb50",
+            "dst": "0xb70",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb70",
+            "dst": "0xb80",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb80",
+            "dst": "0xba0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xba0",
+            "dst": "0xbb0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xbb0",
+            "dst": "0xbd0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xbd0",
+            "dst": "0xbe0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xbe0",
+            "dst": "0xc00",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xc00",
+            "dst": "0xc10",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xc10",
+            "dst": "0xc30",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xc30",
+            "dst": "0xc40",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xc40",
+            "dst": "0xc60",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xc60",
+            "dst": "0xc70",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xc70",
+            "dst": "0xc90",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xc90",
+            "dst": "0xca0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xca0",
+            "dst": "0xcc0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xcc0",
+            "dst": "0xcd0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xcd0",
+            "dst": "0xcf0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xcf0",
+            "dst": "0xd00",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xd00",
+            "dst": "0xd20",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xd20",
+            "dst": "0xd30",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xd30",
+            "dst": "0xd50",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xd50",
+            "dst": "0xd60",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xd60",
+            "dst": "0xd80",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xd80",
+            "dst": "0xd90",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xd90",
+            "dst": "0xdb0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xdb0",
+            "dst": "0xdc0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xdc0",
+            "dst": "0xde0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xde0",
+            "dst": "0xdf0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xdf0",
+            "dst": "0xe10",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xe10",
+            "dst": "0xe20",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xe20",
+            "dst": "0xe40",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xe40",
+            "dst": "0xe50",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xe50",
+            "dst": "0xe70",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xe70",
+            "dst": "0xe80",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xe80",
+            "dst": "0xea0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xea0",
+            "dst": "0xeb0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xeb0",
+            "dst": "0xed0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xed0",
+            "dst": "0xee0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xee0",
+            "dst": "0xf00",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xf00",
+            "dst": "0xf10",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xf10",
+            "dst": "0xf30",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xf30",
+            "dst": "0xf40",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xf40",
+            "dst": "0xf60",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xf60",
+            "dst": "0xf70",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xf70",
+            "dst": "0xf90",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xf90",
+            "dst": "0xfa0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xfa0",
+            "dst": "0xfc0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xfc0",
+            "dst": "0xfd0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xfd0",
+            "dst": "0xff0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xff0",
+            "dst": "0x1000",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1000",
+            "dst": "0x1020",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1020",
+            "dst": "0x1030",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1030",
+            "dst": "0x1050",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1050",
+            "dst": "0x1060",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1060",
+            "dst": "0x1080",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1080",
+            "dst": "0x1090",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1090",
+            "dst": "0x10b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x10b0",
+            "dst": "0x10c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x10c0",
+            "dst": "0x10e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x10e0",
+            "dst": "0x1140",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1140",
+            "dst": "0x1190",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          }
+        ],
+        "certificate": [
+          {
+            "src": "0x570",
+            "dst": "0x580",
+            "lag": 0,
+            "cycles": 6,
+            "reason": "encoded_issue_delay"
+          },
+          {
+            "src": "0x580",
+            "dst": "0x590",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x590",
+            "dst": "0x5a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5a0",
+            "dst": "0x5b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5b0",
+            "dst": "0x5c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5c0",
+            "dst": "0x5d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5d0",
+            "dst": "0x5e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5e0",
+            "dst": "0x5f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5f0",
+            "dst": "0x600",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x600",
+            "dst": "0x610",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x610",
+            "dst": "0x620",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x620",
+            "dst": "0x630",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x630",
+            "dst": "0x640",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x640",
+            "dst": "0x650",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x650",
+            "dst": "0x660",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x660",
+            "dst": "0x670",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x670",
+            "dst": "0x690",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x690",
+            "dst": "0x6a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6a0",
+            "dst": "0x6c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6c0",
+            "dst": "0x6d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6d0",
+            "dst": "0x6f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6f0",
+            "dst": "0x700",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x700",
+            "dst": "0x720",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x720",
+            "dst": "0x730",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x730",
+            "dst": "0x750",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x750",
+            "dst": "0x760",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x760",
+            "dst": "0x780",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x780",
+            "dst": "0x790",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x790",
+            "dst": "0x7b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7b0",
+            "dst": "0x7c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7c0",
+            "dst": "0x7e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7e0",
+            "dst": "0x7f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7f0",
+            "dst": "0x810",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x810",
+            "dst": "0x820",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x820",
+            "dst": "0x840",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x840",
+            "dst": "0x850",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x850",
+            "dst": "0x870",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x870",
+            "dst": "0x880",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x880",
+            "dst": "0x8a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8a0",
+            "dst": "0x8b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8b0",
+            "dst": "0x8d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8d0",
+            "dst": "0x8e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8e0",
+            "dst": "0x900",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x900",
+            "dst": "0x910",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x910",
+            "dst": "0x930",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x930",
+            "dst": "0x940",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x940",
+            "dst": "0x960",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x960",
+            "dst": "0x970",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x970",
+            "dst": "0x990",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x990",
+            "dst": "0x9a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9a0",
+            "dst": "0x9c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9c0",
+            "dst": "0x9d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9d0",
+            "dst": "0x9f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9f0",
+            "dst": "0xa00",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa00",
+            "dst": "0xa20",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa20",
+            "dst": "0xa30",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa30",
+            "dst": "0xa50",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa50",
+            "dst": "0xa60",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa60",
+            "dst": "0xa80",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa80",
+            "dst": "0xa90",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa90",
+            "dst": "0xab0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xab0",
+            "dst": "0xac0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xac0",
+            "dst": "0xae0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xae0",
+            "dst": "0xaf0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xaf0",
+            "dst": "0xb10",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb10",
+            "dst": "0xb20",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb20",
+            "dst": "0xb40",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb40",
+            "dst": "0xb50",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb50",
+            "dst": "0xb70",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb70",
+            "dst": "0xb80",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb80",
+            "dst": "0xba0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xba0",
+            "dst": "0xbb0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xbb0",
+            "dst": "0xbd0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xbd0",
+            "dst": "0xbe0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xbe0",
+            "dst": "0xc00",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xc00",
+            "dst": "0xc10",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xc10",
+            "dst": "0xc30",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xc30",
+            "dst": "0xc40",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xc40",
+            "dst": "0xc60",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xc60",
+            "dst": "0xc70",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xc70",
+            "dst": "0xc90",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xc90",
+            "dst": "0xca0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xca0",
+            "dst": "0xcc0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xcc0",
+            "dst": "0xcd0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xcd0",
+            "dst": "0xcf0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xcf0",
+            "dst": "0xd00",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xd00",
+            "dst": "0xd20",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xd20",
+            "dst": "0xd30",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xd30",
+            "dst": "0xd50",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xd50",
+            "dst": "0xd60",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xd60",
+            "dst": "0xd80",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xd80",
+            "dst": "0xd90",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xd90",
+            "dst": "0xdb0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xdb0",
+            "dst": "0xdc0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xdc0",
+            "dst": "0xde0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xde0",
+            "dst": "0xdf0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xdf0",
+            "dst": "0xe10",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xe10",
+            "dst": "0xe20",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xe20",
+            "dst": "0xe40",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xe40",
+            "dst": "0xe50",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xe50",
+            "dst": "0xe70",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xe70",
+            "dst": "0xe80",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xe80",
+            "dst": "0xea0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xea0",
+            "dst": "0xeb0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xeb0",
+            "dst": "0xed0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xed0",
+            "dst": "0xee0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xee0",
+            "dst": "0xf00",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xf00",
+            "dst": "0xf10",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xf10",
+            "dst": "0xf30",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xf30",
+            "dst": "0xf40",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xf40",
+            "dst": "0xf60",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xf60",
+            "dst": "0xf70",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xf70",
+            "dst": "0xf90",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xf90",
+            "dst": "0xfa0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xfa0",
+            "dst": "0xfc0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xfc0",
+            "dst": "0xfd0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xfd0",
+            "dst": "0xff0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xff0",
+            "dst": "0x1000",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1000",
+            "dst": "0x1020",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1020",
+            "dst": "0x1030",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1030",
+            "dst": "0x1050",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1050",
+            "dst": "0x1060",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1060",
+            "dst": "0x1080",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1080",
+            "dst": "0x1090",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1090",
+            "dst": "0x10b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x10b0",
+            "dst": "0x10c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x10c0",
+            "dst": "0x10e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x10e0",
+            "dst": "0x1140",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1140",
+            "dst": "0x1190",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x1190",
+            "dst": "0x11a0",
+            "lag": 0,
+            "cycles": 1,
+            "reason": "encoded_issue_delay"
+          },
+          {
+            "src": "0x11a0",
+            "dst": "0x570",
+            "lag": 1,
+            "cycles": 6,
+            "reason": "encoded_issue_delay"
+          }
+        ]
+      },
+      "unassigned_loop_cost_cycles": 4,
+      "note": "Common four-cycle residual is not transferred to any FA instruction or branch"
+    },
+    "64": {
+      "graph": {
+        "cycles": 1927.0,
+        "exact": "1927",
+        "instructions": 99,
+        "encoded_issue_sum": 284,
+        "added_edges": [
+          {
+            "src": "0x570",
+            "dst": "0x580",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x580",
+            "dst": "0x590",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x590",
+            "dst": "0x5a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5a0",
+            "dst": "0x5b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5b0",
+            "dst": "0x5c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5c0",
+            "dst": "0x5d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5d0",
+            "dst": "0x5e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5e0",
+            "dst": "0x5f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5f0",
+            "dst": "0x600",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x600",
+            "dst": "0x610",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x610",
+            "dst": "0x620",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x620",
+            "dst": "0x630",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x630",
+            "dst": "0x640",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x640",
+            "dst": "0x650",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x650",
+            "dst": "0x660",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x660",
+            "dst": "0x680",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x680",
+            "dst": "0x690",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x690",
+            "dst": "0x6b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6b0",
+            "dst": "0x6c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6c0",
+            "dst": "0x6e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6e0",
+            "dst": "0x6f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6f0",
+            "dst": "0x710",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x710",
+            "dst": "0x720",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x720",
+            "dst": "0x740",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x740",
+            "dst": "0x750",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x750",
+            "dst": "0x770",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x770",
+            "dst": "0x780",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x780",
+            "dst": "0x7a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7a0",
+            "dst": "0x7b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7b0",
+            "dst": "0x7d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7d0",
+            "dst": "0x7e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7e0",
+            "dst": "0x800",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x800",
+            "dst": "0x810",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x810",
+            "dst": "0x830",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x830",
+            "dst": "0x840",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x840",
+            "dst": "0x860",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x860",
+            "dst": "0x870",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x870",
+            "dst": "0x890",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x890",
+            "dst": "0x8a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8a0",
+            "dst": "0x8c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8c0",
+            "dst": "0x8d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8d0",
+            "dst": "0x8f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8f0",
+            "dst": "0x900",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x900",
+            "dst": "0x920",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x920",
+            "dst": "0x930",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x930",
+            "dst": "0x950",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x950",
+            "dst": "0x960",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x960",
+            "dst": "0x980",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x980",
+            "dst": "0x990",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x990",
+            "dst": "0x9b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9b0",
+            "dst": "0x9c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9c0",
+            "dst": "0x9e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9e0",
+            "dst": "0x9f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9f0",
+            "dst": "0xa10",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa10",
+            "dst": "0xa20",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa20",
+            "dst": "0xa40",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa40",
+            "dst": "0xa50",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa50",
+            "dst": "0xa70",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa70",
+            "dst": "0xa80",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa80",
+            "dst": "0xaa0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xaa0",
+            "dst": "0xab0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xab0",
+            "dst": "0xad0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xad0",
+            "dst": "0xb30",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb30",
+            "dst": "0xb80",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          }
+        ],
+        "certificate": [
+          {
+            "src": "0x570",
+            "dst": "0x580",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x580",
+            "dst": "0x590",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x590",
+            "dst": "0x5a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5a0",
+            "dst": "0x5b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5b0",
+            "dst": "0x5c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5c0",
+            "dst": "0x5d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5d0",
+            "dst": "0x5e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5e0",
+            "dst": "0x5f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5f0",
+            "dst": "0x600",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x600",
+            "dst": "0x610",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x610",
+            "dst": "0x620",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x620",
+            "dst": "0x630",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x630",
+            "dst": "0x640",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x640",
+            "dst": "0x650",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x650",
+            "dst": "0x660",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x660",
+            "dst": "0x680",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x680",
+            "dst": "0x690",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x690",
+            "dst": "0x6b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6b0",
+            "dst": "0x6c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6c0",
+            "dst": "0x6e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6e0",
+            "dst": "0x6f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6f0",
+            "dst": "0x710",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x710",
+            "dst": "0x720",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x720",
+            "dst": "0x740",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x740",
+            "dst": "0x750",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x750",
+            "dst": "0x770",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x770",
+            "dst": "0x780",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x780",
+            "dst": "0x7a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7a0",
+            "dst": "0x7b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7b0",
+            "dst": "0x7d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7d0",
+            "dst": "0x7e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7e0",
+            "dst": "0x800",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x800",
+            "dst": "0x810",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x810",
+            "dst": "0x830",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x830",
+            "dst": "0x840",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x840",
+            "dst": "0x860",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x860",
+            "dst": "0x870",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x870",
+            "dst": "0x890",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x890",
+            "dst": "0x8a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8a0",
+            "dst": "0x8c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8c0",
+            "dst": "0x8d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8d0",
+            "dst": "0x8f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x8f0",
+            "dst": "0x900",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x900",
+            "dst": "0x920",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x920",
+            "dst": "0x930",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x930",
+            "dst": "0x950",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x950",
+            "dst": "0x960",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x960",
+            "dst": "0x980",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x980",
+            "dst": "0x990",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x990",
+            "dst": "0x9b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9b0",
+            "dst": "0x9c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9c0",
+            "dst": "0x9e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9e0",
+            "dst": "0x9f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x9f0",
+            "dst": "0xa10",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa10",
+            "dst": "0xa20",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa20",
+            "dst": "0xa40",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa40",
+            "dst": "0xa50",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa50",
+            "dst": "0xa70",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa70",
+            "dst": "0xa80",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xa80",
+            "dst": "0xaa0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xaa0",
+            "dst": "0xab0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xab0",
+            "dst": "0xad0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xad0",
+            "dst": "0xb30",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb30",
+            "dst": "0xb80",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0xb80",
+            "dst": "0xb90",
+            "lag": 0,
+            "cycles": 1,
+            "reason": "encoded_issue_delay"
+          },
+          {
+            "src": "0xb90",
+            "dst": "0x570",
+            "lag": 1,
+            "cycles": 6,
+            "reason": "encoded_issue_delay"
+          }
+        ]
+      },
+      "unassigned_loop_cost_cycles": 4,
+      "note": "Common four-cycle residual is not transferred to any FA instruction or branch"
+    },
+    "32": {
+      "graph": {
+        "cycles": 967.0,
+        "exact": "967",
+        "instructions": 51,
+        "encoded_issue_sum": 156,
+        "added_edges": [
+          {
+            "src": "0x570",
+            "dst": "0x580",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x580",
+            "dst": "0x590",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x590",
+            "dst": "0x5a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5a0",
+            "dst": "0x5b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5b0",
+            "dst": "0x5c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5c0",
+            "dst": "0x5d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5d0",
+            "dst": "0x5e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5e0",
+            "dst": "0x5f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5f0",
+            "dst": "0x600",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x600",
+            "dst": "0x610",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x610",
+            "dst": "0x620",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x620",
+            "dst": "0x630",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x630",
+            "dst": "0x640",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x640",
+            "dst": "0x650",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x650",
+            "dst": "0x660",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x660",
+            "dst": "0x680",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x680",
+            "dst": "0x690",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x690",
+            "dst": "0x6b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6b0",
+            "dst": "0x6c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6c0",
+            "dst": "0x6e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6e0",
+            "dst": "0x6f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6f0",
+            "dst": "0x710",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x710",
+            "dst": "0x720",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x720",
+            "dst": "0x740",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x740",
+            "dst": "0x750",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x750",
+            "dst": "0x770",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x770",
+            "dst": "0x780",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x780",
+            "dst": "0x7a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7a0",
+            "dst": "0x7b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7b0",
+            "dst": "0x7d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7d0",
+            "dst": "0x830",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x830",
+            "dst": "0x880",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          }
+        ],
+        "certificate": [
+          {
+            "src": "0x570",
+            "dst": "0x580",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x580",
+            "dst": "0x590",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x590",
+            "dst": "0x5a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5a0",
+            "dst": "0x5b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5b0",
+            "dst": "0x5c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5c0",
+            "dst": "0x5d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5d0",
+            "dst": "0x5e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5e0",
+            "dst": "0x5f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x5f0",
+            "dst": "0x600",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x600",
+            "dst": "0x610",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x610",
+            "dst": "0x620",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x620",
+            "dst": "0x630",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x630",
+            "dst": "0x640",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x640",
+            "dst": "0x650",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x650",
+            "dst": "0x660",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x660",
+            "dst": "0x680",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x680",
+            "dst": "0x690",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x690",
+            "dst": "0x6b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6b0",
+            "dst": "0x6c0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6c0",
+            "dst": "0x6e0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6e0",
+            "dst": "0x6f0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x6f0",
+            "dst": "0x710",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x710",
+            "dst": "0x720",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x720",
+            "dst": "0x740",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x740",
+            "dst": "0x750",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x750",
+            "dst": "0x770",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x770",
+            "dst": "0x780",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x780",
+            "dst": "0x7a0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7a0",
+            "dst": "0x7b0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7b0",
+            "dst": "0x7d0",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x7d0",
+            "dst": "0x830",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x830",
+            "dst": "0x880",
+            "lag": 0,
+            "cycles": 30,
+            "reason": "wrbar:LDL.64"
+          },
+          {
+            "src": "0x880",
+            "dst": "0x890",
+            "lag": 0,
+            "cycles": 1,
+            "reason": "encoded_issue_delay"
+          },
+          {
+            "src": "0x890",
+            "dst": "0x570",
+            "lag": 1,
+            "cycles": 6,
+            "reason": "encoded_issue_delay"
+          }
+        ]
+      },
+      "unassigned_loop_cost_cycles": 4,
+      "note": "Common four-cycle residual is not transferred to any FA instruction or branch"
+    }
+  },
+  "working_set_controls": [
+    {
+      "sweep": 0,
+      "mask": 15,
+      "slots": 2,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 0,
+      "mask": 15,
+      "slots": 8,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 0,
+      "mask": 15,
+      "slots": 16,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 0,
+      "mask": 15,
+      "slots": 64,
+      "measured_composite_cycles_per_load": 75.03450520833333,
+      "held_out_residual_cycles": -516.0,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 0,
+      "mask": 255,
+      "slots": 2,
+      "measured_composite_cycles_per_load": 30.203125,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 0,
+      "mask": 255,
+      "slots": 8,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 0,
+      "mask": 255,
+      "slots": 16,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 0,
+      "mask": 255,
+      "slots": 64,
+      "measured_composite_cycles_per_load": 303.2856770833333,
+      "held_out_residual_cycles": 4536.8,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 0,
+      "mask": 8192,
+      "slots": 2,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": true
+    },
+    {
+      "sweep": 0,
+      "mask": 8192,
+      "slots": 8,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": true
+    },
+    {
+      "sweep": 0,
+      "mask": 8192,
+      "slots": 16,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": true
+    },
+    {
+      "sweep": 0,
+      "mask": 8192,
+      "slots": 64,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 1,
+      "mask": 15,
+      "slots": 2,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 1,
+      "mask": 15,
+      "slots": 8,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 1,
+      "mask": 15,
+      "slots": 16,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 1,
+      "mask": 15,
+      "slots": 64,
+      "measured_composite_cycles_per_load": 75.83343098958333,
+      "held_out_residual_cycles": 13861.4,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 1,
+      "mask": 255,
+      "slots": 2,
+      "measured_composite_cycles_per_load": 30.203125,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 1,
+      "mask": 255,
+      "slots": 8,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 1,
+      "mask": 255,
+      "slots": 16,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 1,
+      "mask": 255,
+      "slots": 64,
+      "measured_composite_cycles_per_load": 303.32093098958336,
+      "held_out_residual_cycles": 5632.2,
+      "accepted_for_result_latency": false
+    },
+    {
+      "sweep": 1,
+      "mask": 8192,
+      "slots": 2,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": true
+    },
+    {
+      "sweep": 1,
+      "mask": 8192,
+      "slots": 8,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": true
+    },
+    {
+      "sweep": 1,
+      "mask": 8192,
+      "slots": 16,
+      "measured_composite_cycles_per_load": 30.171875,
+      "held_out_residual_cycles": 0.0,
+      "accepted_for_result_latency": true
+    },
+    {
+      "sweep": 1,
+      "mask": 8192,
+      "slots": 64,
+      "measured_composite_cycles_per_load": 30.161946614583332,
+      "held_out_residual_cycles": -244.0,
+      "accepted_for_result_latency": false
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "local_load_probe",
+      "sha256": "d4a1c73329c21801475747924f00eb74959176c27a99ff232bd9f848081f1855",
+      "configs": 72,
+      "all_20_launches_per_config_golden_checked": true,
+      "no_foreign_apps_sampled": true,
+      "runtime_copy_matches": true,
+      "no_ptx_fallback": true
+    },
+    {
+      "name": "local_load_widths",
+      "sha256": "9baa9729dccfe1e1627ad320a82241dc16033b2f5eed7d772ffc062d05fbc620",
+      "configs": 54,
+      "all_20_launches_per_config_golden_checked": true,
+      "no_foreign_apps_sampled": true,
+      "runtime_copy_matches": true,
+      "no_ptx_fallback": true
+    }
+  ],
+  "actual_device_memory_sass_not_profiled": true,
+  "full_fa_timing_used": false,
+  "limitations": [
+    "Conditional transfer of marginal dependent-load cost to native LDL.64 result waits",
+    "Only default LDL.64, full-warp coalesced access, 2/8/16 slots and 179632 dynamic shared bytes",
+    "LDL.LU was not calibrated; PTX modifiers compiled to identical native default LDL",
+    "Large-working-set and multi-warp slowdown is not promoted to a universal latency",
+    "Common four-cycle loop residual remains unidentified and is not assigned to FA"
+  ]
+}

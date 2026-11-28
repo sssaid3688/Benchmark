@@ -1,0 +1,21 @@
+{
+  "status": "STATIC PASS; runtime golden checks pending",
+  "executable_sha256": "d4a1c73329c21801475747924f00eb74959176c27a99ff232bd9f848081f1855",
+  "source_sha256": "4dde274fc1b2a6a23c929c751d886e38e6c109d0637c568669af4b12b32ad298",
+  "all_three_cache_spellings_native_identical": true,
+  "cache_modifiers_not_retained": true,
+  "default_only_runtime": true,
+  "no_ptx_fallback": true,
+  "body_start": "0x570",
+  "body_end_exclusive": "0xba0",
+  "instructions": 99,
+  "dependent_ldl64": 64,
+  "checksum_iadd3": 32,
+  "all_loads_form_one_loop_carried_address_chain": true,
+  "spill_stores_or_calls_in_timed_loop": false,
+  "limitations": [
+    "Native LDL.LU is not reproduced: PTX cache modifiers compiled to identical default LDL.64",
+    "Loop includes checksum and branch work; do not divide by 64 and call it pure latency without a control/data-dependency model",
+    "One CTA, native-like full-warp coalescing and dynamic shared bytes; cache/traffic state still differs from full FA"
+  ]
+}

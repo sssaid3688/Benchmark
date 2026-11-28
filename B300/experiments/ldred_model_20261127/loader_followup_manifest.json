@@ -1,0 +1,195 @@
+{
+  "purpose": "Owned loader-calibration text files; binaries, raw archive and cutlass excluded from staging",
+  "files": [
+    {
+      "name": "CONTINUATION.md",
+      "size": 62792,
+      "sha256": "84979589b4c80f6032ef1bc7861b2bd731f7cd0e133ead971189690ca4ce1e38"
+    },
+    {
+      "name": "LOADER_LOCAL_MEMORY.md",
+      "size": 5870,
+      "sha256": "ee3350d2ddec6d7f60a189e481f3e4edb4d0245ad36566c74010e99eb49a84bb"
+    },
+    {
+      "name": "THEORETICAL_CEILING.md",
+      "size": 12280,
+      "sha256": "169f51402653fbf186fe6bdc83d8e550798762b77d4ed68bcb29db12285d1221"
+    },
+    {
+      "name": "analyze_local_load.py",
+      "size": 4834,
+      "sha256": "d9365fb6dc4202a3ab94b4679d21df9f9393cad18899f46689d5832c42459b3a"
+    },
+    {
+      "name": "audit_local_load_static.py",
+      "size": 2465,
+      "sha256": "aab9ebe49784fbad4970f15c9a34b98d951203bedf1c640cabe4dc6cc18783d2"
+    },
+    {
+      "name": "audit_local_load_widths.py",
+      "size": 2983,
+      "sha256": "ee56f20b4f812d47aacb840d4e81c55a74331abd86bf7f6e713f89d9a5885f44"
+    },
+    {
+      "name": "ceiling_comparison.json",
+      "size": 5143,
+      "sha256": "b513f5c92dae9f40d1b7159d247821821be9c7abe0ff7cb2fecf12e2bdd3bb32"
+    },
+    {
+      "name": "ceiling_comparison.py",
+      "size": 5028,
+      "sha256": "4eb727407c578c46ff56434cdd340a882b8155f31b29106440f5c016a9b5f0ba"
+    },
+    {
+      "name": "loader_cycle_bound.json",
+      "size": 111959,
+      "sha256": "28e2a4f8f708157dba954a97aef0718cc74e780bca70b2bf89a478aebf6be417"
+    },
+    {
+      "name": "loader_cycle_bound.py",
+      "size": 2553,
+      "sha256": "ca9bef6c9691fe50f558fd498cbf90b05a57decf60769794ea3839fccfb9ac7c"
+    },
+    {
+      "name": "loader_followup_raw_manifest.json",
+      "size": 5616,
+      "sha256": "0ceea262b9366942878fac2a4302d7039612073d547fec795bdd37a9a7e7904d"
+    },
+    {
+      "name": "local_load_build.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "local_load_build_command.json",
+      "size": 342,
+      "sha256": "029ecb8c0a1113d5d5bb74f479608ad1d1e1c4f7747766a33072cf739110e39c"
+    },
+    {
+      "name": "local_load_cache_modifier_audit.json",
+      "size": 447,
+      "sha256": "a2af7c3c03845095054b2a4433a09f38aedd291defb0c2ff9af3d55ba327f4b9"
+    },
+    {
+      "name": "local_load_default.sass",
+      "size": 46328,
+      "sha256": "c65f583eb57cf707aff0d4833033295f226490ef27c8be4cd65300276c8982d9"
+    },
+    {
+      "name": "local_load_probe.cu",
+      "size": 5659,
+      "sha256": "4dde274fc1b2a6a23c929c751d886e38e6c109d0637c568669af4b12b32ad298"
+    },
+    {
+      "name": "local_load_probe.sass",
+      "size": 139278,
+      "sha256": "9e636c944fc2e4ddda07cd5a68fc551fde988e7f521fe1261a09df991f52663e"
+    },
+    {
+      "name": "local_load_probe_try0.log",
+      "size": 14264,
+      "sha256": "47ccdd097cba1e4408f3969e70a9b074297d0341df65cb80dcfb6cb045f1daf1"
+    },
+    {
+      "name": "local_load_probe_try0.results.json",
+      "size": 23823,
+      "sha256": "ff51d62bf4c6fb8119c242333ab0a396fe5c7d79d0a0881e49c27fe4209b172f"
+    },
+    {
+      "name": "local_load_probe_try0.telemetry.jsonl",
+      "size": 799,
+      "sha256": "23cfcb53d43e20e091826fc8ca22b703f2daf53d9a8738f056f216ff83de496c"
+    },
+    {
+      "name": "local_load_result_model.json",
+      "size": 86768,
+      "sha256": "df8ebd33e725c1fcc1d0b6007e24724b6e24bf1b3c24ed105bad39a7e0aa2ccd"
+    },
+    {
+      "name": "local_load_static_audit.json",
+      "size": 1000,
+      "sha256": "e2668d124b440a89257cf956ce3ecb4609bcb7aabbe5fb7f3a02c575f0f0f348"
+    },
+    {
+      "name": "local_load_static_rejected.json",
+      "size": 344,
+      "sha256": "c831a078f29f126e4517f006cb15db9756b9b367f3294ec1cb514ecec12666cf"
+    },
+    {
+      "name": "local_load_width128.sass",
+      "size": 69423,
+      "sha256": "791dac5667ec1c839bd75eac29191bfb42cc90582619f955aef7be26c0dc1ca1"
+    },
+    {
+      "name": "local_load_width32.sass",
+      "size": 35678,
+      "sha256": "46760498db24ef4b18d196b84b35b2e051d877721a4d68986b9d89e8c7e5fe80"
+    },
+    {
+      "name": "local_load_width64.sass",
+      "size": 46334,
+      "sha256": "0b69c7e48ecbcedd7b7aefd6f932f5d35aaddc7788a911bb70a2dfd7a7fc463b"
+    },
+    {
+      "name": "local_load_widths.cu",
+      "size": 5541,
+      "sha256": "670fe71c895d9c0f190ffa57a30c5d3d47be21d9cb122a8315e85a7aff9be1a8"
+    },
+    {
+      "name": "local_load_widths.sass",
+      "size": 151729,
+      "sha256": "ffe2a66104fdfe3f6e57ec35ebc9aa14d70455ead143cd076366d876d6b4d582"
+    },
+    {
+      "name": "local_load_widths_build.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "local_load_widths_build_command.json",
+      "size": 344,
+      "sha256": "fafba57f57e56d21edbda2f3ead0bb8f7e88285d0a5a3a0ff5f1e3eecfc29ed6"
+    },
+    {
+      "name": "local_load_widths_static_audit.json",
+      "size": 1492,
+      "sha256": "4faec39c98dcc994d5b556a4694cb4249b4a18c111a128b8fcc2e0817c6710ec"
+    },
+    {
+      "name": "local_load_widths_try0.log",
+      "size": 10997,
+      "sha256": "43bbca1b80bc232616ef596db9dc8aaafdce4bbf218c050e19e56dfc02b38ac4"
+    },
+    {
+      "name": "local_load_widths_try0.results.json",
+      "size": 17985,
+      "sha256": "df96b6e7bcbd7c0a73f6b77c2f8b9ed78bea737240460584d9d05c3dd7665384"
+    },
+    {
+      "name": "local_load_widths_try0.telemetry.jsonl",
+      "size": 558,
+      "sha256": "fdb20270888ab5e49b3362f6c3a1803df19826e5ebe0f689db586f0692694a2c"
+    },
+    {
+      "name": "run_local_load_probe.py",
+      "size": 783,
+      "sha256": "cc62252a923c2eebf916235968eace2952b44e8d18862517a3681c9fc561cc34"
+    },
+    {
+      "name": "run_local_load_widths.py",
+      "size": 815,
+      "sha256": "bd083aa444faa44e7689dd66fc35a39ca384793326804a6a90e3b74a1010b60a"
+    },
+    {
+      "name": "single_loop_bound.py",
+      "size": 1794,
+      "sha256": "96f1b7f6794c1515692100df40256fed8e74b840e11f1f7225f76830c73d28ba"
+    },
+    {
+      "name": "test_single_loop_bound.py",
+      "size": 1133,
+      "sha256": "8ae4bd9f01d066fdf700e90dd38d44b652b8f8bc8ca6e1259510f4f9f0d6aa96"
+    }
+  ]
+}

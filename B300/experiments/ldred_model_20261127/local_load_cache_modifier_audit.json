@@ -1,0 +1,10 @@
+{
+  "status": "All three PTX cache spellings produced identical native instructions",
+  "all_native_words_equal": true,
+  "kernel_count": 3,
+  "instructions_per_kernel": 232,
+  "cache_comparison_rejected": true,
+  "only_default_mode_will_be_measured": true,
+  "pre_host_change_binary_sha256": "da4b24b9e3d5ff9e5092af5c1c6631e8ab3d1d7d3dd8ebd2450947a3f15a96cf",
+  "reason": "Cannot label identical machine code as a last-use or L2-only ablation"
+}
