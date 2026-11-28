@@ -1,0 +1,3 @@
+{"time": 1795828335.297002, "foreign": [], "gpu": "0, 2032, 3996, 127.80, 26, 26", "apps": [], "owned_process_start_ticks": {"3571223": 43901572}}
+{"time": 1795828335.5853567, "foreign": [], "gpu": "0, 2032, 3996, 138.15, 27, 630", "apps": ["3571223, /tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_copy_mma_stream"], "owned_process_start_ticks": {"3571223": 43901572}}
+{"time": 1795828335.878131, "foreign": [], "gpu": "75, 2032, 3996, 154.23, 27, 628", "apps": ["3571223, /tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_copy_mma_stream"], "owned_process_start_ticks": {"3571223": 43901572}}

@@ -1,0 +1,589 @@
+{
+  "status": "DIAGNOSTIC ONLY: superseded by explicit tcgen05 synchronization variant",
+  "active_for_hardware_inference": false,
+  "explicit_tcgen05_sync_pairs": 0,
+  "conditional_cycles_per_pair": 512,
+  "window_intercept_not_a_hardware_latency": 419,
+  "added_per_pair_delay_accepted": 0,
+  "full_fa_timing_used": false,
+  "full_configs": 48,
+  "full_launches": 960,
+  "timed_samples": 56640,
+  "warmups_per_config": 10,
+  "matched_smoke_launches": 9,
+  "negative_control": {
+    "status": "PASS expected negative-control rejection",
+    "host_exit": 4,
+    "missing_copy_words_first_lane": 32,
+    "first_accumulator": 3.00926554e-36,
+    "correct_accumulator": 768.0,
+    "numerical_dependency_is_live": true,
+    "only_two_CP_predicates_disabled": true,
+    "timing_not_used": true,
+    "runtime_sha256": "5ea85ecda654ee22a93b8c9f70ba0dd0a4db8d52b2f6a9221b45788182f9426b"
+  },
+  "runtime_hashes_match": true,
+  "all_timing_samples_equal_affine": false,
+  "fits": [
+    {
+      "sweep": 0,
+      "mode": 0,
+      "fit_lengths": [
+        4,
+        16
+      ],
+      "cycles_per_pair": 512.0,
+      "window_intercept": 419.0,
+      "prospective_heldout_lengths": [
+        3,
+        6,
+        12
+      ],
+      "points": [
+        {
+          "tiles": 1,
+          "min": 931,
+          "median": 934,
+          "max": 934,
+          "error": 0.0
+        },
+        {
+          "tiles": 2,
+          "min": 1443,
+          "median": 1446,
+          "max": 1446,
+          "error": 0.0
+        },
+        {
+          "tiles": 4,
+          "min": 2467,
+          "median": 2467,
+          "max": 2467,
+          "error": 0.0
+        },
+        {
+          "tiles": 8,
+          "min": 4515,
+          "median": 4515,
+          "max": 4518,
+          "error": 0.0
+        },
+        {
+          "tiles": 16,
+          "min": 8611,
+          "median": 8614,
+          "max": 8614,
+          "error": 0.0
+        },
+        {
+          "tiles": 3,
+          "min": 1955,
+          "median": 1955,
+          "max": 1958,
+          "error": 0.0
+        },
+        {
+          "tiles": 6,
+          "min": 3491,
+          "median": 3491,
+          "max": 3491,
+          "error": 0.0
+        },
+        {
+          "tiles": 12,
+          "min": 6563,
+          "median": 6563,
+          "max": 6566,
+          "error": 0.0
+        }
+      ]
+    },
+    {
+      "sweep": 0,
+      "mode": 1,
+      "fit_lengths": [
+        4,
+        16
+      ],
+      "cycles_per_pair": 512.0,
+      "window_intercept": 419.0,
+      "prospective_heldout_lengths": [
+        3,
+        6,
+        12
+      ],
+      "points": [
+        {
+          "tiles": 1,
+          "min": 931,
+          "median": 934,
+          "max": 934,
+          "error": 0.0
+        },
+        {
+          "tiles": 2,
+          "min": 1443,
+          "median": 1446,
+          "max": 1446,
+          "error": 0.0
+        },
+        {
+          "tiles": 4,
+          "min": 2467,
+          "median": 2467,
+          "max": 2467,
+          "error": 0.0
+        },
+        {
+          "tiles": 8,
+          "min": 4515,
+          "median": 4515,
+          "max": 4518,
+          "error": 0.0
+        },
+        {
+          "tiles": 16,
+          "min": 8611,
+          "median": 8614,
+          "max": 8614,
+          "error": 0.0
+        },
+        {
+          "tiles": 3,
+          "min": 1955,
+          "median": 1955,
+          "max": 1958,
+          "error": 0.0
+        },
+        {
+          "tiles": 6,
+          "min": 3491,
+          "median": 3491,
+          "max": 3491,
+          "error": 0.0
+        },
+        {
+          "tiles": 12,
+          "min": 6563,
+          "median": 6563,
+          "max": 6566,
+          "error": 0.0
+        }
+      ]
+    },
+    {
+      "sweep": 0,
+      "mode": 2,
+      "fit_lengths": [
+        4,
+        16
+      ],
+      "cycles_per_pair": 512.0,
+      "window_intercept": 419.0,
+      "prospective_heldout_lengths": [
+        3,
+        6,
+        12
+      ],
+      "points": [
+        {
+          "tiles": 1,
+          "min": 931,
+          "median": 934,
+          "max": 934,
+          "error": 0.0
+        },
+        {
+          "tiles": 2,
+          "min": 1443,
+          "median": 1446,
+          "max": 1446,
+          "error": 0.0
+        },
+        {
+          "tiles": 4,
+          "min": 2467,
+          "median": 2467,
+          "max": 2467,
+          "error": 0.0
+        },
+        {
+          "tiles": 8,
+          "min": 4515,
+          "median": 4515,
+          "max": 4518,
+          "error": 0.0
+        },
+        {
+          "tiles": 16,
+          "min": 8611,
+          "median": 8614,
+          "max": 8614,
+          "error": 0.0
+        },
+        {
+          "tiles": 3,
+          "min": 1955,
+          "median": 1955,
+          "max": 1958,
+          "error": 0.0
+        },
+        {
+          "tiles": 6,
+          "min": 3491,
+          "median": 3491,
+          "max": 3491,
+          "error": 0.0
+        },
+        {
+          "tiles": 12,
+          "min": 6563,
+          "median": 6563,
+          "max": 6566,
+          "error": 0.0
+        }
+      ]
+    },
+    {
+      "sweep": 1,
+      "mode": 0,
+      "fit_lengths": [
+        4,
+        16
+      ],
+      "cycles_per_pair": 512.0,
+      "window_intercept": 419.0,
+      "prospective_heldout_lengths": [
+        3,
+        6,
+        12
+      ],
+      "points": [
+        {
+          "tiles": 16,
+          "min": 8611,
+          "median": 8614,
+          "max": 8614,
+          "error": 0.0
+        },
+        {
+          "tiles": 8,
+          "min": 4515,
+          "median": 4515,
+          "max": 4518,
+          "error": 0.0
+        },
+        {
+          "tiles": 4,
+          "min": 2467,
+          "median": 2467,
+          "max": 2467,
+          "error": 0.0
+        },
+        {
+          "tiles": 2,
+          "min": 1443,
+          "median": 1446,
+          "max": 1446,
+          "error": 0.0
+        },
+        {
+          "tiles": 1,
+          "min": 931,
+          "median": 934,
+          "max": 934,
+          "error": 0.0
+        },
+        {
+          "tiles": 12,
+          "min": 6563,
+          "median": 6563,
+          "max": 6566,
+          "error": 0.0
+        },
+        {
+          "tiles": 6,
+          "min": 3491,
+          "median": 3491,
+          "max": 3491,
+          "error": 0.0
+        },
+        {
+          "tiles": 3,
+          "min": 1955,
+          "median": 1955,
+          "max": 1958,
+          "error": 0.0
+        }
+      ]
+    },
+    {
+      "sweep": 1,
+      "mode": 1,
+      "fit_lengths": [
+        4,
+        16
+      ],
+      "cycles_per_pair": 512.0,
+      "window_intercept": 419.0,
+      "prospective_heldout_lengths": [
+        3,
+        6,
+        12
+      ],
+      "points": [
+        {
+          "tiles": 16,
+          "min": 8611,
+          "median": 8614,
+          "max": 8614,
+          "error": 0.0
+        },
+        {
+          "tiles": 8,
+          "min": 4515,
+          "median": 4515,
+          "max": 4518,
+          "error": 0.0
+        },
+        {
+          "tiles": 4,
+          "min": 2467,
+          "median": 2467,
+          "max": 2467,
+          "error": 0.0
+        },
+        {
+          "tiles": 2,
+          "min": 1443,
+          "median": 1446,
+          "max": 1446,
+          "error": 0.0
+        },
+        {
+          "tiles": 1,
+          "min": 931,
+          "median": 934,
+          "max": 934,
+          "error": 0.0
+        },
+        {
+          "tiles": 12,
+          "min": 6563,
+          "median": 6563,
+          "max": 6566,
+          "error": 0.0
+        },
+        {
+          "tiles": 6,
+          "min": 3491,
+          "median": 3491,
+          "max": 3491,
+          "error": 0.0
+        },
+        {
+          "tiles": 3,
+          "min": 1955,
+          "median": 1955,
+          "max": 1958,
+          "error": 0.0
+        }
+      ]
+    },
+    {
+      "sweep": 1,
+      "mode": 2,
+      "fit_lengths": [
+        4,
+        16
+      ],
+      "cycles_per_pair": 512.0,
+      "window_intercept": 419.0,
+      "prospective_heldout_lengths": [
+        3,
+        6,
+        12
+      ],
+      "points": [
+        {
+          "tiles": 16,
+          "min": 8611,
+          "median": 8614,
+          "max": 8614,
+          "error": 0.0
+        },
+        {
+          "tiles": 8,
+          "min": 4515,
+          "median": 4515,
+          "max": 4518,
+          "error": 0.0
+        },
+        {
+          "tiles": 4,
+          "min": 2467,
+          "median": 2467,
+          "max": 2467,
+          "error": 0.0
+        },
+        {
+          "tiles": 2,
+          "min": 1443,
+          "median": 1446,
+          "max": 1446,
+          "error": 0.0
+        },
+        {
+          "tiles": 1,
+          "min": 931,
+          "median": 934,
+          "max": 934,
+          "error": 0.0
+        },
+        {
+          "tiles": 12,
+          "min": 6563,
+          "median": 6563,
+          "max": 6566,
+          "error": 0.0
+        },
+        {
+          "tiles": 6,
+          "min": 3491,
+          "median": 3491,
+          "max": 3491,
+          "error": 0.0
+        },
+        {
+          "tiles": 3,
+          "min": 1955,
+          "median": 1955,
+          "max": 1958,
+          "error": 0.0
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "sweep": 0,
+      "tiles": 1,
+      "min_cycles": 931,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 0,
+      "tiles": 2,
+      "min_cycles": 1443,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 0,
+      "tiles": 3,
+      "min_cycles": 1955,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 0,
+      "tiles": 4,
+      "min_cycles": 2467,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 0,
+      "tiles": 6,
+      "min_cycles": 3491,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 0,
+      "tiles": 8,
+      "min_cycles": 4515,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 0,
+      "tiles": 12,
+      "min_cycles": 6563,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 0,
+      "tiles": 16,
+      "min_cycles": 8611,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 1,
+      "tiles": 1,
+      "min_cycles": 931,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 1,
+      "tiles": 2,
+      "min_cycles": 1443,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 1,
+      "tiles": 3,
+      "min_cycles": 1955,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 1,
+      "tiles": 4,
+      "min_cycles": 2467,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 1,
+      "tiles": 6,
+      "min_cycles": 3491,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 1,
+      "tiles": 8,
+      "min_cycles": 4515,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 1,
+      "tiles": 12,
+      "min_cycles": 6563,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    },
+    {
+      "sweep": 1,
+      "tiles": 16,
+      "min_cycles": 8611,
+      "copy_unused_minus_no_copy": 0,
+      "consumed_minus_unused": 0
+    }
+  ],
+  "limitations": [
+    "Zero added slope applies to this tested 1..16-pair window and scheduling, not all CP workloads",
+    "The intercept includes setup/election/final completion and cannot be added per FA tile",
+    "Native FA has different address preparation, two-stage reuse, other roles and TMEM contention",
+    "Minima follow the affine model; not every timing sample is identical",
+    "No GPU-memory SASS or dynamic instruction-counter claim; native code identity and live-data controls are checked",
+    "The initial unmatched-value prototype is archived and excluded"
+  ]
+}

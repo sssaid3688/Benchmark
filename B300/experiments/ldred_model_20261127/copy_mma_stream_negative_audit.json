@@ -1,0 +1,12 @@
+{
+  "status": "STATIC PASS; negative golden test required",
+  "original_sha256": "4d2a63732140fc95fda522c9d8a2189bff842378d7b2d30f397cbadda99937bd",
+  "negative_sha256": "5ea85ecda654ee22a93b8c9f70ba0dd0a4db8d52b2f6a9221b45788182f9426b",
+  "changed_pcs": [
+    "0x4d00",
+    "0x5000"
+  ],
+  "changed_bytes": 2,
+  "only_predicate_bits_changed": true,
+  "expected_test": "mode2 tiles1 rounds4: COPY check rejects and first accumulator differs from768"
+}

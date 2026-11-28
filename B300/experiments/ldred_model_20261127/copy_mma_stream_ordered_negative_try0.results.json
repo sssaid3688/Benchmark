@@ -1,0 +1,11 @@
+{
+  "status": "PASS expected negative-control rejection",
+  "host_exit": 4,
+  "missing_copy_words_first_lane": 32,
+  "first_accumulator": 3.00926554e-36,
+  "correct_accumulator": 768.0,
+  "numerical_dependency_is_live": true,
+  "only_two_CP_predicates_disabled": true,
+  "timing_not_used": true,
+  "runtime_sha256": "b5a791afdb4fd22c3ae79496837ca344ffff5be87f810023006f43c1c1f935af"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "STATIC PASS; identical native kernel, only host test lengths changed",
+  "executable_sha256": "b217d2b8ac3ac4a38f7954fed16f25c7a58a76369b6bf4092c808748575d6f27",
+  "source_sha256": "aaaf341d81aa267a0c84f92c505d1dbf4cc525a3057606ada9bb2457c968cd9d",
+  "native_instructions_identical": true,
+  "reference_executable_sha256": "4d2a63732140fc95fda522c9d8a2189bff842378d7b2d30f397cbadda99937bd",
+  "heldout_lengths": [
+    3,
+    6,
+    12
+  ]
+}

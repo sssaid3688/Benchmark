@@ -1,0 +1,6 @@
+{
+  "negative_sha256": "b5a791afdb4fd22c3ae79496837ca344ffff5be87f810023006f43c1c1f935af",
+  "original_sha256": "32df88473e128b339e5080e6650f286f0da5f2d4ac2dfb3b8781367a26e08d5e",
+  "changed_bytes": 2,
+  "only_two_CP_predicates_disabled": true
+}

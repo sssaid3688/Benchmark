@@ -1,0 +1,7 @@
+{
+  "same_instruction_count": false,
+  "native_instruction_words_and_pc_identical": false,
+  "original_count": 1928,
+  "ordered_count": 1944,
+  "equal_position_differences": 977
+}

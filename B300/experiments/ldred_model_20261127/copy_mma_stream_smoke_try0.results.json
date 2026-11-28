@@ -1,0 +1,137 @@
+[
+  {
+    "sweep": 0,
+    "mode": 0,
+    "tiles": 1,
+    "smoke": 1,
+    "samples": 4,
+    "min": 940,
+    "median": 940,
+    "p90": 991,
+    "max": 991,
+    "counts": {
+      "940": 3,
+      "991": 1
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 0,
+    "tiles": 2,
+    "smoke": 1,
+    "samples": 4,
+    "min": 1447,
+    "median": 1452,
+    "p90": 1452,
+    "max": 1452,
+    "counts": {
+      "1447": 1,
+      "1452": 3
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 0,
+    "tiles": 16,
+    "smoke": 1,
+    "samples": 4,
+    "min": 8614,
+    "median": 8620,
+    "p90": 8620,
+    "max": 8620,
+    "counts": {
+      "8614": 1,
+      "8620": 3
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 1,
+    "tiles": 1,
+    "smoke": 1,
+    "samples": 4,
+    "min": 934,
+    "median": 940,
+    "p90": 940,
+    "max": 940,
+    "counts": {
+      "934": 1,
+      "940": 3
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 1,
+    "tiles": 2,
+    "smoke": 1,
+    "samples": 4,
+    "min": 1448,
+    "median": 1452,
+    "p90": 1452,
+    "max": 1452,
+    "counts": {
+      "1448": 1,
+      "1452": 3
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 1,
+    "tiles": 16,
+    "smoke": 1,
+    "samples": 4,
+    "min": 8614,
+    "median": 8620,
+    "p90": 8620,
+    "max": 8620,
+    "counts": {
+      "8614": 1,
+      "8620": 3
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 2,
+    "tiles": 1,
+    "smoke": 1,
+    "samples": 4,
+    "min": 935,
+    "median": 940,
+    "p90": 940,
+    "max": 940,
+    "counts": {
+      "935": 1,
+      "940": 3
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 2,
+    "tiles": 2,
+    "smoke": 1,
+    "samples": 4,
+    "min": 1445,
+    "median": 1452,
+    "p90": 1452,
+    "max": 1452,
+    "counts": {
+      "1445": 1,
+      "1452": 3
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 2,
+    "tiles": 16,
+    "smoke": 1,
+    "samples": 4,
+    "min": 8620,
+    "median": 8620,
+    "p90": 8621,
+    "max": 8621,
+    "counts": {
+      "8620": 3,
+      "8621": 1
+    }
+  }
+]

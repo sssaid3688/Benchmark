@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "name": "CONTINUATION.md",
+      "bytes": 71675,
+      "sha256": "aa94eda360b8f4d0d77986e820536cd5094568757eda49651378d4a630b1ccad"
+    },
+    {
+      "name": "COPY_STREAM_AND_FINITE_WINDOWS.md",
+      "bytes": 7641,
+      "sha256": "6485c55052b37a6811a4f9a906f304ab633dceb4e8fbe0924734c0094d9a9b78"
+    },
+    {
+      "name": "THEORETICAL_CEILING.md",
+      "bytes": 13319,
+      "sha256": "e55f461ded6d04e4faea78760ce25f073121bd54f0730eb56fedce9340c0f6b8"
+    },
+    {
+      "name": "ceiling_comparison.json",
+      "bytes": 5473,
+      "sha256": "4e00dc116791e34c3f01f2ca2b441d189208c508dddc25c1b0d8e646fe967e0c"
+    },
+    {
+      "name": "ceiling_comparison.py",
+      "bytes": 6233,
+      "sha256": "dcdf8eb0c9c4c767f39ba4836fc91126af667e801b71b248af49339d8ccb1a08"
+    },
+    {
+      "name": "check_pipeline_window.py",
+      "bytes": 2073,
+      "sha256": "e84184d97b2016065fd8b44cc2277464343f89a397ad0bee4a889cd2e036d672"
+    },
+    {
+      "name": "pipeline_window_bound.py",
+      "bytes": 7609,
+      "sha256": "845f80ce4cc5bbbba753eacaef98d09550ebc2e848a16b297da76e348c6f5356"
+    },
+    {
+      "name": "pipeline_window_cuts_n2.before_explicit_lb.json",
+      "bytes": 33769,
+      "sha256": "c296f25814927f3a7bbe8013063c546ca686923a609b402912e10688d20d218a"
+    },
+    {
+      "name": "pipeline_window_cuts_n2.json",
+      "bytes": 33848,
+      "sha256": "4d4d516681a8f80065463636d4ce301eabc4b911768cf867d75a47fa2589e087"
+    },
+    {
+      "name": "pipeline_window_cuts_n4.before_explicit_lb.json",
+      "bytes": 72379,
+      "sha256": "e948956755a241ffdce7f49b9a7085d551719baa84e6d49f899c5e3fa9ecfa72"
+    },
+    {
+      "name": "pipeline_window_cuts_n4.json",
+      "bytes": 72451,
+      "sha256": "3d22a687841b63b973e16fab2c0d5dbe0e389b44e14e9d63e3cd3c26af2b69c5"
+    },
+    {
+      "name": "pipeline_window_n1.json",
+      "bytes": 14947,
+      "sha256": "1065eb16bf84135ad03d0d472c9542c862728eae2b5129f722cc7399a22d08fe"
+    },
+    {
+      "name": "pipeline_window_n2.json",
+      "bytes": 33563,
+      "sha256": "fb005b278ecc0afce3524ff6b2a608b4508967e909c0d1704e38fac01744f407"
+    },
+    {
+      "name": "pipeline_window_n4.json",
+      "bytes": 72155,
+      "sha256": "0d6fc81db9e2682b2fff597bdb441d7800c0a066cc48876d33106759cddee363"
+    }
+  ],
+  "archive": {
+    "name": "cp_window_cpu_raw.tar.gz",
+    "bytes": 122925,
+    "sha256": "b80c273bc9c07b33263b6255af354f1a68a47322b9c8347e0218c0d8bc296bf6"
+  },
+  "status": "Original finite model/docs before canonical LF and trailing whitespace normalization"
+}

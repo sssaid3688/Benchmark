@@ -16,6 +16,8 @@
 
 最新 TMA 与槽反馈补充：独立 TMA 单变量对照及计时间隔留出验证全部通过，条件最小读取边界为普通 13 / multicast 14 cycles；这不是搬运完成延迟。加入原生 loader 后为 1082/4 = 270.5 cycles/KV。六对 K/V 槽的 12-KV 超循环图明确包含“第 k 轮等待 V(k)，却计算 PV(k−1)”及 V(k−1)/K(k) 释放依赖，recurrence 仍为 772，整体仍为 786。数据完成及通知尾部继续按零放松，完整瓶颈仍未确认。详见 `TMA_READ_AND_SLOT_FEEDBACK.md`。
 
+最新连续 scale-copy 与联合窗口补充：显式 tcgen05 跨线程 fence 的同二进制三模式实验通过全部校验和禁用 copy 的反向控制，48 配置及新长度验证均支持每对 512 cycles，没有新增 copy 附加服务参数。另把全部因果上处于 1/2/4 个 phase 窗口中的角色纳入联合调度，不要求单 tile 周期；当前可证明下界均为平均 779，仍低于 786。可行窗口不能当理论下界。详见 `COPY_STREAM_AND_FINITE_WINDOWS.md`。
+
 ## 1. 统计单位与适用代码
 
 参考 FAG 文档的“指令工作量除以资源吞吐”方法，再加入循环依赖。FAG 原文提取在 `reference_extract/BenchMark性能分析报告_二阶段.txt` 第 604 行起。旧 FA 文档从性能反推的 1428 cycles **没有作为参数使用**。

@@ -1,0 +1,141 @@
+[
+  {
+    "sweep": 0,
+    "mode": 0,
+    "tiles": 1,
+    "smoke": 1,
+    "samples": 4,
+    "min": 931,
+    "median": 934,
+    "p90": 1006,
+    "max": 1006,
+    "counts": {
+      "931": 2,
+      "934": 1,
+      "1006": 1
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 0,
+    "tiles": 2,
+    "smoke": 1,
+    "samples": 4,
+    "min": 1443,
+    "median": 1443,
+    "p90": 1446,
+    "max": 1446,
+    "counts": {
+      "1443": 3,
+      "1446": 1
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 0,
+    "tiles": 16,
+    "smoke": 1,
+    "samples": 4,
+    "min": 8610,
+    "median": 8611,
+    "p90": 8614,
+    "max": 8614,
+    "counts": {
+      "8610": 1,
+      "8611": 2,
+      "8614": 1
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 1,
+    "tiles": 1,
+    "smoke": 1,
+    "samples": 4,
+    "min": 931,
+    "median": 934,
+    "p90": 937,
+    "max": 937,
+    "counts": {
+      "931": 1,
+      "934": 2,
+      "937": 1
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 1,
+    "tiles": 2,
+    "smoke": 1,
+    "samples": 4,
+    "min": 1446,
+    "median": 1446,
+    "p90": 1446,
+    "max": 1446,
+    "counts": {
+      "1446": 4
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 1,
+    "tiles": 16,
+    "smoke": 1,
+    "samples": 4,
+    "min": 8610,
+    "median": 8611,
+    "p90": 8614,
+    "max": 8614,
+    "counts": {
+      "8610": 1,
+      "8611": 2,
+      "8614": 1
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 2,
+    "tiles": 1,
+    "smoke": 1,
+    "samples": 4,
+    "min": 931,
+    "median": 934,
+    "p90": 934,
+    "max": 934,
+    "counts": {
+      "931": 2,
+      "934": 2
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 2,
+    "tiles": 2,
+    "smoke": 1,
+    "samples": 4,
+    "min": 1443,
+    "median": 1443,
+    "p90": 1446,
+    "max": 1446,
+    "counts": {
+      "1443": 3,
+      "1446": 1
+    }
+  },
+  {
+    "sweep": 0,
+    "mode": 2,
+    "tiles": 16,
+    "smoke": 1,
+    "samples": 4,
+    "min": 8611,
+    "median": 8612,
+    "p90": 8614,
+    "max": 8614,
+    "counts": {
+      "8611": 2,
+      "8612": 1,
+      "8614": 1
+    }
+  }
+]

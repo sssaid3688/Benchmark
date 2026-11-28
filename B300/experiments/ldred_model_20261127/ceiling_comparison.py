@@ -15,6 +15,13 @@ ex2=json.loads((p/'pipeline_cycle_ex2_result.json').read_text())
 ex2_phase=json.loads((p/'softmax_phase_ex2_result.json').read_text())
 loader=json.loads((p/'loader_cycle_bound.json').read_text())
 slot_feedback=json.loads((p/'loader_slot_feedback.json').read_text())
+copy_stream=json.loads((p/'copy_mma_stream_ordered_result_model.json').read_text())
+assert copy_stream['active_for_hardware_inference'] and copy_stream['explicit_tcgen05_sync_pairs']==5
+assert not copy_stream['full_fa_timing_used'] and copy_stream['conditional_cycles_per_pair']==512
+window_results=[json.loads((p/name).read_text()) for name in
+    ('pipeline_window_n1.json','pipeline_window_cuts_n2.json','pipeline_window_cuts_n4.json')]
+assert all(not r['full_fa_timing_used'] and not r['period_one_assumed'] for r in window_results)
+window_bound=max(r['cycles_per_phase_lower_bound'] for r in window_results)
 sm_count=148
 flops_per_sm_tile=4*128*128*128
 dense_flops_per_sm_cycle=16384
@@ -23,7 +30,8 @@ period=max(issue['conditional_mod4_mapping_issue_cycles_at_least'],
            recurrence['recurrence_cycles'],forward['recurrence_cycles'],
            commit_read['recurrence_cycles'],phase['conditional_lower_bound'],
            ex2['recurrence_cycles'],ex2_phase['conditional_lower_bound'],
-           loader['conditional_cycles_per_kv_tile'],slot_feedback['baseline']['cycles_per_kv'],tensor_cycles)
+           loader['conditional_cycles_per_kv_tile'],slot_feedback['baseline']['cycles_per_kv'],
+           window_bound,copy_stream['conditional_cycles_per_pair'],tensor_cycles)
 fraction=tensor_cycles/period
 nominal=4.5*fraction
 def peak_at_mhz(mhz):return sm_count*flops_per_sm_tile/period*mhz*1e6/1e15
@@ -32,6 +40,9 @@ model={
     'scope':'native A ResidualMask steady unmasked body, D=128, equal heads, 2-SM',
     'flops_per_sm_tile':flops_per_sm_tile,
     'tensor_resource_cycles':tensor_cycles,
+    'independent_tensor_stream_with_two_scale_copies_cycles':copy_stream['conditional_cycles_per_pair'],
+    'finite_pipeline_window_conditional_cycles':window_bound,
+    'finite_pipeline_window_note':'Causally enclosed 1/2/4-phase windows; lower bounds only, no period-one assumption',
     'score_ex2_resource_cycles':128*128*(26/32)/32,
     'controller_recurrence_bound_cycles':recurrence['recurrence_cycles'],
     'forward_branch_conditional_recurrence_cycles':forward['recurrence_cycles'],

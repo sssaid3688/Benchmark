@@ -1,0 +1,49 @@
+{
+  "status": "STATIC PASS; launch/golden validation required",
+  "executable_sha256": "4d2a63732140fc95fda522c9d8a2189bff842378d7b2d30f397cbadda99937bd",
+  "source_sha256": "50cc0c0ab8d4222a807f0dc8eb66e14e38f668fb0ec087320cddd770527f99be",
+  "sass_sha256": "29f3777d708aedfc61954cd00b10c1e3b2453ddd276e8e76618feeb8c2f6d367",
+  "native_binary_patched": false,
+  "no_ptx_fallback": true,
+  "body_start": "0x4be0",
+  "body_end_exclusive": "0x50d0",
+  "instructions_per_pair": 79,
+  "encoded_issue_sum": 104,
+  "conditional_instructions_only_two_copies": true,
+  "operand_preparations_all_unpredicated": true,
+  "qk_commands": 4,
+  "pv_commands": 4,
+  "copy_commands": 2,
+  "metadata_static_regions": [
+    [
+      0,
+      256
+    ],
+    [
+      256,
+      288
+    ],
+    [
+      288,
+      304
+    ],
+    [
+      304,
+      432
+    ],
+    [
+      496,
+      512
+    ]
+  ],
+  "windows_have_unique_copy_targets": true,
+  "reuse_only_after_final_completion_and_cluster_sync": true,
+  "dependency_control": "mode1 and mode2 issue identical copies; MMA scale base selected by unpredicated USEL; mode0 suppresses only CP execution",
+  "identical_mma_numeric_inputs_across_modes": true,
+  "limitations": [
+    "Mode2 changes consumed scale address/dependency; numerical inputs are matched across modes",
+    "Finite windows of at most16 pairs; not an infinite native two-slot pipeline",
+    "Timing includes setup/election/final wait; intercept is not a pure hardware latency",
+    "Runtime hashes and static native SASS only; no GPU-memory disassembly or dynamic instruction counters"
+  ]
+}

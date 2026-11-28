@@ -1,0 +1,10 @@
+{
+  "ptx_version": "9.0 / CUDA13.0.1",
+  "url": "https://docs.nvidia.com/cuda/archive/13.0.1/parallel-thread-execution/index.html",
+  "sections": [
+    "9.7.16.6.2 Pipelined tcgen05 Instructions",
+    "9.7.16.6.2.1 Implicitly pipelined tcgen05 Instructions",
+    "9.7.16.6.4 Canonical synchronization patterns"
+  ],
+  "application": "Each CP has a distinct scale destination within a window; completion+explicit before/after_thread_sync fences precede reuse and validation. Ordered variant is the accepted inference source."
+}

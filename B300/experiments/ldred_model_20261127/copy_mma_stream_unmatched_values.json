@@ -1,0 +1,51 @@
+{
+  "status": "Prototype protocol smoke PASS; timings not used for causal inference because consumed numeric scales differ between modes",
+  "formal_full_test_run": false,
+  "files": [
+    {
+      "name": "audit_copy_mma_stream.py",
+      "sha256": "4e2ae793c2d89fa43cf94303e630ac7e768120cf4effc68377893b5f907c9df4"
+    },
+    {
+      "name": "copy_mma_stream",
+      "sha256": "821b2fbd02623127abe9d8d0fd71ce18c2d128e467984482c6bcd19a87ef7aa0"
+    },
+    {
+      "name": "copy_mma_stream.cu",
+      "sha256": "072209ec19eeb156d893ee83bb06f045ed44820a71c566ff7dfd7b84b572735e"
+    },
+    {
+      "name": "copy_mma_stream.sass",
+      "sha256": "56e82c926f04c4bb48388ed6c4c1fe2ea16c54db253bf9e128182f1534e1ace4"
+    },
+    {
+      "name": "copy_mma_stream_build.log",
+      "sha256": "3ce8f48e25c5089ba4a1e7ecd0de5467abb3fa5858e2d0100b0f9f82dea45a31"
+    },
+    {
+      "name": "copy_mma_stream_build_command.json",
+      "sha256": "29d73c9b216e7551d788753ca3bce29ca8869993ba70cb74163be2be3631c876"
+    },
+    {
+      "name": "copy_mma_stream_smoke_try0.log",
+      "sha256": "91f3f84a2bcc1f17ecaa2e24f00bc50b021fc7d45d68397c82bdac81028e9ffe"
+    },
+    {
+      "name": "copy_mma_stream_smoke_try0.results.json",
+      "sha256": "4675b524b7662c05b644745d1d322175d7d93b51d9e585c36218f9b883c89feb"
+    },
+    {
+      "name": "copy_mma_stream_smoke_try0.telemetry.jsonl",
+      "sha256": "bf2ed7d37cc3bd51310133611601757b467681e3562ba3a46c6bc18511fbd5d2"
+    },
+    {
+      "name": "copy_mma_stream_static_audit.json",
+      "sha256": "7d54b9f0fb145a6aae336d45d62137d18fcd40eaabc9b90270c51cffaf18debe"
+    },
+    {
+      "name": "run_copy_mma_stream.py",
+      "sha256": "a83a3b550576b508c2d988bed4a25cf23b7f02b003ca4313777dc9a94f70e93f"
+    }
+  ],
+  "archive_sha256": "c8ffbe706ced8556d6451f2792c512b36f5b6717aa0388863bbe6964732d478e"
+}
