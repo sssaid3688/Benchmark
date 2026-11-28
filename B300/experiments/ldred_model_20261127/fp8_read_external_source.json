@@ -1,0 +1,9 @@
+{
+  "repository": "https://gitlab.freedesktop.org/mesa/mesa",
+  "mirror": "https://github.com/chaotic-cx/mesa-mirror",
+  "commit": "fe8e268fa378c2fde8f1109e710fccda15566139",
+  "url": "https://raw.githubusercontent.com/chaotic-cx/mesa-mirror/fe8e268fa378c2fde8f1109e710fccda15566139/src/nouveau/compiler/nak/sm70_encode.rs",
+  "sha256": "5f8e358c3b26b7f712a08898bb5a3384ec3a4c52235caf21bf650e49afc4c773",
+  "scope": "Reference for control-field encoding only; sm<120 branch includes103. Not a B300 timing measurement",
+  "license": "MIT, copyright Collabora"
+}

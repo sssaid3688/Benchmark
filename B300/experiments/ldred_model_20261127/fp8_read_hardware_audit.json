@@ -1,0 +1,747 @@
+{
+  "status": "PASS six hardware profiles, all work counts identical, all final output bytes identical",
+  "records": [
+    {
+      "prefix": "ncu_fp8_read_rz_original_try0",
+      "golden_configurations": 18,
+      "output_files": [
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s0_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s0_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s0_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s0_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s0_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s0_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s0_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s0_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s0_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s1_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s1_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s1_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s1_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s1_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s1_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s1_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s1_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0_outputs/b1_s1_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        }
+      ],
+      "telemetry_samples": 7,
+      "no_foreign_observed": true,
+      "artifacts": [
+        {
+          "name": "ncu_fp8_read_rz_original_try0.log",
+          "bytes": 16109,
+          "sha256": "500a842c2d12b4d894e2e6317a14cd4d21f19dbabad4b3c2baa61ad94f3cc973"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0.csv",
+          "bytes": 16106,
+          "sha256": "8ab0e44be9bb420cb369a335b1ea36f33a8a2df236f69a74efb5ed3e7c158b49"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0.telemetry.jsonl",
+          "bytes": 1379,
+          "sha256": "2558ca6ceb31e87ae59bf4e8a1244da6e977a11536bb6f56cd06e8084dbb107e"
+        },
+        {
+          "name": "ncu_fp8_read_rz_original_try0.ncu-rep",
+          "bytes": 173340,
+          "sha256": "9666ff54ab1bbca658548965010bd0f47b7424af452a65f6e52d52c64d4d6285"
+        }
+      ]
+    },
+    {
+      "prefix": "ncu_fp8_read_rz_off_try0",
+      "golden_configurations": 18,
+      "output_files": [
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s0_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s0_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s0_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s0_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s0_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s0_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s0_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s0_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s0_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s1_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s1_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s1_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s1_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s1_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s1_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s1_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s1_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0_outputs/b1_s1_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        }
+      ],
+      "telemetry_samples": 7,
+      "no_foreign_observed": true,
+      "artifacts": [
+        {
+          "name": "ncu_fp8_read_rz_off_try0.log",
+          "bytes": 16140,
+          "sha256": "988cfe0bf47a04ff0d9e107a9d04ac6eb5e025d324f61c75f569ffb463d55910"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0.csv",
+          "bytes": 16108,
+          "sha256": "e15e4b5b3c2a44297d099a3801915a87fbae3f477b13c53ca813c6d21a199738"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0.telemetry.jsonl",
+          "bytes": 1381,
+          "sha256": "cde62ffdfa81d16cdc3d0c1b78f02f7de27e2ad6753322b139b7d3831891058e"
+        },
+        {
+          "name": "ncu_fp8_read_rz_off_try0.ncu-rep",
+          "bytes": 173330,
+          "sha256": "179232122123fd101aadb8af54b641934cb242b0f2e03d21ebb766d26027bba6"
+        }
+      ]
+    },
+    {
+      "prefix": "ncu_fp8_read_r4_original_try0",
+      "golden_configurations": 18,
+      "output_files": [
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s0_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s0_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s0_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s0_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s0_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s0_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s0_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s0_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s0_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s1_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s1_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s1_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s1_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s1_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s1_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s1_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s1_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0_outputs/b1_s1_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        }
+      ],
+      "telemetry_samples": 7,
+      "no_foreign_observed": true,
+      "artifacts": [
+        {
+          "name": "ncu_fp8_read_r4_original_try0.log",
+          "bytes": 16177,
+          "sha256": "7473bb3f6e3ce01e83172e714ec6652dc0c8fdf4ebc664a604fc7c8f85f7167d"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0.csv",
+          "bytes": 16109,
+          "sha256": "4caf5c07ac5ba56763c982d1f125cab09c3841989c98d5ec991a2cecc8f4b5f8"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0.telemetry.jsonl",
+          "bytes": 1381,
+          "sha256": "99a73b5ada52594bd929ba345342556bf66813feee7be1e294a93f7f7ad39270"
+        },
+        {
+          "name": "ncu_fp8_read_r4_original_try0.ncu-rep",
+          "bytes": 173340,
+          "sha256": "9fc1ebe52eddef8d20f464648dba88f87762f7d7a745dcf9987f01a696795195"
+        }
+      ]
+    },
+    {
+      "prefix": "ncu_fp8_read_r4_off_try0",
+      "golden_configurations": 18,
+      "output_files": [
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s0_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s0_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s0_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s0_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s0_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s0_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s0_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s0_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s0_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s1_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s1_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s1_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s1_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s1_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s1_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s1_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s1_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0_outputs/b1_s1_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        }
+      ],
+      "telemetry_samples": 7,
+      "no_foreign_observed": true,
+      "artifacts": [
+        {
+          "name": "ncu_fp8_read_r4_off_try0.log",
+          "bytes": 16162,
+          "sha256": "3dcb803e18015f348da5fccb7cf05187e7dd1c5c7818ac0e0bf4026a2ba4cc48"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0.csv",
+          "bytes": 16109,
+          "sha256": "40689313e3aa197ab60851b6506eb39e648588efdf932ebc0c1499248fa5c4b7"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0.telemetry.jsonl",
+          "bytes": 1380,
+          "sha256": "0d8e3d5803c42aa0652a62ae518c18baa6e814d20b0ccac4853f7b1ca21ef707"
+        },
+        {
+          "name": "ncu_fp8_read_r4_off_try0.ncu-rep",
+          "bytes": 173330,
+          "sha256": "ed140766f5383dc3e1e3ea6d10d6aff2c87ca224fc33ffb6b313b7f11de546f1"
+        }
+      ]
+    },
+    {
+      "prefix": "ncu_fp8_read_r5_original_try0",
+      "golden_configurations": 18,
+      "output_files": [
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s0_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s0_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s0_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s0_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s0_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s0_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s0_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s0_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s0_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s1_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s1_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s1_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s1_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s1_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s1_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s1_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s1_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0_outputs/b1_s1_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        }
+      ],
+      "telemetry_samples": 7,
+      "no_foreign_observed": true,
+      "artifacts": [
+        {
+          "name": "ncu_fp8_read_r5_original_try0.log",
+          "bytes": 16177,
+          "sha256": "b17f39ad64e86fb52c280c70d2113be6aa6a5b37293da311fbd6f8a732eb7c53"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0.csv",
+          "bytes": 16109,
+          "sha256": "cf98f16b0bc5441091ddabf7f2a5cc68f6a3a4109b38846adfb074078ab54332"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0.telemetry.jsonl",
+          "bytes": 1381,
+          "sha256": "8114959eea84ab5caa535fdff231adc4be5bca9457b5192a08e11b07e7db1e13"
+        },
+        {
+          "name": "ncu_fp8_read_r5_original_try0.ncu-rep",
+          "bytes": 173340,
+          "sha256": "cc9fe23c345e214b0e5948af89d838e37e32dbb3ce1b25e320212cfcc532da36"
+        }
+      ]
+    },
+    {
+      "prefix": "ncu_fp8_read_r5_off_try0",
+      "golden_configurations": 18,
+      "output_files": [
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s0_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s0_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s0_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s0_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s0_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s0_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s0_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s0_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s0_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s1_m3_n128.bin",
+          "bytes": 32768,
+          "sha256": "1f8b366ed0e18bfde38ea7cdfcd948fea243b090ca1b00d03f33098bd5d480b5"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s1_m3_n512.bin",
+          "bytes": 32768,
+          "sha256": "53e9fc118cb4273a02b99853945d06e485aa8b96d667c82ed4b2101fada0df12"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s1_m3_n2048.bin",
+          "bytes": 32768,
+          "sha256": "07de1ee798eac72259ab5f6d6ea05fcf11c3a7f50289729e1b726f02cf6ff0de"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s1_m2_n128.bin",
+          "bytes": 32768,
+          "sha256": "cf318a71bd66f68db01d064078a26f64d4278453364d19bb76e649c6ccc1f926"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s1_m2_n512.bin",
+          "bytes": 32768,
+          "sha256": "e6cffe96681abb0a8036473af56f2fc8ed00984ffb0b7863fe8fa61f587f098c"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s1_m2_n2048.bin",
+          "bytes": 32768,
+          "sha256": "66810091f78690aa7e1b8f27fd9411d84d11042472dc8c880576d726ec6027f8"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s1_m1_n128.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s1_m1_n512.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0_outputs/b1_s1_m1_n2048.bin",
+          "bytes": 32768,
+          "sha256": "be39ec794d714d9c5baab8ef8340ff68a2068dfed7fe1b9096d6e30254e44249"
+        }
+      ],
+      "telemetry_samples": 7,
+      "no_foreign_observed": true,
+      "artifacts": [
+        {
+          "name": "ncu_fp8_read_r5_off_try0.log",
+          "bytes": 16162,
+          "sha256": "b08cea5383fd1a0c3482943c1bf885f60c8a6e39eab1e73ecc76715d48185847"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0.csv",
+          "bytes": 16109,
+          "sha256": "ee5aab35076162083854fff7c08a765ab12451d778af6338428197774a052d8a"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0.telemetry.jsonl",
+          "bytes": 1399,
+          "sha256": "40672a7b8ca3e4f2e0af720474835be872851854e9c2a1333afec86dcfbf969f"
+        },
+        {
+          "name": "ncu_fp8_read_r5_off_try0.ncu-rep",
+          "bytes": 173330,
+          "sha256": "e1a3515e1c4f5c95a0ec3a98575021a867e43449c2995334ab18a8e020544283"
+        }
+      ]
+    }
+  ],
+  "ordinary_configurations": 378,
+  "profiled_host_configurations": 108,
+  "hardware_profile_count": 6,
+  "profiler_replay_launch_count_not_inferred": true,
+  "common_instruction_counts": {
+    "smsp__inst_executed.sum": 3203880.0,
+    "smsp__inst_executed_pipe_alu.sum": 1048736.0,
+    "smsp__inst_executed_pipe_fma.sum": 1048680.0,
+    "smsp__inst_executed_pipe_fmaheavy.sum": 1048680.0,
+    "smsp__inst_executed_pipe_fmalite.sum": 1048576.0,
+    "smsp__inst_executed_pipe_xu.sum": 0.0,
+    "smsp__inst_executed_pipe_uniform.sum": 32784.0
+  },
+  "prospective_slot_hypothesis": "NOT ESTABLISHED: R4 C-reuse clear unchanged, B-reuse clear adds about65 cycles",
+  "accepted_new_FA_cycle_parameter": false,
+  "full_FA_timing_used": false,
+  "limitations": [
+    "Stall sums are diagnostic warp-cycle counters, not universal per-instruction latency",
+    "Pipe instruction counter families overlap; do not sum them into a total",
+    "NCU report durations are not model inputs",
+    "Foreign process absence is supported by sampled telemetry, not continuous observation"
+  ]
+}

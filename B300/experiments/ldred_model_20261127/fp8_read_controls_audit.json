@@ -1,0 +1,611 @@
+{
+  "status": "PASS output bytes, goldens, individual samples, artifact hashes and telemetry",
+  "configurations": 270,
+  "launches_including_warmup": 5400,
+  "final_output_files": 270,
+  "all_equivalent_outputs_bit_identical": true,
+  "summary": [
+    {
+      "prefix": "fp8_read_controls_alias_off_try0",
+      "c_source": "alias",
+      "fma_reuse": "off",
+      "CVT_alone": [
+        415.97760416666665,
+        415.9927083333333
+      ],
+      "CVT_alone_512_residuals": [
+        102.80000000000291,
+        55.60000000000582
+      ],
+      "FMA_alone": [
+        290.01770833333336,
+        290.0442708333333
+      ],
+      "FMA_alone_512_residuals": [
+        -68.80000000001019,
+        108.00000000000728
+      ],
+      "mixed": [
+        524.73125,
+        524.8671875
+      ],
+      "mixed_512_residuals": [
+        -105.0,
+        53.19999999998254
+      ]
+    },
+    {
+      "prefix": "fp8_read_controls_alias_original_try0",
+      "c_source": "alias",
+      "fma_reuse": "original",
+      "CVT_alone": [
+        415.9671875,
+        415.9875
+      ],
+      "CVT_alone_512_residuals": [
+        48.799999999995634,
+        -45.40000000000873
+      ],
+      "FMA_alone": [
+        289.94166666666666,
+        289.97083333333336
+      ],
+      "FMA_alone_512_residuals": [
+        -11.800000000010186,
+        45.400000000001455
+      ],
+      "mixed": [
+        524.728125,
+        524.9130208333333
+      ],
+      "mixed_512_residuals": [
+        205.39999999999418,
+        330.40000000000873
+      ]
+    },
+    {
+      "prefix": "fp8_read_controls_r24_off_try0",
+      "c_source": "r24",
+      "fma_reuse": "off",
+      "CVT_alone": [
+        415.99375,
+        416.0359375
+      ],
+      "CVT_alone_512_residuals": [
+        5.200000000004366,
+        49.40000000000873
+      ],
+      "FMA_alone": [
+        290.0109375,
+        290.053125
+      ],
+      "FMA_alone_512_residuals": [
+        -22.200000000004366,
+        4.599999999991269
+      ],
+      "mixed": [
+        614.7588541666667,
+        614.8552083333333
+      ],
+      "mixed_512_residuals": [
+        -75.39999999999418,
+        143.60000000002037
+      ]
+    },
+    {
+      "prefix": "fp8_read_controls_r24_original_try0",
+      "c_source": "r24",
+      "fma_reuse": "original",
+      "CVT_alone": [
+        415.98645833333336,
+        416.0104166666667
+      ],
+      "CVT_alone_512_residuals": [
+        -66.80000000001019,
+        0.999999999992724
+      ],
+      "FMA_alone": [
+        289.97239583333334,
+        290.04114583333336
+      ],
+      "FMA_alone_512_residuals": [
+        -60.400000000001455,
+        -15.800000000010186
+      ],
+      "mixed": [
+        550.0463541666667,
+        550.0734375
+      ],
+      "mixed_512_residuals": [
+        242.80000000001746,
+        202.1999999999971
+      ]
+    },
+    {
+      "prefix": "fp8_read_controls_r25_off_try0",
+      "c_source": "r25",
+      "fma_reuse": "off",
+      "CVT_alone": [
+        415.9583333333333,
+        415.98854166666666
+      ],
+      "CVT_alone_512_residuals": [
+        -42.999999999992724,
+        36.400000000001455
+      ],
+      "FMA_alone": [
+        290.00625,
+        290.00885416666665
+      ],
+      "FMA_alone_512_residuals": [
+        46.60000000000582,
+        -41.40000000000873
+      ],
+      "mixed": [
+        614.628125,
+        614.8630208333333
+      ],
+      "mixed_512_residuals": [
+        16.800000000017462,
+        -68.39999999997963
+      ]
+    },
+    {
+      "prefix": "fp8_read_controls_r25_original_try0",
+      "c_source": "r25",
+      "fma_reuse": "original",
+      "CVT_alone": [
+        415.9505208333333,
+        415.990625
+      ],
+      "CVT_alone_512_residuals": [
+        5.000000000007276,
+        -21.40000000000873
+      ],
+      "FMA_alone": [
+        289.98541666666665,
+        290.01354166666664
+      ],
+      "FMA_alone_512_residuals": [
+        66.80000000001019,
+        83.60000000000582
+      ],
+      "mixed": [
+        613.234375,
+        613.35625
+      ],
+      "mixed_512_residuals": [
+        -211.80000000001746,
+        -41.0
+      ]
+    },
+    {
+      "prefix": "fp8_read_controls_r4_off_try0",
+      "c_source": "r4",
+      "fma_reuse": "off",
+      "CVT_alone": [
+        415.971875,
+        416.0052083333333
+      ],
+      "CVT_alone_512_residuals": [
+        -56.999999999992724,
+        -137.20000000000437
+      ],
+      "FMA_alone": [
+        289.9921875,
+        290.0130208333333
+      ],
+      "FMA_alone_512_residuals": [
+        23.000000000007276,
+        35.0
+      ],
+      "mixed": [
+        614.5942708333333,
+        614.65
+      ],
+      "mixed_512_residuals": [
+        -16.19999999999709,
+        16.40000000000873
+      ]
+    },
+    {
+      "prefix": "fp8_read_controls_r4_original_try0",
+      "c_source": "r4",
+      "fma_reuse": "original",
+      "CVT_alone": [
+        416.0239583333333,
+        416.0552083333333
+      ],
+      "CVT_alone_512_residuals": [
+        27.80000000000291,
+        40.80000000000291
+      ],
+      "FMA_alone": [
+        289.96666666666664,
+        290.0125
+      ],
+      "FMA_alone_512_residuals": [
+        28.800000000010186,
+        11.200000000004366
+      ],
+      "mixed": [
+        549.6546875,
+        549.9447916666667
+      ],
+      "mixed_512_residuals": [
+        -43.40000000000873,
+        249.1999999999971
+      ]
+    },
+    {
+      "prefix": "fp8_read_controls_r5_off_try0",
+      "c_source": "r5",
+      "fma_reuse": "off",
+      "CVT_alone": [
+        415.9916666666667,
+        416.0328125
+      ],
+      "CVT_alone_512_residuals": [
+        90.19999999999709,
+        43.40000000000873
+      ],
+      "FMA_alone": [
+        289.99010416666664,
+        289.99583333333334
+      ],
+      "FMA_alone_512_residuals": [
+        -41.400000000001455,
+        -52.199999999989814
+      ],
+      "mixed": [
+        614.6583333333333,
+        614.8442708333333
+      ],
+      "mixed_512_residuals": [
+        66.80000000000291,
+        164.20000000001164
+      ]
+    },
+    {
+      "prefix": "fp8_read_controls_r5_original_try0",
+      "c_source": "r5",
+      "fma_reuse": "original",
+      "CVT_alone": [
+        415.9921875,
+        416.00104166666665
+      ],
+      "CVT_alone_512_residuals": [
+        47.60000000000582,
+        19.0
+      ],
+      "FMA_alone": [
+        289.97864583333336,
+        289.99583333333334
+      ],
+      "FMA_alone_512_residuals": [
+        19.199999999989814,
+        15.599999999998545
+      ],
+      "mixed": [
+        613.371875,
+        613.4463541666667
+      ],
+      "mixed_512_residuals": [
+        -169.39999999999418,
+        -39.80000000001746
+      ]
+    },
+    {
+      "prefix": "fp8_read_controls_rotate1_off_try0",
+      "c_source": "rotate1",
+      "fma_reuse": "off",
+      "CVT_alone": [
+        415.9734375,
+        416.0182291666667
+      ],
+      "CVT_alone_512_residuals": [
+        -16.000000000007276,
+        -71.79999999999563
+      ],
+      "FMA_alone": [
+        289.9739583333333,
+        290.02447916666665
+      ],
+      "FMA_alone_512_residuals": [
+        -56.39999999999418,
+        -26.999999999992724
+      ],
+      "mixed": [
+        614.4635416666666,
+        614.5661458333333
+      ],
+      "mixed_512_residuals": [
+        175.00000000001455,
+        27.600000000020373
+      ]
+    },
+    {
+      "prefix": "fp8_read_controls_rotate1_original_try0",
+      "c_source": "rotate1",
+      "fma_reuse": "original",
+      "CVT_alone": [
+        416.00364583333334,
+        416.0317708333333
+      ],
+      "CVT_alone_512_residuals": [
+        -62.400000000001455,
+        -9.19999999999709
+      ],
+      "FMA_alone": [
+        289.99635416666666,
+        290.0026041666667
+      ],
+      "FMA_alone_512_residuals": [
+        -5.000000000007276,
+        -6.599999999998545
+      ],
+      "mixed": [
+        613.2984375,
+        613.3526041666667
+      ],
+      "mixed_512_residuals": [
+        -83.39999999999418,
+        36.40000000000873
+      ]
+    },
+    {
+      "prefix": "fp8_read_controls_rz_off_try0",
+      "c_source": "rz",
+      "fma_reuse": "off",
+      "CVT_alone": [
+        415.9604166666667,
+        416.0026041666667
+      ],
+      "CVT_alone_512_residuals": [
+        -85.80000000000291,
+        95.99999999999272
+      ],
+      "FMA_alone": [
+        289.96666666666664,
+        289.96666666666664
+      ],
+      "FMA_alone_512_residuals": [
+        89.80000000001019,
+        -45.199999999989814
+      ],
+      "mixed": [
+        524.7510416666667,
+        524.9276041666667
+      ],
+      "mixed_512_residuals": [
+        -204.20000000001164,
+        -504.3999999999942
+      ]
+    },
+    {
+      "prefix": "fp8_read_controls_rz_original_try0",
+      "c_source": "rz",
+      "fma_reuse": "original",
+      "CVT_alone": [
+        415.95885416666664,
+        415.96666666666664
+      ],
+      "CVT_alone_512_residuals": [
+        -21.199999999989814,
+        75.80000000001019
+      ],
+      "FMA_alone": [
+        290.00989583333336,
+        290.0151041666667
+      ],
+      "FMA_alone_512_residuals": [
+        69.19999999999709,
+        38.199999999989814
+      ],
+      "mixed": [
+        461.2390625,
+        461.73802083333334
+      ],
+      "mixed_512_residuals": [
+        -17.400000000001455,
+        -179.79999999999563
+      ]
+    },
+    {
+      "prefix": "fp8_read_controls_rz_original_try1",
+      "c_source": "rz",
+      "fma_reuse": "original",
+      "CVT_alone": [
+        416.0151041666667,
+        416.0375
+      ],
+      "CVT_alone_512_residuals": [
+        -4.80000000000291,
+        -67.40000000000873
+      ],
+      "FMA_alone": [
+        289.98802083333334,
+        290.01875
+      ],
+      "FMA_alone_512_residuals": [
+        17.799999999995634,
+        -9.400000000001455
+      ],
+      "mixed": [
+        460.1088541666667,
+        460.8484375
+      ],
+      "mixed_512_residuals": [
+        298.1999999999971,
+        575.2000000000044
+      ]
+    }
+  ],
+  "reuse_effects": [
+    {
+      "c_source": "rz",
+      "clear_both_reuse_extra_cycles_range": [
+        63.013020833333314,
+        64.81875000000002
+      ]
+    },
+    {
+      "c_source": "alias",
+      "clear_both_reuse_extra_cycles_range": [
+        -0.18177083333330302,
+        0.13906250000002274
+      ]
+    },
+    {
+      "c_source": "rotate1",
+      "clear_both_reuse_extra_cycles_range": [
+        1.1109374999999773,
+        1.267708333333303
+      ]
+    },
+    {
+      "c_source": "r4",
+      "clear_both_reuse_extra_cycles_range": [
+        64.64947916666665,
+        64.99531249999995
+      ]
+    },
+    {
+      "c_source": "r5",
+      "clear_both_reuse_extra_cycles_range": [
+        1.2119791666666515,
+        1.4723958333332803
+      ]
+    },
+    {
+      "c_source": "r24",
+      "clear_both_reuse_extra_cycles_range": [
+        64.6854166666667,
+        64.8088541666666
+      ]
+    },
+    {
+      "c_source": "r25",
+      "clear_both_reuse_extra_cycles_range": [
+        1.271874999999909,
+        1.6286458333332803
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "prefix": "fp8_read_controls_alias_off_try0",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_read_controls_alias_original_try0",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_read_controls_r24_off_try0",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_read_controls_r24_original_try0",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_read_controls_r25_off_try0",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_read_controls_r25_original_try0",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_read_controls_r4_off_try0",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_read_controls_r4_original_try0",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_read_controls_r5_off_try0",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_read_controls_r5_original_try0",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_read_controls_rotate1_off_try0",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_read_controls_rotate1_original_try0",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_read_controls_rz_off_try0",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_read_controls_rz_original_try0",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_read_controls_rz_original_try1",
+      "files": 18,
+      "bytes_equal": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    }
+  ],
+  "full_fa_timing_used": false,
+  "bank_mapping_assumed": false,
+  "accepted_new_FA_cycle_parameter": false,
+  "limitations": [
+    "Measured interaction supports an operand-read/cache hypothesis but is not a universal per-CVT latency",
+    "Native FA operands, interleaving, and result forwarding differ; no full-kernel transfer has been established",
+    "Fully setting reuse was rejected statically at21 sites; that binary never ran",
+    "All setup detours are identical and outside steady loops but within clock envelope once"
+  ]
+}

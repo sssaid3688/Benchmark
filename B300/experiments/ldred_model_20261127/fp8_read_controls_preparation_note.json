@@ -1,0 +1,5 @@
+{
+  "initial_static_stop": "Expected at least5 nonuniform branches but this kernel contains4; all4 encoder round trips had passed",
+  "resolution": "Require the observed exact4 branches; no encoding or device instruction changed by this assertion correction",
+  "gpu_launched_before_correction": false
+}

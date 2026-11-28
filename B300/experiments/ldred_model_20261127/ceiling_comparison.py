@@ -19,6 +19,10 @@ copy_stream=json.loads((p/'copy_mma_stream_ordered_result_model.json').read_text
 fp8_resources=json.loads((p/'fp8_resource_audit.json').read_text())
 fp8_c_rotation=json.loads((p/'fp8_c_rotation_audit.json').read_text())
 fp8_fma_duty=json.loads((p/'fp8_fma_duty_audit.json').read_text())
+fp8_read_controls=json.loads((p/'fp8_read_controls_extended_audit.json').read_text())
+fp8_read_hardware=json.loads((p/'fp8_read_hardware_audit.json').read_text())
+assert not fp8_read_controls['full_fa_timing_used'] and not fp8_read_controls['accepted_new_FA_cycle_parameter']
+assert not fp8_read_hardware['full_FA_timing_used'] and not fp8_read_hardware['accepted_new_FA_cycle_parameter']
 assert not fp8_c_rotation['full_FA_timing_used'] and not fp8_fma_duty['full_FA_timing_used']
 assert not fp8_c_rotation['accepted_new_FA_cycle_parameter'] and not fp8_fma_duty['accepted_new_FA_cycle_parameter']
 assert not fp8_resources['full_fa_timing_used']
@@ -51,6 +55,9 @@ model={
     'FP8_conversion_capacity_cycles_per_warp_instruction':2,
     'FP8_C_source_contention_note':'Same-value C-source rotations and FMA duty controls confirm stronger contention for distinct C; effect disappears with FMA replaced by schedule-preserving NOPs. No universal reservation or fixed conversion delay accepted',
     'FP8_C_source_and_duty_validated_configurations':fp8_c_rotation['configurations']+fp8_fma_duty['configurations'],
+    'FP8_read_reuse_validated_configurations':fp8_read_controls['configurations'],
+    'FP8_read_reuse_hardware_profiles':fp8_read_hardware['hardware_profile_count'],
+    'FP8_read_reuse_note':'Exact source-field and reuse-bit controls establish interaction; prospective simple C-slot eviction hypothesis not supported by R4 control. Equal hardware work counts, differing dispatch stalls are diagnostic only. No accepted new cycle parameter',
     'independent_tensor_stream_with_two_scale_copies_cycles':copy_stream['conditional_cycles_per_pair'],
     'finite_pipeline_window_conditional_cycles':window_bound,
     'finite_pipeline_window_note':'Causally enclosed 1/2/4-phase windows; lower bounds only, no period-one assumption',

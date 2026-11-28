@@ -1,0 +1,171 @@
+{
+  "archive": "fp8_read_prepare_rejected.tar.gz",
+  "bytes": 510781,
+  "sha256": "76ea1744d365d17fce318eaa6e9ba948ea72c9d37b9c51c7fa336315e7c5db95",
+  "files": [
+    {
+      "name": "fp8_read_controls_alias_off.cubin",
+      "bytes": 134448,
+      "sha256": "26e311a69de23fcded996890ffa98890d2aaa0f05859d58cc81191e01deae745"
+    },
+    {
+      "name": "fp8_read_controls_alias_off.sass",
+      "bytes": 334294,
+      "sha256": "2a52a6360ba86479c6eb926b06a46eb7a92fe2bbf563f700db762d4a725f2fe8"
+    },
+    {
+      "name": "fp8_read_controls_alias_original.cubin",
+      "bytes": 134448,
+      "sha256": "94d454291a9912aa8b015b6ffef4c8c3c3af0f2f3f36765ced69fe058771117b"
+    },
+    {
+      "name": "fp8_read_controls_alias_original.sass",
+      "bytes": 334294,
+      "sha256": "0b06721889b13d9b0028a1fe7f4ed59b9459c056f6706012b4087c40ad6ab0e8"
+    },
+    {
+      "name": "fp8_read_controls_preparation_note.json",
+      "bytes": 304,
+      "sha256": "61872a0cba371bc655b2310734a90ce6f529e98d425f3a2339f8de6410b3820e"
+    },
+    {
+      "name": "fp8_read_controls_r24_off.cubin",
+      "bytes": 134448,
+      "sha256": "77e3b6e6c49c7001670959b10862214f98e21a413436f2fdfb08abeb170e8731"
+    },
+    {
+      "name": "fp8_read_controls_r24_off.sass",
+      "bytes": 334294,
+      "sha256": "05042589758fcf4b0027394aaf5f4e4ef87e1d1298d413d69244ae82c48a85a3"
+    },
+    {
+      "name": "fp8_read_controls_r24_original.cubin",
+      "bytes": 134448,
+      "sha256": "b7c9075345dec1e890ed853c15462ec5b9299a455fd6093359167ffa7d63d582"
+    },
+    {
+      "name": "fp8_read_controls_r24_original.sass",
+      "bytes": 334294,
+      "sha256": "df4220e564eea07adaa2733fedd92dfc69345d3a2f168e84786025f6a724f474"
+    },
+    {
+      "name": "fp8_read_controls_r25_off.cubin",
+      "bytes": 134448,
+      "sha256": "f9356b589317fd7c10976d57b386319bfefb641fe97efebe11adee5182f4d9c2"
+    },
+    {
+      "name": "fp8_read_controls_r25_off.sass",
+      "bytes": 334294,
+      "sha256": "f308453fe88a394a7f7b499364f39488b15840ab2adb3766a54778f2f9b5c62d"
+    },
+    {
+      "name": "fp8_read_controls_r25_original.cubin",
+      "bytes": 134448,
+      "sha256": "592e9d37a1a860569191778892356e5e39ebf9f42a93054fde3b6e40b16822fa"
+    },
+    {
+      "name": "fp8_read_controls_r25_original.sass",
+      "bytes": 334294,
+      "sha256": "9a421cfd534a8e1ba8c87eaf15b2ebc47a3793e7294e228fbb2d02b5990d8427"
+    },
+    {
+      "name": "fp8_read_controls_r4_off.cubin",
+      "bytes": 134448,
+      "sha256": "e641c5980ed2ecfaabed7a9101a2bd9c47114f9ad6ff753feed89a345d18737c"
+    },
+    {
+      "name": "fp8_read_controls_r4_off.sass",
+      "bytes": 331558,
+      "sha256": "08758dbe66b5ddb7849dc4a9bd93b6611d7a59745af0d0f837dc45c6e4654ada"
+    },
+    {
+      "name": "fp8_read_controls_r4_original.cubin",
+      "bytes": 134448,
+      "sha256": "322ed0a1046e798d7b40c52704a127577e4442c9425b24bae3dd3d5ee9b19248"
+    },
+    {
+      "name": "fp8_read_controls_r4_original.sass",
+      "bytes": 334294,
+      "sha256": "7eb3656a93b0eaadf3487d9f17e49a942f44ca3f686e0977ab2dc7f059632452"
+    },
+    {
+      "name": "fp8_read_controls_r5_off.cubin",
+      "bytes": 134448,
+      "sha256": "ffe210e57762022d284537b97916aaf58342e89c51c31762aa08b70a3deb269c"
+    },
+    {
+      "name": "fp8_read_controls_r5_off.sass",
+      "bytes": 331558,
+      "sha256": "f08cc214fe2b5230b07d4e942c07e3627e46097aa7753a35913bf47ea0404b33"
+    },
+    {
+      "name": "fp8_read_controls_r5_original.cubin",
+      "bytes": 134448,
+      "sha256": "298f4b1aef00ef23807c64e63f997d048913a8d039a3fc7cf472a0da5dc12101"
+    },
+    {
+      "name": "fp8_read_controls_r5_original.sass",
+      "bytes": 334294,
+      "sha256": "6730647b1d5e4d3345f2cc9937f5345c48b12d5e844bcd15883d5fb2f3ffaef4"
+    },
+    {
+      "name": "fp8_read_controls_rotate1_off.cubin",
+      "bytes": 134448,
+      "sha256": "17bde3e0638451f45a5478e98c79fd1bb28ab6f4156002d0466e3cd70857dace"
+    },
+    {
+      "name": "fp8_read_controls_rotate1_off.sass",
+      "bytes": 334294,
+      "sha256": "fbfce4dba2fe675cf1657f277ce79a7f8b90d49adc20955996c3fd7bdd33f296"
+    },
+    {
+      "name": "fp8_read_controls_rotate1_original.cubin",
+      "bytes": 134448,
+      "sha256": "3745c6a849a6f6f974b21010e58f433f7cacd27368b6f9eef260002921ec1fd8"
+    },
+    {
+      "name": "fp8_read_controls_rotate1_original.sass",
+      "bytes": 334294,
+      "sha256": "7c30dc16a6d6d3425dc0071276b08832f2993022d64d1c555f5213c756e9c1e5"
+    },
+    {
+      "name": "fp8_read_controls_rz_off.cubin",
+      "bytes": 134448,
+      "sha256": "a6b4efa7b6c342f3c7e3334754306b14c1d19a9ab3ea205277f51c7b9f4f2e7f"
+    },
+    {
+      "name": "fp8_read_controls_rz_off.sass",
+      "bytes": 331558,
+      "sha256": "241d8d8cfc4d82da0cb909ee9a1caf444522c59b4f1c6e3092887150c0c3db66"
+    },
+    {
+      "name": "fp8_read_controls_rz_on.cubin",
+      "bytes": 134448,
+      "sha256": "e3831ded12c98aebc731526294ac640bec9a5b9d1724ba45e1e9f9746a58af26"
+    },
+    {
+      "name": "fp8_read_controls_rz_original.cubin",
+      "bytes": 134448,
+      "sha256": "f1d6c0d99bea8bd240c6f40635fff54b97b5fd9dfd0d9c66d837cc541375ca4b"
+    },
+    {
+      "name": "fp8_read_controls_rz_original.sass",
+      "bytes": 334294,
+      "sha256": "eb4324e1197b12d2e259e25370e58717b4ceaecb20120ef44294ce7a9399d99c"
+    },
+    {
+      "name": "prepare_fp8_read_controls.py",
+      "bytes": 7040,
+      "sha256": "ef17d3162acc2324fef7027ee891c55e96bc28785eea96390e34f1b95c161fe2"
+    },
+    {
+      "name": "run_fp8_read_controls.py",
+      "bytes": 2841,
+      "sha256": "3ce38e418a98a14196d8f52538c21f39967021b05d64ad38d4e6e3fe78e7172b"
+    }
+  ],
+  "failure": "nvdisasm rejects FMA all-reuse at21 originally nonreuse/yield-clear PCs: undefined value0xc2 TABLES_opex_7",
+  "first_failed_pc": "0x2d0",
+  "gpu_launched": false,
+  "decision": "Retain only original and reuse-cleared arms, both accepted by disassembler; do not alter scheduler yield to force an all-reuse encoding"
+}
