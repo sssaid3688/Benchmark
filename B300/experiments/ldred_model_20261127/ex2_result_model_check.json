@@ -1,0 +1,244 @@
+{
+  "status": "PASS; EX2 result-latency transfer remains an explicit assumption",
+  "calibration_sha256": "8b2c7df318aa093f8bfa925b8018e2a1f810da9d6c26216fde86e92fa10cf49d",
+  "calibration": {
+    "op": "EX2",
+    "ilp": 1,
+    "warps": 1,
+    "dependent_result_cycles": 14
+  },
+  "added_edges": [
+    {
+      "src": "g0:9f10",
+      "dst": "g0:a3e0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:9fb0",
+      "dst": "g0:a3e0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:9fe0",
+      "dst": "g0:9b90",
+      "lag": 1,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:9fe0",
+      "dst": "g0:a3e0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:a3a0",
+      "dst": "g0:a3e0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:a520",
+      "dst": "g0:a600",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:a660",
+      "dst": "g0:a7f0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:a6d0",
+      "dst": "g0:a8c0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:a750",
+      "dst": "g0:a900",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:a850",
+      "dst": "g0:a930",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:a8d0",
+      "dst": "g0:aa40",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:a950",
+      "dst": "g0:aa60",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:a9d0",
+      "dst": "g0:9b80",
+      "lag": 1,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:a9d0",
+      "dst": "g0:aab0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:aa50",
+      "dst": "g0:ab50",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g0:aad0",
+      "dst": "g0:aba0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:9f10",
+      "dst": "g1:a3e0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:9fb0",
+      "dst": "g1:a3e0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:9fe0",
+      "dst": "g1:9b90",
+      "lag": 1,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:9fe0",
+      "dst": "g1:a3e0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:a3a0",
+      "dst": "g1:a3e0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:a3a0",
+      "dst": "g1:a560",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:a520",
+      "dst": "g1:a600",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:a660",
+      "dst": "g1:a7f0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:a6d0",
+      "dst": "g1:a8c0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:a750",
+      "dst": "g1:a900",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:a850",
+      "dst": "g1:a930",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:a8d0",
+      "dst": "g1:aa40",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:a950",
+      "dst": "g1:aa60",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:a9d0",
+      "dst": "g1:aab0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:aa50",
+      "dst": "g1:ab50",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    },
+    {
+      "src": "g1:aad0",
+      "dst": "g1:aba0",
+      "lag": 0,
+      "cycles": 14,
+      "reason": "scoreboard_result:MUFU.EX2"
+    }
+  ],
+  "omitted_predicated_origins": [
+    "g0:9ea0 @P0 MUFU.EX2",
+    "g1:9ea0 @P0 MUFU.EX2"
+  ],
+  "before_cycles": 772.0,
+  "after_cycles": 772.0,
+  "full_fa_timing_used": false,
+  "interpretation": "Use only unpredicated native scoreboard result dependencies. Two conditional origins are omitted optimistically. Do not add 14 cycles to every EX2 instruction or sum this bound with resource demand."
+}

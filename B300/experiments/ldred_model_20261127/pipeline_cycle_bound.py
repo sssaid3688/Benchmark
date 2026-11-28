@@ -77,6 +77,8 @@ def build(parameters):
                         latency = parameters['ready_check']
                     elif origin['asm'].startswith('SHFL'):
                         latency = parameters['shuffle']
+                    elif origin['asm'].startswith('MUFU.EX2'):
+                        latency = parameters.get('ex2_result', 0)
                     elif origin['asm'].startswith('LDTM'):
                         latency = (parameters['stats_load_result']
                                    if origin['asm'].startswith('LDTM.x2 ')
@@ -322,6 +324,7 @@ if __name__ == '__main__':
     ap.add_argument('--mma-operand-read', type=int, default=0)
     ap.add_argument('--cp-operand-read', type=int, default=0)
     ap.add_argument('--commit-operand-read', type=int, default=0)
+    ap.add_argument('--ex2-result', type=int, default=0)
     ap.add_argument('--output', default='pipeline_cycle_bound.json')
     args = ap.parse_args()
     parameters = dict(ready_check=61, shuffle=26, k32_service=64,
@@ -332,6 +335,7 @@ if __name__ == '__main__':
                       mma_operand_read=args.mma_operand_read,
                       cp_operand_read=args.cp_operand_read,
                       commit_operand_read=args.commit_operand_read,
+                      ex2_result=args.ex2_result,
                       store_wait_result=args.store_wait_result,
                       assume_immediate_named_join=args.legacy_immediate_named_join,
                       named_branch_gate=args.named_branch_gate,

@@ -1,0 +1,82 @@
+{
+  "archive": "wait_width_raw.tar.gz",
+  "sha256": "91b5fdab3f482e875bdf7be1e2b15fbaa318302042dc3ee51141613e8cd4e266",
+  "size": 760655,
+  "files": [
+    {
+      "name": "audit_mma_wait_width.py",
+      "size": 3750,
+      "sha256": "4888389da191c2e5844578a2de43aaf34a9413d17499684c36773f8c3bddfeac"
+    },
+    {
+      "name": "mma_wait_width",
+      "size": 1157664,
+      "sha256": "76abdcc3c607dc01e2e116a54837baa218635cfb9e43f41ac6a511b772c4c203"
+    },
+    {
+      "name": "mma_wait_width.cu",
+      "size": 9905,
+      "sha256": "bd9b1add10a41b50ade6138a1671250270a30bfa55ac2d3b6274779d1d731976"
+    },
+    {
+      "name": "mma_wait_width.sass",
+      "size": 558668,
+      "sha256": "282a06ad70f628a5d6d2006209a18c06c607d18e6174eb103318c350ac01fd96"
+    },
+    {
+      "name": "mma_wait_width_audit.json",
+      "size": 10753,
+      "sha256": "c631d0f4f5d6e3ba4eea99bb75125a5e83ca7335f3703e101a6d2bdd3917d653"
+    },
+    {
+      "name": "mma_wait_width_build.log",
+      "size": 949,
+      "sha256": "e78e9effda1d17cff9a1de60b206c5f2f3cac06a0a6c3ba3a067867face0f280"
+    },
+    {
+      "name": "mma_wait_width_build_command.json",
+      "size": 537,
+      "sha256": "26e95e89d6d8ba680a2a6f0520f5a0b69490eca4b433d2839464a201ce178da4"
+    },
+    {
+      "name": "mma_wait_width_matched",
+      "size": 1157664,
+      "sha256": "b21b5686e5a19b99782b8d19ac78e48c1f3d33a292589c814e814fae81ee019b"
+    },
+    {
+      "name": "mma_wait_width_matched.sass",
+      "size": 558668,
+      "sha256": "541ed968099cae6f16ffd648b3e7636496709b90838319a9b6b0acae3d520607"
+    },
+    {
+      "name": "mma_wait_width_patch_audit.json",
+      "size": 2168,
+      "sha256": "66ef79e870be16ea8635b584a902eebf7e346895dabd5125c5504d05a6c969ba"
+    },
+    {
+      "name": "mma_wait_width_try0.log",
+      "size": 14223,
+      "sha256": "e454ec5e24e5f672f5a37a94efae3f8d6ed5a01d19e676e465b651dc28006612"
+    },
+    {
+      "name": "mma_wait_width_try0.results.json",
+      "size": 24398,
+      "sha256": "e3c1c874b1b30b327d50a4a9dbfcdc012e7d0609a09d41f609e8e6aa69309070"
+    },
+    {
+      "name": "mma_wait_width_try0.telemetry.jsonl",
+      "size": 552,
+      "sha256": "5ad12dcd0311aeeb03a2dbd13c6f96c33e83af73a6ec17af13e66a584905e9c7"
+    },
+    {
+      "name": "prepare_mma_wait_width.py",
+      "size": 3395,
+      "sha256": "5773332d5dfd4076e63c708c7ef1f19ef1b14985e98ffa1a9fc1ffbf5d939de8"
+    },
+    {
+      "name": "run_mma_wait_width.py",
+      "size": 811,
+      "sha256": "1297e40160604d8a080a2aa304ed4a020ab220e52c5e60c873a77285f5d40eef"
+    }
+  ]
+}

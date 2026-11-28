@@ -19,7 +19,7 @@ def phase_graph(extra_parameters=None):
         qk_completion_tail=0,pv_completion_tail=0,cross_role_handoff=0,
         named_barrier_tail=0,tmem_load_result=0,stats_load_result=0,store_wait_result=0)
     if extra_parameters:
-        assert set(extra_parameters)<= {"tmem_load_result","score_pair_result","local_role_handoff","named_barrier_tail","assume_immediate_named_join","named_branch_gate","forward_uniform_branch_issue"}
+        assert set(extra_parameters)<= {"tmem_load_result","score_pair_result","local_role_handoff","named_barrier_tail","assume_immediate_named_join","named_branch_gate","forward_uniform_branch_issue","ex2_result"}
         parameters.update(extra_parameters)
     assert parameters.get('assume_immediate_named_join', False) or parameters.get('named_branch_gate', False), (
         'Select verified post-BRA gating or explicit legacy immediate join.')

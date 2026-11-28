@@ -11,13 +11,16 @@ recurrence=json.loads((p/'pipeline_cycle_named_branch.json').read_text())
 forward=json.loads((p/'pipeline_cycle_forward_branch.json').read_text())
 commit_read=json.loads((p/'pipeline_cycle_commit_read.json').read_text())
 phase=json.loads((p/'softmax_phase_forward_branch.json').read_text())
+ex2=json.loads((p/'pipeline_cycle_ex2_result.json').read_text())
+ex2_phase=json.loads((p/'softmax_phase_ex2_result.json').read_text())
 sm_count=148
 flops_per_sm_tile=4*128*128*128
 dense_flops_per_sm_cycle=16384
 tensor_cycles=flops_per_sm_tile/dense_flops_per_sm_cycle
 period=max(issue['conditional_mod4_mapping_issue_cycles_at_least'],
            recurrence['recurrence_cycles'],forward['recurrence_cycles'],
-           commit_read['recurrence_cycles'],phase['conditional_lower_bound'],tensor_cycles)
+           commit_read['recurrence_cycles'],phase['conditional_lower_bound'],
+           ex2['recurrence_cycles'],ex2_phase['conditional_lower_bound'],tensor_cycles)
 fraction=tensor_cycles/period
 nominal=4.5*fraction
 def peak_at_mhz(mhz):return sm_count*flops_per_sm_tile/period*mhz*1e6/1e15
@@ -32,6 +35,9 @@ model={
     'commit_read_conditional_recurrence_cycles':commit_read['recurrence_cycles'],
     'commit_operand_read_cycles':commit_read['parameters']['commit_operand_read'],
     'post_branch_phase_conditional_lower_bound':phase['conditional_lower_bound'],
+    'ex2_result_conditional_recurrence_cycles':ex2['recurrence_cycles'],
+    'ex2_result_phase_conditional_lower_bound':ex2_phase['conditional_lower_bound'],
+    'ex2_result_cycles':ex2['parameters']['ex2_result'],
     'branch_transfer_note':'10-cycle forward-uniform lower constraint extrapolates local measured targets; backward/P branches unchanged',
     'independent_recurrence_parameters':recurrence['parameters'],
     'mapping_independent_issue_cycles':issue['mapping_independent_issue_cycles_at_least'],

@@ -10,6 +10,8 @@
 
 新增通知频率对照：每个 QK/PV 对附带 4 次 UTCBAR 时，24 组独立斜率均为 512 cycles/对，64/256 对留出点误差为 0。短流时延非单调，失败分支标记会改变其时序，因此截距未作为理论参数。该实验采用单 phase 累计通知和单 elected lane 最终等待，不能替代原生逐 tile、整 warp 的闭环。详见 `MMA_COMMIT_CAPACITY.md`。
 
+最新等待参与线程复核：同二进制的 80 组配置全部通过黄金输出、barrier phase 和 active-mask 检查。整 warp 等待消除了单 lane 模式下四次通知对应的较大流尾时差；长流服务仍约 512 cycles/对，未新增每 tile 延迟参数。另将独立 EX2 14-cycle 结果延迟加入 32 条无条件 scoreboard 边，循环界仍为 772、softmax phase 下界仍为 779，整体仍为 786。详见 `WAIT_PARTICIPATION_AND_EX2.md`。
+
 ## 1. 统计单位与适用代码
 
 参考 FAG 文档的“指令工作量除以资源吞吐”方法，再加入循环依赖。FAG 原文提取在 `reference_extract/BenchMark性能分析报告_二阶段.txt` 第 604 行起。旧 FA 文档从性能反推的 1428 cycles **没有作为参数使用**。

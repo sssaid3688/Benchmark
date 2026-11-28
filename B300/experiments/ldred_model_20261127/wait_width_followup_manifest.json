@@ -1,0 +1,140 @@
+{
+  "purpose": "Owned text files only; native binaries and unmodified cutlass excluded from git staging",
+  "files": [
+    {
+      "name": "CONTINUATION.md",
+      "size": 58426,
+      "sha256": "aefbf5b44a4b412dc8c95907cb6f8d508f5e6201dbac7f97c94a45e26337913f"
+    },
+    {
+      "name": "THEORETICAL_CEILING.md",
+      "size": 11849,
+      "sha256": "0b13ffe4fe42e85a397b50c00251349d675a22b2e99fefcd56884e786152a1ba"
+    },
+    {
+      "name": "WAIT_PARTICIPATION_AND_EX2.md",
+      "size": 6535,
+      "sha256": "578548cbf3eb40408b5bf037a1380158dbcb63ebcd6ddcab827ba61bd659348b"
+    },
+    {
+      "name": "audit_mma_wait_width.py",
+      "size": 3750,
+      "sha256": "4888389da191c2e5844578a2de43aaf34a9413d17499684c36773f8c3bddfeac"
+    },
+    {
+      "name": "ceiling_comparison.json",
+      "size": 4985,
+      "sha256": "b5708122d4855a169ebec0a6dfe16a604141bae53a5c859bfdfe070b732d3779"
+    },
+    {
+      "name": "ceiling_comparison.py",
+      "size": 4724,
+      "sha256": "7c4b072f6c066793a6f39c69328de46575127b0fe63067d80a1a6785d523e409"
+    },
+    {
+      "name": "check_ex2_result_model.py",
+      "size": 2303,
+      "sha256": "9539c196c3c966b7088c9c730c84c4a15ed7462321e07202b3c178635a09f08d"
+    },
+    {
+      "name": "ex2_result_model_check.json",
+      "size": 5246,
+      "sha256": "11dc5637dd534973508e10e0f9d7a0992769bf7d610c66ce033013ceab012c34"
+    },
+    {
+      "name": "mma_wait_width.cu",
+      "size": 9905,
+      "sha256": "bd9b1add10a41b50ade6138a1671250270a30bfa55ac2d3b6274779d1d731976"
+    },
+    {
+      "name": "mma_wait_width.sass",
+      "size": 558665,
+      "sha256": "18178a045d09ed404d5ccd40d0fcb6ff2429aa465c25d5b2dac0738d5d58bbd5"
+    },
+    {
+      "name": "mma_wait_width_audit.json",
+      "size": 10754,
+      "sha256": "999270c111875e517209f72dbe6d63dd7480fbfee1675a3ecd2321869a1fde6a"
+    },
+    {
+      "name": "mma_wait_width_build.log",
+      "size": 948,
+      "sha256": "565a8599749f42b06795a39892af3794b41d3282e250ac61de546cef199e7055"
+    },
+    {
+      "name": "mma_wait_width_build_command.json",
+      "size": 538,
+      "sha256": "0f8c49342818c74fa2cc580379d0e310ba3bcac1a35108aab02da31a4f150cab"
+    },
+    {
+      "name": "mma_wait_width_matched.sass",
+      "size": 558665,
+      "sha256": "29f98c5539db80b96b076336647aef57ce01839f6207bbc6f552c69761760395"
+    },
+    {
+      "name": "mma_wait_width_patch_audit.json",
+      "size": 2169,
+      "sha256": "b1978be27f0d7e66dc55b5d9a9c30bd488770539f850cd5ef0a9119917db5186"
+    },
+    {
+      "name": "mma_wait_width_try0.log",
+      "size": 14223,
+      "sha256": "e454ec5e24e5f672f5a37a94efae3f8d6ed5a01d19e676e465b651dc28006612"
+    },
+    {
+      "name": "mma_wait_width_try0.results.json",
+      "size": 24399,
+      "sha256": "a460254e5611c9d6697b2b6de06d0e9f9ae3fca3e0ab1f2741a28c39181da36d"
+    },
+    {
+      "name": "mma_wait_width_try0.telemetry.jsonl",
+      "size": 552,
+      "sha256": "5ad12dcd0311aeeb03a2dbd13c6f96c33e83af73a6ec17af13e66a584905e9c7"
+    },
+    {
+      "name": "pipeline_cycle_bound.py",
+      "size": 16942,
+      "sha256": "d02fa972d8e79cffeb0fa298c67bbdcaa04af98c5143e867b32ebc0e03773923"
+    },
+    {
+      "name": "pipeline_cycle_ex2_result.json",
+      "size": 29000,
+      "sha256": "8c74edde7635de032dc760843c31d30ef1173c22d7a55928db5b24b4163430fb"
+    },
+    {
+      "name": "pipeline_modulo_solver.py",
+      "size": 5821,
+      "sha256": "f45e2710d405faf9c98a03437e35e4fd0cbbb16fd080a3182fe70b91ffbf9cd7"
+    },
+    {
+      "name": "prepare_mma_wait_width.py",
+      "size": 3395,
+      "sha256": "5773332d5dfd4076e63c708c7ef1f19ef1b14985e98ffa1a9fc1ffbf5d939de8"
+    },
+    {
+      "name": "run_ex2_phase_model.py",
+      "size": 759,
+      "sha256": "540d97cef205a9ef01cef05416b6911882e245aad785ca351a085a6971b36238"
+    },
+    {
+      "name": "run_mma_wait_width.py",
+      "size": 811,
+      "sha256": "1297e40160604d8a080a2aa304ed4a020ab220e52c5e60c873a77285f5d40eef"
+    },
+    {
+      "name": "softmax_phase_bound.py",
+      "size": 7355,
+      "sha256": "6b929ff24b645fd0f81f98d75ca070d12dfa0647eb2e3f0a73074b42022e9464"
+    },
+    {
+      "name": "softmax_phase_ex2_result.json",
+      "size": 12693,
+      "sha256": "ad138cba4a710c3dec9af081d3c1901295a5141067de8f424c0a4039dcda0175"
+    },
+    {
+      "name": "wait_width_raw_manifest.json",
+      "size": 2546,
+      "sha256": "62f97b3d8bf40602b763a34bdec9526d27eba66e18b81032c7821afe461e87f9"
+    }
+  ]
+}

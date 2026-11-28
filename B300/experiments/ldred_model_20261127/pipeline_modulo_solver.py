@@ -26,7 +26,7 @@ def solve(period,seconds,ports,qk_tail=0,pv_tail=0,coupled=False,extra_parameter
         tmem_load_result=0,stats_load_result=0,store_wait_result=0)
     params['qk_completion_tail']=qk_tail;params['pv_completion_tail']=pv_tail
     if extra_parameters:
-        assert set(extra_parameters)<= {'tmem_load_result','stats_load_result','score_pair_result','local_role_handoff','cluster_return_handoff','named_barrier_tail','store_wait_result','mma_operand_read','cp_operand_read','commit_operand_read','named_branch_gate','forward_uniform_branch_issue'}
+        assert set(extra_parameters)<= {'tmem_load_result','stats_load_result','score_pair_result','local_role_handoff','cluster_return_handoff','named_barrier_tail','store_wait_result','mma_operand_read','cp_operand_read','commit_operand_read','named_branch_gate','forward_uniform_branch_issue','ex2_result'}
         assert all(isinstance(v,int) and v>=0 for v in extra_parameters.values())
         params.update(extra_parameters)
     nodes,edges=build(params)

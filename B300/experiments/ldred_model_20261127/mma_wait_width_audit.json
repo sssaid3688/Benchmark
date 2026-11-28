@@ -1,0 +1,438 @@
+{
+  "status": "PASS; active-warp controls invalidate transfer of elected-lane intercept",
+  "runtime_binary_sha256": "b21b5686e5a19b99782b8d19ac78e48c1f3d33a292589c814e814fae81ee019b",
+  "configs": 80,
+  "warmups_per_config": 10,
+  "samples_per_config": 10,
+  "all_1600_launches_checked": true,
+  "values_checked_per_launch": 65536,
+  "phase_checks_per_launch": 16,
+  "active_mask_checks_per_launch": 2,
+  "expected_start_active_mask": 4294967295,
+  "wait_masks": [
+    1,
+    4294967295
+  ],
+  "actual_device_memory_sass_not_profiled": true,
+  "runtime_copy_hash_matches": true,
+  "no_ptx_fallback": true,
+  "no_foreign_gpu_apps_sampled": true,
+  "fit_lengths": [
+    128,
+    512
+  ],
+  "held_out_lengths": [
+    64,
+    256
+  ],
+  "fits": [
+    {
+      "sweep": 0,
+      "flags": 0,
+      "wait_mask": 1,
+      "cycles_per_pair": 512.0,
+      "slope_exact": "512",
+      "bracket_intercept": 487.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "minima": {
+        "1": 999,
+        "2": 1511,
+        "4": 2535,
+        "8": 4583,
+        "16": 8679,
+        "32": 16871,
+        "64": 33255,
+        "128": 66023,
+        "256": 131559,
+        "512": 262631
+      }
+    },
+    {
+      "sweep": 0,
+      "flags": 0,
+      "wait_mask": 4294967295,
+      "cycles_per_pair": 512.0,
+      "slope_exact": "512",
+      "bracket_intercept": 450.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "minima": {
+        "1": 962,
+        "2": 1474,
+        "4": 2485,
+        "8": 4533,
+        "16": 8629,
+        "32": 16834,
+        "64": 33218,
+        "128": 65986,
+        "256": 131522,
+        "512": 262594
+      }
+    },
+    {
+      "sweep": 0,
+      "flags": 7,
+      "wait_mask": 1,
+      "cycles_per_pair": 512.0,
+      "slope_exact": "512",
+      "bracket_intercept": 1218.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "minima": {
+        "1": 1739,
+        "2": 2242,
+        "4": 3266,
+        "8": 5314,
+        "16": 9410,
+        "32": 17602,
+        "64": 33986,
+        "128": 66754,
+        "256": 132290,
+        "512": 263362
+      }
+    },
+    {
+      "sweep": 0,
+      "flags": 7,
+      "wait_mask": 4294967295,
+      "cycles_per_pair": 512.0,
+      "slope_exact": "512",
+      "bracket_intercept": 447.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "minima": {
+        "1": 959,
+        "2": 1471,
+        "4": 2482,
+        "8": 4530,
+        "16": 8626,
+        "32": 16818,
+        "64": 33215,
+        "128": 65983,
+        "256": 131519,
+        "512": 262591
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 0,
+      "wait_mask": 1,
+      "cycles_per_pair": 512.0,
+      "slope_exact": "512",
+      "bracket_intercept": 487.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "minima": {
+        "1": 999,
+        "2": 1511,
+        "4": 2535,
+        "8": 4583,
+        "16": 8679,
+        "32": 16871,
+        "64": 33255,
+        "128": 66023,
+        "256": 131559,
+        "512": 262631
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 0,
+      "wait_mask": 4294967295,
+      "cycles_per_pair": 512.0,
+      "slope_exact": "512",
+      "bracket_intercept": 450.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "minima": {
+        "1": 962,
+        "2": 1474,
+        "4": 2485,
+        "8": 4533,
+        "16": 8629,
+        "32": 16821,
+        "64": 33218,
+        "128": 65986,
+        "256": 131522,
+        "512": 262594
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 7,
+      "wait_mask": 1,
+      "cycles_per_pair": 512.0,
+      "slope_exact": "512",
+      "bracket_intercept": 1218.0,
+      "held_out_residual_cycles": {
+        "64": 0.0,
+        "256": 0.0
+      },
+      "minima": {
+        "1": 1739,
+        "2": 2242,
+        "4": 3266,
+        "8": 5314,
+        "16": 9410,
+        "32": 17602,
+        "64": 33986,
+        "128": 66754,
+        "256": 132290,
+        "512": 263362
+      }
+    },
+    {
+      "sweep": 1,
+      "flags": 7,
+      "wait_mask": 4294967295,
+      "cycles_per_pair": 511.9661458333333,
+      "slope_exact": "196595/384",
+      "bracket_intercept": 451.3333333333333,
+      "held_out_residual_cycles": {
+        "64": -2.1666666666666665,
+        "256": -8.666666666666666
+      },
+      "minima": {
+        "1": 946,
+        "2": 1458,
+        "4": 2482,
+        "8": 4543,
+        "16": 8639,
+        "32": 16831,
+        "64": 33215,
+        "128": 65983,
+        "256": 131506,
+        "512": 262578
+      }
+    }
+  ],
+  "paired_minimum_comparisons": [
+    {
+      "sweep": 0,
+      "tiles": 1,
+      "no_commit_lane": 999,
+      "no_commit_warp": 962,
+      "four_commit_lane": 1739,
+      "four_commit_warp": 959,
+      "four_minus_zero_commit_lane": 740,
+      "four_minus_zero_commit_warp": -3
+    },
+    {
+      "sweep": 0,
+      "tiles": 2,
+      "no_commit_lane": 1511,
+      "no_commit_warp": 1474,
+      "four_commit_lane": 2242,
+      "four_commit_warp": 1471,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -3
+    },
+    {
+      "sweep": 0,
+      "tiles": 4,
+      "no_commit_lane": 2535,
+      "no_commit_warp": 2485,
+      "four_commit_lane": 3266,
+      "four_commit_warp": 2482,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -3
+    },
+    {
+      "sweep": 0,
+      "tiles": 8,
+      "no_commit_lane": 4583,
+      "no_commit_warp": 4533,
+      "four_commit_lane": 5314,
+      "four_commit_warp": 4530,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -3
+    },
+    {
+      "sweep": 0,
+      "tiles": 16,
+      "no_commit_lane": 8679,
+      "no_commit_warp": 8629,
+      "four_commit_lane": 9410,
+      "four_commit_warp": 8626,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -3
+    },
+    {
+      "sweep": 0,
+      "tiles": 32,
+      "no_commit_lane": 16871,
+      "no_commit_warp": 16834,
+      "four_commit_lane": 17602,
+      "four_commit_warp": 16818,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -16
+    },
+    {
+      "sweep": 0,
+      "tiles": 64,
+      "no_commit_lane": 33255,
+      "no_commit_warp": 33218,
+      "four_commit_lane": 33986,
+      "four_commit_warp": 33215,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -3
+    },
+    {
+      "sweep": 0,
+      "tiles": 128,
+      "no_commit_lane": 66023,
+      "no_commit_warp": 65986,
+      "four_commit_lane": 66754,
+      "four_commit_warp": 65983,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -3
+    },
+    {
+      "sweep": 0,
+      "tiles": 256,
+      "no_commit_lane": 131559,
+      "no_commit_warp": 131522,
+      "four_commit_lane": 132290,
+      "four_commit_warp": 131519,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -3
+    },
+    {
+      "sweep": 0,
+      "tiles": 512,
+      "no_commit_lane": 262631,
+      "no_commit_warp": 262594,
+      "four_commit_lane": 263362,
+      "four_commit_warp": 262591,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -3
+    },
+    {
+      "sweep": 1,
+      "tiles": 1,
+      "no_commit_lane": 999,
+      "no_commit_warp": 962,
+      "four_commit_lane": 1739,
+      "four_commit_warp": 946,
+      "four_minus_zero_commit_lane": 740,
+      "four_minus_zero_commit_warp": -16
+    },
+    {
+      "sweep": 1,
+      "tiles": 2,
+      "no_commit_lane": 1511,
+      "no_commit_warp": 1474,
+      "four_commit_lane": 2242,
+      "four_commit_warp": 1458,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -16
+    },
+    {
+      "sweep": 1,
+      "tiles": 4,
+      "no_commit_lane": 2535,
+      "no_commit_warp": 2485,
+      "four_commit_lane": 3266,
+      "four_commit_warp": 2482,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -3
+    },
+    {
+      "sweep": 1,
+      "tiles": 8,
+      "no_commit_lane": 4583,
+      "no_commit_warp": 4533,
+      "four_commit_lane": 5314,
+      "four_commit_warp": 4543,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": 10
+    },
+    {
+      "sweep": 1,
+      "tiles": 16,
+      "no_commit_lane": 8679,
+      "no_commit_warp": 8629,
+      "four_commit_lane": 9410,
+      "four_commit_warp": 8639,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": 10
+    },
+    {
+      "sweep": 1,
+      "tiles": 32,
+      "no_commit_lane": 16871,
+      "no_commit_warp": 16821,
+      "four_commit_lane": 17602,
+      "four_commit_warp": 16831,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": 10
+    },
+    {
+      "sweep": 1,
+      "tiles": 64,
+      "no_commit_lane": 33255,
+      "no_commit_warp": 33218,
+      "four_commit_lane": 33986,
+      "four_commit_warp": 33215,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -3
+    },
+    {
+      "sweep": 1,
+      "tiles": 128,
+      "no_commit_lane": 66023,
+      "no_commit_warp": 65986,
+      "four_commit_lane": 66754,
+      "four_commit_warp": 65983,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -3
+    },
+    {
+      "sweep": 1,
+      "tiles": 256,
+      "no_commit_lane": 131559,
+      "no_commit_warp": 131522,
+      "four_commit_lane": 132290,
+      "four_commit_warp": 131506,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -16
+    },
+    {
+      "sweep": 1,
+      "tiles": 512,
+      "no_commit_lane": 262631,
+      "no_commit_warp": 262594,
+      "four_commit_lane": 263362,
+      "four_commit_warp": 262578,
+      "four_minus_zero_commit_lane": 731,
+      "four_minus_zero_commit_warp": -16
+    }
+  ],
+  "theoretical_service_parameter_remains": 512,
+  "new_per_tile_latency_parameter": null,
+  "interpretation": [
+    "In this same-image comparison, full-warp final waits remove the large elected-lane commit-related intercept difference",
+    "Both wait widths preserve approximately 512-cycle long-stream pair service",
+    "Timing differences are end-of-stream composites, not per-commit or per-FA-tile latencies",
+    "Do not infer a specific retry mechanism or native FA speedup from these results"
+  ],
+  "limitations": [
+    "Only final wait participation is varied; intermediate notifications accumulate in one phase",
+    "Reconnection and mask-selection instructions are included in the timed bracket",
+    "Fixed accumulator addresses and no producer/consumer feedback, softmax or loader",
+    "Do not transfer a stream intercept to per-tile FA latency"
+  ]
+}
