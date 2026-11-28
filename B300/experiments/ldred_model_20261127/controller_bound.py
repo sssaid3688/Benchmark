@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Conditional, optimistic MMA-controller cycle lower bound; no FA timing input.
 
-Uses encoded issue delays, independent ready-mbarrier latency and single-command
-operand-read release parameters. Other unmeasured delays are zero. This is not
+Uses encoded issue delays and single-command operand-read release parameters.
+Ready-check delay is relaxed to zero after the old calibration withdrawal. This is not
 a full-pipeline simulator or a tight ceiling.
 """
 import json
@@ -10,6 +10,9 @@ from pathlib import Path
 from sass_schedule import read
 
 root = Path(__file__).resolve().parent
+current = json.loads((root / 'pipeline_ready_relaxed_summary.json').read_text())
+ready_latency = current['parameters']['ready_check']
+assert ready_latency == 0 and not current['ready_check_parameter_accepted']
 read_model = json.loads((root / 'operand_read_model.json').read_text())
 mma_read = read_model['mma']['conditional_single_command_read_release_cycles']
 cp_read = read_model['cp']['conditional_single_command_read_release_cycles']
@@ -32,7 +35,7 @@ for ins in instructions:
     t = issue
     if ins['wrbar'] < 6:
         barriers[ins['wrbar']] = t + (
-            61 if ins['asm'].startswith('SYNCS.PHASECHK') else 0)
+            ready_latency if ins['asm'].startswith('SYNCS.PHASECHK') else 0)
     if ins['rdbar'] < 6:
         if 'UTCQMMA' in ins['asm']:
             barriers[ins['rdbar']] = t + mma_read
@@ -47,11 +50,12 @@ for ins in instructions:
 
 flops = 4 * 128**3
 result = dict(
-    status='conditional optimistic bound, not a complete model',
+    status='conditional optimistic bound after61-cycle parameter withdrawal, not a complete model',
     unit='one M256 N128 D128 cooperative iteration, two SMs',
     instructions=len(instructions),
     encoded_issue_cycles=sum(max(1, i['stall']) for i in instructions),
-    ready_barrier_latency=61,
+    ready_barrier_latency=ready_latency,
+    ready_check_status='unknown;0 is an optimistic relaxation, not measured latency',
     mma_operand_read=mma_read,
     cp_operand_read=cp_read,
     extra_waits=waits,
@@ -62,7 +66,7 @@ result = dict(
     ceiling_using_nominal_4_5_PFLOPS=4.5 * 512/t,
     assumptions=[
         'ResidualMask steady unmasked SASS path and decoded stall bits',
-        'ready-mbarrier latency inferred from independent probe and SASS',
+        'old61-cycle ready parameter withdrawn; unknown result delay relaxed to0',
         'predicated instructions retain encoded issue delays',
         'single-command MMA/copy read release 15/12 from independent control-bit probes',
         'earliest issuer used for mutually exclusive copy alternatives',
@@ -70,5 +74,5 @@ result = dict(
         'no inter-role waiting, finite-wave loss, or prologue/epilogue',
         'not applicable to a recompiled/restructured controller without re-audit',
     ])
-(root / 'controller_bound.json').write_text(json.dumps(result, indent=2))
+(root / 'controller_bound.json').write_text(json.dumps(result, indent=2)+'\n',encoding='utf-8',newline='\n')
 print(json.dumps(result, indent=2))

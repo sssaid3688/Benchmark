@@ -1,0 +1,4431 @@
+{
+  "status": "FROZEN BEFORE ANY UNROLL HOLDOUT GPU LAUNCH",
+  "candidate_ready_result_cycles": 38,
+  "candidate_taken_loop_branch_cycles": 10,
+  "calibration_body_checks": 64,
+  "heldout_body_checks": [
+    16,
+    32,
+    128
+  ],
+  "active_warps": [
+    1,
+    4
+  ],
+  "warmups": 10,
+  "samples": 10,
+  "training_iterations": [
+    16,
+    256
+  ],
+  "heldout_iterations": 64,
+  "order": [
+    16,
+    32,
+    128,
+    128,
+    32,
+    16
+  ],
+  "records": [
+    {
+      "checks": 16,
+      "filename": "ready_wait_unroll_16_try",
+      "sha256": "dc06c2852ec365c8d33a39512a7b8cdf8d80a9a4bda11c1326e08fc51ba2e17a",
+      "command": [
+        "/usr/local/cuda-13.0/bin/nvcc",
+        "-std=c++17",
+        "-O3",
+        "-gencode=arch=compute_103a,code=sm_103a",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ready_wait_unroll_16.cu",
+        "-o",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ready_wait_unroll_16_test"
+      ],
+      "source_sha256": "26a6d1909ed1f88947332b4fabc1eb3570be27ea57ea2230d46e1ed617dc8c1a",
+      "test_binary_sha256": "c6d682b7c9228f15a908ffff2b2eb591a805b15ce54c35f50babe21fbea2a31b",
+      "mode_bit_differences": 16,
+      "resources": "\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n Function _Z15ready_wait_modePjPyiii:\n  REG:16 STACK:0 SHARED:1040 LOCAL:0 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n",
+      "first_pc": 688,
+      "last_pc": 1776,
+      "loop": [
+        {
+          "pc": 688,
+          "asm": "SHF.L.U32 R4, RZ, 0x1f, RZ",
+          "lo": 137422469145,
+          "hi": 4470614278539007
+        },
+        {
+          "pc": 704,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 720,
+          "asm": "MOV R5, UR6",
+          "lo": 25770163202,
+          "hi": 4470614412758784
+        },
+        {
+          "pc": 736,
+          "asm": "UIADD3 UR4, UPT, UPT, UR4, 0x1, URZ",
+          "lo": 4362369168,
+          "hi": 4470614546964735
+        },
+        {
+          "pc": 752,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R11+URZ], R4",
+          "lo": 17364448679,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 768,
+          "asm": "UISETP.NE.AND UP0, UPT, UR4, URZ, UPT",
+          "lo": 1095283798668,
+          "hi": 4470614478836336
+        },
+        {
+          "pc": 784,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 800,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 816,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 832,
+          "asm": "VIADD R9, R6, 0x1",
+          "lo": 4396251190,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 848,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8974214065291264
+        },
+        {
+          "pc": 864,
+          "asm": "@!P3 IMAD.MOV R9, RZ, RZ, R6",
+          "lo": 1099495485988,
+          "hi": 4439828079706630
+        },
+        {
+          "pc": 880,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227295487
+        },
+        {
+          "pc": 896,
+          "asm": "IADD3 R6, PT, PT, R9, 0x1, RZ",
+          "lo": 4446386192,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 912,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 928,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 944,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 960,
+          "asm": "VIADD R9, R6, 0x1",
+          "lo": 4396251190,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 976,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8974214082068480
+        },
+        {
+          "pc": 992,
+          "asm": "@!P5 IMAD.MOV R9, RZ, RZ, R6",
+          "lo": 1099495494180,
+          "hi": 4439828079706630
+        },
+        {
+          "pc": 1008,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204302079
+        },
+        {
+          "pc": 1024,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1040,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8976413113712640
+        },
+        {
+          "pc": 1056,
+          "asm": "@!P6 IADD3 R6, PT, PT, R9, RZ, RZ",
+          "lo": 1095368106512,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1072,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250157823
+        },
+        {
+          "pc": 1088,
+          "asm": "VIADD R9, R6, 0x1",
+          "lo": 4396251190,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1104,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8974214048514048
+        },
+        {
+          "pc": 1120,
+          "asm": "@!P1 IMAD.MOV R9, RZ, RZ, R6",
+          "lo": 1099495477796,
+          "hi": 4439828079706630
+        },
+        {
+          "pc": 1136,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203777791
+        },
+        {
+          "pc": 1152,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1168,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 1184,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1200,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227164415
+        },
+        {
+          "pc": 1216,
+          "asm": "IADD3 R9, PT, PT, R6, 0x1, RZ",
+          "lo": 4396251152,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1232,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8974214065291264
+        },
+        {
+          "pc": 1248,
+          "asm": "@!P3 IMAD.MOV R9, RZ, RZ, R6",
+          "lo": 1099495485988,
+          "hi": 4439828079706630
+        },
+        {
+          "pc": 1264,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204039935
+        },
+        {
+          "pc": 1280,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1296,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 1312,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1328,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 1344,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 1360,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 1376,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1392,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 1408,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1424,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 1440,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1456,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232226902271
+        },
+        {
+          "pc": 1472,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8945626746191872
+        },
+        {
+          "pc": 1488,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227033343
+        },
+        {
+          "pc": 1504,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8945626754580480
+        },
+        {
+          "pc": 1520,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227164415
+        },
+        {
+          "pc": 1536,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8945626762969088
+        },
+        {
+          "pc": 1552,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227295487
+        },
+        {
+          "pc": 1568,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8945626771357696
+        },
+        {
+          "pc": 1584,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 109951297655039
+        },
+        {
+          "pc": 1600,
+          "asm": "VIADD R4, R6.reuse, 0x1",
+          "lo": 4395923510,
+          "hi": 297204590057619456
+        },
+        {
+          "pc": 1616,
+          "asm": "@!P1 IADD3 R4, PT, PT, R6, RZ, RZ",
+          "lo": 1095317623312,
+          "hi": 4444226133680383
+        },
+        {
+          "pc": 1632,
+          "asm": "VIADD R6, R4, 0x1",
+          "lo": 4362500150,
+          "hi": 4472813301792768
+        },
+        {
+          "pc": 1648,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R4",
+          "lo": 1099495285284,
+          "hi": 4442027102962180
+        },
+        {
+          "pc": 1664,
+          "asm": "VIADD R4, R6.reuse, 0x1",
+          "lo": 4395923510,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 1680,
+          "asm": "@!P3 IADD3 R4, PT, PT, R6, RZ, RZ",
+          "lo": 1095317631504,
+          "hi": 4444226133680383
+        },
+        {
+          "pc": 1696,
+          "asm": "VIADD R6, R4, 0x1",
+          "lo": 4362500150,
+          "hi": 4472813301792768
+        },
+        {
+          "pc": 1712,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R4",
+          "lo": 1099495293476,
+          "hi": 4442027102962180
+        },
+        {
+          "pc": 1728,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 1744,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 13480012690743551
+        },
+        {
+          "pc": 1760,
+          "asm": "SEL R11, R5, UR5, P5",
+          "lo": 21559475207,
+          "hi": 4470614454697984
+        },
+        {
+          "pc": 1776,
+          "asm": "BRA.U UP0, 0x2b0",
+          "lo": 18446744043660277063,
+          "hi": 4481609588015103
+        }
+      ],
+      "predicted_cycles_per_outer_iteration": 685,
+      "predicted_cycles_per_check": 42.8125
+    },
+    {
+      "checks": 32,
+      "filename": "ready_wait_unroll_32_try",
+      "sha256": "40a6e32c880805044c8ac97947a818ad4585a1cd71f8072f5b6311205dfed75f",
+      "command": [
+        "/usr/local/cuda-13.0/bin/nvcc",
+        "-std=c++17",
+        "-O3",
+        "-gencode=arch=compute_103a,code=sm_103a",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ready_wait_unroll_32.cu",
+        "-o",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ready_wait_unroll_32_test"
+      ],
+      "source_sha256": "ce5132ad1c9f50df25d537212ec3c17026d9df31748b36e71d99974fddcec522",
+      "test_binary_sha256": "726719995aaafd29e0db1fae8599bc4053600e6c85c5b9ea242721cecaa3230a",
+      "mode_bit_differences": 32,
+      "resources": "\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n Function _Z15ready_wait_modePjPyiii:\n  REG:16 STACK:0 SHARED:1040 LOCAL:0 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n",
+      "first_pc": 688,
+      "last_pc": 2800,
+      "loop": [
+        {
+          "pc": 688,
+          "asm": "SHF.L.U32 R4, RZ, 0x1f, RZ",
+          "lo": 137422469145,
+          "hi": 4470614278539007
+        },
+        {
+          "pc": 704,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 720,
+          "asm": "MOV R5, UR6",
+          "lo": 25770163202,
+          "hi": 4470614412758784
+        },
+        {
+          "pc": 736,
+          "asm": "UIADD3 UR4, UPT, UPT, UR4, 0x1, URZ",
+          "lo": 4362369168,
+          "hi": 4470614546964735
+        },
+        {
+          "pc": 752,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R11+URZ], R4",
+          "lo": 17364448679,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 768,
+          "asm": "UISETP.NE.AND UP0, UPT, UR4, URZ, UPT",
+          "lo": 1095283798668,
+          "hi": 4470614478836336
+        },
+        {
+          "pc": 784,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 800,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 816,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 832,
+          "asm": "VIADD R9, R6, 0x1",
+          "lo": 4396251190,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 848,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8974214048514048
+        },
+        {
+          "pc": 864,
+          "asm": "@!P1 IMAD.MOV R9, RZ, RZ, R6",
+          "lo": 1099495477796,
+          "hi": 4439828079706630
+        },
+        {
+          "pc": 880,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227033343
+        },
+        {
+          "pc": 896,
+          "asm": "IADD3 R6, PT, PT, R9, 0x1, RZ",
+          "lo": 4446386192,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 912,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 928,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 944,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 960,
+          "asm": "VIADD R9, R6, 0x1",
+          "lo": 4396251190,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 976,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8974214065291264
+        },
+        {
+          "pc": 992,
+          "asm": "@!P3 IMAD.MOV R9, RZ, RZ, R6",
+          "lo": 1099495485988,
+          "hi": 4439828079706630
+        },
+        {
+          "pc": 1008,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204039935
+        },
+        {
+          "pc": 1024,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1040,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8976413096935424
+        },
+        {
+          "pc": 1056,
+          "asm": "@!P4 IADD3 R6, PT, PT, R9, RZ, RZ",
+          "lo": 1095368098320,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1072,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250682111
+        },
+        {
+          "pc": 1088,
+          "asm": "VIADD R9, R6, 0x1",
+          "lo": 4396251190,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1104,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8974214082068480
+        },
+        {
+          "pc": 1120,
+          "asm": "@!P5 IMAD.MOV R9, RZ, RZ, R6",
+          "lo": 1099495494180,
+          "hi": 4439828079706630
+        },
+        {
+          "pc": 1136,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204302079
+        },
+        {
+          "pc": 1152,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1168,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 1184,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1200,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232226902271
+        },
+        {
+          "pc": 1216,
+          "asm": "IADD3 R9, PT, PT, R6, 0x1, RZ",
+          "lo": 4396251152,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1232,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8974214048514048
+        },
+        {
+          "pc": 1248,
+          "asm": "@!P1 IMAD.MOV R9, RZ, RZ, R6",
+          "lo": 1099495477796,
+          "hi": 4439828079706630
+        },
+        {
+          "pc": 1264,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203777791
+        },
+        {
+          "pc": 1280,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1296,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 1312,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1328,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 1344,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 1360,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 1376,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1392,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 1408,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1424,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 1440,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1456,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 1472,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 1488,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 1504,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1520,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 1536,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1552,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 1568,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1584,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 1600,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 1616,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 1632,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1648,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 1664,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1680,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 1696,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1712,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 1728,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 1744,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 1760,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1776,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 1792,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1808,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 1824,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1840,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 1856,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 1872,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 1888,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1904,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 1920,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1936,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 1952,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1968,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 1984,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 2000,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 2016,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 2032,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 2048,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 2064,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 2080,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 2096,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 2112,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 2128,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 2144,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 2160,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 2176,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 2192,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 2208,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 2224,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 2240,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 2256,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 2272,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 2288,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 2304,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 2320,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 2336,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 2352,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 2368,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 2384,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 2400,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 2416,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 2432,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 2448,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 2464,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 2480,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227164415
+        },
+        {
+          "pc": 2496,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8945626762969088
+        },
+        {
+          "pc": 2512,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227295487
+        },
+        {
+          "pc": 2528,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8945626771357696
+        },
+        {
+          "pc": 2544,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227426559
+        },
+        {
+          "pc": 2560,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8945626779746304
+        },
+        {
+          "pc": 2576,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227557631
+        },
+        {
+          "pc": 2592,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8945626788134912
+        },
+        {
+          "pc": 2608,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 109951297130751
+        },
+        {
+          "pc": 2624,
+          "asm": "VIADD R4, R6.reuse, 0x1",
+          "lo": 4395923510,
+          "hi": 297204590057619456
+        },
+        {
+          "pc": 2640,
+          "asm": "@!P3 IADD3 R4, PT, PT, R6, RZ, RZ",
+          "lo": 1095317631504,
+          "hi": 4444226133680383
+        },
+        {
+          "pc": 2656,
+          "asm": "VIADD R6, R4, 0x1",
+          "lo": 4362500150,
+          "hi": 4472813301792768
+        },
+        {
+          "pc": 2672,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R4",
+          "lo": 1099495293476,
+          "hi": 4442027102962180
+        },
+        {
+          "pc": 2688,
+          "asm": "VIADD R4, R6.reuse, 0x1",
+          "lo": 4395923510,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 2704,
+          "asm": "@!P5 IADD3 R4, PT, PT, R6, RZ, RZ",
+          "lo": 1095317639696,
+          "hi": 4444226133680383
+        },
+        {
+          "pc": 2720,
+          "asm": "VIADD R6, R4, 0x1",
+          "lo": 4362500150,
+          "hi": 4472813301792768
+        },
+        {
+          "pc": 2736,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R4",
+          "lo": 1099495301668,
+          "hi": 4442027102962180
+        },
+        {
+          "pc": 2752,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 2768,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 13480012690743551
+        },
+        {
+          "pc": 2784,
+          "asm": "SEL R11, R5, UR5, P1",
+          "lo": 21559475207,
+          "hi": 4470614421143552
+        },
+        {
+          "pc": 2800,
+          "asm": "BRA.U UP0, 0x2b0",
+          "lo": 18446744026480407879,
+          "hi": 4481609588015103
+        }
+      ],
+      "predicted_cycles_per_outer_iteration": 1357,
+      "predicted_cycles_per_check": 42.40625
+    },
+    {
+      "checks": 128,
+      "filename": "ready_wait_unroll_128_try",
+      "sha256": "259ab6851885a35bf9d65e624f6e69e46c24fc0a42e8a7b88ad860352325ca90",
+      "command": [
+        "/usr/local/cuda-13.0/bin/nvcc",
+        "-std=c++17",
+        "-O3",
+        "-gencode=arch=compute_103a,code=sm_103a",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ready_wait_unroll_128.cu",
+        "-o",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ready_wait_unroll_128_test"
+      ],
+      "source_sha256": "4081b8f279678a9ca738cad154a0a06fd1e3616c076b7ea669229edf50794848",
+      "test_binary_sha256": "df4a127f9ff22710a89c1732edeb3819598f613e1d104fe603910c7eb278e9e2",
+      "mode_bit_differences": 128,
+      "resources": "\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n Function _Z15ready_wait_modePjPyiii:\n  REG:16 STACK:0 SHARED:1040 LOCAL:0 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n",
+      "first_pc": 672,
+      "last_pc": 8944,
+      "loop": [
+        {
+          "pc": 672,
+          "asm": "SHF.L.U32 R4, RZ, 0x1f, RZ",
+          "lo": 137422469145,
+          "hi": 4470614278539007
+        },
+        {
+          "pc": 688,
+          "asm": "UIADD3 UR5, UPT, UPT, UR6, 0x8, URZ",
+          "lo": 34460760208,
+          "hi": 4472813570220287
+        },
+        {
+          "pc": 704,
+          "asm": "MOV R5, UR6",
+          "lo": 25770163202,
+          "hi": 4470614412758784
+        },
+        {
+          "pc": 720,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 736,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R11+URZ], R4",
+          "lo": 17364448679,
+          "hi": 3978033204302079
+        },
+        {
+          "pc": 752,
+          "asm": "UIADD3 UR4, UPT, UPT, UR4, 0x1, URZ",
+          "lo": 4362369168,
+          "hi": 4442027244642559
+        },
+        {
+          "pc": 768,
+          "asm": "UISETP.NE.AND UP0, UPT, UR4, URZ, UPT",
+          "lo": 1095283798668,
+          "hi": 4470614478836336
+        },
+        {
+          "pc": 784,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 800,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 816,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 832,
+          "asm": "VIADD R9, R6, 0x1",
+          "lo": 4396251190,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 848,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8974214048514048
+        },
+        {
+          "pc": 864,
+          "asm": "@!P1 IMAD.MOV R9, RZ, RZ, R6",
+          "lo": 1099495477796,
+          "hi": 4439828079706630
+        },
+        {
+          "pc": 880,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227033343
+        },
+        {
+          "pc": 896,
+          "asm": "IADD3 R6, PT, PT, R9, 0x1, RZ",
+          "lo": 4446386192,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 912,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 928,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 944,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 960,
+          "asm": "VIADD R9, R6, 0x1",
+          "lo": 4396251190,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 976,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8974214065291264
+        },
+        {
+          "pc": 992,
+          "asm": "@!P3 IMAD.MOV R9, RZ, RZ, R6",
+          "lo": 1099495485988,
+          "hi": 4439828079706630
+        },
+        {
+          "pc": 1008,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204039935
+        },
+        {
+          "pc": 1024,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1040,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8976413096935424
+        },
+        {
+          "pc": 1056,
+          "asm": "@!P4 IADD3 R6, PT, PT, R9, RZ, RZ",
+          "lo": 1095368098320,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1072,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250682111
+        },
+        {
+          "pc": 1088,
+          "asm": "VIADD R9, R6, 0x1",
+          "lo": 4396251190,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1104,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8974214082068480
+        },
+        {
+          "pc": 1120,
+          "asm": "@!P5 IMAD.MOV R9, RZ, RZ, R6",
+          "lo": 1099495494180,
+          "hi": 4439828079706630
+        },
+        {
+          "pc": 1136,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204302079
+        },
+        {
+          "pc": 1152,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1168,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 1184,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1200,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232226902271
+        },
+        {
+          "pc": 1216,
+          "asm": "IADD3 R9, PT, PT, R6, 0x1, RZ",
+          "lo": 4396251152,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1232,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8974214048514048
+        },
+        {
+          "pc": 1248,
+          "asm": "@!P1 IMAD.MOV R9, RZ, RZ, R6",
+          "lo": 1099495477796,
+          "hi": 4439828079706630
+        },
+        {
+          "pc": 1264,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203777791
+        },
+        {
+          "pc": 1280,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1296,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 1312,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1328,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 1344,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 1360,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 1376,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1392,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 1408,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1424,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 1440,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1456,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 1472,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 1488,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 1504,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1520,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 1536,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1552,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 1568,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1584,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 1600,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 1616,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 1632,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1648,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 1664,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1680,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 1696,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1712,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 1728,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 1744,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 1760,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1776,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 1792,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1808,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 1824,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1840,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 1856,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 1872,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 1888,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 1904,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 1920,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 1936,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 1952,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 1968,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 1984,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 2000,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 2016,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 2032,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 2048,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 2064,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 2080,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 2096,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 2112,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 2128,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 2144,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 2160,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 2176,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 2192,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 2208,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 2224,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 2240,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 2256,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 2272,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 2288,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 2304,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 2320,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 2336,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 2352,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 2368,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 2384,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 2400,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 2416,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 2432,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 2448,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 2464,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 2480,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 2496,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 2512,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 2528,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 2544,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 2560,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 2576,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 2592,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 2608,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 2624,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 2640,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 2656,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 2672,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 2688,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 2704,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 2720,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 2736,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 2752,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 2768,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 2784,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 2800,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 2816,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 2832,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 2848,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 2864,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 2880,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 2896,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 2912,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 2928,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 2944,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 2960,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 2976,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 2992,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 3008,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 3024,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 3040,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 3056,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 3072,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 3088,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 3104,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 3120,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 3136,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 3152,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 3168,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 3184,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 3200,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 3216,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 3232,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 3248,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 3264,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 3280,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 3296,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 3312,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 3328,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 3344,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 3360,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 3376,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 3392,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 3408,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 3424,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 3440,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 3456,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 3472,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 3488,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 3504,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 3520,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 3536,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 3552,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 3568,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 3584,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 3600,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 3616,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 3632,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 3648,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 3664,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 3680,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 3696,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 3712,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 3728,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 3744,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 3760,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 3776,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 3792,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 3808,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 3824,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 3840,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 3856,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 3872,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 3888,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 3904,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 3920,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 3936,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 3952,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 3968,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 3984,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 4000,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 4016,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 4032,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 4048,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 4064,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 4080,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 4096,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 4112,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 4128,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 4144,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 4160,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 4176,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 4192,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 4208,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 4224,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 4240,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 4256,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 4272,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 4288,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 4304,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 4320,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 4336,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 4352,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 4368,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 4384,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 4400,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 4416,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 4432,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 4448,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 4464,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 4480,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 4496,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 4512,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 4528,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 4544,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 4560,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 4576,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 4592,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 4608,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 4624,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 4640,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 4656,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 4672,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 4688,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 4704,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 4720,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 4736,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 4752,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 4768,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 4784,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 4800,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 4816,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 4832,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 4848,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 4864,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 4880,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 4896,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 4912,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 4928,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 4944,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 4960,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 4976,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 4992,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 5008,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 5024,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 5040,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 5056,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 5072,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 5088,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 5104,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 5120,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 5136,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 5152,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 5168,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 5184,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 5200,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 5216,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 5232,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 5248,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 5264,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 5280,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 5296,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 5312,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 5328,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 5344,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 5360,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 5376,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 5392,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 5408,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 5424,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 5440,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 5456,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 5472,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 5488,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 5504,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 5520,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 5536,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 5552,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 5568,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 5584,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 5600,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 5616,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 5632,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 5648,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 5664,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 5680,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 5696,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 5712,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 5728,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 5744,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 5760,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 5776,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 5792,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 5808,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 5824,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 5840,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 5856,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 5872,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 5888,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 5904,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 5920,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 5936,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 5952,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 5968,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 5984,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 6000,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 6016,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 6032,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 6048,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 6064,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 6080,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 6096,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 6112,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 6128,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 6144,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 6160,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 6176,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 6192,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 6208,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 6224,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 6240,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 6256,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 6272,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 6288,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 6304,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 6320,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 6336,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 6352,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 6368,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 6384,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 6400,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 6416,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 6432,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 6448,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 6464,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 6480,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 6496,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 6512,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 6528,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 6544,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 6560,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 6576,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 6592,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 6608,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 6624,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 6640,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 6656,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 6672,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 6688,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 6704,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 6720,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 6736,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 6752,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 6768,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 6784,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 6800,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 6816,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 6832,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 6848,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 6864,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 6880,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 6896,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 6912,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 6928,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 6944,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 6960,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 6976,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 6992,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 7008,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 7024,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 7040,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 7056,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 7072,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 7088,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 7104,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 7120,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 7136,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 7152,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 7168,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 7184,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 7200,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 7216,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 7232,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 7248,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 7264,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 7280,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 7296,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 7312,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 7328,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 7344,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 7360,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 7376,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 7392,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 7408,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 7424,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 7440,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 7456,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 7472,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 7488,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 7504,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 7520,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 7536,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 7552,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 7568,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 7584,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 7600,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 7616,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 7632,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 7648,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 7664,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 7680,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 7696,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 7712,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 7728,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 7744,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 7760,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 7776,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 7792,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 7808,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 7824,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 7840,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 7856,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 7872,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 7888,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 7904,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 7920,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 7936,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 7952,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 7968,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 7984,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 8000,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 8016,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 8032,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 8048,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 8064,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 8080,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 8096,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 8112,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 8128,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 8144,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 8160,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 8176,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 8192,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 8208,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 8224,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 8240,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203908863
+        },
+        {
+          "pc": 8256,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 8272,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8976413088546816
+        },
+        {
+          "pc": 8288,
+          "asm": "@!P3 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317959184,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 8304,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250551039
+        },
+        {
+          "pc": 8320,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 8336,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8974214073679872
+        },
+        {
+          "pc": 8352,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495293476,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 8368,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033204171007
+        },
+        {
+          "pc": 8384,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 8400,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8976413105324032
+        },
+        {
+          "pc": 8416,
+          "asm": "@!P5 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317967376,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 8432,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250813183
+        },
+        {
+          "pc": 8448,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 8464,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8974214090457088
+        },
+        {
+          "pc": 8480,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495301668,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 8496,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3978033203646719
+        },
+        {
+          "pc": 8512,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 8528,
+          "asm": "SEL R7, R5, UR5, P1",
+          "lo": 21559213063,
+          "hi": 8976413071769600
+        },
+        {
+          "pc": 8544,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 4472813436002559
+        },
+        {
+          "pc": 8560,
+          "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3982431250288895
+        },
+        {
+          "pc": 8576,
+          "asm": "VIADD R6, R9, 0x1",
+          "lo": 4446386230,
+          "hi": 4470614278537216
+        },
+        {
+          "pc": 8592,
+          "asm": "SEL R7, R5, UR5, P2",
+          "lo": 21559213063,
+          "hi": 8974214056902656
+        },
+        {
+          "pc": 8608,
+          "asm": "@!P2 IMAD.MOV R6, RZ, RZ, R9",
+          "lo": 1099495285284,
+          "hi": 4439828079706633
+        },
+        {
+          "pc": 8624,
+          "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227164415
+        },
+        {
+          "pc": 8640,
+          "asm": "SEL R7, R5, UR5, P3",
+          "lo": 21559213063,
+          "hi": 8945626762969088
+        },
+        {
+          "pc": 8656,
+          "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227295487
+        },
+        {
+          "pc": 8672,
+          "asm": "SEL R7, R5, UR5, P4",
+          "lo": 21559213063,
+          "hi": 8945626771357696
+        },
+        {
+          "pc": 8688,
+          "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227426559
+        },
+        {
+          "pc": 8704,
+          "asm": "SEL R7, R5, UR5, P5",
+          "lo": 21559213063,
+          "hi": 8945626779746304
+        },
+        {
+          "pc": 8720,
+          "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 3980232227557631
+        },
+        {
+          "pc": 8736,
+          "asm": "SEL R7, R5, UR5, P6",
+          "lo": 21559213063,
+          "hi": 8945626788134912
+        },
+        {
+          "pc": 8752,
+          "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+          "lo": 17297339815,
+          "hi": 109951297130751
+        },
+        {
+          "pc": 8768,
+          "asm": "VIADD R4, R6.reuse, 0x1",
+          "lo": 4395923510,
+          "hi": 297204590057619456
+        },
+        {
+          "pc": 8784,
+          "asm": "@!P3 IADD3 R4, PT, PT, R6, RZ, RZ",
+          "lo": 1095317631504,
+          "hi": 4444226133680383
+        },
+        {
+          "pc": 8800,
+          "asm": "VIADD R6, R4, 0x1",
+          "lo": 4362500150,
+          "hi": 4472813301792768
+        },
+        {
+          "pc": 8816,
+          "asm": "@!P4 IMAD.MOV R6, RZ, RZ, R4",
+          "lo": 1099495293476,
+          "hi": 4442027102962180
+        },
+        {
+          "pc": 8832,
+          "asm": "VIADD R4, R6.reuse, 0x1",
+          "lo": 4395923510,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 8848,
+          "asm": "@!P5 IADD3 R4, PT, PT, R6, RZ, RZ",
+          "lo": 1095317639696,
+          "hi": 4444226133680383
+        },
+        {
+          "pc": 8864,
+          "asm": "VIADD R6, R4, 0x1",
+          "lo": 4362500150,
+          "hi": 4472813301792768
+        },
+        {
+          "pc": 8880,
+          "asm": "@!P6 IMAD.MOV R6, RZ, RZ, R4",
+          "lo": 1099495301668,
+          "hi": 4442027102962180
+        },
+        {
+          "pc": 8896,
+          "asm": "VIADD R9, R6.reuse, 0x1",
+          "lo": 4396251190,
+          "hi": 292700990430248960
+        },
+        {
+          "pc": 8912,
+          "asm": "@!P1 IADD3 R9, PT, PT, R6, RZ, RZ",
+          "lo": 1095317950992,
+          "hi": 13480012690743551
+        },
+        {
+          "pc": 8928,
+          "asm": "SEL R11, R5, UR5, P1",
+          "lo": 21559475207,
+          "hi": 4470614421143552
+        },
+        {
+          "pc": 8944,
+          "asm": "BRA.U UP0, 0x2a0",
+          "lo": 18446743923400930631,
+          "hi": 4481609588015103
+        }
+      ],
+      "predicted_cycles_per_outer_iteration": 5390,
+      "predicted_cycles_per_check": 42.109375
+    }
+  ],
+  "per_check_slope_absolute_tolerance_cycles": 0.02,
+  "all_heldout_window_tolerance_cycles": 128,
+  "acceptance_scope": "Single active warp and four warps in different modulo-four partitions only.",
+  "note": "Different loop bodies are predictive holdouts, not a single-variable opcode ablation. No correction to parameters from holdout residuals.",
+  "full_FA_timing_used": false,
+  "SourceCounters": false,
+  "globaltimer": false
+}

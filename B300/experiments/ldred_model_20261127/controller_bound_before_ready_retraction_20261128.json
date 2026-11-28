@@ -1,0 +1,76 @@
+{
+  "status": "conditional optimistic bound, not a complete model",
+  "unit": "one M256 N128 D128 cooperative iteration, two SMs",
+  "instructions": 206,
+  "encoded_issue_cycles": 470,
+  "ready_barrier_latency": 61,
+  "mma_operand_read": 15,
+  "cp_operand_read": 12,
+  "extra_waits": [
+    {
+      "pc": "0x2880",
+      "extra_cycles": 59,
+      "instruction": "@!P0 BRA 0x11fb0"
+    },
+    {
+      "pc": "0x29d0",
+      "extra_cycles": 7,
+      "instruction": "BSYNC.RECONVERGENT B0"
+    },
+    {
+      "pc": "0x2e20",
+      "extra_cycles": 57,
+      "instruction": "@!P0 BRA 0x12010"
+    },
+    {
+      "pc": "0x2f40",
+      "extra_cycles": 7,
+      "instruction": "BSYNC.RECONVERGENT B0"
+    },
+    {
+      "pc": "0x2f70",
+      "extra_cycles": 59,
+      "instruction": "@!P0 BRA 0x12070"
+    },
+    {
+      "pc": "0x2fb0",
+      "extra_cycles": 59,
+      "instruction": "@!P0 BRA 0x120d0"
+    },
+    {
+      "pc": "0x3410",
+      "extra_cycles": 12,
+      "instruction": "UPRMT UR13, UR58, 0x5410, UR57"
+    },
+    {
+      "pc": "0x3440",
+      "extra_cycles": 13,
+      "instruction": "UPRMT UR13, UR55, 0x5410, UR54"
+    },
+    {
+      "pc": "0x3480",
+      "extra_cycles": 13,
+      "instruction": "UPRMT UR13, UR52, 0x5410, UR51"
+    },
+    {
+      "pc": "0x3500",
+      "extra_cycles": 11,
+      "instruction": "USEL UR12, UR39, URZ, UP1"
+    }
+  ],
+  "controller_cycles": 767,
+  "tensor_core_resource_cycles": 512,
+  "same_clock_dense_peak_fraction_ceiling": 0.6675358539765319,
+  "ceiling_at_2032_MHz_PFLOPS": 3.2891217933350716,
+  "ceiling_using_nominal_4_5_PFLOPS": 3.0039113428943938,
+  "assumptions": [
+    "ResidualMask steady unmasked SASS path and decoded stall bits",
+    "ready-mbarrier latency inferred from independent probe and SASS",
+    "predicated instructions retain encoded issue delays",
+    "single-command MMA/copy read release 15/12 from independent control-bit probes",
+    "earliest issuer used for mutually exclusive copy alternatives",
+    "unmeasured scoreboard, memory and queue delays are zero",
+    "no inter-role waiting, finite-wave loss, or prologue/epilogue",
+    "not applicable to a recompiled/restructured controller without re-audit"
+  ]
+}

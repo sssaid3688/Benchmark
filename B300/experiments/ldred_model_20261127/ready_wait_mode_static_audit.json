@@ -1,0 +1,464 @@
+{
+  "status": "STATIC PASS; runtime full-output validation still required",
+  "command": [
+    "/usr/local/cuda-13.0/bin/nvcc",
+    "-std=c++17",
+    "-O3",
+    "-gencode=arch=compute_103a,code=sm_103a",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ready_wait_mode.cu",
+    "-o",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/ready_wait_test"
+  ],
+  "same_complete_device_code_except_64_mode_bits": true,
+  "only_change": "bit8 of upper64 instruction word; TEST_WAIT to TRYWAIT",
+  "raw_byte_differences": 64,
+  "reference_sha256": "1a63fd2e76bf7cd7130b5ada041bff36e5b425bb175bf58b09cd98db0be63f70",
+  "reference_instructions": [
+    {
+      "pc": 96,
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [R0+URZ], R7",
+      "lo": 30064801191,
+      "hi": 27204116828656127
+    },
+    {
+      "pc": 128,
+      "asm": "@!P0 SYNCS.PHASECHK.TRANS64 P0, [R0+URZ], R7",
+      "lo": 30064805287,
+      "hi": 4048401947693311
+    }
+  ],
+  "code_instructions": 336,
+  "targets": [
+    {
+      "pc": 736,
+      "asm": "SYNCS.PHASECHK.TRANS64 P2, [R11+URZ], R4",
+      "lo": 17364448679,
+      "hi": 3978033203777791
+    },
+    {
+      "pc": 816,
+      "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203908863
+    },
+    {
+      "pc": 880,
+      "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3980232227295487
+    },
+    {
+      "pc": 944,
+      "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033204171007
+    },
+    {
+      "pc": 1008,
+      "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033204302079
+    },
+    {
+      "pc": 1072,
+      "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250157823
+    },
+    {
+      "pc": 1136,
+      "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203777791
+    },
+    {
+      "pc": 1200,
+      "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3980232227164415
+    },
+    {
+      "pc": 1264,
+      "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033204039935
+    },
+    {
+      "pc": 1328,
+      "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033204171007
+    },
+    {
+      "pc": 1392,
+      "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250813183
+    },
+    {
+      "pc": 1456,
+      "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203646719
+    },
+    {
+      "pc": 1520,
+      "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250288895
+    },
+    {
+      "pc": 1584,
+      "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203908863
+    },
+    {
+      "pc": 1648,
+      "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250551039
+    },
+    {
+      "pc": 1712,
+      "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033204171007
+    },
+    {
+      "pc": 1776,
+      "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250813183
+    },
+    {
+      "pc": 1840,
+      "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203646719
+    },
+    {
+      "pc": 1904,
+      "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250288895
+    },
+    {
+      "pc": 1968,
+      "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203908863
+    },
+    {
+      "pc": 2032,
+      "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250551039
+    },
+    {
+      "pc": 2096,
+      "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033204171007
+    },
+    {
+      "pc": 2160,
+      "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250813183
+    },
+    {
+      "pc": 2224,
+      "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203646719
+    },
+    {
+      "pc": 2288,
+      "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250288895
+    },
+    {
+      "pc": 2352,
+      "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203908863
+    },
+    {
+      "pc": 2416,
+      "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250551039
+    },
+    {
+      "pc": 2480,
+      "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033204171007
+    },
+    {
+      "pc": 2544,
+      "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250813183
+    },
+    {
+      "pc": 2608,
+      "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203646719
+    },
+    {
+      "pc": 2672,
+      "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250288895
+    },
+    {
+      "pc": 2736,
+      "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203908863
+    },
+    {
+      "pc": 2800,
+      "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250551039
+    },
+    {
+      "pc": 2864,
+      "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033204171007
+    },
+    {
+      "pc": 2928,
+      "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250813183
+    },
+    {
+      "pc": 2992,
+      "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203646719
+    },
+    {
+      "pc": 3056,
+      "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250288895
+    },
+    {
+      "pc": 3120,
+      "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203908863
+    },
+    {
+      "pc": 3184,
+      "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250551039
+    },
+    {
+      "pc": 3248,
+      "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033204171007
+    },
+    {
+      "pc": 3312,
+      "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250813183
+    },
+    {
+      "pc": 3376,
+      "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203646719
+    },
+    {
+      "pc": 3440,
+      "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250288895
+    },
+    {
+      "pc": 3504,
+      "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203908863
+    },
+    {
+      "pc": 3568,
+      "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250551039
+    },
+    {
+      "pc": 3632,
+      "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033204171007
+    },
+    {
+      "pc": 3696,
+      "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250813183
+    },
+    {
+      "pc": 3760,
+      "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203646719
+    },
+    {
+      "pc": 3824,
+      "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250288895
+    },
+    {
+      "pc": 3888,
+      "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203908863
+    },
+    {
+      "pc": 3952,
+      "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250551039
+    },
+    {
+      "pc": 4016,
+      "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033204171007
+    },
+    {
+      "pc": 4080,
+      "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250813183
+    },
+    {
+      "pc": 4144,
+      "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203646719
+    },
+    {
+      "pc": 4208,
+      "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250288895
+    },
+    {
+      "pc": 4272,
+      "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033203908863
+    },
+    {
+      "pc": 4336,
+      "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250551039
+    },
+    {
+      "pc": 4400,
+      "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3978033204171007
+    },
+    {
+      "pc": 4464,
+      "asm": "SYNCS.PHASECHK.TRANS64 P6, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3982431250813183
+    },
+    {
+      "pc": 4528,
+      "asm": "SYNCS.PHASECHK.TRANS64 P1, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3980232226902271
+    },
+    {
+      "pc": 4560,
+      "asm": "SYNCS.PHASECHK.TRANS64 P2, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3980232227033343
+    },
+    {
+      "pc": 4592,
+      "asm": "SYNCS.PHASECHK.TRANS64 P3, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3980232227164415
+    },
+    {
+      "pc": 4624,
+      "asm": "SYNCS.PHASECHK.TRANS64 P4, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 3980232227295487
+    },
+    {
+      "pc": 4656,
+      "asm": "SYNCS.PHASECHK.TRANS64 P5, [R7+URZ], R4",
+      "lo": 17297339815,
+      "hi": 109951297655039
+    }
+  ],
+  "resource_usage": "\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n Function _Z15ready_wait_modePjPyiii:\n  REG:16 STACK:0 SHARED:1040 LOCAL:0 CONSTANT[0]:924 TEXTURE:0 SURFACE:0 SAMPLER:0\n",
+  "no_PTX_fallback": true,
+  "variants": [
+    {
+      "arm": "test",
+      "filename": "ready_wait_test",
+      "sha256": "f446440d95b7bd4072078bb2bdd93149bdc0119a1953cf039e4f988fd422f98c"
+    },
+    {
+      "arm": "try",
+      "filename": "ready_wait_try",
+      "sha256": "61c471a71a96ef3631522f90fa399f3b8fd8de1530e23481705cb3e1ee996623"
+    }
+  ],
+  "plan": {
+    "warmups": 10,
+    "samples": 10,
+    "training_iterations": [
+      16,
+      256
+    ],
+    "heldout_iterations": [
+      64
+    ],
+    "active_warps": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "order": [
+      "test",
+      "try",
+      "try",
+      "test"
+    ],
+    "inside_loop_tests": 64,
+    "smoke_states": [
+      0,
+      1
+    ],
+    "conditions": "One512-thread CTA with total CUDA-reported179632shared; runtime active warps; ready=true for timed slopes",
+    "predeclared_comparison": "Compare dependency-stream slopes; do not call complete stream a single-instruction latency. No native FA modification unless independent result merits it."
+  },
+  "full_FA_timing_used": false,
+  "SourceCounters": false,
+  "globaltimer": false
+}

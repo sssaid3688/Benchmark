@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "archive_sha256": "49f1d4bcb6ee99d83777518408f191624d6c469d9f1dbbf450a1b51b6a640968",
+  "raw_members_verified": 185,
+  "small_members_unpacked": 91,
+  "binary_outputs_retained_in_archive": 94,
+  "all_verified_before_canonical_copy": true
+}

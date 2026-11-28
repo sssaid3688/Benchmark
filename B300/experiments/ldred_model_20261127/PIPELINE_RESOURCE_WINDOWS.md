@@ -1,5 +1,7 @@
 # B300 MXFP8 FA：资源容量与串行依赖的联合周期下界
 
+> 历史结果：本文的803.333及相关证书依赖ready-check=61；该校准迁移已撤回，不能作为当前FA上限。当前重建与原因见 [READY_CHECK_RECALIBRATION.md](READY_CHECK_RECALIBRATION.md) 和 [THEORETICAL_CEILING.md](THEORETICAL_CEILING.md)。原始证书保留用于检查当时的条件模型。
+
 后续补充：第三轮没有新增约束，当前 131 端点/三迭代窗口算子已在 803.333 cycles/KV 收敛；独立二维阈值检查验证了全部 35,192 个窗口。这里只证明选定算子的固定点，仍未证明完整硬件瓶颈。详见 `DISPATCH_COUPLING_AND_FIXED_POINT.md`。下文关于“两轮尚未证明收敛”的表述保留作前一阶段记录，已由本补充更新。
 
 2026-11-28。当前可证明的条件下界由 786 提高到 **803.333 cycles/稳态 KV tile**。这是从原生指令图、独立探针参数和资源互斥推导的结果，**没有使用完整 FA 实测耗时拟合**。它仍是乐观下界，尚未证明实际最大瓶颈或上限紧度。

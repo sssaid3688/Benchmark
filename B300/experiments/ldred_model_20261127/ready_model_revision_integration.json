@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "old_ready61_withdrawn": true,
+  "new_ready_parameter_accepted": false,
+  "current_bound": 786,
+  "main_FA_measurements_unchanged": true,
+  "base_FA_measurements_unchanged": true,
+  "previous_cuts_reused": false,
+  "fresh_cut_work_proofs_checked": 39612,
+  "current_json_sha256": "ad9e3cbb343b4d199ce5ec11c724ed9bf2973bcf46326a81f469e0edf489fd5f",
+  "previous_json_sha256": "6c35d8c413b2b017f35bcd0f6221124eb2fd44ad83a90b147644a8ec0e6bc6c4"
+}

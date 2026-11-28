@@ -1,0 +1,79 @@
+{
+  "status": "61-cycle single-check transfer WITHDRAWN;38-cycle full prospective model REJECTED",
+  "withdrawn_ready_check_cycles": 61,
+  "old_composite_cycles_per_step": 72.28125,
+  "old_per_step_static_operations": [
+    "TRYWAIT",
+    "predicated NANOSLEEP.SYNCS",
+    "predicated PHASECHK",
+    "SELP/address feedback"
+  ],
+  "old_counts": {
+    "trywait": 64,
+    "predicated_test": 64,
+    "predicated_nanosleep": 64
+  },
+  "old_example": [
+    {
+      "pc": 608,
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P1, [R8+URZ], R7",
+      "lo": 30199018919,
+      "hi": 114349343642111
+    },
+    {
+      "pc": 624,
+      "asm": "@!P1 NANOSLEEP.SYNCS 0x989680",
+      "lo": 42949672960039261,
+      "hi": 13486609686069248
+    },
+    {
+      "pc": 640,
+      "asm": "@!P1 SYNCS.PHASECHK.TRANS64 P1, [R8+URZ], R7",
+      "lo": 30199027111,
+      "hi": 4050600971079935
+    },
+    {
+      "pc": 656,
+      "asm": "SEL R10, R9, R6, P1",
+      "lo": 25921483271,
+      "hi": 13449226239344640
+    }
+  ],
+  "native_controller_single_checks": [
+    {
+      "pc": 10352,
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bc20], R8",
+      "lo": 197067706707506599,
+      "hi": 4050600970948869
+    },
+    {
+      "pc": 11776,
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR14+0x2bc20], R12",
+      "lo": 197067723887375783,
+      "hi": 4123168738382094
+    },
+    {
+      "pc": 12128,
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR22+0x2bd48], R8",
+      "lo": 197393162149328295,
+      "hi": 4120969715126550
+    },
+    {
+      "pc": 12192,
+      "asm": "SYNCS.PHASECHK.TRANS64.TRYWAIT P0, [UR5+0x2bcf0], R8",
+      "lo": 197296405126084007,
+      "hi": 4050600970948869
+    }
+  ],
+  "independent_ready_stream_per_step_approximately": 42.22,
+  "new_ready_delay_accepted": false,
+  "prospective_candidate": 38,
+  "prospective_holdouts_passed": false,
+  "prescribed_current_model_action": "Relax unknown ready_check to0 and recompute all dependent cuts from original graph; never reuse61-derived cuts.",
+  "valid_new_ordinary_launches": 1690,
+  "all_new_output_counts_verified": true,
+  "full_FA_timing_used": false,
+  "exact_causal_breakdown_of_old_extra_cost_claimed": false,
+  "primary_semantic_reference": "https://docs.nvidia.com/cuda/parallel-thread-execution/index.html#parallel-synchronization-and-communication-instructions-mbarrier-test-wait-mbarrier-try-wait",
+  "note": "Different probe scaffolds are not a controlled decomposition of the old extra cost. The single-check transfer was unsupported; no universal hardware latency is declared."
+}

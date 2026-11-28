@@ -1,0 +1,158 @@
+{
+  "model": {
+    "status": "conditional optimistic bound; complete bottleneck and tightness remain unproved",
+    "scope": "native A ResidualMask steady unmasked body, D=128, equal heads, 2-SM",
+    "flops_per_sm_tile": 8388608,
+    "tensor_resource_cycles": 512.0,
+    "full_device_TC_capacity_validation": {
+      "same_binary_resident_cluster_counts": [
+        1,
+        8,
+        37,
+        74
+      ],
+      "ordinary_launches": 642,
+      "full_configurations": 32,
+      "full_device_median_slopes_cycles_per_pair": [
+        512.0,
+        512.0
+      ],
+      "full_device_heldout_max_window_error_cycles": 50.0,
+      "raw_summary_sha256": "b8ba152611daa8a013230be244208020e8012e2e28067a01e194a5885c0059cc",
+      "sustained_launches": 80,
+      "sustained_retained_windows": 768000,
+      "sustained_max_window_error_cycles": 12,
+      "sustained_process_max_power_w": 634.9,
+      "sustained_raw_summary_sha256": "6faf9651c33ebfbc7ab597756147f114c9f84721094006a61e0a936c3e7d738f",
+      "power_cap_and_base_clock_regimes_validated": false,
+      "note": "Independent cooperative-grid probe supports 512-cycle service at 148-SM residency; no softmax/TMA/native mixed-resource contention and no new per-KV intercept added"
+    },
+    "FP8_conversion_ALU_peak_warp_instructions_per_SMSP_cycle": 0.5,
+    "FP8_conversion_capacity_cycles_per_warp_instruction": 2,
+    "FP8_C_source_contention_note": "Same-value C-source rotations and FMA duty controls confirm stronger contention for distinct C; effect disappears with FMA replaced by schedule-preserving NOPs. No universal reservation or fixed conversion delay accepted",
+    "FP8_C_source_and_duty_validated_configurations": 612,
+    "FP8_read_reuse_validated_configurations": 378,
+    "FP8_read_reuse_hardware_profiles": 6,
+    "FP8_read_reuse_note": "Exact source-field and reuse-bit controls establish interaction; prospective simple C-slot eviction hypothesis not supported by R4 control. Equal hardware work counts, differing dispatch stalls are diagnostic only. No accepted new cycle parameter",
+    "FP8_dispatch_controls_validated_configurations": 450,
+    "FP8_dispatch_controls_note": "NOP raw0 delay1 adds one cycle in the single-warp probe; delay2 F2FP hides this local bubble but substantially changes mixed scheduling. Source-position swap reverses R5-R4 sign; reuse-off closeness prediction fails. No universal arbitration or RF model accepted",
+    "FP8_dispatch_coupling_validated_configurations": 234,
+    "FP8_dispatch_coupling_note": "Independent full arithmetic yield gap80.814..82.587 cycles/loop collapses to -1.069..1.698 with FMA reuse disabled; numerical identity and all launch digests independently reconstructed. This is interaction evidence, not a per-FA-operation latency",
+    "next_cycle_only_yield_model_rejected": true,
+    "causal_resource_window_recurrence_cycles": 803.3333333333334,
+    "causal_resource_window_cuts_verified": 47689,
+    "causal_resource_window_selected_operator_fixed_point": true,
+    "causal_resource_window_fixed_point_windows_verified": 35192,
+    "causal_resource_window_note": "Frozen-parent induction of same-resource release/work/completion windows; exact cycle ratio only for the relaxed recurrence graph. No period-one or dispatch-policy assumption; full bottleneck/tightness unproved",
+    "independent_tensor_stream_with_two_scale_copies_cycles": 512,
+    "finite_pipeline_window_conditional_cycles": 779.0,
+    "finite_pipeline_window_note": "Causally enclosed 1/2/4-phase windows; lower bounds only, no period-one assumption",
+    "score_ex2_resource_cycles": 416.0,
+    "controller_recurrence_bound_cycles": 767.0,
+    "forward_branch_conditional_recurrence_cycles": 772.0,
+    "commit_read_conditional_recurrence_cycles": 772.0,
+    "commit_operand_read_cycles": 12,
+    "post_branch_phase_conditional_lower_bound": 779.0,
+    "ex2_result_conditional_recurrence_cycles": 772.0,
+    "ex2_result_phase_conditional_lower_bound": 779.0,
+    "ex2_result_cycles": 14,
+    "loader_intrinsic_conditional_cycles": 270.5,
+    "loader_slot_feedback_conditional_cycles": 772.0,
+    "loader_note": "TMA operand-read 13/14 and 12-slot ring causality included; TMA data completion and return tails still optimistic zero",
+    "branch_transfer_note": "10-cycle forward-uniform lower constraint extrapolates local measured targets; backward/P branches unchanged",
+    "independent_recurrence_parameters": {
+      "ready_check": 61,
+      "shuffle": 26,
+      "k32_service": 64,
+      "qk_completion_tail": 134,
+      "pv_completion_tail": 102,
+      "cross_role_handoff": 0,
+      "named_barrier_tail": 0,
+      "tmem_load_result": 28,
+      "stats_load_result": 11,
+      "score_pair_result": 46,
+      "mma_operand_read": 15,
+      "cp_operand_read": 12,
+      "store_wait_result": 0,
+      "assume_immediate_named_join": false,
+      "named_branch_gate": true,
+      "local_role_handoff": 38
+    },
+    "mapping_independent_issue_cycles": 653.25,
+    "conditional_issue_bound_cycles": 786,
+    "conditional_combined_bound_cycles": 803.3333333333334,
+    "same_clock_dense_peak_fraction_at_most": 0.6373443983402489,
+    "nominal_4_5_pflops_normalized_ceiling": 2.86804979253112,
+    "ceiling_at_2032_mhz_pflops": 3.140360683180083,
+    "measured_fa_inputs_used_for_model": false,
+    "assumptions": [
+      "ResidualMask steady unmasked native A path, same audited binary",
+      "All listed predicated instructions consume one issue slot",
+      "Four warp schedulers, at most one issued warp instruction each/cycle",
+      "786-cycle bound additionally assumes static warp_index modulo 4 mapping",
+      "Independent same-binary warp-mask probe supports modulo-4 resource-sharing classes",
+      "The arithmetic probe does not separately identify issue and FP32 execution ports",
+      "Load work is amortized over four KV tiles; polling, rescale, tails and other delays omitted",
+      "Bounds constrain throughput; a scheduler simulation is not a proof of tightness",
+      "No equation here asserts issue capacity is the actual maximum bottleneck"
+    ],
+    "finite_shape_note": "Asymptotic steady-state ceiling. Prologue, epilogue, padding, waves and extra waits can lower achieved throughput. Not applied to aligned NoMask kernel."
+  },
+  "main_performance_comparison": [
+    {
+      "h": 16,
+      "s": 170100,
+      "observed_pflops": 1.7422650460486944,
+      "fraction_of_nominal_dense_peak": 0.3871700102330432,
+      "ratio_to_nominal_normalized_bound": 0.6074737790765847,
+      "ratio_to_2032_mhz_bound": 0.5547977515386517,
+      "clock_warning": "Main benchmark clocks vary. These ratios use explicitly named reference clocks, not measured same-clock utilization."
+    },
+    {
+      "h": 16,
+      "s": 510300,
+      "observed_pflops": 1.748664392966889,
+      "fraction_of_nominal_dense_peak": 0.38859208732597533,
+      "ratio_to_nominal_normalized_bound": 0.6097050328486984,
+      "ratio_to_2032_mhz_bound": 0.5568355260377625,
+      "clock_warning": "Main benchmark clocks vary. These ratios use explicitly named reference clocks, not measured same-clock utilization."
+    },
+    {
+      "h": 40,
+      "s": 170100,
+      "observed_pflops": 1.737318044529023,
+      "fraction_of_nominal_dense_peak": 0.3860706765620051,
+      "ratio_to_nominal_normalized_bound": 0.6057489130953336,
+      "ratio_to_2032_mhz_bound": 0.5532224542977432,
+      "clock_warning": "Main benchmark clocks vary. These ratios use explicitly named reference clocks, not measured same-clock utilization."
+    },
+    {
+      "h": 40,
+      "s": 510300,
+      "observed_pflops": 1.7165860099619394,
+      "fraction_of_nominal_dense_peak": 0.3814635577693199,
+      "ratio_to_nominal_normalized_bound": 0.5985202957187897,
+      "ratio_to_2032_mhz_bound": 0.5466206538491115,
+      "clock_warning": "Main benchmark clocks vary. These ratios use explicitly named reference clocks, not measured same-clock utilization."
+    }
+  ],
+  "base_clock_diagnostic": {
+    "h": 16,
+    "s": 170100,
+    "observed_best_ms": 225.951104,
+    "observed_pflops": 1.0490208090330908,
+    "observed_mhz_range": [
+      1079.9881497200001,
+      1083.7944273800001
+    ],
+    "conditional_ceiling_pflops_range": [
+      1.6690710254336087,
+      1.6749534490127085
+    ],
+    "ratio_range": [
+      0.6262984858781777,
+      0.6285057933712349
+    ],
+    "interpretation": "Separate NCU base-clock diagnostic. Frequency range covers all accepted runs; no unpaired best-cycle/best-time combination. Full-FA timing is comparison-only."
+  }
+}

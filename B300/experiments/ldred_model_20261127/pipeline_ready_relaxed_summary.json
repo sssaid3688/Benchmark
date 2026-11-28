@@ -1,0 +1,57 @@
+{
+  "status": "CURRENT conditional bound with unknown ready-check delay relaxed to0; complete bottleneck unproved",
+  "parameters": {
+    "ready_check": 0,
+    "shuffle": 26,
+    "k32_service": 64,
+    "qk_completion_tail": 134,
+    "pv_completion_tail": 102,
+    "cross_role_handoff": 0,
+    "named_barrier_tail": 0,
+    "tmem_load_result": 28,
+    "stats_load_result": 11,
+    "score_pair_result": 46,
+    "mma_operand_read": 15,
+    "cp_operand_read": 12,
+    "store_wait_result": 0,
+    "assume_immediate_named_join": false,
+    "named_branch_gate": true,
+    "forward_uniform_branch_issue": 10,
+    "local_role_handoff": 38,
+    "commit_operand_read": 12,
+    "ex2_result": 14
+  },
+  "rounds": [
+    {
+      "file": "pipeline_ready_relaxed_round1.json",
+      "sha256": "361e182d0d6d6ef1f6eabfd1b64d0419036db213d67a7041423e5e0dab44b0e3",
+      "cuts": 30499,
+      "recurrence_exact": "2197/3"
+    },
+    {
+      "file": "pipeline_ready_relaxed_round2.json",
+      "sha256": "1016a8f9ce7f59a9e3b9d0364ab497de5edaaf3409d1d4f3ae116f35c4121892",
+      "cuts": 9113,
+      "recurrence_exact": "2197/3"
+    }
+  ],
+  "original_edges": 866,
+  "ready_check_parameter_accepted": false,
+  "withdrawn_ready_check_cycles": 61,
+  "prospective38_model_accepted": false,
+  "selected_graph_exact": "2197/3",
+  "selected_graph_cycles": 732.3333333333334,
+  "selected_operator_fixed_point": false,
+  "issue_work_cycles": 786,
+  "combined_bound_cycles": 786,
+  "tensor_service_cycles": 512,
+  "full_FA_timing_used": false,
+  "previous_resource_cuts_reused": false,
+  "wall_seconds": 321.1882860000478,
+  "limitations": [
+    "Ready-check0 is an optimistic relaxation, not a measured zero-latency instruction.",
+    "No results whose proof requires61 are included in the combined bound.",
+    "Unknown arbitration/RF/queue/TMA completion costs remain omitted.",
+    "Selected recurrence potential is not a fully schedulable hardware timeline."
+  ]
+}

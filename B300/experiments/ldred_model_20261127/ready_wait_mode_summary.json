@@ -1,0 +1,1151 @@
+{
+  "status": "ALL FULL OUTPUTS, COUNTS, STAMPS, AND PAIRS PASS",
+  "ordinary_launches": 964,
+  "smoke_launches": 4,
+  "formal_configurations": 48,
+  "formal_measured_launches": 480,
+  "known_true_and_false_smoke_passed": true,
+  "all_counter_outputs_match": true,
+  "all_paired_output_bytes_identical": true,
+  "same_complete_device_code_except_64_mode_bits": true,
+  "full_FA_timing_used": false,
+  "new_FA_parameters": [],
+  "fits": [
+    {
+      "process": "ready_wait_mode_o0_test",
+      "arm": "test",
+      "order": "forward",
+      "active": 1,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 2702.1458333333335,
+          "cycles_per_test_in_dependency_stream": 42.221028645833336,
+          "intercept": 146.66666666666424,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173084.0,
+          "heldout_statistic_residual": 6.0,
+          "heldout_all_sample_residuals": [
+            28.0,
+            28.0,
+            28.0,
+            28.0,
+            6.0,
+            58.0,
+            19.0,
+            28.0,
+            39.0,
+            39.0
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 2702.05,
+          "cycles_per_test_in_dependency_stream": 42.21953125,
+          "intercept": 183.1999999999971,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173114.40000000002,
+          "heldout_statistic_residual": -2.400000000023283,
+          "heldout_all_sample_residuals": [
+            -2.400000000023283,
+            -2.400000000023283,
+            -2.400000000023283,
+            -2.400000000023283,
+            -24.400000000023283,
+            27.599999999976717,
+            -11.400000000023283,
+            -2.400000000023283,
+            8.599999999976717,
+            8.599999999976717
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 2702.0333333333333,
+          "cycles_per_test_in_dependency_stream": 42.21927083333333,
+          "intercept": 184.76666666667006,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173114.9,
+          "heldout_statistic_residual": -0.7999999999883585,
+          "heldout_all_sample_residuals": [
+            -2.8999999999941792,
+            -2.8999999999941792,
+            -2.8999999999941792,
+            -2.8999999999941792,
+            -24.89999999999418,
+            27.10000000000582,
+            -11.89999999999418,
+            -2.8999999999941792,
+            8.10000000000582,
+            8.10000000000582
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o0_test",
+      "arm": "test",
+      "order": "forward",
+      "active": 4,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 2702.0,
+          "cycles_per_test_in_dependency_stream": 42.21875,
+          "intercept": 198.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173126.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            0.0,
+            11.0,
+            68.0,
+            0.0,
+            10.0,
+            10.0
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 2702.0,
+          "cycles_per_test_in_dependency_stream": 42.21875,
+          "intercept": 208.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173136.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -10.0,
+            1.0,
+            58.0,
+            -10.0,
+            0.0,
+            0.0
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 2701.9979166666667,
+          "cycles_per_test_in_dependency_stream": 42.21871744791667,
+          "intercept": 211.03333333333285,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173138.9,
+          "heldout_statistic_residual": 1.0,
+          "heldout_all_sample_residuals": [
+            -2.8999999999941792,
+            -2.8999999999941792,
+            -2.8999999999941792,
+            -2.8999999999941792,
+            -12.89999999999418,
+            -1.8999999999941792,
+            55.10000000000582,
+            -12.89999999999418,
+            -2.8999999999941792,
+            -2.8999999999941792
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o0_test",
+      "arm": "test",
+      "order": "forward",
+      "active": 8,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 2706.0,
+          "cycles_per_test_in_dependency_stream": 42.28125,
+          "intercept": 214.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173398.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            153.0,
+            153.0,
+            0.0,
+            153.0,
+            1.0,
+            153.0,
+            0.0,
+            153.0,
+            153.0,
+            153.0
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 2708.5,
+          "cycles_per_test_in_dependency_stream": 42.3203125,
+          "intercept": 207.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173551.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            0.0,
+            0.0,
+            -153.0,
+            0.0,
+            -152.0,
+            0.0,
+            -153.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 2708.013333333334,
+          "cycles_per_test_in_dependency_stream": 42.31270833333334,
+          "intercept": 204.98666666665667,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173517.84000000003,
+          "heldout_statistic_residual": -12.64000000001397,
+          "heldout_all_sample_residuals": [
+            33.15999999997439,
+            33.15999999997439,
+            -119.84000000002561,
+            33.15999999997439,
+            -118.84000000002561,
+            33.15999999997439,
+            -119.84000000002561,
+            33.15999999997439,
+            33.15999999997439,
+            33.15999999997439
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o0_test",
+      "arm": "test",
+      "order": "forward",
+      "active": 16,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 4096.0,
+          "cycles_per_test_in_dependency_stream": 64.0,
+          "intercept": 190.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 262334.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            29.0,
+            29.0,
+            29.0,
+            29.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            29.0
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 4096.0,
+          "cycles_per_test_in_dependency_stream": 64.0,
+          "intercept": 192.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 262336.0,
+          "heldout_statistic_residual": 13.5,
+          "heldout_all_sample_residuals": [
+            27.0,
+            27.0,
+            27.0,
+            27.0,
+            -2.0,
+            -2.0,
+            -2.0,
+            0.0,
+            -2.0,
+            27.0
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 4096.06875,
+          "cycles_per_test_in_dependency_stream": 64.00107421875,
+          "intercept": 192.09999999999127,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 262340.5,
+          "heldout_statistic_residual": 8.200000000011642,
+          "heldout_all_sample_residuals": [
+            22.5,
+            22.5,
+            22.5,
+            22.5,
+            -6.5,
+            -6.5,
+            -6.5,
+            -4.5,
+            -6.5,
+            22.5
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o1_try",
+      "arm": "try",
+      "order": "forward",
+      "active": 1,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 2702.0375,
+          "cycles_per_test_in_dependency_stream": 42.2193359375,
+          "intercept": 145.40000000000146,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173075.8,
+          "heldout_statistic_residual": 7.2000000000116415,
+          "heldout_all_sample_residuals": [
+            7.2000000000116415,
+            7.2000000000116415,
+            7.2000000000116415,
+            7.2000000000116415,
+            27.20000000001164,
+            63.20000000001164,
+            21.20000000001164,
+            40.20000000001164,
+            39.20000000001164,
+            17.20000000001164
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 2702.025,
+          "cycles_per_test_in_dependency_stream": 42.219140625,
+          "intercept": 160.59999999999854,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173090.2,
+          "heldout_statistic_residual": 4.7999999999883585,
+          "heldout_all_sample_residuals": [
+            -7.2000000000116415,
+            -7.2000000000116415,
+            -7.2000000000116415,
+            -7.2000000000116415,
+            12.799999999988358,
+            48.79999999998836,
+            6.7999999999883585,
+            25.79999999998836,
+            24.79999999998836,
+            2.7999999999883585
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 2701.9629166666664,
+          "cycles_per_test_in_dependency_stream": 42.21817057291666,
+          "intercept": 171.69333333333634,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173097.31999999998,
+          "heldout_statistic_residual": 2.180000000022119,
+          "heldout_all_sample_residuals": [
+            -14.319999999977881,
+            -14.319999999977881,
+            -14.319999999977881,
+            -14.319999999977881,
+            5.680000000022119,
+            41.68000000002212,
+            -0.3199999999778811,
+            18.68000000002212,
+            17.68000000002212,
+            -4.319999999977881
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o1_try",
+      "arm": "try",
+      "order": "forward",
+      "active": 4,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 2702.0,
+          "cycles_per_test_in_dependency_stream": 42.21875,
+          "intercept": 197.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173125.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            8.0,
+            8.0,
+            8.0,
+            8.0,
+            6.0,
+            0.0,
+            58.0,
+            6.0,
+            2.0,
+            8.0
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 2702.0,
+          "cycles_per_test_in_dependency_stream": 42.21875,
+          "intercept": 203.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173131.0,
+          "heldout_statistic_residual": 2.0,
+          "heldout_all_sample_residuals": [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            0.0,
+            -6.0,
+            52.0,
+            0.0,
+            -4.0,
+            2.0
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 2702.0,
+          "cycles_per_test_in_dependency_stream": 42.21875,
+          "intercept": 207.1999999999971,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173135.2,
+          "heldout_statistic_residual": 1.0,
+          "heldout_all_sample_residuals": [
+            -2.2000000000116415,
+            -2.2000000000116415,
+            -2.2000000000116415,
+            -2.2000000000116415,
+            -4.2000000000116415,
+            -10.200000000011642,
+            47.79999999998836,
+            -4.2000000000116415,
+            -8.200000000011642,
+            -2.2000000000116415
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o1_try",
+      "arm": "try",
+      "order": "forward",
+      "active": 8,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 2706.0,
+          "cycles_per_test_in_dependency_stream": 42.28125,
+          "intercept": 214.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173398.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            153.0,
+            153.0,
+            0.0,
+            153.0,
+            153.0,
+            153.0,
+            0.0,
+            153.0,
+            153.0,
+            153.0
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 2708.5,
+          "cycles_per_test_in_dependency_stream": 42.3203125,
+          "intercept": 207.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173551.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            0.0,
+            0.0,
+            -153.0,
+            0.0,
+            0.0,
+            0.0,
+            -153.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 2708.0,
+          "cycles_per_test_in_dependency_stream": 42.3125,
+          "intercept": 208.40000000000146,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173520.4,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            30.60000000000582,
+            30.60000000000582,
+            -122.39999999999418,
+            30.60000000000582,
+            30.60000000000582,
+            30.60000000000582,
+            -122.39999999999418,
+            30.60000000000582,
+            30.60000000000582,
+            30.60000000000582
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o1_try",
+      "arm": "try",
+      "order": "forward",
+      "active": 16,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 4096.0125,
+          "cycles_per_test_in_dependency_stream": 64.0001953125,
+          "intercept": 186.8000000000029,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 262331.6,
+          "heldout_statistic_residual": 2.400000000023283,
+          "heldout_all_sample_residuals": [
+            32.40000000002328,
+            31.400000000023283,
+            31.400000000023283,
+            31.400000000023283,
+            2.400000000023283,
+            2.400000000023283,
+            6.400000000023283,
+            9.400000000023283,
+            31.400000000023283,
+            31.400000000023283
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 4096.004166666667,
+          "cycles_per_test_in_dependency_stream": 64.00006510416667,
+          "intercept": 189.9333333333343,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 262334.2,
+          "heldout_statistic_residual": 28.79999999998836,
+          "heldout_all_sample_residuals": [
+            29.79999999998836,
+            28.79999999998836,
+            28.79999999998836,
+            28.79999999998836,
+            -0.20000000001164153,
+            -0.20000000001164153,
+            3.7999999999883585,
+            6.7999999999883585,
+            28.79999999998836,
+            28.79999999998836
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 4096.071666666667,
+          "cycles_per_test_in_dependency_stream": 64.00111979166667,
+          "intercept": 190.85333333333256,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 262339.44,
+          "heldout_statistic_residual": 13.159999999974389,
+          "heldout_all_sample_residuals": [
+            24.55999999999767,
+            23.55999999999767,
+            23.55999999999767,
+            23.55999999999767,
+            -5.440000000002328,
+            -5.440000000002328,
+            -1.4400000000023283,
+            1.5599999999976717,
+            23.55999999999767,
+            23.55999999999767
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o2_try",
+      "arm": "try",
+      "order": "reverse",
+      "active": 1,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 2701.983333333333,
+          "cycles_per_test_in_dependency_stream": 42.21848958333333,
+          "intercept": 155.26666666667006,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173082.19999999998,
+          "heldout_statistic_residual": 0.8000000000174623,
+          "heldout_all_sample_residuals": [
+            13.800000000017462,
+            12.800000000017462,
+            0.8000000000174623,
+            12.800000000017462,
+            0.8000000000174623,
+            0.8000000000174623,
+            0.8000000000174623,
+            0.8000000000174623,
+            12.800000000017462,
+            12.800000000017462
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 2701.9645833333334,
+          "cycles_per_test_in_dependency_stream": 42.218196614583334,
+          "intercept": 191.5666666666657,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173117.3,
+          "heldout_statistic_residual": -28.29999999998836,
+          "heldout_all_sample_residuals": [
+            -21.29999999998836,
+            -22.29999999998836,
+            -34.29999999998836,
+            -22.29999999998836,
+            -34.29999999998836,
+            -34.29999999998836,
+            -34.29999999998836,
+            -34.29999999998836,
+            -22.29999999998836,
+            -22.29999999998836
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 2702.005416666667,
+          "cycles_per_test_in_dependency_stream": 42.21883463541667,
+          "intercept": 184.41333333333023,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173112.76,
+          "heldout_statistic_residual": -23.660000000003492,
+          "heldout_all_sample_residuals": [
+            -16.760000000009313,
+            -17.760000000009313,
+            -29.760000000009313,
+            -17.760000000009313,
+            -29.760000000009313,
+            -29.760000000009313,
+            -29.760000000009313,
+            -29.760000000009313,
+            -17.760000000009313,
+            -17.760000000009313
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o2_try",
+      "arm": "try",
+      "order": "reverse",
+      "active": 4,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 2702.0,
+          "cycles_per_test_in_dependency_stream": 42.21875,
+          "intercept": 197.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173125.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            6.0,
+            6.0,
+            0.0,
+            58.0,
+            2.0,
+            8.0,
+            8.0,
+            8.0,
+            6.0,
+            6.0
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 2702.0,
+          "cycles_per_test_in_dependency_stream": 42.21875,
+          "intercept": 203.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173131.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            0.0,
+            0.0,
+            -6.0,
+            52.0,
+            -4.0,
+            2.0,
+            2.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 2702.0016666666666,
+          "cycles_per_test_in_dependency_stream": 42.218776041666665,
+          "intercept": 207.37333333333663,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173135.47999999998,
+          "heldout_statistic_residual": 0.3200000000069849,
+          "heldout_all_sample_residuals": [
+            -4.4799999999813735,
+            -4.4799999999813735,
+            -10.479999999981374,
+            47.52000000001863,
+            -8.479999999981374,
+            -2.4799999999813735,
+            -2.4799999999813735,
+            -2.4799999999813735,
+            -4.4799999999813735,
+            -4.4799999999813735
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o2_try",
+      "arm": "try",
+      "order": "reverse",
+      "active": 8,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 2708.5,
+          "cycles_per_test_in_dependency_stream": 42.3203125,
+          "intercept": 207.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173551.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 2708.5,
+          "cycles_per_test_in_dependency_stream": 42.3203125,
+          "intercept": 207.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173551.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 2708.5,
+          "cycles_per_test_in_dependency_stream": 42.3203125,
+          "intercept": 207.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173551.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o2_try",
+      "arm": "try",
+      "order": "reverse",
+      "active": 16,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 4096.0,
+          "cycles_per_test_in_dependency_stream": 64.0,
+          "intercept": 190.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 262334.0,
+          "heldout_statistic_residual": -2.0,
+          "heldout_all_sample_residuals": [
+            4.0,
+            -2.0,
+            0.0,
+            0.0,
+            0.0,
+            29.0,
+            29.0,
+            29.0,
+            0.0,
+            2.0
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 4096.104166666667,
+          "cycles_per_test_in_dependency_stream": 64.00162760416667,
+          "intercept": 195.33333333332848,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 262346.0,
+          "heldout_statistic_residual": -11.0,
+          "heldout_all_sample_residuals": [
+            -8.0,
+            -14.0,
+            -12.0,
+            -12.0,
+            -12.0,
+            17.0,
+            17.0,
+            17.0,
+            -12.0,
+            -10.0
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 4096.116250000001,
+          "cycles_per_test_in_dependency_stream": 64.00181640625001,
+          "intercept": 192.33999999998196,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 262343.78,
+          "heldout_statistic_residual": -0.6800000000512227,
+          "heldout_all_sample_residuals": [
+            -5.78000000002794,
+            -11.78000000002794,
+            -9.78000000002794,
+            -9.78000000002794,
+            -9.78000000002794,
+            19.21999999997206,
+            19.21999999997206,
+            19.21999999997206,
+            -9.78000000002794,
+            -7.78000000002794
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o3_test",
+      "arm": "test",
+      "order": "reverse",
+      "active": 1,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 2702.0,
+          "cycles_per_test_in_dependency_stream": 42.21875,
+          "intercept": 155.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173083.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            0.0,
+            12.0,
+            13.0,
+            12.0,
+            14.0,
+            82.0,
+            28.0,
+            20.0,
+            31.0,
+            27.0
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 2702.15,
+          "cycles_per_test_in_dependency_stream": 42.22109375,
+          "intercept": 152.59999999999854,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173090.2,
+          "heldout_statistic_residual": 9.799999999988358,
+          "heldout_all_sample_residuals": [
+            -7.2000000000116415,
+            4.7999999999883585,
+            5.7999999999883585,
+            4.7999999999883585,
+            6.7999999999883585,
+            74.79999999998836,
+            20.79999999998836,
+            12.799999999988358,
+            23.79999999998836,
+            19.79999999998836
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 2702.0954166666666,
+          "cycles_per_test_in_dependency_stream": 42.220240885416665,
+          "intercept": 159.07333333333372,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173093.18,
+          "heldout_statistic_residual": 13.720000000001164,
+          "heldout_all_sample_residuals": [
+            -10.179999999993015,
+            1.820000000006985,
+            2.820000000006985,
+            1.820000000006985,
+            3.820000000006985,
+            71.82000000000698,
+            17.820000000006985,
+            9.820000000006985,
+            20.820000000006985,
+            16.820000000006985
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o3_test",
+      "arm": "test",
+      "order": "reverse",
+      "active": 4,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 2702.0,
+          "cycles_per_test_in_dependency_stream": 42.21875,
+          "intercept": 197.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173125.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            0.0,
+            58.0,
+            6.0,
+            6.0,
+            6.0,
+            8.0,
+            8.0,
+            8.0,
+            0.0,
+            58.0
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 2701.9958333333334,
+          "cycles_per_test_in_dependency_stream": 42.218684895833334,
+          "intercept": 205.0666666666657,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173132.8,
+          "heldout_statistic_residual": -0.7999999999883585,
+          "heldout_all_sample_residuals": [
+            -7.7999999999883585,
+            50.20000000001164,
+            -1.7999999999883585,
+            -1.7999999999883585,
+            -1.7999999999883585,
+            0.20000000001164153,
+            0.20000000001164153,
+            0.20000000001164153,
+            -7.7999999999883585,
+            50.20000000001164
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 2701.9983333333334,
+          "cycles_per_test_in_dependency_stream": 42.218723958333335,
+          "intercept": 208.82666666666773,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173136.72,
+          "heldout_statistic_residual": 4.079999999987194,
+          "heldout_all_sample_residuals": [
+            -11.720000000001164,
+            46.279999999998836,
+            -5.720000000001164,
+            -5.720000000001164,
+            -5.720000000001164,
+            -3.720000000001164,
+            -3.720000000001164,
+            -3.720000000001164,
+            -11.720000000001164,
+            46.279999999998836
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o3_test",
+      "arm": "test",
+      "order": "reverse",
+      "active": 8,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 2705.866666666667,
+          "cycles_per_test_in_dependency_stream": 42.27916666666667,
+          "intercept": 249.1333333333314,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173424.6,
+          "heldout_statistic_residual": 126.39999999999418,
+          "heldout_all_sample_residuals": [
+            126.39999999999418,
+            126.39999999999418,
+            126.39999999999418,
+            126.39999999999418,
+            126.39999999999418,
+            126.39999999999418,
+            126.39999999999418,
+            126.39999999999418,
+            126.39999999999418,
+            126.39999999999418
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 2708.5,
+          "cycles_per_test_in_dependency_stream": 42.3203125,
+          "intercept": 207.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173551.0,
+          "heldout_statistic_residual": 0.0,
+          "heldout_all_sample_residuals": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 2708.2366666666667,
+          "cycles_per_test_in_dependency_stream": 42.31619791666667,
+          "intercept": 211.21333333333314,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 173538.36,
+          "heldout_statistic_residual": 12.64000000001397,
+          "heldout_all_sample_residuals": [
+            12.64000000001397,
+            12.64000000001397,
+            12.64000000001397,
+            12.64000000001397,
+            12.64000000001397,
+            12.64000000001397,
+            12.64000000001397,
+            12.64000000001397,
+            12.64000000001397,
+            12.64000000001397
+          ]
+        }
+      }
+    },
+    {
+      "process": "ready_wait_mode_o3_test",
+      "arm": "test",
+      "order": "reverse",
+      "active": 16,
+      "estimates": {
+        "minimum": {
+          "cycles_per_outer_iteration": 4096.0,
+          "cycles_per_test_in_dependency_stream": 64.0,
+          "intercept": 190.0,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 262334.0,
+          "heldout_statistic_residual": -2.0,
+          "heldout_all_sample_residuals": [
+            4.0,
+            -2.0,
+            0.0,
+            0.0,
+            29.0,
+            29.0,
+            29.0,
+            29.0,
+            0.0,
+            2.0
+          ]
+        },
+        "median": {
+          "cycles_per_outer_iteration": 4095.9979166666667,
+          "cycles_per_test_in_dependency_stream": 63.99996744791667,
+          "intercept": 190.53333333333285,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 262334.4,
+          "heldout_statistic_residual": 2.599999999976717,
+          "heldout_all_sample_residuals": [
+            3.599999999976717,
+            -2.400000000023283,
+            -0.40000000002328306,
+            -0.40000000002328306,
+            28.599999999976717,
+            28.599999999976717,
+            28.599999999976717,
+            28.599999999976717,
+            -0.40000000002328306,
+            1.599999999976717
+          ]
+        },
+        "mean": {
+          "cycles_per_outer_iteration": 4096.091666666666,
+          "cycles_per_test_in_dependency_stream": 64.00143229166666,
+          "intercept": 191.33333333334303,
+          "heldout_iterations": 64,
+          "heldout_predicted_span": 262341.19999999995,
+          "heldout_statistic_residual": 4.800000000046566,
+          "heldout_all_sample_residuals": [
+            -3.199999999953434,
+            -9.199999999953434,
+            -7.199999999953434,
+            -7.199999999953434,
+            21.800000000046566,
+            21.800000000046566,
+            21.800000000046566,
+            21.800000000046566,
+            -7.199999999953434,
+            -5.199999999953434
+          ]
+        }
+      }
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "order": "forward",
+      "active": 1,
+      "try_minus_test_median_cycles_per_test": -0.0003906250000014211
+    },
+    {
+      "order": "forward",
+      "active": 4,
+      "try_minus_test_median_cycles_per_test": 0.0
+    },
+    {
+      "order": "forward",
+      "active": 8,
+      "try_minus_test_median_cycles_per_test": 0.0
+    },
+    {
+      "order": "forward",
+      "active": 16,
+      "try_minus_test_median_cycles_per_test": 6.510416666571928e-05
+    },
+    {
+      "order": "reverse",
+      "active": 1,
+      "try_minus_test_median_cycles_per_test": -0.0028971354166671404
+    },
+    {
+      "order": "reverse",
+      "active": 4,
+      "try_minus_test_median_cycles_per_test": 6.510416666571928e-05
+    },
+    {
+      "order": "reverse",
+      "active": 8,
+      "try_minus_test_median_cycles_per_test": 0.0
+    },
+    {
+      "order": "reverse",
+      "active": 16,
+      "try_minus_test_median_cycles_per_test": 0.0016601562500042633
+    }
+  ],
+  "limitations": [
+    "Reported slope/64 still includes address selection, predicate counting and amortized loop/exit work.",
+    "No tolerance was specified for accepting a pure-instruction latency; none is inferred here.",
+    "Ready-state stream and unready smoke do not reproduce the complete native FA wait schedule.",
+    "No native FA test-wait variant is automatically selected based on these results."
+  ]
+}

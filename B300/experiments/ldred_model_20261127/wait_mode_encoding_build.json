@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/usr/local/cuda-13.0/bin/nvcc",
+    "-std=c++17",
+    "-arch=sm_103a",
+    "-cubin",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/wait_mode_encoding.cu",
+    "-o",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/wait_mode_encoding.cubin"
+  ],
+  "compile_only": true,
+  "GPU_launched": false,
+  "cubin_sha256": "1a63fd2e76bf7cd7130b5ada041bff36e5b425bb175bf58b09cd98db0be63f70"
+}

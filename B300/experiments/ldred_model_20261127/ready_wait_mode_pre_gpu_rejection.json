@@ -1,0 +1,15 @@
+{
+  "reason": "Static no-PTX gate rejected -arch plus -gencode build before any GPU launch",
+  "GPU_launched": false,
+  "archive": "ready_wait_mode_ptx_rejected.tar.gz",
+  "sha256": "c3db932c40ec005bfd8f97d820292a29e39ce3ff530939b9ebb5764ef0fdee64",
+  "files": {
+    "ready_wait_mode.cu": "1954c072eaf87877c37e34cb3c511205dc46d26d34e37ca4103fa5f69f4f0e50",
+    "prepare_ready_wait_mode.py": "cf2f1cd1b00ea877cf5245def5b7158e5d78752fc68632638db057690d36f2dd",
+    "ready_wait_test": "e9a8f96ede89a03c999b1b6c02eccca03004be3416460c8a23e94752d02c03b7",
+    "ready_wait_try": "dfca2909a265f1c805402110190b063cfb820ed1a6cc8dc27a6587a6e95ff215",
+    "ready_wait_test.sass": "03cf0b916cbc67e1ce01c888ad3b300baf5964cb45a2204bdd52e86db35bc2e2",
+    "ready_wait_try.sass": "71216e72aa9d0bef8eb649723165c4071b2afb2dbcd9aa5c9191f096d1a4ea5e",
+    "ready_wait_mode_build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
