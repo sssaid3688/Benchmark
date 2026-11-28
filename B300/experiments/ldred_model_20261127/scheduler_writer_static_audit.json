@@ -1,0 +1,136 @@
+{
+  "status": "STATIC PASS; runtime pending",
+  "variants": [
+    {
+      "mode": "cs1_writer_cs2rz_y1",
+      "kind": "cs2rz",
+      "raw_yield": 1,
+      "filename": "scheduler_clock_trace_cs1_writer_cs2rz_y1.cubin",
+      "sha256": "696825e43953d6dc3f9df956ea4a834177ae5b04e2af1d0bcb2325025d6bb454",
+      "expected_marker": 0
+    },
+    {
+      "mode": "cs1_writer_cs2rz_y0",
+      "kind": "cs2rz",
+      "raw_yield": 0,
+      "filename": "scheduler_clock_trace_cs1_writer_cs2rz_y0.cubin",
+      "sha256": "6e9b0b1f657e7ce98d95a1a6afac91b22e83cf772f51444091718bc088aea57c",
+      "expected_marker": 0
+    },
+    {
+      "mode": "cs1_writer_mov1_y1",
+      "kind": "mov1",
+      "raw_yield": 1,
+      "filename": "scheduler_clock_trace_cs1_writer_mov1_y1.cubin",
+      "sha256": "d70a3b87b6d16ebde56ee8de5102550151ff645de8f8a45c66200330f85c001a",
+      "expected_marker": 1
+    },
+    {
+      "mode": "cs1_writer_mov1_y0",
+      "kind": "mov1",
+      "raw_yield": 0,
+      "filename": "scheduler_clock_trace_cs1_writer_mov1_y0.cubin",
+      "sha256": "1d32027d62ecc8864129c71198915828325664c8df6d4a4005022677b0212d2c",
+      "expected_marker": 1
+    }
+  ],
+  "nop_baseline": {
+    "mode": "cs1_nop4_y1",
+    "filename": "scheduler_clock_trace_cs1_nop4_y1.cubin",
+    "sha256": "baf6c59455febf5f76500030cb40dcae47fe481edc40a59c5e7ecfef93652323"
+  },
+  "driver": "scheduler_writer_trace_driver",
+  "driver_sha256": "480274bd255c10a95d80006982f2becc52d4348ec058022d8e8c1ed0ad613583",
+  "driver_build_command": [
+    "g++",
+    "-O2",
+    "-std=c++17",
+    "-I/usr/local/cuda-13.0/include",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/scheduler_writer_trace_driver.cpp",
+    "-L/usr/local/cuda-13.0/lib64/stubs",
+    "-lcuda",
+    "-o",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/scheduler_writer_trace_driver"
+  ],
+  "target_pcs": [
+    "0x130",
+    "0x1d0",
+    "0x270",
+    "0x310",
+    "0x3b0",
+    "0x450",
+    "0x4f0",
+    "0x590",
+    "0x630",
+    "0x6d0",
+    "0x770",
+    "0x810",
+    "0x8b0",
+    "0x950",
+    "0x9f0",
+    "0xa90",
+    "0xb30",
+    "0xbd0",
+    "0xc70",
+    "0xd10",
+    "0xdb0",
+    "0xe50",
+    "0xef0",
+    "0xf90",
+    "0x1030",
+    "0x10d0",
+    "0x1170",
+    "0x1210",
+    "0x12b0",
+    "0x1350",
+    "0x13f0",
+    "0x1490"
+  ],
+  "target_stall": 4,
+  "pair_diff_bits": 32,
+  "pair_diff_bytes": 32,
+  "all_clock_instructions_and_all_other_words_unchanged": true,
+  "resource_metadata_identical": true,
+  "no_PTX": true,
+  "R71_liveness": {
+    "original_references": [
+      {
+        "pc": 16,
+        "asm": "S2R R71, SR_TID.X",
+        "lo": 4684057,
+        "hi": 3978033069302016
+      },
+      {
+        "pc": 160,
+        "asm": "SHF.R.U32.HI R0, RZ, 0x5, R71",
+        "lo": 25753057305,
+        "hi": 8974213905978951
+      },
+      {
+        "pc": 176,
+        "asm": "IMAD.WIDE.U32 R2, R71, 0x110, R2",
+        "lo": 1169422448677,
+        "hi": 22454226589188098
+      },
+      {
+        "pc": 5456,
+        "asm": "STG.E desc[UR4][R2.64+0xc], R71",
+        "lo": 13499115796870,
+        "hi": 529964806969604
+      }
+    ],
+    "all_address_and_participation_uses_before_trace": true,
+    "only_after_trace_use": "existing output tag store at 0x1550",
+    "observable_result_marker": true
+  },
+  "prospective_predictions": [
+    "Next-cycle-only exclusion remains redundant at every stall4 writer site.",
+    "All clocks and target PCs are fixed, so a reproduced effect is not caused solely by changing the timestamp instruction or target position.",
+    "If both source-free writers show large changes, general result/dispatch handling is a candidate; this still does not identify a physical port or scheduling policy.",
+    "If neither reproduces the clock effect, preserve a clock-specific or context-dependent explanation.",
+    "If only one writer differs, do not generalize to every register-producing operation.",
+    "Single-warp ideal issue spacing remains13; retain deviations, do not fit any FA delay.",
+    "Using the unchanged NOP binary with writer-marker expectation0/1 must fail the checker, showing the writer result is observed."
+  ],
+  "full_FA_time_used": false
+}

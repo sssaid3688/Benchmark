@@ -1,0 +1,55 @@
+{
+  "parent": "5c967cd82be9898f3a154d14f5ddab0a13d3ce37",
+  "files": {
+    "prepare_scheduler_writer_control.py": "e8914124de73b3e39c8d36202f9c7a7cb816d65fae632896b812b1bd1da0504c",
+    "run_scheduler_writer_control.py": "f8c1b5be44564640ea31aaf37909a126e3e31b57fefbb75460336e33314c225c",
+    "audit_scheduler_writer_control.py": "80f19ac0bf2222d98a9fad13a7fa7cb1d64459da27913c52ebafb69b2ad3d721",
+    "archive_scheduler_writer_control.py": "856acd450b6570d4c4e5053bdbc71343f9d71a1c66177be76bccb413c5dcdc0f",
+    "verify_scheduler_writer_archive.py": "69fa13f592795fdb7e9d076a90b0e749c11def1ddf76283b156e32f88c4d8f88",
+    "scheduler_writer_trace_driver.cpp": "290f228bf97dcbc970b7c6ffab56d6e2383dbd55b41f23051ee4a9bb07002cb5",
+    "scheduler_writer_static_audit.json": "42b020777dd275181089ed761d9c7af61d9d40275dbdc90d52c3512880aafe74",
+    "scheduler_writer_runs.json": "7e664bf62ba9ec4fd0738e9f55e715e103e59d2f15b0ece2e9e0cbcb8f5190a5",
+    "scheduler_writer_negative_audit.json": "fdde3581818f851540453c300134eb3590bf48ca94853a2f961ae2ef38f84bec",
+    "scheduler_writer_audit_launch.json": "949090cb0a6b20fce9c38552e1366acc1b73861e70f621ad1decca58e48134bb",
+    "scheduler_writer_summary.json": "7fced3d5f6c3a33ab30a81f8cfa03a8e53c576d61c5b6cd8ed40794cfce04683",
+    "scheduler_writer_raw_manifest.json": "edd1b8d780fae7afd470394c807ddf2f4c5c477aa8c588c4b8a99166c77536b7",
+    "scheduler_writer_local_verification.json": "6307643911896468008996bd9b26574a8c045125d5663e221f31d20fb4769a0a",
+    "SCHEDULER_WRITER_CONTROLS.md": "1dfd2eb77cf025438e5678a21d6e410b33c308ad949042b97a158eecd7fdaf34",
+    "THEORETICAL_CEILING.md": "b2cb8f2dd9ccd05d88fbe9e42b380feb101f0b79ee04259f700b52fd7ee8d951",
+    "THEORETICAL_CEILING_HISTORY_20261128.md": "926129779e70d0529fb788803a8a163bf40ebe48286c85fc1e4c32b21029c950",
+    "refresh_theoretical_ceiling_report.py": "85214377fdc8303df062848a0e74a0ff9cc52e684dad34a5adb988fc5d3b5378",
+    "theoretical_report_refresh.json": "2957094f0dfb214582d47ae771463a02279c1f3544ddb8f37fba2acfc5052e57",
+    "CONTINUATION.md": "d920f9b39d90d3459a07c803e62af5b588d213025f5908c1fa3c17dc27b115f8",
+    "create_scheduler_writer_checkpoint.py": "b50f7bead86311a3e7c1fbe85584a78ccd4991152e4bc132b60607fb9193825e",
+    "commit_scheduler_writer_control.py": "acd67ce487dbb0c6f6ef4a8cf9d5039e99815528d55333a860d06bbcd25ab859",
+    "scheduler_clock_trace_cs1_writer_cs2rz_y0.sass": "fbadee7e7a942aab921e47d4c28729711311cfad874272f8d6aa6e572f317bd6",
+    "scheduler_clock_trace_cs1_writer_cs2rz_y1.sass": "280e21462b6e885730f6bb2b7df73f585aab3cdeafdfdf065a890f621d583f6a",
+    "scheduler_clock_trace_cs1_writer_mov1_y0.sass": "dad5055e480ff19549d92f650e3a8bb5dc79599f39011f188b5c06d6d7b4ba5e",
+    "scheduler_clock_trace_cs1_writer_mov1_y1.sass": "fcc80eade3d6943198093781e32904fb142f34b23ea6a151fd7791b4a5a2ae52"
+  },
+  "normalizations": [
+    {
+      "file": "scheduler_clock_trace_cs1_writer_cs2rz_y0.sass",
+      "raw_sha256": "3182bf7912b87f353300477a03569af596f5c1779b1f197abe6166b48a41221f",
+      "canonical_sha256": "fbadee7e7a942aab921e47d4c28729711311cfad874272f8d6aa6e572f317bd6"
+    },
+    {
+      "file": "scheduler_clock_trace_cs1_writer_cs2rz_y1.sass",
+      "raw_sha256": "80e2345fe5fae2c3c7587a7811b184d86ed020f15b3647588720fb39065144d1",
+      "canonical_sha256": "280e21462b6e885730f6bb2b7df73f585aab3cdeafdfdf065a890f621d583f6a"
+    },
+    {
+      "file": "scheduler_clock_trace_cs1_writer_mov1_y0.sass",
+      "raw_sha256": "9ac15f6c61fa8a1ec2ae0b974e567a6f1f2ac14e3d55c0f39aaadf2ae398c978",
+      "canonical_sha256": "dad5055e480ff19549d92f650e3a8bb5dc79599f39011f188b5c06d6d7b4ba5e"
+    },
+    {
+      "file": "scheduler_clock_trace_cs1_writer_mov1_y1.sass",
+      "raw_sha256": "15f3a4c4f793dd9476392b8696b718407b37a956a97a3a7d486be8026cd48a62",
+      "canonical_sha256": "fcc80eade3d6943198093781e32904fb142f34b23ea6a151fd7791b4a5a2ae52"
+    }
+  ],
+  "raw_archive": "scheduler_writer_raw.tar.gz",
+  "raw_archive_sha256": "f2ba1c749cdd09b145d57f90c27751a593f2f5866f9ec0f18ca465625b660a08",
+  "full_output_audit_and_logs": "Retained in verified raw archive; large JSON and binary outputs not duplicated as Git text"
+}

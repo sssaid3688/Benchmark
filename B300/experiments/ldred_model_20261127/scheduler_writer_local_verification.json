@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "archive_sha256": "f2ba1c749cdd09b145d57f90c27751a593f2f5866f9ec0f18ca465625b660a08",
+  "raw_members_verified": 285,
+  "small_members_unpacked": 49,
+  "output_bin_files_kept_in_verified_raw_archive": 236,
+  "all_verified_before_canonical_copy": true,
+  "preserved_local_files": [
+    {
+      "file": "archive_scheduler_writer_control.py",
+      "raw_sha256": "856acd450b6570d4c4e5053bdbc71343f9d71a1c66177be76bccb413c5dcdc0f",
+      "canonical_sha256": "856acd450b6570d4c4e5053bdbc71343f9d71a1c66177be76bccb413c5dcdc0f"
+    },
+    {
+      "file": "audit_scheduler_writer_control.py",
+      "raw_sha256": "80f19ac0bf2222d98a9fad13a7fa7cb1d64459da27913c52ebafb69b2ad3d721",
+      "canonical_sha256": "80f19ac0bf2222d98a9fad13a7fa7cb1d64459da27913c52ebafb69b2ad3d721"
+    },
+    {
+      "file": "prepare_scheduler_writer_control.py",
+      "raw_sha256": "e8914124de73b3e39c8d36202f9c7a7cb816d65fae632896b812b1bd1da0504c",
+      "canonical_sha256": "e8914124de73b3e39c8d36202f9c7a7cb816d65fae632896b812b1bd1da0504c"
+    },
+    {
+      "file": "run_scheduler_writer_control.py",
+      "raw_sha256": "f8c1b5be44564640ea31aaf37909a126e3e31b57fefbb75460336e33314c225c",
+      "canonical_sha256": "f8c1b5be44564640ea31aaf37909a126e3e31b57fefbb75460336e33314c225c"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "marker": 0,
+    "prefix": "scheduler_writer_negative_marker0",
+    "expected_rejection": true,
+    "error": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/scheduler_writer_negative_marker0: return code 5; inspect log",
+    "log_sha256": "068b1af4f54def16cf3f7cd1eb7f6f66b9e504c1d61a01cdfc99c035bb06e8e4"
+  },
+  {
+    "marker": 1,
+    "prefix": "scheduler_writer_negative_marker1",
+    "expected_rejection": true,
+    "error": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/scheduler_writer_negative_marker1: return code 5; inspect log",
+    "log_sha256": "0bac0b8822f48ec033dc6af33d87e89420bd9f9849de272453ae2f1a21d6f5f8"
+  }
+]

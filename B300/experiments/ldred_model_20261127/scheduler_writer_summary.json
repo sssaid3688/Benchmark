@@ -1,0 +1,1862 @@
+{
+  "status": "PASS",
+  "configurations": 234,
+  "ordinary_launches": 4680,
+  "retained_trace_samples": 2340,
+  "contrasts": [
+    {
+      "kind": "cs2rz",
+      "mask": 1,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "405": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "405": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 1,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "405": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "405": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 3,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "407": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "407": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 3,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "407": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "407": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 16,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "404": 18,
+          "405": 2
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 1
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "407": 2,
+          "408": 18
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 1
+      },
+      "raw0_minus_raw1_span_envelope": [
+        2,
+        4
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 16,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "404": 19,
+          "405": 1
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 1
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "407": 1,
+          "408": 19
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 1
+      },
+      "raw0_minus_raw1_span_envelope": [
+        2,
+        4
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 17,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 2
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 17,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 12
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 2
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 256,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "404": 1,
+          "405": 18,
+          "408": 1
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 4
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "409": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        1,
+        5
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 256,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "404": 1,
+          "405": 18,
+          "408": 1
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 4
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "408": 2,
+          "409": 18
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 6
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        5
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 257,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 12
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 257,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 12
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 4
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 272,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 14
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 3
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 272,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 14
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 273,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "941": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 10
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "941": 19,
+          "948": 1
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 20
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        7
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 273,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "941": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "941": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 4096,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "408": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "408": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 4096,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "404": 1,
+          "408": 19
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 4
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "408": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        4
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 4097,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 2
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 4097,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 4352,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 4352,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "629": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 4368,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "948": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "948": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 4368,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "948": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "948": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 4369,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "1269": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "1269": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cs2rz",
+      "mask": 4369,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "1269": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "1269": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 1,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "405": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "405": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 1,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "405": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "405": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 3,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "407": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "407": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 3,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "407": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "407": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 16,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "404": 19,
+          "405": 1
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 1
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "407": 2,
+          "408": 18
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 1
+      },
+      "raw0_minus_raw1_span_envelope": [
+        2,
+        4
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 16,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "404": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "407": 1,
+          "408": 19
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 1
+      },
+      "raw0_minus_raw1_span_envelope": [
+        3,
+        4
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 17,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 17,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 256,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "404": 2,
+          "405": 17,
+          "408": 1
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 4
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "408": 2,
+          "409": 18
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 6
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        5
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 256,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "404": 1,
+          "405": 18,
+          "408": 1
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 4
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "408": 1,
+          "409": 19
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 6
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        5
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 257,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 2
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 257,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 2
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 272,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 10
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 272,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 10
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 273,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "940": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "940": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 1
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 273,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "940": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 1
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "940": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 11
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 4096,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "408": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "408": 20
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 4096,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "404": 1,
+          "408": 19
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 4
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "408": 18,
+          "409": 2
+        },
+        "peak_overlap_histogram": {
+          "1": 20
+        },
+        "canonical_trace_max_within_arm_spread": 6
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        5
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 4097,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 2
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 4097,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 4352,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 4352,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "628": 20
+        },
+        "peak_overlap_histogram": {
+          "2": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 4368,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "940": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "940": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 4368,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "940": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "940": 20
+        },
+        "peak_overlap_histogram": {
+          "3": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 4369,
+      "sweep": 0,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "1292": 20
+        },
+        "peak_overlap_histogram": {
+          "4": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "1293": 20
+        },
+        "peak_overlap_histogram": {
+          "4": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        1,
+        1
+      ]
+    },
+    {
+      "kind": "mov1",
+      "mask": 4369,
+      "sweep": 1,
+      "raw1": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "1292": 20
+        },
+        "peak_overlap_histogram": {
+          "4": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0": {
+        "samples": 20,
+        "observed_span_histogram": {
+          "1293": 20
+        },
+        "peak_overlap_histogram": {
+          "4": 20
+        },
+        "canonical_trace_max_within_arm_spread": 0
+      },
+      "raw0_minus_raw1_span_envelope": [
+        1,
+        1
+      ]
+    }
+  ],
+  "nop_reference": [
+    {
+      "mask": 1,
+      "sweep": 0,
+      "samples": 10,
+      "observed_span_histogram": {
+        "405": 10
+      },
+      "peak_overlap_histogram": {
+        "1": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 1,
+      "sweep": 1,
+      "samples": 10,
+      "observed_span_histogram": {
+        "405": 10
+      },
+      "peak_overlap_histogram": {
+        "1": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 3,
+      "sweep": 0,
+      "samples": 10,
+      "observed_span_histogram": {
+        "407": 10
+      },
+      "peak_overlap_histogram": {
+        "2": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 3,
+      "sweep": 1,
+      "samples": 10,
+      "observed_span_histogram": {
+        "407": 10
+      },
+      "peak_overlap_histogram": {
+        "2": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 16,
+      "sweep": 0,
+      "samples": 10,
+      "observed_span_histogram": {
+        "404": 9,
+        "405": 1
+      },
+      "peak_overlap_histogram": {
+        "1": 10
+      },
+      "canonical_trace_max_within_arm_spread": 1
+    },
+    {
+      "mask": 16,
+      "sweep": 1,
+      "samples": 10,
+      "observed_span_histogram": {
+        "404": 10
+      },
+      "peak_overlap_histogram": {
+        "1": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 17,
+      "sweep": 0,
+      "samples": 10,
+      "observed_span_histogram": {
+        "628": 10
+      },
+      "peak_overlap_histogram": {
+        "2": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 17,
+      "sweep": 1,
+      "samples": 10,
+      "observed_span_histogram": {
+        "628": 10
+      },
+      "peak_overlap_histogram": {
+        "2": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 256,
+      "sweep": 0,
+      "samples": 10,
+      "observed_span_histogram": {
+        "405": 10
+      },
+      "peak_overlap_histogram": {
+        "1": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 256,
+      "sweep": 1,
+      "samples": 10,
+      "observed_span_histogram": {
+        "405": 10
+      },
+      "peak_overlap_histogram": {
+        "1": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 257,
+      "sweep": 0,
+      "samples": 10,
+      "observed_span_histogram": {
+        "628": 10
+      },
+      "peak_overlap_histogram": {
+        "2": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 257,
+      "sweep": 1,
+      "samples": 10,
+      "observed_span_histogram": {
+        "628": 10
+      },
+      "peak_overlap_histogram": {
+        "2": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 272,
+      "sweep": 0,
+      "samples": 10,
+      "observed_span_histogram": {
+        "628": 10
+      },
+      "peak_overlap_histogram": {
+        "2": 10
+      },
+      "canonical_trace_max_within_arm_spread": 10
+    },
+    {
+      "mask": 272,
+      "sweep": 1,
+      "samples": 10,
+      "observed_span_histogram": {
+        "628": 10
+      },
+      "peak_overlap_histogram": {
+        "2": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 273,
+      "sweep": 0,
+      "samples": 10,
+      "observed_span_histogram": {
+        "940": 10
+      },
+      "peak_overlap_histogram": {
+        "3": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 273,
+      "sweep": 1,
+      "samples": 10,
+      "observed_span_histogram": {
+        "940": 10
+      },
+      "peak_overlap_histogram": {
+        "3": 10
+      },
+      "canonical_trace_max_within_arm_spread": 10
+    },
+    {
+      "mask": 4096,
+      "sweep": 0,
+      "samples": 10,
+      "observed_span_histogram": {
+        "408": 10
+      },
+      "peak_overlap_histogram": {
+        "1": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 4096,
+      "sweep": 1,
+      "samples": 10,
+      "observed_span_histogram": {
+        "408": 10
+      },
+      "peak_overlap_histogram": {
+        "1": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 4097,
+      "sweep": 0,
+      "samples": 10,
+      "observed_span_histogram": {
+        "628": 10
+      },
+      "peak_overlap_histogram": {
+        "2": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 4097,
+      "sweep": 1,
+      "samples": 10,
+      "observed_span_histogram": {
+        "628": 10
+      },
+      "peak_overlap_histogram": {
+        "2": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 4352,
+      "sweep": 0,
+      "samples": 10,
+      "observed_span_histogram": {
+        "628": 10
+      },
+      "peak_overlap_histogram": {
+        "2": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 4352,
+      "sweep": 1,
+      "samples": 10,
+      "observed_span_histogram": {
+        "628": 10
+      },
+      "peak_overlap_histogram": {
+        "2": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 4368,
+      "sweep": 0,
+      "samples": 10,
+      "observed_span_histogram": {
+        "940": 10
+      },
+      "peak_overlap_histogram": {
+        "3": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 4368,
+      "sweep": 1,
+      "samples": 10,
+      "observed_span_histogram": {
+        "940": 10
+      },
+      "peak_overlap_histogram": {
+        "3": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 4369,
+      "sweep": 0,
+      "samples": 10,
+      "observed_span_histogram": {
+        "1292": 10
+      },
+      "peak_overlap_histogram": {
+        "4": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    },
+    {
+      "mask": 4369,
+      "sweep": 1,
+      "samples": 10,
+      "observed_span_histogram": {
+        "1292": 10
+      },
+      "peak_overlap_histogram": {
+        "4": 10
+      },
+      "canonical_trace_max_within_arm_spread": 0
+    }
+  ],
+  "full_FA_timing_used": false,
+  "new_FA_parameters": [],
+  "limits": [
+    "Trace-span overlap is not the number of hardware-ready warps.",
+    "Timestamp placement and fields are identical in all new arms; first timestamps do not establish initial readiness.",
+    "All retained samples are reported, not independent minima combined into a synthetic trace.",
+    "The pair changes only raw yield bits; cross-opcode comparisons also change the execution operation.",
+    "No actual FA cycles or universal scheduler parameters are inferred."
+  ]
+}
