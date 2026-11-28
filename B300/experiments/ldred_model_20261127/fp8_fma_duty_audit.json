@@ -1,0 +1,831 @@
+{
+  "status": "PASS goldens, paired byte comparisons and telemetry; empirical duty response only",
+  "configurations": 288,
+  "launches_including_warmup": 5760,
+  "final_output_files": 288,
+  "driver_sha256": "1657e27a624ba9539b6f675aa851163f16f2f10252c85c1067e41d71404742b4",
+  "checks": [
+    {
+      "prefix": "fp8_fma_duty_0_k0_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_0_k128_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_0_k32_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_0_k64_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_0_k96_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_1_k0_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_1_k128_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_1_k32_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_1_k64_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_1_k96_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_rz_k0_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_rz_k128_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_rz_k128_try1",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_rz_k32_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_rz_k64_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    },
+    {
+      "prefix": "fp8_fma_duty_rz_k96_try0",
+      "files": 18,
+      "all_output_bytes_equal_across_C_sources": true,
+      "no_foreign_process_observed": true,
+      "telemetry_samples": 2
+    }
+  ],
+  "summary": [
+    {
+      "prefix": "fp8_fma_duty_0_k0_try0",
+      "rotation": 0,
+      "fma_per_loop": 0,
+      "conversion_alone": [
+        415.97291666666666,
+        415.9859375
+      ],
+      "conversion_alone_512_residuals": [
+        38.400000000001455,
+        37.40000000000873
+      ],
+      "FMA_or_NOP_alone": [
+        289.95729166666666,
+        290.03333333333336
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        1.1999999999898137,
+        -47.599999999998545
+      ],
+      "together": [
+        431.61041666666665,
+        431.7875
+      ],
+      "together_512_residuals": [
+        -248.39999999999418,
+        -101.40000000000873
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_0_k128_try0",
+      "rotation": 0,
+      "fma_per_loop": 128,
+      "conversion_alone": [
+        415.95625,
+        415.9609375
+      ],
+      "conversion_alone_512_residuals": [
+        -0.20000000000436557,
+        20.0
+      ],
+      "FMA_or_NOP_alone": [
+        289.99895833333335,
+        290.00104166666665
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        37.39999999999418,
+        -30.39999999999418
+      ],
+      "together": [
+        524.284375,
+        524.7494791666667
+      ],
+      "together_512_residuals": [
+        -68.80000000000291,
+        290.80000000001746
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_0_k32_try0",
+      "rotation": 0,
+      "fma_per_loop": 32,
+      "conversion_alone": [
+        415.98229166666664,
+        416.0296875
+      ],
+      "conversion_alone_512_residuals": [
+        81.80000000001019,
+        -67.40000000000873
+      ],
+      "FMA_or_NOP_alone": [
+        290.0026041666667,
+        290.0239583333333
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        28.999999999992724,
+        34.80000000000291
+      ],
+      "together": [
+        451.3989583333333,
+        451.9661458333333
+      ],
+      "together_512_residuals": [
+        123.80000000000291,
+        248.00000000000728
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_0_k64_try0",
+      "rotation": 0,
+      "fma_per_loop": 64,
+      "conversion_alone": [
+        415.965625,
+        416.0453125
+      ],
+      "conversion_alone_512_residuals": [
+        18.200000000004366,
+        -6.400000000008731
+      ],
+      "FMA_or_NOP_alone": [
+        289.9713541666667,
+        289.9760416666667
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        -29.000000000007276,
+        77.19999999999709
+      ],
+      "together": [
+        475.6958333333333,
+        475.70208333333335
+      ],
+      "together_512_residuals": [
+        407.8000000000029,
+        425.3999999999942
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_0_k96_try0",
+      "rotation": 0,
+      "fma_per_loop": 96,
+      "conversion_alone": [
+        415.95208333333335,
+        416.0104166666667
+      ],
+      "conversion_alone_512_residuals": [
+        36.999999999992724,
+        -42.60000000000582
+      ],
+      "FMA_or_NOP_alone": [
+        290.0046875,
+        290.01875
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        -7.200000000004366,
+        47.200000000004366
+      ],
+      "together": [
+        498.94739583333336,
+        499.071875
+      ],
+      "together_512_residuals": [
+        -209.59999999999127,
+        -314.8000000000102
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_1_k0_try0",
+      "rotation": 1,
+      "fma_per_loop": 0,
+      "conversion_alone": [
+        416.0171875,
+        416.05104166666666
+      ],
+      "conversion_alone_512_residuals": [
+        15.400000000001455,
+        23.40000000000873
+      ],
+      "FMA_or_NOP_alone": [
+        289.9817708333333,
+        290.00677083333335
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        66.00000000000728,
+        -40.60000000000582
+      ],
+      "together": [
+        431.6927083333333,
+        431.9244791666667
+      ],
+      "together_512_residuals": [
+        106.99999999999272,
+        384.0000000000073
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_1_k128_try0",
+      "rotation": 1,
+      "fma_per_loop": 128,
+      "conversion_alone": [
+        415.97552083333335,
+        416.0421875
+      ],
+      "conversion_alone_512_residuals": [
+        -42.60000000000582,
+        15.799999999995634
+      ],
+      "FMA_or_NOP_alone": [
+        289.9895833333333,
+        290.0151041666667
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        -17.80000000000291,
+        -11.999999999992724
+      ],
+      "together": [
+        612.8791666666667,
+        613.3354166666667
+      ],
+      "together_512_residuals": [
+        40.39999999997963,
+        250.1999999999971
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_1_k32_try0",
+      "rotation": 1,
+      "fma_per_loop": 32,
+      "conversion_alone": [
+        415.98072916666666,
+        416.0052083333333
+      ],
+      "conversion_alone_512_residuals": [
+        -91.59999999999854,
+        32.000000000007276
+      ],
+      "FMA_or_NOP_alone": [
+        289.97291666666666,
+        290.04895833333336
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        61.199999999989814,
+        22.400000000001455
+      ],
+      "together": [
+        476.29114583333336,
+        476.765625
+      ],
+      "together_512_residuals": [
+        -132.8000000000102,
+        -198.0
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_1_k64_try0",
+      "rotation": 1,
+      "fma_per_loop": 64,
+      "conversion_alone": [
+        415.9869791666667,
+        416.0515625
+      ],
+      "conversion_alone_512_residuals": [
+        -9.799999999995634,
+        -79.00000000000728
+      ],
+      "FMA_or_NOP_alone": [
+        289.9057291666667,
+        290.05052083333334
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        -3.400000000001455,
+        90.19999999999709
+      ],
+      "together": [
+        522.3583333333333,
+        522.6838541666667
+      ],
+      "together_512_residuals": [
+        359.3999999999942,
+        98.39999999997963
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_1_k96_try0",
+      "rotation": 1,
+      "fma_per_loop": 96,
+      "conversion_alone": [
+        415.996875,
+        416.03020833333335
+      ],
+      "conversion_alone_512_residuals": [
+        -3.6000000000058208,
+        -8.799999999995634
+      ],
+      "FMA_or_NOP_alone": [
+        289.97760416666665,
+        289.99114583333335
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        -9.39999999999418,
+        -1.6000000000058208
+      ],
+      "together": [
+        568.2348958333333,
+        568.3015625
+      ],
+      "together_512_residuals": [
+        -375.80000000001746,
+        -143.1999999999971
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_rz_k0_try0",
+      "rotation": -1,
+      "fma_per_loop": 0,
+      "conversion_alone": [
+        416.0026041666667,
+        416.0390625
+      ],
+      "conversion_alone_512_residuals": [
+        -24.0,
+        -53.000000000007276
+      ],
+      "FMA_or_NOP_alone": [
+        289.9713541666667,
+        289.978125
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        44.40000000000873,
+        -23.000000000007276
+      ],
+      "together": [
+        431.428125,
+        431.98125
+      ],
+      "together_512_residuals": [
+        -247.79999999999563,
+        313.59999999999127
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_rz_k128_try0",
+      "rotation": -1,
+      "fma_per_loop": 128,
+      "conversion_alone": [
+        415.9734375,
+        415.9838541666667
+      ],
+      "conversion_alone_512_residuals": [
+        64.20000000000437,
+        4.19999999999709
+      ],
+      "FMA_or_NOP_alone": [
+        289.9859375,
+        289.9994791666667
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        -24.59999999999127,
+        40.19999999999709
+      ],
+      "together": [
+        461.1640625,
+        461.37395833333335
+      ],
+      "together_512_residuals": [
+        -157.0,
+        481.3999999999942
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_rz_k128_try1",
+      "rotation": -1,
+      "fma_per_loop": 128,
+      "conversion_alone": [
+        416.0171875,
+        416.05833333333334
+      ],
+      "conversion_alone_512_residuals": [
+        -110.59999999999127,
+        67.59999999999854
+      ],
+      "FMA_or_NOP_alone": [
+        289.97083333333336,
+        289.9869791666667
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        -36.000000000007276,
+        45.199999999989814
+      ],
+      "together": [
+        461.06666666666666,
+        461.72239583333334
+      ],
+      "together_512_residuals": [
+        -62.599999999998545,
+        475.59999999999854
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_rz_k32_try0",
+      "rotation": -1,
+      "fma_per_loop": 32,
+      "conversion_alone": [
+        415.9671875,
+        415.9796875
+      ],
+      "conversion_alone_512_residuals": [
+        -48.40000000000873,
+        -12.200000000004366
+      ],
+      "FMA_or_NOP_alone": [
+        290.0130208333333,
+        290.0229166666667
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        7.275957614183426e-12,
+        98.19999999999709
+      ],
+      "together": [
+        436.2427083333333,
+        437.446875
+      ],
+      "together_512_residuals": [
+        -186.59999999999127,
+        -975.1999999999971
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_rz_k64_try0",
+      "rotation": -1,
+      "fma_per_loop": 64,
+      "conversion_alone": [
+        415.99583333333334,
+        416.0286458333333
+      ],
+      "conversion_alone_512_residuals": [
+        -34.999999999992724,
+        -54.400000000001455
+      ],
+      "FMA_or_NOP_alone": [
+        289.99375,
+        289.9994791666667
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        5.400000000008731,
+        63.19999999999709
+      ],
+      "together": [
+        443.88645833333334,
+        445.28333333333336
+      ],
+      "together_512_residuals": [
+        415.59999999999854,
+        202.1999999999898
+      ]
+    },
+    {
+      "prefix": "fp8_fma_duty_rz_k96_try0",
+      "rotation": -1,
+      "fma_per_loop": 96,
+      "conversion_alone": [
+        415.965625,
+        415.9895833333333
+      ],
+      "conversion_alone_512_residuals": [
+        -95.99999999999272,
+        -54.799999999995634
+      ],
+      "FMA_or_NOP_alone": [
+        289.98333333333335,
+        290.01458333333335
+      ],
+      "FMA_or_NOP_alone_512_residuals": [
+        8.39999999999418,
+        -32.60000000000582
+      ],
+      "together": [
+        451.7161458333333,
+        452.13177083333335
+      ],
+      "together_512_residuals": [
+        39.39999999999418,
+        829.0000000000073
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "rotation": 0,
+      "fma_per_loop": 0,
+      "extra_cycles_range": [
+        -0.3708333333333371,
+        0.359375
+      ],
+      "slowdown_fraction_range": [
+        -0.0008584477528442713,
+        0.0008329892725469357
+      ]
+    },
+    {
+      "rotation": 1,
+      "fma_per_loop": 0,
+      "extra_cycles_range": [
+        -0.28854166666667425,
+        0.4963541666666629
+      ],
+      "slowdown_fraction_range": [
+        -0.0006679495155558213,
+        0.0011504909807784625
+      ]
+    },
+    {
+      "rotation": 0,
+      "fma_per_loop": 32,
+      "extra_cycles_range": [
+        13.952083333333348,
+        15.723437499999989
+      ],
+      "slowdown_fraction_range": [
+        0.031894349075721085,
+        0.03604286604599416
+      ]
+    },
+    {
+      "rotation": 1,
+      "fma_per_loop": 32,
+      "extra_cycles_range": [
+        38.84427083333338,
+        40.522916666666674
+      ],
+      "slowdown_fraction_range": [
+        0.08879768733822457,
+        0.09289075987420992
+      ]
+    },
+    {
+      "rotation": 0,
+      "fma_per_loop": 64,
+      "extra_cycles_range": [
+        30.412499999999966,
+        31.81562500000001
+      ],
+      "slowdown_fraction_range": [
+        0.06829921024067076,
+        0.07167514215112258
+      ]
+    },
+    {
+      "rotation": 1,
+      "fma_per_loop": 64,
+      "extra_cycles_range": [
+        77.07499999999999,
+        78.79739583333338
+      ],
+      "slowdown_fraction_range": [
+        0.17309203877680868,
+        0.17751700768073686
+      ]
+    },
+    {
+      "rotation": 0,
+      "fma_per_loop": 96,
+      "extra_cycles_range": [
+        46.81562500000001,
+        47.35572916666666
+      ],
+      "slowdown_fraction_range": [
+        0.10354420551715093,
+        0.10483514836359031
+      ]
+    },
+    {
+      "rotation": 1,
+      "fma_per_loop": 96,
+      "extra_cycles_range": [
+        116.10312499999998,
+        116.58541666666673
+      ],
+      "slowdown_fraction_range": [
+        0.2567904590867567,
+        0.2580944200070334
+      ]
+    },
+    {
+      "rotation": 0,
+      "fma_per_loop": 128,
+      "extra_cycles_range": [
+        62.56197916666662,
+        63.68281250000001
+      ],
+      "slowdown_fraction_range": [
+        0.13549695603080392,
+        0.1381206170474263
+      ]
+    },
+    {
+      "rotation": 1,
+      "fma_per_loop": 128,
+      "extra_cycles_range": [
+        151.15677083333338,
+        152.26875
+      ],
+      "slowdown_fraction_range": [
+        0.3273758695644817,
+        0.3302532171775594
+      ]
+    }
+  ],
+  "proportional_to_FMA_count_holdouts": [
+    {
+      "rotation": 0,
+      "fma_per_loop": 0,
+      "actual_extra_range": [
+        -0.3708333333333371,
+        0.359375
+      ],
+      "proportional_prediction_range": [
+        0.0,
+        0.0
+      ],
+      "ranges_overlap": true,
+      "not_a_statistical_confidence_interval": true
+    },
+    {
+      "rotation": 0,
+      "fma_per_loop": 32,
+      "actual_extra_range": [
+        13.952083333333348,
+        15.723437499999989
+      ],
+      "proportional_prediction_range": [
+        15.640494791666654,
+        15.920703125000003
+      ],
+      "ranges_overlap": true,
+      "not_a_statistical_confidence_interval": true
+    },
+    {
+      "rotation": 0,
+      "fma_per_loop": 64,
+      "actual_extra_range": [
+        30.412499999999966,
+        31.81562500000001
+      ],
+      "proportional_prediction_range": [
+        31.28098958333331,
+        31.841406250000006
+      ],
+      "ranges_overlap": true,
+      "not_a_statistical_confidence_interval": true
+    },
+    {
+      "rotation": 0,
+      "fma_per_loop": 96,
+      "actual_extra_range": [
+        46.81562500000001,
+        47.35572916666666
+      ],
+      "proportional_prediction_range": [
+        46.92148437499996,
+        47.76210937500001
+      ],
+      "ranges_overlap": true,
+      "not_a_statistical_confidence_interval": true
+    },
+    {
+      "rotation": 1,
+      "fma_per_loop": 0,
+      "actual_extra_range": [
+        -0.28854166666667425,
+        0.4963541666666629
+      ],
+      "proportional_prediction_range": [
+        0.0,
+        0.0
+      ],
+      "ranges_overlap": true,
+      "not_a_statistical_confidence_interval": true
+    },
+    {
+      "rotation": 1,
+      "fma_per_loop": 32,
+      "actual_extra_range": [
+        38.84427083333338,
+        40.522916666666674
+      ],
+      "proportional_prediction_range": [
+        37.789192708333346,
+        38.0671875
+      ],
+      "ranges_overlap": false,
+      "not_a_statistical_confidence_interval": true
+    },
+    {
+      "rotation": 1,
+      "fma_per_loop": 64,
+      "actual_extra_range": [
+        77.07499999999999,
+        78.79739583333338
+      ],
+      "proportional_prediction_range": [
+        75.57838541666669,
+        76.134375
+      ],
+      "ranges_overlap": false,
+      "not_a_statistical_confidence_interval": true
+    },
+    {
+      "rotation": 1,
+      "fma_per_loop": 96,
+      "actual_extra_range": [
+        116.10312499999998,
+        116.58541666666673
+      ],
+      "proportional_prediction_range": [
+        113.36757812500004,
+        114.20156250000001
+      ],
+      "ranges_overlap": false,
+      "not_a_statistical_confidence_interval": true
+    }
+  ],
+  "full_FA_timing_used": false,
+  "accepted_new_FA_cycle_parameter": false,
+  "limitations": [
+    "Removed FMA source reads and reuse hints are part of the changed work; fixed instruction issue and encoded delays remain",
+    "Retained FMA opcodes and all converter opcodes are byte-identical across duty except separately controlled C source",
+    "No measured loop slope is a pure hardware service time or full-FA tile time",
+    "No register bank numbering or operand collector mechanism is established"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "BUILD PASS; runtime validation required",
+  "driver_sha256": "7746a682f391cff8d29000c4bba0b89d3dbb017719ef6aef1bc513c69d64fa3c",
+  "source_sha256": "27cd235fb2e19d3ca742cf0d199a3d64e9bb17e634c3f3870fb1b3b36020192c",
+  "device_source_region_unchanged": true,
+  "loaded_device_code": "Explicit cuModuleLoad of supplied audited cubin; no rebuild of calibration kernel",
+  "warmups_per_config": 10,
+  "samples_per_config": 10,
+  "full_output_dump": "Last launch per config; every launch still checked against golden",
+  "timing_window_unchanged": true
+}

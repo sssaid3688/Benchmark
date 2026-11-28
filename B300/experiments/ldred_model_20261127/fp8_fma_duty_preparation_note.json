@@ -1,0 +1,6 @@
+{
+  "initial_static_check": "Rejected because first FFMA2 at 0x280 has wait mask33; initial assertion incorrectly required wait mask0",
+  "gpu_launched_at_failure": false,
+  "resolution": "Allow existing wait mask, assert no generated read/write scoreboard tag, preserve exact scheduling including mask33 in replacement NOP",
+  "interpretation": "Preparation check refinement, no GPU runtime failure"
+}

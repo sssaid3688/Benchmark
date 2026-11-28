@@ -1,0 +1,673 @@
+{
+  "status": "PASS all byte comparisons, launch checks, hashes and telemetry",
+  "configurations": 324,
+  "launches_including_warmup": 6480,
+  "warmups": 10,
+  "samples": 10,
+  "unique_final_output_files": 324,
+  "bytes_per_final_output": 32768,
+  "original_values_unchanged": true,
+  "only_c_source_byte_changed": true,
+  "driver_sha256": "7746a682f391cff8d29000c4bba0b89d3dbb017719ef6aef1bc513c69d64fa3c",
+  "checks": [
+    {
+      "prefix": "fp8_c_rotation_rz_try0",
+      "all_output_bytes_identical_to_baseline": true,
+      "output_bytes_compared": 1769472,
+      "all_20_launch_digests_identical": true,
+      "telemetry_samples": 3,
+      "no_foreign_process_observed": true
+    },
+    {
+      "prefix": "fp8_c_rotation_1_try0",
+      "all_output_bytes_identical_to_baseline": true,
+      "output_bytes_compared": 1769472,
+      "all_20_launch_digests_identical": true,
+      "telemetry_samples": 3,
+      "no_foreign_process_observed": true
+    },
+    {
+      "prefix": "fp8_c_rotation_0_try0",
+      "all_output_bytes_identical_to_baseline": true,
+      "output_bytes_compared": 1769472,
+      "all_20_launch_digests_identical": true,
+      "telemetry_samples": 3,
+      "no_foreign_process_observed": true
+    },
+    {
+      "prefix": "fp8_c_rotation_4_try0",
+      "all_output_bytes_identical_to_baseline": true,
+      "output_bytes_compared": 1769472,
+      "all_20_launch_digests_identical": true,
+      "telemetry_samples": 3,
+      "no_foreign_process_observed": true
+    },
+    {
+      "prefix": "fp8_c_rotation_2_try0",
+      "all_output_bytes_identical_to_baseline": true,
+      "output_bytes_compared": 1769472,
+      "all_20_launch_digests_identical": true,
+      "telemetry_samples": 3,
+      "no_foreign_process_observed": true
+    },
+    {
+      "prefix": "fp8_c_rotation_rz_try1",
+      "all_output_bytes_identical_to_baseline": true,
+      "output_bytes_compared": 1769472,
+      "all_20_launch_digests_identical": true,
+      "telemetry_samples": 3,
+      "no_foreign_process_observed": true
+    }
+  ],
+  "summary": [
+    {
+      "prefix": "fp8_c_rotation_rz_try0",
+      "rotation": -1,
+      "other": "EX2",
+      "CVT_alone": [
+        415.01875,
+        415.06041666666664
+      ],
+      "CVT_alone_512_residuals": [
+        127.80000000001746,
+        54.79999999998836
+      ],
+      "other_alone": [
+        265.98802083333334,
+        266.01770833333336
+      ],
+      "other_alone_512_residuals": [
+        -55.80000000001746,
+        -74.39999999999418
+      ],
+      "together": [
+        418.27916666666664,
+        418.48229166666664
+      ],
+      "together_512_residuals": [
+        90.80000000001746,
+        19.800000000017462
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_rz_try0",
+      "rotation": -1,
+      "other": "packed_FMA",
+      "CVT_alone": [
+        415.95520833333336,
+        416.0005208333333
+      ],
+      "CVT_alone_512_residuals": [
+        -68.20000000001164,
+        -57.80000000001746
+      ],
+      "other_alone": [
+        289.9770833333333,
+        290.08697916666665
+      ],
+      "other_alone_512_residuals": [
+        80.60000000000582,
+        -97.20000000001164
+      ],
+      "together": [
+        461.56458333333336,
+        461.68645833333335
+      ],
+      "together_512_residuals": [
+        172.19999999998254,
+        230.39999999999418
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_rz_try0",
+      "rotation": -1,
+      "other": "MAX3",
+      "CVT_alone": [
+        414.9875,
+        414.99895833333335
+      ],
+      "CVT_alone_512_residuals": [
+        -6.600000000005821,
+        -18.20000000001164
+      ],
+      "other_alone": [
+        290.028125,
+        290.075
+      ],
+      "other_alone_512_residuals": [
+        57.20000000001164,
+        94.20000000001164
+      ],
+      "together": [
+        641.3369791666667,
+        644.7598958333333
+      ],
+      "together_512_residuals": [
+        1324.5999999999767,
+        -138.79999999998836
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_1_try0",
+      "rotation": 1,
+      "other": "EX2",
+      "CVT_alone": [
+        414.9484375,
+        414.96197916666665
+      ],
+      "CVT_alone_512_residuals": [
+        -87.39999999999418,
+        13.799999999988358
+      ],
+      "other_alone": [
+        265.959375,
+        266.0229166666667
+      ],
+      "other_alone_512_residuals": [
+        -64.40000000002328,
+        71.20000000001164
+      ],
+      "together": [
+        427.76145833333334,
+        427.82916666666665
+      ],
+      "together_512_residuals": [
+        24.60000000000582,
+        115.60000000000582
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_1_try0",
+      "rotation": 1,
+      "other": "packed_FMA",
+      "CVT_alone": [
+        415.9296875,
+        415.97864583333336
+      ],
+      "CVT_alone_512_residuals": [
+        -35.80000000001746,
+        -89.0
+      ],
+      "other_alone": [
+        289.9791666666667,
+        290.0234375
+      ],
+      "other_alone_512_residuals": [
+        60.0,
+        -25.0
+      ],
+      "together": [
+        613.2854166666667,
+        613.3067708333333
+      ],
+      "together_512_residuals": [
+        -48.79999999998836,
+        89.39999999996508
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_1_try0",
+      "rotation": 1,
+      "other": "MAX3",
+      "CVT_alone": [
+        415.0,
+        415.01979166666666
+      ],
+      "CVT_alone_512_residuals": [
+        -1.0,
+        33.39999999999418
+      ],
+      "other_alone": [
+        290.00572916666664,
+        290.0416666666667
+      ],
+      "other_alone_512_residuals": [
+        49.80000000001746,
+        34.0
+      ],
+      "together": [
+        644.6541666666667,
+        644.7520833333333
+      ],
+      "together_512_residuals": [
+        76.20000000001164,
+        142.79999999998836
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_0_try0",
+      "rotation": 0,
+      "other": "EX2",
+      "CVT_alone": [
+        414.9578125,
+        415.0734375
+      ],
+      "CVT_alone_512_residuals": [
+        4.7999999999883585,
+        50.20000000001164
+      ],
+      "other_alone": [
+        266.0078125,
+        266.01458333333335
+      ],
+      "other_alone_512_residuals": [
+        25.39999999999418,
+        3.0
+      ],
+      "together": [
+        418.14270833333336,
+        418.2135416666667
+      ],
+      "together_512_residuals": [
+        -111.80000000001746,
+        46.0
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_0_try0",
+      "rotation": 0,
+      "other": "packed_FMA",
+      "CVT_alone": [
+        415.959375,
+        416.021875
+      ],
+      "CVT_alone_512_residuals": [
+        -23.400000000023283,
+        -15.400000000023283
+      ],
+      "other_alone": [
+        289.99322916666665,
+        290.0125
+      ],
+      "other_alone_512_residuals": [
+        -15.39999999999418,
+        37.20000000001164
+      ],
+      "together": [
+        524.5140625,
+        524.7625
+      ],
+      "together_512_residuals": [
+        -55.40000000002328,
+        241.19999999995343
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_0_try0",
+      "rotation": 0,
+      "other": "MAX3",
+      "CVT_alone": [
+        414.99583333333334,
+        415.0083333333333
+      ],
+      "CVT_alone_512_residuals": [
+        -6.399999999994179,
+        -5.2000000000116415
+      ],
+      "other_alone": [
+        289.94947916666666,
+        289.97291666666666
+      ],
+      "other_alone_512_residuals": [
+        40.39999999999418,
+        13.39999999999418
+      ],
+      "together": [
+        644.515625,
+        644.7645833333333
+      ],
+      "together_512_residuals": [
+        -326.0,
+        -29.599999999976717
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_4_try0",
+      "rotation": 4,
+      "other": "EX2",
+      "CVT_alone": [
+        414.9427083333333,
+        415.0046875
+      ],
+      "CVT_alone_512_residuals": [
+        -16.79999999998836,
+        14.0
+      ],
+      "other_alone": [
+        265.96197916666665,
+        266.0239583333333
+      ],
+      "other_alone_512_residuals": [
+        26.60000000000582,
+        -37.20000000001164
+      ],
+      "together": [
+        427.925,
+        427.93958333333336
+      ],
+      "together_512_residuals": [
+        -118.80000000001746,
+        63.79999999998836
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_4_try0",
+      "rotation": 4,
+      "other": "packed_FMA",
+      "CVT_alone": [
+        415.95,
+        415.99375
+      ],
+      "CVT_alone_512_residuals": [
+        -59.79999999998836,
+        12.400000000023283
+      ],
+      "other_alone": [
+        290.0,
+        290.00572916666664
+      ],
+      "other_alone_512_residuals": [
+        42.80000000001746,
+        32.0
+      ],
+      "together": [
+        613.1791666666667,
+        613.3255208333334
+      ],
+      "together_512_residuals": [
+        -224.79999999998836,
+        251.0
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_4_try0",
+      "rotation": 4,
+      "other": "MAX3",
+      "CVT_alone": [
+        415.00208333333336,
+        415.0078125
+      ],
+      "CVT_alone_512_residuals": [
+        4.0,
+        6.199999999982538
+      ],
+      "other_alone": [
+        289.965625,
+        290.09375
+      ],
+      "other_alone_512_residuals": [
+        71.0,
+        8.200000000011642
+      ],
+      "together": [
+        644.6348958333333,
+        644.7359375
+      ],
+      "together_512_residuals": [
+        -328.5999999999767,
+        106.20000000001164
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_2_try0",
+      "rotation": 2,
+      "other": "EX2",
+      "CVT_alone": [
+        414.971875,
+        415.01666666666665
+      ],
+      "CVT_alone_512_residuals": [
+        15.799999999988358,
+        -2.3999999999941792
+      ],
+      "other_alone": [
+        266.0015625,
+        266.015625
+      ],
+      "other_alone_512_residuals": [
+        82.0,
+        -0.5999999999767169
+      ],
+      "together": [
+        427.9661458333333,
+        428.0395833333333
+      ],
+      "together_512_residuals": [
+        63.79999999998836,
+        -90.0
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_2_try0",
+      "rotation": 2,
+      "other": "packed_FMA",
+      "CVT_alone": [
+        415.9692708333333,
+        416.01875
+      ],
+      "CVT_alone_512_residuals": [
+        33.79999999998836,
+        -35.20000000001164
+      ],
+      "other_alone": [
+        290.0104166666667,
+        290.01979166666666
+      ],
+      "other_alone_512_residuals": [
+        45.39999999999418,
+        -56.0
+      ],
+      "together": [
+        613.1197916666666,
+        613.3192708333333
+      ],
+      "together_512_residuals": [
+        10.0,
+        106.40000000002328
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_2_try0",
+      "rotation": 2,
+      "other": "MAX3",
+      "CVT_alone": [
+        414.996875,
+        415.0
+      ],
+      "CVT_alone_512_residuals": [
+        0.20000000001164153,
+        7.0
+      ],
+      "other_alone": [
+        290.0026041666667,
+        290.0328125
+      ],
+      "other_alone_512_residuals": [
+        -20.0,
+        -27.599999999976717
+      ],
+      "together": [
+        644.3447916666667,
+        644.9026041666667
+      ],
+      "together_512_residuals": [
+        65.39999999996508,
+        202.59999999997672
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_rz_try1",
+      "rotation": -1,
+      "other": "EX2",
+      "CVT_alone": [
+        414.9838541666667,
+        414.9994791666667
+      ],
+      "CVT_alone_512_residuals": [
+        -19.79999999998836,
+        120.20000000001164
+      ],
+      "other_alone": [
+        265.953125,
+        266.02239583333335
+      ],
+      "other_alone_512_residuals": [
+        17.39999999999418,
+        -8.0
+      ],
+      "together": [
+        418.2552083333333,
+        418.275
+      ],
+      "together_512_residuals": [
+        -158.59999999997672,
+        107.0
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_rz_try1",
+      "rotation": -1,
+      "other": "packed_FMA",
+      "CVT_alone": [
+        415.9765625,
+        416.0052083333333
+      ],
+      "CVT_alone_512_residuals": [
+        -91.0,
+        70.0
+      ],
+      "other_alone": [
+        289.9875,
+        290.0072916666667
+      ],
+      "other_alone_512_residuals": [
+        25.79999999998836,
+        -23.79999999998836
+      ],
+      "together": [
+        461.6640625,
+        461.8140625
+      ],
+      "together_512_residuals": [
+        353.4000000000233,
+        202.0
+      ]
+    },
+    {
+      "prefix": "fp8_c_rotation_rz_try1",
+      "rotation": -1,
+      "other": "MAX3",
+      "CVT_alone": [
+        414.99322916666665,
+        415.00625
+      ],
+      "CVT_alone_512_residuals": [
+        -0.39999999999417923,
+        20.599999999976717
+      ],
+      "other_alone": [
+        289.9015625,
+        290.0442708333333
+      ],
+      "other_alone_512_residuals": [
+        -18.0,
+        -49.20000000001164
+      ],
+      "together": [
+        644.5614583333333,
+        644.6572916666667
+      ],
+      "together_512_residuals": [
+        -374.4000000000233,
+        213.40000000002328
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "rotation": 1,
+      "extra_cycles_per_loop_range": [
+        151.47135416666674,
+        151.74218749999994
+      ],
+      "slowdown_fraction_range": [
+        0.3279920783414141,
+        0.3287561328994226
+      ]
+    },
+    {
+      "rotation": 0,
+      "extra_cycles_per_loop_range": [
+        62.700000000000045,
+        63.197916666666686
+      ],
+      "slowdown_fraction_range": [
+        0.13576892756486836,
+        0.13692107009221366
+      ]
+    },
+    {
+      "rotation": 4,
+      "extra_cycles_per_loop_range": [
+        151.3651041666667,
+        151.7609375
+      ],
+      "slowdown_fraction_range": [
+        0.3277620073915932,
+        0.32879675560029065
+      ]
+    },
+    {
+      "rotation": 2,
+      "extra_cycles_per_loop_range": [
+        151.30572916666665,
+        151.7546875
+      ],
+      "slowdown_fraction_range": [
+        0.32763343833139924,
+        0.3287832147000014
+      ]
+    }
+  ],
+  "readonly_registers": {
+    "_Z11fp8_overlapILi3ELi2EEvPKmPmS2_iiffff": [
+      "R21",
+      "R19",
+      "R17",
+      "R15",
+      "R13",
+      "R11",
+      "R9",
+      "R7"
+    ],
+    "_Z11fp8_overlapILi3ELi1EEvPKmPmS2_iiffff": [
+      "R9",
+      "R11",
+      "R13",
+      "R15",
+      "R19",
+      "R17",
+      "R7",
+      "R3"
+    ],
+    "_Z11fp8_overlapILi3ELi0EEvPKmPmS2_iiffff": [
+      "R19",
+      "R17",
+      "R15",
+      "R13",
+      "R11",
+      "R9",
+      "R7",
+      "R5"
+    ]
+  },
+  "physical_bank_map_assumed": false,
+  "full_FA_timing_used": false,
+  "accepted_new_FA_cycle_parameter": false,
+  "limits": [
+    "All selected readonly y registers may occupy the same physical bank class; no bank numbering assumed",
+    "Loop still contains 128 NOPs, so measured slope is not pure conversion service or latency",
+    "Only the last complete output per configuration is saved; all 20 launches are golden checked and digested",
+    "A per-conversion penalty cannot be inferred from one mixed instruction ratio"
+  ]
+}
