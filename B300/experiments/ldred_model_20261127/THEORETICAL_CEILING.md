@@ -14,6 +14,8 @@
 
 新增 loader 依赖复核：126 个独立配置全部通过，链长和循环次数的留出点验证了小工作集普通 `LDL.64` 的 30-cycle 条件结果参数。加入原生 loader 后，这些等待被已有间隔覆盖，内部循环界为 1033 cycles/四 KV，即 258.25 cycles/KV，未超过 786。TMA 完成及 slot 反馈仍未全部建模，不能据此排除完整 loader 瓶颈。详见 `LOADER_LOCAL_MEMORY.md`。
 
+最新 TMA 与槽反馈补充：独立 TMA 单变量对照及计时间隔留出验证全部通过，条件最小读取边界为普通 13 / multicast 14 cycles；这不是搬运完成延迟。加入原生 loader 后为 1082/4 = 270.5 cycles/KV。六对 K/V 槽的 12-KV 超循环图明确包含“第 k 轮等待 V(k)，却计算 PV(k−1)”及 V(k−1)/K(k) 释放依赖，recurrence 仍为 772，整体仍为 786。数据完成及通知尾部继续按零放松，完整瓶颈仍未确认。详见 `TMA_READ_AND_SLOT_FEEDBACK.md`。
+
 ## 1. 统计单位与适用代码
 
 参考 FAG 文档的“指令工作量除以资源吞吐”方法，再加入循环依赖。FAG 原文提取在 `reference_extract/BenchMark性能分析报告_二阶段.txt` 第 604 行起。旧 FA 文档从性能反推的 1428 cycles **没有作为参数使用**。

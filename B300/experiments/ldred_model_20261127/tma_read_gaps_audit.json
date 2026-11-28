@@ -1,0 +1,30 @@
+{
+  "tma_read_gap3_early": {
+    "sha256": "a58fa51fbf7ca30ba651d3c7ff48cbb1a7b76912bfa2a33c2afd285b833a752b",
+    "gap": 3,
+    "mode": "early",
+    "changed_bytes": 3,
+    "only_start_clock_stall_changed": true
+  },
+  "tma_read_gap3_wait": {
+    "sha256": "3379630263d30217ef1d904ad494800cc7cb8aa14bb14f62f79618b1551fb101",
+    "gap": 3,
+    "mode": "wait",
+    "changed_bytes": 3,
+    "only_start_clock_stall_changed": true
+  },
+  "tma_read_gap7_early": {
+    "sha256": "6f854dfeebea83b44eae27a618e34be8d584cc8138a603ad7d860de9b40bd437",
+    "gap": 7,
+    "mode": "early",
+    "changed_bytes": 3,
+    "only_start_clock_stall_changed": true
+  },
+  "tma_read_gap7_wait": {
+    "sha256": "64d344f1958c57ab063ec6a651615ca2765a76b198eb1d078605f8422d50bfae",
+    "gap": 7,
+    "mode": "wait",
+    "changed_bytes": 3,
+    "only_start_clock_stall_changed": true
+  }
+}

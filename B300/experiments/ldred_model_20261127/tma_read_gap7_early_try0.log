@@ -1,0 +1,19 @@
+COMMAND ["/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_tma_read_gap7_early"]
+CONFIG bytes=256 multicast=0 smoke=0 regs=28 static=264 dynamic=179368
+{"sweep":0,"bytes":256,"multicast":0,"smoke":0,"rank":0,"samples":1180,"min":9,"median":9,"p90":9,"max":9,"counts":{"9":1180}}
+{"sweep":0,"bytes":256,"multicast":0,"smoke":0,"rank":1,"samples":1180,"min":9,"median":9,"p90":9,"max":9,"counts":{"9":1180}}
+CONFIG bytes=8192 multicast=0 smoke=0 regs=28 static=8200 dynamic=171432
+{"sweep":0,"bytes":8192,"multicast":0,"smoke":0,"rank":0,"samples":1180,"min":9,"median":9,"p90":9,"max":9,"counts":{"9":1180}}
+{"sweep":0,"bytes":8192,"multicast":0,"smoke":0,"rank":1,"samples":1180,"min":9,"median":9,"p90":9,"max":9,"counts":{"9":1180}}
+CONFIG bytes=256 multicast=1 smoke=0 regs=28 static=520 dynamic=179112
+{"sweep":0,"bytes":256,"multicast":1,"smoke":0,"rank":0,"samples":1180,"min":9,"median":9,"p90":9,"max":9,"counts":{"9":1180}}
+{"sweep":0,"bytes":256,"multicast":1,"smoke":0,"rank":1,"samples":1180,"min":9,"median":9,"p90":9,"max":9,"counts":{"9":1180}}
+CONFIG bytes=256 multicast=1 smoke=0 regs=28 static=520 dynamic=179112
+{"sweep":1,"bytes":256,"multicast":1,"smoke":0,"rank":0,"samples":1180,"min":9,"median":9,"p90":9,"max":9,"counts":{"9":1180}}
+{"sweep":1,"bytes":256,"multicast":1,"smoke":0,"rank":1,"samples":1180,"min":9,"median":9,"p90":9,"max":9,"counts":{"9":1180}}
+CONFIG bytes=8192 multicast=0 smoke=0 regs=28 static=8200 dynamic=171432
+{"sweep":1,"bytes":8192,"multicast":0,"smoke":0,"rank":0,"samples":1180,"min":9,"median":9,"p90":9,"max":9,"counts":{"9":1180}}
+{"sweep":1,"bytes":8192,"multicast":0,"smoke":0,"rank":1,"samples":1180,"min":9,"median":9,"p90":9,"max":9,"counts":{"9":1180}}
+CONFIG bytes=256 multicast=0 smoke=0 regs=28 static=264 dynamic=179368
+{"sweep":1,"bytes":256,"multicast":0,"smoke":0,"rank":0,"samples":1180,"min":9,"median":9,"p90":9,"max":9,"counts":{"9":1180}}
+{"sweep":1,"bytes":256,"multicast":0,"smoke":0,"rank":1,"samples":1180,"min":9,"median":9,"p90":9,"max":9,"counts":{"9":1180}}

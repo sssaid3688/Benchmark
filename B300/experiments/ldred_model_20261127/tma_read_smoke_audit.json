@@ -1,0 +1,7 @@
+{
+  "status": "Static smoke preflight only, no latency inference",
+  "executable_sha256": "7b6d1b3baf8086b48c1c7476914d15ec886bc0714a649a650c2b7ad390c72923",
+  "kernel_count": 3,
+  "one_tma_per_round_per_cta": true,
+  "timing_not_boundary_aligned": true
+}

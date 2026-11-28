@@ -1,0 +1,567 @@
+{
+  "mainloop": {
+    "file": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/b200_blackwell_fmha_mxfp8/collective/sm100_fmha_fwd_mainloop_mxfp8_n128_pvmx.hpp",
+    "sha256": "70b1d595640ff1e0d50d72cf6006b73d8cd7ce599f1032e384104bfc38678811",
+    "lines": [
+      {
+        "line": 1893,
+        "text": "      // wait V(k) (held until PV(k) next iter)"
+      },
+      {
+        "line": 1894,
+        "text": "      v_index = pipeline_kv_consumer_state.index();"
+      },
+      {
+        "line": 1895,
+        "text": "#if !defined(MXFP8_DROP_KV_PIPE)"
+      },
+      {
+        "line": 1896,
+        "text": "      pipeline_kv.consumer_wait(pipeline_kv_consumer_state);"
+      },
+      {
+        "line": 1897,
+        "text": "#endif"
+      },
+      {
+        "line": 1898,
+        "text": "      ++pipeline_kv_consumer_state;"
+      },
+      {
+        "line": 1899,
+        "text": "#if (defined(MXFP8_M2_UTCCP) || defined(MXFP8_M2_COMBO)) && !defined(MXFP8_DISABLE_SFV_HOIST)"
+      },
+      {
+        "line": 1900,
+        "text": "      // [M2-A UTCCP-HOIST] issue the per-tile V-SF UTCCP NOW (smem_sfv ready"
+      },
+      {
+        "line": 1901,
+        "text": "      // since the V-wait above returned; SFV[pv_buf] TMEM free since tile k-3)."
+      },
+      {
+        "line": 1902,
+        "text": "      // Pure reorder: independent of the corr/s0 barrier-spins below, so its"
+      },
+      {
+        "line": 1903,
+        "text": "      // tcgen05.cp latency overlaps them. do_pv consumes SFV after this cp via"
+      },
+      {
+        "line": 1904,
+        "text": "      // async-pipe program order -> bit-exact. v_index_prev/pv_buf are the"
+      },
+      {
+        "line": 1905,
+        "text": "      // SAME values the original site used (set last iter / from k-1)."
+      },
+      {
+        "line": 1906,
+        "text": "      load_sfv(v_index_prev, pv_buf);"
+      },
+      {
+        "line": 1907,
+        "text": "#endif"
+      },
+      {
+        "line": 1961,
+        "text": "      // [M3-2 LAZY-MAX] whole-tile PV (P halves share scale w_k)."
+      },
+      {
+        "line": 1962,
+        "text": "      MXFP8_TL_PV(k - 1, 5);  // PV issue begin"
+      },
+      {
+        "line": 1963,
+        "text": "      if (!skip_pv) do_pv(v_index_prev, pv_buf, first_pv,"
+      },
+      {
+        "line": 1964,
+        "text": "            pipeline_corr_producer_state.index());"
+      },
+      {
+        "line": 1965,
+        "text": "      MXFP8_TL_PV(k - 1, 6);  // PV issue end"
+      },
+      {
+        "line": 1966,
+        "text": "      BCN(92);   // [2SM] loop: past do_pv return (before corr producer_commit)"
+      },
+      {
+        "line": 1967,
+        "text": "      first_pv = false;"
+      },
+      {
+        "line": 1968,
+        "text": "      pipeline_corr.producer_commit(pipeline_corr_producer_state);"
+      },
+      {
+        "line": 1969,
+        "text": "      ++pipeline_corr_producer_state;"
+      },
+      {
+        "line": 1970,
+        "text": "      MXFP8_TL_PV(k - 1, 7);  // O-full commit complete"
+      },
+      {
+        "line": 1971,
+        "text": "#endif"
+      },
+      {
+        "line": 1972,
+        "text": "#if defined(MXFP8_ABLATE_PV_AFTER_FIRST)"
+      },
+      {
+        "line": 1973,
+        "text": "      ++pv_fill_count;"
+      },
+      {
+        "line": 1974,
+        "text": "#endif"
+      },
+      {
+        "line": 1975,
+        "text": "      BCN(100);  // [2SM] loop: past PV producer_commit (PipelineO)"
+      },
+      {
+        "line": 1976,
+        "text": ""
+      },
+      {
+        "line": 1977,
+        "text": "      // release V(k-1) then K(k)  (slot order)"
+      },
+      {
+        "line": 1978,
+        "text": "#if !defined(MXFP8_DROP_KV_PIPE)"
+      },
+      {
+        "line": 1979,
+        "text": "      pipeline_kv.consumer_release(pipeline_kv_release_state);"
+      },
+      {
+        "line": 1980,
+        "text": "#endif"
+      },
+      {
+        "line": 1981,
+        "text": "      ++pipeline_kv_release_state;"
+      },
+      {
+        "line": 1982,
+        "text": "#if !defined(MXFP8_DROP_KV_PIPE)"
+      },
+      {
+        "line": 1983,
+        "text": "      pipeline_kv.consumer_release(pipeline_kv_release_state);"
+      },
+      {
+        "line": 1984,
+        "text": "#endif"
+      },
+      {
+        "line": 1985,
+        "text": "      ++pipeline_kv_release_state;"
+      },
+      {
+        "line": 1986,
+        "text": ""
+      },
+      {
+        "line": 1987,
+        "text": "      v_index_prev = v_index;"
+      }
+    ]
+  },
+  "loader": {
+    "file": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/b200_blackwell_fmha_mxfp8/collective/sm100_fmha_load_tma_mxfp8_n128.hpp",
+    "sha256": "6d65f56e764eef558f088b6cd8109662487222db8fb4ccfa3bac2fe2737033a5",
+    "lines": [
+      {
+        "line": 598,
+        "text": "    for (; mask_tile_count > 0; mask_tile_count -= 1) {"
+      },
+      {
+        "line": 599,
+        "text": ""
+      },
+      {
+        "line": 600,
+        "text": "      // Ki (+ SFBi) \u2014 [M3 sub-tile] 2 sub-tile copies per stage (see K1 above)."
+      },
+      {
+        "line": 601,
+        "text": "#if !defined(MXFP8_DROP_KV_PIPE)"
+      },
+      {
+        "line": 602,
+        "text": "      pipeline_kv.producer_acquire(pipeline_kv_producer_state);"
+      },
+      {
+        "line": 603,
+        "text": "#endif"
+      },
+      {
+        "line": 604,
+        "text": "      // [\u7eed19an-perf] cluster fence removed: it only ordered the (deleted) manual expect-tx; arming now rides producer_acquire's arrive_and_expect_tx (stock has no fence here)."
+      },
+      {
+        "line": 605,
+        "text": "      if (lane_predicate) {"
+      },
+      {
+        "line": 606,
+        "text": "        auto tma_barrier = pipeline_kv.producer_get_barrier(pipeline_kv_producer_state);"
+      },
+      {
+        "line": 607,
+        "text": "        int kv_slot = pipeline_kv_producer_state.index();"
+      },
+      {
+        "line": 608,
+        "text": "#if defined(MXFP8_2SM_N128SINGLE)"
+      },
+      {
+        "line": 609,
+        "text": "        // [\u520027 N128SINGLE] ONE K copy + ONE SFB copy / stage (oyhj 433-434)."
+      },
+      {
+        "line": 610,
+        "text": "#if !defined(MXFP8_DROP_KV_TMA)"
+      },
+      {
+        "line": 611,
+        "text": "        copy(params.tma_load_k.with(*tma_barrier, mcast_b), tKgK(_, k_index), tKsK(_, kv_slot));"
+      },
+      {
+        "line": 612,
+        "text": "#endif"
+      },
+      {
+        "line": 613,
+        "text": "#if !defined(MXFP8_DROP_SF_TMA) && !defined(MXFP8_DROP_KV_TMA)"
+      },
+      {
+        "line": 614,
+        "text": "        copy(params.tma_load_sfb.with(*tma_barrier, mcast_sfb), tKgSFB(_, k_index), tKsSFK(_, kv_slot));  // [MXFP8]"
+      },
+      {
+        "line": 615,
+        "text": "#endif"
+      },
+      {
+        "line": 616,
+        "text": "#else"
+      },
+      {
+        "line": 617,
+        "text": "        copy(params.tma_load_k.with(*tma_barrier, mcast_b), tKgK(_, 2*k_index    ), tKsK(_, 2*kv_slot    ));"
+      },
+      {
+        "line": 618,
+        "text": "        copy(params.tma_load_k.with(*tma_barrier, mcast_b), tKgK(_, 2*k_index + 1), tKsK(_, 2*kv_slot + 1));"
+      },
+      {
+        "line": 619,
+        "text": "        copy(params.tma_load_sfb.with(*tma_barrier, mcast_sfb), tKgSFB(_, 2*k_index), tKsSFK(_, kv_slot));  // [MXFP8] [M3] one SF atom/stage"
+      },
+      {
+        "line": 620,
+        "text": "#endif"
+      },
+      {
+        "line": 621,
+        "text": "#if defined(MXFP8_2SM_VPREFETCH) && !defined(MXFP8_DROP_KV_TMA)"
+      },
+      {
+        "line": 622,
+        "text": "        // [\u5200r4 RANK-1] Blackwell MLA load-pipeline hint (oyhj load:440): warm the"
+      },
+      {
+        "line": 623,
+        "text": "        // current V tile's L2 lookup while K is in flight so the following V"
+      },
+      {
+        "line": 624,
+        "text": "        // producer_acquire+TMA does not pay full L2 latency on its critical path."
+      },
+      {
+        "line": 625,
+        "text": "        // Pure non-semantic TMA prefetch (bit-exact). px27 non-OSPLIT V box ="
+      },
+      {
+        "line": 626,
+        "text": "        // tVgV(_, k_index)."
+      },
+      {
+        "line": 627,
+        "text": "#ifdef MXFP8_OSPLIT"
+      },
+      {
+        "line": 628,
+        "text": "        cute::prefetch(params.tma_load_v, tVgV(_, 0, k_index));"
+      },
+      {
+        "line": 629,
+        "text": "#else"
+      },
+      {
+        "line": 630,
+        "text": "        cute::prefetch(params.tma_load_v, tVgV(_, k_index));"
+      },
+      {
+        "line": 631,
+        "text": "#endif"
+      },
+      {
+        "line": 632,
+        "text": "#endif"
+      },
+      {
+        "line": 633,
+        "text": "      }"
+      },
+      {
+        "line": 634,
+        "text": "      ++pipeline_kv_producer_state;"
+      },
+      {
+        "line": 635,
+        "text": ""
+      },
+      {
+        "line": 636,
+        "text": "      // Vi (+ SFVi) \u2014 V-slot now carries real V-SF."
+      },
+      {
+        "line": 637,
+        "text": "#if !defined(MXFP8_DROP_KV_PIPE)"
+      },
+      {
+        "line": 638,
+        "text": "      pipeline_kv.producer_acquire(pipeline_kv_producer_state);"
+      },
+      {
+        "line": 639,
+        "text": "#endif"
+      },
+      {
+        "line": 640,
+        "text": "      // [\u7eed19an-perf] cluster fence removed: it only ordered the (deleted) manual expect-tx; arming now rides producer_acquire's arrive_and_expect_tx (stock has no fence here)."
+      },
+      {
+        "line": 641,
+        "text": "      if (lane_predicate) {"
+      },
+      {
+        "line": 642,
+        "text": "        auto tma_barrier = pipeline_kv.producer_get_barrier(pipeline_kv_producer_state);"
+      },
+      {
+        "line": 643,
+        "text": "#ifdef MXFP8_OSPLIT"
+      },
+      {
+        "line": 644,
+        "text": "        int v_slot = pipeline_kv_producer_state.index();"
+      },
+      {
+        "line": 645,
+        "text": "        copy(params.tma_load_v.with(*tma_barrier, mcast_b), tVgV(_, 0, k_index), tVsV(_, 2*v_slot    ));"
+      },
+      {
+        "line": 646,
+        "text": "        copy(params.tma_load_v.with(*tma_barrier, mcast_b), tVgV(_, 1, k_index), tVsV(_, 2*v_slot + 1));"
+      },
+      {
+        "line": 647,
+        "text": "        copy(params.tma_load_sfv.with(*tma_barrier, mcast_sfb), tVgSFV(_, k_index), tVsSFV(_, v_slot));  // [\u520012] one SF atom/stage"
+      },
+      {
+        "line": 648,
+        "text": "#else"
+      },
+      {
+        "line": 649,
+        "text": "#if !defined(MXFP8_DROP_KV_TMA)"
+      },
+      {
+        "line": 650,
+        "text": "        copy(params.tma_load_v.with(*tma_barrier, mcast_b), tVgV(_, k_index), tVsV(_, pipeline_kv_producer_state.index()));"
+      },
+      {
+        "line": 651,
+        "text": "#endif"
+      },
+      {
+        "line": 652,
+        "text": "#if !defined(MXFP8_DROP_SF_TMA) && !defined(MXFP8_DROP_KV_TMA)"
+      },
+      {
+        "line": 653,
+        "text": "        copy(params.tma_load_sfv.with(*tma_barrier, mcast_sfb), tVgSFV(_, k_index), tVsSFV(_, pipeline_kv_producer_state.index()));  // [PVMX 2a.1b]"
+      },
+      {
+        "line": 654,
+        "text": "#endif"
+      },
+      {
+        "line": 655,
+        "text": "#endif"
+      },
+      {
+        "line": 656,
+        "text": "      }"
+      },
+      {
+        "line": 657,
+        "text": "      ++pipeline_kv_producer_state;"
+      },
+      {
+        "line": 658,
+        "text": "      k_index += 1;"
+      },
+      {
+        "line": 659,
+        "text": "    }"
+      }
+    ]
+  },
+  "pipeline": {
+    "file": "/workspace/oyhj/Bench/Benchmark_b300_accuracy/cutlass/include/cutlass/pipeline/sm100_pipeline.hpp",
+    "sha256": "da9852dc2f490c83c9980d9ecf2263b026329bbcb0d71be0903244e001473ca7",
+    "lines": [
+      {
+        "line": 730,
+        "text": "  Impl impl_;"
+      },
+      {
+        "line": 731,
+        "text": "  Params params_;"
+      },
+      {
+        "line": 732,
+        "text": "  EmptyBarrier *empty_barrier_ptr_;"
+      },
+      {
+        "line": 733,
+        "text": "  FullBarrier *full_barrier_ptr_;"
+      },
+      {
+        "line": 734,
+        "text": "  uint16_t block_id_mask_ = 0;"
+      },
+      {
+        "line": 735,
+        "text": "  static constexpr bool is_2sm_mma = size(AtomThrShape_MNK{}) > 1;"
+      },
+      {
+        "line": 736,
+        "text": ""
+      },
+      {
+        "line": 737,
+        "text": "  // Consumer signalling Producer of completion"
+      },
+      {
+        "line": 738,
+        "text": "  // Ensures all blocks in the Same Row and Column get notifed."
+      },
+      {
+        "line": 739,
+        "text": "  CUTLASS_DEVICE"
+      },
+      {
+        "line": 740,
+        "text": "  void consumer_release(uint32_t stage, uint32_t skip) {"
+      },
+      {
+        "line": 741,
+        "text": "    detail::pipeline_check_is_consumer(params_.role);"
+      },
+      {
+        "line": 742,
+        "text": "    uint64_t* smem_ptr = reinterpret_cast<uint64_t*>(&empty_barrier_ptr_[stage]);"
+      },
+      {
+        "line": 743,
+        "text": "    if constexpr (is_2sm_mma) { // Mma cluster shape is 2x1"
+      },
+      {
+        "line": 744,
+        "text": "      if (!skip) {"
+      },
+      {
+        "line": 745,
+        "text": "        cutlass::arch::umma_arrive_multicast_2x1SM(smem_ptr, block_id_mask_);"
+      },
+      {
+        "line": 746,
+        "text": "      }"
+      },
+      {
+        "line": 747,
+        "text": "    }"
+      },
+      {
+        "line": 748,
+        "text": "    else {"
+      },
+      {
+        "line": 749,
+        "text": "      if (!skip) {"
+      },
+      {
+        "line": 750,
+        "text": "        if constexpr (cute::is_static_v<ClusterShape> and size(ClusterShape{}) == 1) {"
+      }
+    ]
+  },
+  "build_command": {
+    "command": [
+      "/usr/local/cuda-13.0/bin/nvcc",
+      "-std=c++17",
+      "-arch=sm_103a",
+      "--expt-relaxed-constexpr",
+      "-DFMHA_2CTA",
+      "-DMXFP8",
+      "-DMXFP8_2SM_CREL",
+      "-DMXFP8_2SM_EXITDB",
+      "-DMXFP8_2SM_N128SINGLE",
+      "-DMXFP8_2SM_VPREFETCH",
+      "-DMXFP8_AB_OUTPUT_DIGEST",
+      "-DMXFP8_AMAXFUSE",
+      "-DMXFP8_FA4_MUFU_BEGIN_PAIR=4",
+      "-DMXFP8_FA4_MUFU_END_PAIR=28",
+      "-DMXFP8_FA4_MUFU_PERIOD=4",
+      "-DMXFP8_FA4_MUFU_SLOT=0",
+      "-DMXFP8_FA4_MUFU_SPLIT",
+      "-DMXFP8_FULL",
+      "-DMXFP8_G_COMBO",
+      "-DMXFP8_KV_STAGES=12",
+      "-DMXFP8_M2_COMBO",
+      "-DMXFP8_N128",
+      "-DMXFP8_NVML_ENERGY",
+      "-DMXFP8_OP6_STATIC_2SM",
+      "-DMXFP8_PSF_VEC16",
+      "-DMXFP8_PSTATIC",
+      "-DMXFP8_PSTATIC_EXP=0",
+      "-DMXFP8_R15_ORVLOG",
+      "-DMXFP8_REGSM_SOFTMAX=184",
+      "-DMXFP8_WS_REGSM",
+      "-I/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/b200_blackwell_fmha_mxfp8",
+      "-I/workspace/oyhj/Bench/Benchmark_b300_ldred_model/cutlass/include",
+      "-I/tmp/b300_fa_ldred_model_build/cutlass_build/include",
+      "-I/workspace/oyhj/Bench/Benchmark_b300_ldred_model/cutlass/tools/util/include",
+      "-isystem",
+      "/usr/local/cuda/include",
+      "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/memory_layout_dump.cu",
+      "-o",
+      "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/memory_layout_dump"
+    ],
+    "source_sha256": "de4e9dab54443c819a0262646f722022c0d36ba8f2b40c257e2cdffae6c3ff62",
+    "host_only_no_cuda_api": true
+  },
+  "source_revision": "839b1223c4338885458695e480a1effc6cbd9230",
+  "inference": "Native unroll stage order is K0,V0,K1,V1,K2,V2,K3,V3. Controller waits V(k) before PV(k-1); after PV it commits O then releases V(k-1),K(k). 12 slots are six K/V pairs."
+}

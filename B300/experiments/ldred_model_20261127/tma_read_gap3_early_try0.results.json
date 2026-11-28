@@ -1,0 +1,182 @@
+[
+  {
+    "sweep": 0,
+    "bytes": 256,
+    "multicast": 0,
+    "smoke": 0,
+    "rank": 0,
+    "samples": 1180,
+    "min": 5,
+    "median": 5,
+    "p90": 5,
+    "max": 5,
+    "counts": {
+      "5": 1180
+    }
+  },
+  {
+    "sweep": 0,
+    "bytes": 256,
+    "multicast": 0,
+    "smoke": 0,
+    "rank": 1,
+    "samples": 1180,
+    "min": 5,
+    "median": 5,
+    "p90": 5,
+    "max": 5,
+    "counts": {
+      "5": 1180
+    }
+  },
+  {
+    "sweep": 0,
+    "bytes": 8192,
+    "multicast": 0,
+    "smoke": 0,
+    "rank": 0,
+    "samples": 1180,
+    "min": 5,
+    "median": 5,
+    "p90": 5,
+    "max": 5,
+    "counts": {
+      "5": 1180
+    }
+  },
+  {
+    "sweep": 0,
+    "bytes": 8192,
+    "multicast": 0,
+    "smoke": 0,
+    "rank": 1,
+    "samples": 1180,
+    "min": 5,
+    "median": 5,
+    "p90": 5,
+    "max": 5,
+    "counts": {
+      "5": 1180
+    }
+  },
+  {
+    "sweep": 0,
+    "bytes": 256,
+    "multicast": 1,
+    "smoke": 0,
+    "rank": 0,
+    "samples": 1180,
+    "min": 5,
+    "median": 5,
+    "p90": 5,
+    "max": 5,
+    "counts": {
+      "5": 1180
+    }
+  },
+  {
+    "sweep": 0,
+    "bytes": 256,
+    "multicast": 1,
+    "smoke": 0,
+    "rank": 1,
+    "samples": 1180,
+    "min": 5,
+    "median": 5,
+    "p90": 5,
+    "max": 5,
+    "counts": {
+      "5": 1180
+    }
+  },
+  {
+    "sweep": 1,
+    "bytes": 256,
+    "multicast": 1,
+    "smoke": 0,
+    "rank": 0,
+    "samples": 1180,
+    "min": 5,
+    "median": 5,
+    "p90": 5,
+    "max": 5,
+    "counts": {
+      "5": 1180
+    }
+  },
+  {
+    "sweep": 1,
+    "bytes": 256,
+    "multicast": 1,
+    "smoke": 0,
+    "rank": 1,
+    "samples": 1180,
+    "min": 5,
+    "median": 5,
+    "p90": 5,
+    "max": 5,
+    "counts": {
+      "5": 1180
+    }
+  },
+  {
+    "sweep": 1,
+    "bytes": 8192,
+    "multicast": 0,
+    "smoke": 0,
+    "rank": 0,
+    "samples": 1180,
+    "min": 5,
+    "median": 5,
+    "p90": 5,
+    "max": 5,
+    "counts": {
+      "5": 1180
+    }
+  },
+  {
+    "sweep": 1,
+    "bytes": 8192,
+    "multicast": 0,
+    "smoke": 0,
+    "rank": 1,
+    "samples": 1180,
+    "min": 5,
+    "median": 5,
+    "p90": 5,
+    "max": 5,
+    "counts": {
+      "5": 1180
+    }
+  },
+  {
+    "sweep": 1,
+    "bytes": 256,
+    "multicast": 0,
+    "smoke": 0,
+    "rank": 0,
+    "samples": 1180,
+    "min": 5,
+    "median": 5,
+    "p90": 5,
+    "max": 5,
+    "counts": {
+      "5": 1180
+    }
+  },
+  {
+    "sweep": 1,
+    "bytes": 256,
+    "multicast": 0,
+    "smoke": 0,
+    "rank": 1,
+    "samples": 1180,
+    "min": 5,
+    "median": 5,
+    "p90": 5,
+    "max": 5,
+    "counts": {
+      "5": 1180
+    }
+  }
+]

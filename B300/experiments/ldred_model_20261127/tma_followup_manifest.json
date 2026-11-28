@@ -1,0 +1,307 @@
+{
+  "status": "All full TMA launches/goldens and CPU model checks PASS; overall bottleneck unproved",
+  "files": [
+    {
+      "name": "CONTINUATION.md",
+      "bytes": 66710,
+      "sha256": "df6f0cbcd4ae1db5e63627f859681982f59c18d9cbba82b02f18351d9d5ea71e"
+    },
+    {
+      "name": "THEORETICAL_CEILING.md",
+      "bytes": 12815,
+      "sha256": "2080ca0e7b03025c5337ffa8c2b8754d349907344d3120ad62605020dc38785e"
+    },
+    {
+      "name": "TMA_READ_AND_SLOT_FEEDBACK.md",
+      "bytes": 6840,
+      "sha256": "fff2bb469e40bc49d30467beb1ed7e80f7188f8de5941a174a6c1f3b99f6d427"
+    },
+    {
+      "name": "analyze_tma_read.py",
+      "bytes": 2953,
+      "sha256": "dee0dd93f93b5874662d5473d31cfdab4e61c503eb601f7edd96a0ec606cab89"
+    },
+    {
+      "name": "ceiling_comparison.json",
+      "bytes": 5230,
+      "sha256": "2dd53c0c38a5930f0521cddf53afa042da10f852db23cf755c52ab1599a9a369"
+    },
+    {
+      "name": "ceiling_comparison.py",
+      "bytes": 5265,
+      "sha256": "8f8ff201eb6e03d9a492d6879e54d165ad94613951b97d3391428dc81026fea2"
+    },
+    {
+      "name": "check_loader_slot_feedback.py",
+      "bytes": 2309,
+      "sha256": "ce03d8e48325931dc8513eb78ced23436716a3b6cd8c31ae6264cec7786d1ede"
+    },
+    {
+      "name": "loader_cycle_bound.json",
+      "bytes": 165116,
+      "sha256": "576cf572837731821ccf37fb2ab54fa58f9031733133a28df9309adbf21685ea"
+    },
+    {
+      "name": "loader_cycle_bound.py",
+      "bytes": 3101,
+      "sha256": "0d9f29234ec07c3a127bc6967a078422b01ad01f9cec632551fa934c52a9e2a2"
+    },
+    {
+      "name": "loader_slot_feedback.json",
+      "bytes": 372336,
+      "sha256": "4e2e3af6f5e2a1467b08af4c614c13e9dc1aed2d581fb589dc63500dc6c0fcf8"
+    },
+    {
+      "name": "loader_slot_feedback.py",
+      "bytes": 7169,
+      "sha256": "260edc1107008d8100c42408193aa26c93952c95ab6401a51b06f56183c93022"
+    },
+    {
+      "name": "loader_slot_source_audit.json",
+      "bytes": 15807,
+      "sha256": "8063f91f56e82e359cdeae800955d6f167aa522fcbed97340122987aafeb81f3"
+    },
+    {
+      "name": "prepare_tma_read_boundary.py",
+      "bytes": 4666,
+      "sha256": "4a85e8160149d95aa2b75e69453ea489cf3134d90c245092e1ac5340615fb39c"
+    },
+    {
+      "name": "prepare_tma_read_gaps.py",
+      "bytes": 2610,
+      "sha256": "b20a986dfaf5946a88ce2b0e30a5c1733aad83745e7fe98bee1b41220f0599d7"
+    },
+    {
+      "name": "run_tma_read_boundary.py",
+      "bytes": 1105,
+      "sha256": "531e71cb079a97ed2056746bee28f6812d660a565c23becd57994ccdb0aef2c6"
+    },
+    {
+      "name": "run_tma_read_gaps.py",
+      "bytes": 1010,
+      "sha256": "a483a137d83af9500b79e5c60336a4b3ba2d6e685171cd95b3c3a724cda0e0ed"
+    },
+    {
+      "name": "tma_owned_files.json",
+      "bytes": 1994,
+      "sha256": "90ad65e4c5545cc553b6d0b08d7b7bb3692f4cb1380ece73bbca4f13d873a775"
+    },
+    {
+      "name": "tma_read_boundary_audit.json",
+      "bytes": 2453,
+      "sha256": "bb656492e0f99e8cd6d293dd46de108d3840416f5d29bbe3b390ce04d3723644"
+    },
+    {
+      "name": "tma_read_build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "tma_read_build_command.json",
+      "bytes": 452,
+      "sha256": "8d3114adfe78bb14bedb7cb23060c0f1952c759b1580b1f28dcef5b3ffa38710"
+    },
+    {
+      "name": "tma_read_early.sass",
+      "bytes": 311254,
+      "sha256": "c7e08d456903f74998a570dd5fe7c1e9e230cba85cc470864ca7bc9351d93b95"
+    },
+    {
+      "name": "tma_read_early_smoke_try0.log",
+      "bytes": 1059,
+      "sha256": "d1f73b4e78cde410015eae24137143178135bab5a3283fa03513244e2ac4b702"
+    },
+    {
+      "name": "tma_read_early_smoke_try0.results.json",
+      "bytes": 1272,
+      "sha256": "df4955b5998c6b5316cefa817a5f73bce3d56f540e7c245a225aba4728d53277"
+    },
+    {
+      "name": "tma_read_early_smoke_try0.telemetry.jsonl",
+      "bytes": 293,
+      "sha256": "f2882e95e1f6bbe886628057cc4d0b42d89a2a59e910925df9a62073f4a3ea48"
+    },
+    {
+      "name": "tma_read_early_try0.log",
+      "bytes": 2050,
+      "sha256": "72a572bc0e8e3a89271f48a75e7ba669a3caffb1de84bea054c2249b78d9e972"
+    },
+    {
+      "name": "tma_read_early_try0.results.json",
+      "bytes": 2551,
+      "sha256": "2eb3763584057ec9c884c4ec9f4214410fce0288f09889978827fd188f30e02f"
+    },
+    {
+      "name": "tma_read_early_try0.telemetry.jsonl",
+      "bytes": 385,
+      "sha256": "ed0adc5517450492a4efdcdd30b9b1a7e2140f8c37da9604b3ea16c8822d29d7"
+    },
+    {
+      "name": "tma_read_gap3_early.sass",
+      "bytes": 311254,
+      "sha256": "3dfbd2f90f50c78271c399e34417f8ab3caadcf12a0df5a14727d6bac0117e0c"
+    },
+    {
+      "name": "tma_read_gap3_early_try0.log",
+      "bytes": 2055,
+      "sha256": "f9014bfadf2cf132748438298c9fe7357cf5f73afc404fa5db5fe595894c0768"
+    },
+    {
+      "name": "tma_read_gap3_early_try0.results.json",
+      "bytes": 2551,
+      "sha256": "3ae6d248401c82ee9c564d0772eec58a88dbe559ef91e3fc5f8ba8f3ed3bfec0"
+    },
+    {
+      "name": "tma_read_gap3_early_try0.telemetry.jsonl",
+      "bytes": 316,
+      "sha256": "7187065d042285a800d0aed66f21f7c5cd25fd0c4e3f592170aee2b05384846a"
+    },
+    {
+      "name": "tma_read_gap3_wait.sass",
+      "bytes": 311254,
+      "sha256": "0bda916c401f4a0570ec3eb5da4d61b09cedd7d25e35437b51a662ec80fd0d94"
+    },
+    {
+      "name": "tma_read_gap3_wait_try0.log",
+      "bytes": 2130,
+      "sha256": "551ca53958c25ce7198f0b9484dedf21261cc804396fc1c66dbdf3ee5169057e"
+    },
+    {
+      "name": "tma_read_gap3_wait_try0.results.json",
+      "bytes": 2643,
+      "sha256": "b2b0c2e2fded0cb2e7ab42ebe638c6d5315c00d0ce7ce08a55c681ec4cc028e8"
+    },
+    {
+      "name": "tma_read_gap3_wait_try0.telemetry.jsonl",
+      "bytes": 316,
+      "sha256": "d947640fd39d734cdccae017febc2196ff0941a5e19494d9597704c40d965cdb"
+    },
+    {
+      "name": "tma_read_gap7_early.sass",
+      "bytes": 311254,
+      "sha256": "e28ebcdb8cc54a5d0571e922931742d17e5ddf1e4e668680ff404a2158965162"
+    },
+    {
+      "name": "tma_read_gap7_early_try0.log",
+      "bytes": 2055,
+      "sha256": "d8c8a199f058d81f84495d939f2a3e9f3b3526a611a8832a0b6a47f6fe8b1d3c"
+    },
+    {
+      "name": "tma_read_gap7_early_try0.results.json",
+      "bytes": 2551,
+      "sha256": "3c2cf62b0c10f2a0d8cc5eba1122f625bf9ba4be0fd35ea8cee5c5720605b8ed"
+    },
+    {
+      "name": "tma_read_gap7_early_try0.telemetry.jsonl",
+      "bytes": 313,
+      "sha256": "a5a7cc142abc590ff86b6c5e8adcd520f3d6611180124fbabfad90eb4bd7019b"
+    },
+    {
+      "name": "tma_read_gap7_wait.sass",
+      "bytes": 311254,
+      "sha256": "fd2dd9e0077791ba291de3c5e113c1fecaa9f74fd4dcd7608646be1fb3951110"
+    },
+    {
+      "name": "tma_read_gap7_wait_try0.log",
+      "bytes": 2194,
+      "sha256": "084ef08a90f26d0a809ae1dfc7dae1dbaeb5688f0532d61d42e06dc7bbb3ae32"
+    },
+    {
+      "name": "tma_read_gap7_wait_try0.results.json",
+      "bytes": 2771,
+      "sha256": "66b0b6a7eb5b3b3a84e62aaf035a73c088e0a1f4ed896770965876e37e47a865"
+    },
+    {
+      "name": "tma_read_gap7_wait_try0.telemetry.jsonl",
+      "bytes": 316,
+      "sha256": "3e7ff507f5002dcbd16fb67a3c2b0039384258149c49cf21a98b71820ff17818"
+    },
+    {
+      "name": "tma_read_gaps_audit.json",
+      "bytes": 863,
+      "sha256": "ea0cbf0e9b0e0639f3fea9fb2d25e9e0ad10fea3e8e58fb8fadc70f74eff58c1"
+    },
+    {
+      "name": "tma_read_probe.cu",
+      "bytes": 6502,
+      "sha256": "7b82e00faba872a6824579e10fd6015b0a70b5f16f2e2b7792a136342d91775e"
+    },
+    {
+      "name": "tma_read_probe.sass",
+      "bytes": 311254,
+      "sha256": "219ae1a60e458a01bace28d516846be14d26e0a66f10e1f00eab4a8dd419f7a7"
+    },
+    {
+      "name": "tma_read_raw_manifest.json",
+      "bytes": 8751,
+      "sha256": "8c19be99dd9283fb8e6ab36a5f885c206f65af65e7b9043d7570e3fc6824a062"
+    },
+    {
+      "name": "tma_read_result_model.json",
+      "bytes": 24475,
+      "sha256": "08a554fa35026d37d943b0647460c1d6858e1f3d2571dac1785c75b648fc1e8a"
+    },
+    {
+      "name": "tma_read_smoke_audit.json",
+      "bytes": 256,
+      "sha256": "ce6e9ff54044e3fa56eaade4186f0f6f4055156ec3ec6efe21470ae3dfc948df"
+    },
+    {
+      "name": "tma_read_smoke_try0.log",
+      "bytes": 1158,
+      "sha256": "a567e07cc07baecc4285f00d57d953ba323d9a88de9992fd278efcd7f87b0b5c"
+    },
+    {
+      "name": "tma_read_smoke_try0.results.json",
+      "bytes": 1451,
+      "sha256": "04ec0a55be2826b31fe65b1e807d0bea45f0a691b9f5dfae547e5f58369effbf"
+    },
+    {
+      "name": "tma_read_smoke_try0.telemetry.jsonl",
+      "bytes": 294,
+      "sha256": "04f4ef3b0783300e0832c6f6b5991dbbf5691e04bde9c2a3f0c53bea319ab8a9"
+    },
+    {
+      "name": "tma_read_wait.sass",
+      "bytes": 311254,
+      "sha256": "53eb5a58a233e825bb692b29cde2c504ecee797de9273f24d811b5a52ecb553d"
+    },
+    {
+      "name": "tma_read_wait_smoke_try0.log",
+      "bytes": 1101,
+      "sha256": "6a3a295f7721bc2bf6b3f0875efb17ad040fdc4675b68ca30eb8345c517073be"
+    },
+    {
+      "name": "tma_read_wait_smoke_try0.results.json",
+      "bytes": 1331,
+      "sha256": "2bedda28cf886ec40755c8269dfba78b8f44b5c735fa129805a33ed3fdec29f0"
+    },
+    {
+      "name": "tma_read_wait_smoke_try0.telemetry.jsonl",
+      "bytes": 295,
+      "sha256": "0c161869967b182bf33688c908190e2ccb6586f74ecb05ef3aa744a671f2dec2"
+    },
+    {
+      "name": "tma_read_wait_try0.log",
+      "bytes": 2125,
+      "sha256": "8c9d7f97759ba68c7bae588242d822c43fa085a501542311bea1485548e7c605"
+    },
+    {
+      "name": "tma_read_wait_try0.results.json",
+      "bytes": 2643,
+      "sha256": "f33329e424d5aa6834b3a59147f7ce6687844993209f8af2d14585773576ca28"
+    },
+    {
+      "name": "tma_read_wait_try0.telemetry.jsonl",
+      "bytes": 318,
+      "sha256": "9327b1a784cb8c72ba4f92cb201b1955c0c32e3af1d53040f2d03246aa902770"
+    },
+    {
+      "name": "tma_text_normalization.json",
+      "bytes": 14521,
+      "sha256": "a9796557cc3cd8218ef6a7b5dbaf866eccb8223e4d87a2a0c8301241f620d80b"
+    }
+  ],
+  "raw_archive_sha256": "d6c2d97c2dca19bd6d15f45d46fa54b053860e160975273d0bfcefeecf2728e1",
+  "prior_commit": "839b1223c4338885458695e480a1effc6cbd9230"
+}

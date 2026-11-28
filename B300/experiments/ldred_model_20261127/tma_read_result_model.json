@@ -1,0 +1,1341 @@
+{
+  "status": "PASS conditional minimum read-tag boundary; NOT TMA data-completion latency",
+  "plain_operand_read_cycles": 13,
+  "multicast_operand_read_cycles": 14,
+  "full_fa_timing_used": false,
+  "independent_result_rows": 72,
+  "samples": 84960,
+  "validated_full_launches": 720,
+  "warms_per_case": 10,
+  "measured_launches_per_case": 10,
+  "paired_arms_differ_only_in_end_clock_wait_bit": true,
+  "start_gap_holdouts": [
+    3,
+    7
+  ],
+  "no_ptx_fallback": true,
+  "runtime_copy_hashes_match": true,
+  "foreign_gpu_processes": [],
+  "scope": "Isolated elected lane, 2CTA/512 threads, 179632 bytes shared, plain 256/8192 B or multicast 256 B 4D UINT8 unswizzled boxes",
+  "limitations": [
+    "Minimum conditional boundary, not average queueing or contention delay",
+    "Clock spans include the selected start stall; subtracting it leaves the reported floor",
+    "Every launch validates all data bytes and barrier parity AFTER a separate completion wait",
+    "Completion wait is OUTSIDE the measured interval; no TMA data-ready latency obtained",
+    "Native FA descriptor layout, scale-factor box and outstanding requests differ",
+    "Only executable/native binary identity audited, not GPU-memory SASS or dynamic instruction counts",
+    "No NCU software instrumentation used"
+  ],
+  "rows": [
+    {
+      "stem": "tma_read_early",
+      "gap": 1,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 3,
+      "median": 3,
+      "p90": 3,
+      "max": 3,
+      "counts": {
+        "3": 1180
+      }
+    },
+    {
+      "stem": "tma_read_early",
+      "gap": 1,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 3,
+      "median": 3,
+      "p90": 3,
+      "max": 3,
+      "counts": {
+        "3": 1180
+      }
+    },
+    {
+      "stem": "tma_read_early",
+      "gap": 1,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 3,
+      "median": 3,
+      "p90": 3,
+      "max": 3,
+      "counts": {
+        "3": 1180
+      }
+    },
+    {
+      "stem": "tma_read_early",
+      "gap": 1,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 3,
+      "median": 3,
+      "p90": 3,
+      "max": 3,
+      "counts": {
+        "3": 1180
+      }
+    },
+    {
+      "stem": "tma_read_early",
+      "gap": 1,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 3,
+      "median": 3,
+      "p90": 3,
+      "max": 3,
+      "counts": {
+        "3": 1180
+      }
+    },
+    {
+      "stem": "tma_read_early",
+      "gap": 1,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 3,
+      "median": 3,
+      "p90": 3,
+      "max": 3,
+      "counts": {
+        "3": 1180
+      }
+    },
+    {
+      "stem": "tma_read_early",
+      "gap": 1,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 3,
+      "median": 3,
+      "p90": 3,
+      "max": 3,
+      "counts": {
+        "3": 1180
+      }
+    },
+    {
+      "stem": "tma_read_early",
+      "gap": 1,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 3,
+      "median": 3,
+      "p90": 3,
+      "max": 3,
+      "counts": {
+        "3": 1180
+      }
+    },
+    {
+      "stem": "tma_read_early",
+      "gap": 1,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 3,
+      "median": 3,
+      "p90": 3,
+      "max": 3,
+      "counts": {
+        "3": 1180
+      }
+    },
+    {
+      "stem": "tma_read_early",
+      "gap": 1,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 3,
+      "median": 3,
+      "p90": 3,
+      "max": 3,
+      "counts": {
+        "3": 1180
+      }
+    },
+    {
+      "stem": "tma_read_early",
+      "gap": 1,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 3,
+      "median": 3,
+      "p90": 3,
+      "max": 3,
+      "counts": {
+        "3": 1180
+      }
+    },
+    {
+      "stem": "tma_read_early",
+      "gap": 1,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 3,
+      "median": 3,
+      "p90": 3,
+      "max": 3,
+      "counts": {
+        "3": 1180
+      }
+    },
+    {
+      "stem": "tma_read_wait",
+      "gap": 1,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 14,
+      "median": 14,
+      "p90": 15,
+      "max": 15,
+      "counts": {
+        "14": 755,
+        "15": 425
+      }
+    },
+    {
+      "stem": "tma_read_wait",
+      "gap": 1,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 14,
+      "median": 14,
+      "p90": 14,
+      "max": 14,
+      "counts": {
+        "14": 1180
+      }
+    },
+    {
+      "stem": "tma_read_wait",
+      "gap": 1,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 14,
+      "median": 14,
+      "p90": 14,
+      "max": 14,
+      "counts": {
+        "14": 1180
+      }
+    },
+    {
+      "stem": "tma_read_wait",
+      "gap": 1,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 14,
+      "median": 14,
+      "p90": 14,
+      "max": 14,
+      "counts": {
+        "14": 1180
+      }
+    },
+    {
+      "stem": "tma_read_wait",
+      "gap": 1,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 15,
+      "median": 15,
+      "p90": 15,
+      "max": 15,
+      "counts": {
+        "15": 1180
+      }
+    },
+    {
+      "stem": "tma_read_wait",
+      "gap": 1,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 15,
+      "median": 15,
+      "p90": 15,
+      "max": 15,
+      "counts": {
+        "15": 1180
+      }
+    },
+    {
+      "stem": "tma_read_wait",
+      "gap": 1,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 15,
+      "median": 15,
+      "p90": 15,
+      "max": 15,
+      "counts": {
+        "15": 1180
+      }
+    },
+    {
+      "stem": "tma_read_wait",
+      "gap": 1,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 15,
+      "median": 15,
+      "p90": 15,
+      "max": 15,
+      "counts": {
+        "15": 1180
+      }
+    },
+    {
+      "stem": "tma_read_wait",
+      "gap": 1,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 14,
+      "median": 14,
+      "p90": 14,
+      "max": 14,
+      "counts": {
+        "14": 1180
+      }
+    },
+    {
+      "stem": "tma_read_wait",
+      "gap": 1,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 14,
+      "median": 14,
+      "p90": 14,
+      "max": 14,
+      "counts": {
+        "14": 1180
+      }
+    },
+    {
+      "stem": "tma_read_wait",
+      "gap": 1,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 14,
+      "median": 14,
+      "p90": 15,
+      "max": 15,
+      "counts": {
+        "14": 756,
+        "15": 424
+      }
+    },
+    {
+      "stem": "tma_read_wait",
+      "gap": 1,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 14,
+      "median": 14,
+      "p90": 14,
+      "max": 14,
+      "counts": {
+        "14": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_early",
+      "gap": 3,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 5,
+      "median": 5,
+      "p90": 5,
+      "max": 5,
+      "counts": {
+        "5": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_early",
+      "gap": 3,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 5,
+      "median": 5,
+      "p90": 5,
+      "max": 5,
+      "counts": {
+        "5": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_early",
+      "gap": 3,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 5,
+      "median": 5,
+      "p90": 5,
+      "max": 5,
+      "counts": {
+        "5": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_early",
+      "gap": 3,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 5,
+      "median": 5,
+      "p90": 5,
+      "max": 5,
+      "counts": {
+        "5": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_early",
+      "gap": 3,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 5,
+      "median": 5,
+      "p90": 5,
+      "max": 5,
+      "counts": {
+        "5": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_early",
+      "gap": 3,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 5,
+      "median": 5,
+      "p90": 5,
+      "max": 5,
+      "counts": {
+        "5": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_early",
+      "gap": 3,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 5,
+      "median": 5,
+      "p90": 5,
+      "max": 5,
+      "counts": {
+        "5": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_early",
+      "gap": 3,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 5,
+      "median": 5,
+      "p90": 5,
+      "max": 5,
+      "counts": {
+        "5": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_early",
+      "gap": 3,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 5,
+      "median": 5,
+      "p90": 5,
+      "max": 5,
+      "counts": {
+        "5": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_early",
+      "gap": 3,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 5,
+      "median": 5,
+      "p90": 5,
+      "max": 5,
+      "counts": {
+        "5": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_early",
+      "gap": 3,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 5,
+      "median": 5,
+      "p90": 5,
+      "max": 5,
+      "counts": {
+        "5": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_early",
+      "gap": 3,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 5,
+      "median": 5,
+      "p90": 5,
+      "max": 5,
+      "counts": {
+        "5": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_wait",
+      "gap": 3,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 16,
+      "median": 17,
+      "p90": 17,
+      "max": 17,
+      "counts": {
+        "16": 418,
+        "17": 762
+      }
+    },
+    {
+      "stem": "tma_read_gap3_wait",
+      "gap": 3,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 16,
+      "median": 16,
+      "p90": 16,
+      "max": 16,
+      "counts": {
+        "16": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_wait",
+      "gap": 3,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 16,
+      "median": 16,
+      "p90": 16,
+      "max": 16,
+      "counts": {
+        "16": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_wait",
+      "gap": 3,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 16,
+      "median": 16,
+      "p90": 16,
+      "max": 16,
+      "counts": {
+        "16": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_wait",
+      "gap": 3,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 17,
+      "median": 17,
+      "p90": 17,
+      "max": 17,
+      "counts": {
+        "17": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_wait",
+      "gap": 3,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 17,
+      "median": 17,
+      "p90": 17,
+      "max": 17,
+      "counts": {
+        "17": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_wait",
+      "gap": 3,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 17,
+      "median": 17,
+      "p90": 17,
+      "max": 17,
+      "counts": {
+        "17": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_wait",
+      "gap": 3,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 17,
+      "median": 17,
+      "p90": 17,
+      "max": 17,
+      "counts": {
+        "17": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_wait",
+      "gap": 3,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 16,
+      "median": 16,
+      "p90": 16,
+      "max": 16,
+      "counts": {
+        "16": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_wait",
+      "gap": 3,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 16,
+      "median": 16,
+      "p90": 16,
+      "max": 16,
+      "counts": {
+        "16": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap3_wait",
+      "gap": 3,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 16,
+      "median": 17,
+      "p90": 17,
+      "max": 17,
+      "counts": {
+        "16": 414,
+        "17": 766
+      }
+    },
+    {
+      "stem": "tma_read_gap3_wait",
+      "gap": 3,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 16,
+      "median": 16,
+      "p90": 16,
+      "max": 16,
+      "counts": {
+        "16": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_early",
+      "gap": 7,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 9,
+      "median": 9,
+      "p90": 9,
+      "max": 9,
+      "counts": {
+        "9": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_early",
+      "gap": 7,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 9,
+      "median": 9,
+      "p90": 9,
+      "max": 9,
+      "counts": {
+        "9": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_early",
+      "gap": 7,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 9,
+      "median": 9,
+      "p90": 9,
+      "max": 9,
+      "counts": {
+        "9": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_early",
+      "gap": 7,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 9,
+      "median": 9,
+      "p90": 9,
+      "max": 9,
+      "counts": {
+        "9": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_early",
+      "gap": 7,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 9,
+      "median": 9,
+      "p90": 9,
+      "max": 9,
+      "counts": {
+        "9": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_early",
+      "gap": 7,
+      "mode": "early",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 9,
+      "median": 9,
+      "p90": 9,
+      "max": 9,
+      "counts": {
+        "9": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_early",
+      "gap": 7,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 9,
+      "median": 9,
+      "p90": 9,
+      "max": 9,
+      "counts": {
+        "9": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_early",
+      "gap": 7,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 9,
+      "median": 9,
+      "p90": 9,
+      "max": 9,
+      "counts": {
+        "9": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_early",
+      "gap": 7,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 9,
+      "median": 9,
+      "p90": 9,
+      "max": 9,
+      "counts": {
+        "9": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_early",
+      "gap": 7,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 9,
+      "median": 9,
+      "p90": 9,
+      "max": 9,
+      "counts": {
+        "9": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_early",
+      "gap": 7,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 9,
+      "median": 9,
+      "p90": 9,
+      "max": 9,
+      "counts": {
+        "9": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_early",
+      "gap": 7,
+      "mode": "early",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 9,
+      "median": 9,
+      "p90": 9,
+      "max": 9,
+      "counts": {
+        "9": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_wait",
+      "gap": 7,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 20,
+      "median": 20,
+      "p90": 20,
+      "max": 20,
+      "counts": {
+        "20": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_wait",
+      "gap": 7,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 20,
+      "median": 20,
+      "p90": 20,
+      "max": 20,
+      "counts": {
+        "20": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_wait",
+      "gap": 7,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 20,
+      "median": 21,
+      "p90": 21,
+      "max": 22,
+      "counts": {
+        "20": 365,
+        "21": 811,
+        "22": 4
+      }
+    },
+    {
+      "stem": "tma_read_gap7_wait",
+      "gap": 7,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 20,
+      "median": 21,
+      "p90": 21,
+      "max": 21,
+      "counts": {
+        "20": 215,
+        "21": 965
+      }
+    },
+    {
+      "stem": "tma_read_gap7_wait",
+      "gap": 7,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 21,
+      "median": 21,
+      "p90": 21,
+      "max": 22,
+      "counts": {
+        "21": 1122,
+        "22": 58
+      }
+    },
+    {
+      "stem": "tma_read_gap7_wait",
+      "gap": 7,
+      "mode": "wait",
+      "sweep": 0,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 21,
+      "median": 21,
+      "p90": 21,
+      "max": 22,
+      "counts": {
+        "21": 1072,
+        "22": 108
+      }
+    },
+    {
+      "stem": "tma_read_gap7_wait",
+      "gap": 7,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 21,
+      "median": 21,
+      "p90": 21,
+      "max": 22,
+      "counts": {
+        "21": 1123,
+        "22": 57
+      }
+    },
+    {
+      "stem": "tma_read_gap7_wait",
+      "gap": 7,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 1,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 21,
+      "median": 21,
+      "p90": 21,
+      "max": 22,
+      "counts": {
+        "21": 1080,
+        "22": 100
+      }
+    },
+    {
+      "stem": "tma_read_gap7_wait",
+      "gap": 7,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 20,
+      "median": 21,
+      "p90": 21,
+      "max": 22,
+      "counts": {
+        "20": 373,
+        "21": 801,
+        "22": 6
+      }
+    },
+    {
+      "stem": "tma_read_gap7_wait",
+      "gap": 7,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 8192,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 20,
+      "median": 21,
+      "p90": 21,
+      "max": 21,
+      "counts": {
+        "20": 221,
+        "21": 959
+      }
+    },
+    {
+      "stem": "tma_read_gap7_wait",
+      "gap": 7,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 0,
+      "samples": 1180,
+      "min": 20,
+      "median": 20,
+      "p90": 20,
+      "max": 20,
+      "counts": {
+        "20": 1180
+      }
+    },
+    {
+      "stem": "tma_read_gap7_wait",
+      "gap": 7,
+      "mode": "wait",
+      "sweep": 1,
+      "bytes": 256,
+      "multicast": 0,
+      "smoke": 0,
+      "rank": 1,
+      "samples": 1180,
+      "min": 20,
+      "median": 20,
+      "p90": 20,
+      "max": 20,
+      "counts": {
+        "20": 1180
+      }
+    }
+  ]
+}

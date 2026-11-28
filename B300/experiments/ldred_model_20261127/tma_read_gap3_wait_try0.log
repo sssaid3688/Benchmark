@@ -1,0 +1,19 @@
+COMMAND ["/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_tma_read_gap3_wait"]
+CONFIG bytes=256 multicast=0 smoke=0 regs=28 static=264 dynamic=179368
+{"sweep":0,"bytes":256,"multicast":0,"smoke":0,"rank":0,"samples":1180,"min":16,"median":17,"p90":17,"max":17,"counts":{"16":418,"17":762}}
+{"sweep":0,"bytes":256,"multicast":0,"smoke":0,"rank":1,"samples":1180,"min":16,"median":16,"p90":16,"max":16,"counts":{"16":1180}}
+CONFIG bytes=8192 multicast=0 smoke=0 regs=28 static=8200 dynamic=171432
+{"sweep":0,"bytes":8192,"multicast":0,"smoke":0,"rank":0,"samples":1180,"min":16,"median":16,"p90":16,"max":16,"counts":{"16":1180}}
+{"sweep":0,"bytes":8192,"multicast":0,"smoke":0,"rank":1,"samples":1180,"min":16,"median":16,"p90":16,"max":16,"counts":{"16":1180}}
+CONFIG bytes=256 multicast=1 smoke=0 regs=28 static=520 dynamic=179112
+{"sweep":0,"bytes":256,"multicast":1,"smoke":0,"rank":0,"samples":1180,"min":17,"median":17,"p90":17,"max":17,"counts":{"17":1180}}
+{"sweep":0,"bytes":256,"multicast":1,"smoke":0,"rank":1,"samples":1180,"min":17,"median":17,"p90":17,"max":17,"counts":{"17":1180}}
+CONFIG bytes=256 multicast=1 smoke=0 regs=28 static=520 dynamic=179112
+{"sweep":1,"bytes":256,"multicast":1,"smoke":0,"rank":0,"samples":1180,"min":17,"median":17,"p90":17,"max":17,"counts":{"17":1180}}
+{"sweep":1,"bytes":256,"multicast":1,"smoke":0,"rank":1,"samples":1180,"min":17,"median":17,"p90":17,"max":17,"counts":{"17":1180}}
+CONFIG bytes=8192 multicast=0 smoke=0 regs=28 static=8200 dynamic=171432
+{"sweep":1,"bytes":8192,"multicast":0,"smoke":0,"rank":0,"samples":1180,"min":16,"median":16,"p90":16,"max":16,"counts":{"16":1180}}
+{"sweep":1,"bytes":8192,"multicast":0,"smoke":0,"rank":1,"samples":1180,"min":16,"median":16,"p90":16,"max":16,"counts":{"16":1180}}
+CONFIG bytes=256 multicast=0 smoke=0 regs=28 static=264 dynamic=179368
+{"sweep":1,"bytes":256,"multicast":0,"smoke":0,"rank":0,"samples":1180,"min":16,"median":17,"p90":17,"max":17,"counts":{"16":414,"17":766}}
+{"sweep":1,"bytes":256,"multicast":0,"smoke":0,"rank":1,"samples":1180,"min":16,"median":16,"p90":16,"max":16,"counts":{"16":1180}}

@@ -1,0 +1,104 @@
+[
+  {
+    "sweep": 0,
+    "bytes": 256,
+    "multicast": 0,
+    "smoke": 1,
+    "rank": 0,
+    "samples": 4,
+    "min": 52,
+    "median": 56,
+    "p90": 56,
+    "max": 56,
+    "counts": {
+      "52": 1,
+      "54": 1,
+      "56": 2
+    }
+  },
+  {
+    "sweep": 0,
+    "bytes": 256,
+    "multicast": 0,
+    "smoke": 1,
+    "rank": 1,
+    "samples": 4,
+    "min": 51,
+    "median": 53,
+    "p90": 58,
+    "max": 58,
+    "counts": {
+      "51": 2,
+      "53": 1,
+      "58": 1
+    }
+  },
+  {
+    "sweep": 0,
+    "bytes": 8192,
+    "multicast": 0,
+    "smoke": 1,
+    "rank": 0,
+    "samples": 4,
+    "min": 69,
+    "median": 70,
+    "p90": 71,
+    "max": 71,
+    "counts": {
+      "69": 1,
+      "70": 2,
+      "71": 1
+    }
+  },
+  {
+    "sweep": 0,
+    "bytes": 8192,
+    "multicast": 0,
+    "smoke": 1,
+    "rank": 1,
+    "samples": 4,
+    "min": 69,
+    "median": 70,
+    "p90": 71,
+    "max": 71,
+    "counts": {
+      "69": 2,
+      "70": 1,
+      "71": 1
+    }
+  },
+  {
+    "sweep": 0,
+    "bytes": 256,
+    "multicast": 1,
+    "smoke": 1,
+    "rank": 0,
+    "samples": 4,
+    "min": 21,
+    "median": 22,
+    "p90": 27,
+    "max": 27,
+    "counts": {
+      "21": 2,
+      "22": 1,
+      "27": 1
+    }
+  },
+  {
+    "sweep": 0,
+    "bytes": 256,
+    "multicast": 1,
+    "smoke": 1,
+    "rank": 1,
+    "samples": 4,
+    "min": 21,
+    "median": 22,
+    "p90": 24,
+    "max": 24,
+    "counts": {
+      "21": 2,
+      "22": 1,
+      "24": 1
+    }
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "status": "STATIC PASS; matched runtime golden checks still required",
+  "original_sha256": "7b6d1b3baf8086b48c1c7476914d15ec886bc0714a649a650c2b7ad390c72923",
+  "variants": {
+    "early": {
+      "sha256": "166ba5891a9ec796f450e7f63884dcd8f04f8a0ea144b5ffab2f4c1d13efbbd8",
+      "no_ptx_fallback": true
+    },
+    "wait": {
+      "sha256": "17bb4f9b489f96b0d2d87a639d1718cc831c60653f2e1a3acef6d32c677e6f68",
+      "no_ptx_fallback": true
+    }
+  },
+  "kernels": [
+    {
+      "name": "_Z14tma_read_probeILi256ELb1EEv14CUtensorMap_stPhPyPji",
+      "old_start": "0x760",
+      "start": "0x7f0",
+      "tma": "0x800",
+      "end": "0x820",
+      "read_tag": 0,
+      "original_start_clock_stall_preserved_at": "0x750",
+      "preceding_stall_before": 1,
+      "preceding_stall_after": 2,
+      "tma_opcode": "UTMALDG.4D.MULTICAST.2CTA [UR8], [UR14], UR7, desc[UR24]",
+      "start_to_tma_encoded_cycles": 1,
+      "tma_to_early_end_encoded_cycles": 2
+    },
+    {
+      "name": "_Z14tma_read_probeILi8192ELb0EEv14CUtensorMap_stPhPyPji",
+      "old_start": "0x670",
+      "start": "0x750",
+      "tma": "0x760",
+      "end": "0x780",
+      "read_tag": 0,
+      "original_start_clock_stall_preserved_at": "0x660",
+      "preceding_stall_before": 5,
+      "preceding_stall_after": 6,
+      "tma_opcode": "UTMALDG.4D.2CTA [UR8], [UR16], desc[UR24]",
+      "start_to_tma_encoded_cycles": 1,
+      "tma_to_early_end_encoded_cycles": 2
+    },
+    {
+      "name": "_Z14tma_read_probeILi256ELb0EEv14CUtensorMap_stPhPyPji",
+      "old_start": "0x720",
+      "start": "0x7d0",
+      "tma": "0x7e0",
+      "end": "0x800",
+      "read_tag": 0,
+      "original_start_clock_stall_preserved_at": "0x710",
+      "preceding_stall_before": 5,
+      "preceding_stall_after": 6,
+      "tma_opcode": "UTMALDG.4D.2CTA [UR8], [UR14], desc[UR24]",
+      "start_to_tma_encoded_cycles": 1,
+      "tma_to_early_end_encoded_cycles": 2
+    }
+  ],
+  "early_wait_byte_differences": 3,
+  "one_end_clock_wait_bit_per_kernel": true,
+  "all_operand_preparation_intervals_preserved_or_increased": true,
+  "limitations": [
+    "Probe copies unswizzled 4D boxes; native FA layout/traffic differs",
+    "Read-tag completion is operand capture, not completion of data transfer",
+    "Original protocol smoke validates transactions; every patched launch must still check all bytes and phase states",
+    "No NCU source instrumentation; binary-copy identity and no-PTX checks are used"
+  ]
+}
