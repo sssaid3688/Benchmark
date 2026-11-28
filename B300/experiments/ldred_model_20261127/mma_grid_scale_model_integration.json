@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "all_prior_model_and_comparison_values_unchanged": true,
+  "added_metadata_only": "full_device_TC_capacity_validation",
+  "old_json_sha256": "9d455fdd3643d35f70d0865342df1f0853089288096c8c9cbea41cb3c2f7755b",
+  "new_raw_json_sha256": "ecb8213bac562b5423f9fc7426bb8158dd266e0b4c3ebfa436b2cb92c233f7dc",
+  "retained_short_windows": 307200,
+  "retained_sustained_windows": 768000,
+  "accepted_launches": 722,
+  "rejected_long_accumulation_launches": 1
+}

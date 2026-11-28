@@ -4,7 +4,7 @@ This is the current conditional, loose bound, not a fitted full-FA prediction.
 The timing/throughput datasets are opened ONLY after the model is constructed.
 """
 from pathlib import Path
-import json
+import hashlib,json
 p=Path(__file__).resolve().parent
 issue=json.loads((p/'issue_resource_bound.json').read_text())
 recurrence=json.loads((p/'pipeline_cycle_named_branch.json').read_text())
@@ -26,6 +26,20 @@ closure_fixed=json.loads((p/'pipeline_closure_fixed_point_audit.json').read_text
 yield_rejection=json.loads((p/'one_cycle_only_yield_rejection.json').read_text())
 dispatch_duty=json.loads((p/'fp8_dispatch_duty_audit.json').read_text())
 yield_reuse=json.loads((p/'fp8_yield_reuse_audit.json').read_text())
+tc_grid=json.loads((p/'mma_grid_scale_summary.json').read_text())
+assert tc_grid['status']=='ALL OUTPUTS AND RECORDS PASS' and tc_grid['ordinary_launches']==642
+assert tc_grid['no_full_FA_timing_inputs'] and tc_grid['full_device_148_distinct_SM_checks']
+assert tc_grid['new_FA_parameters']==[]
+assert all(r['slope_within_frozen_one_percent'] for r in tc_grid['independent_slope_tests'])
+assert all(h['all_retained_windows_within_frozen_256_cycle_tolerance']
+           for r in tc_grid['independent_slope_tests'] for h in r['held_out'])
+tc_full=[r for r in tc_grid['independent_slope_tests'] if r['clusters']==74]
+assert len(tc_full)==2 and all(r['median_slope']==512 for r in tc_full)
+tc_sustained=json.loads((p/'mma_grid_sustained_summary.json').read_text())
+assert tc_sustained['ordinary_launches']==80 and tc_sustained['retained_windows']==768000
+assert tc_sustained['no_full_FA_timing_inputs'] and tc_sustained['new_FA_parameters']==[]
+assert tc_sustained['same_complete_device_code_as_short_probe'] and tc_sustained['all_148_SM_checks_passed']
+assert all(r['all_windows_within_frozen_tolerance'] for r in tc_sustained['configurations'])
 assert closure_fixed['selected_window_operator_fixed_point'] and not closure_fixed['full_FA_timing_used']
 assert closure_fixed['conditional_recurrence_cycles']==resource_windows['conditional_recurrence_cycles']
 assert not yield_rejection['full_FA_timing_used'] and yield_rejection['predicted_mixed_delta_cycles_per_loop']==0
@@ -68,6 +82,18 @@ model={
     'scope':'native A ResidualMask steady unmasked body, D=128, equal heads, 2-SM',
     'flops_per_sm_tile':flops_per_sm_tile,
     'tensor_resource_cycles':tensor_cycles,
+    'full_device_TC_capacity_validation':{
+        'same_binary_resident_cluster_counts':[1,8,37,74],
+        'ordinary_launches':642,'full_configurations':32,
+        'full_device_median_slopes_cycles_per_pair':[r['median_slope'] for r in tc_full],
+        'full_device_heldout_max_window_error_cycles':max(h['max_absolute_error'] for r in tc_full for h in r['held_out']),
+        'raw_summary_sha256':hashlib.sha256((p/'mma_grid_scale_summary.json').read_bytes()).hexdigest(),
+        'sustained_launches':80,'sustained_retained_windows':768000,
+        'sustained_max_window_error_cycles':max(r['max_absolute_error'] for r in tc_sustained['configurations']),
+        'sustained_process_max_power_w':tc_sustained['telemetry']['power_w_range'][1],
+        'sustained_raw_summary_sha256':hashlib.sha256((p/'mma_grid_sustained_summary.json').read_bytes()).hexdigest(),
+        'power_cap_and_base_clock_regimes_validated':False,
+        'note':'Independent cooperative-grid probe supports 512-cycle service at 148-SM residency; no softmax/TMA/native mixed-resource contention and no new per-KV intercept added'},
     'FP8_conversion_ALU_peak_warp_instructions_per_SMSP_cycle':0.5,
     'FP8_conversion_capacity_cycles_per_warp_instruction':2,
     'FP8_C_source_contention_note':'Same-value C-source rotations and FMA duty controls confirm stronger contention for distinct C; effect disappears with FMA replaced by schedule-preserving NOPs. No universal reservation or fixed conversion delay accepted',

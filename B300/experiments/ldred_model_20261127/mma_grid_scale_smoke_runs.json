@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "mode": "smoke",
+  "executable_sha256": "b1d47a319bdc0a2c643ee6745c4115d7dc709ec5c55b93357b091b7d66bc7270",
+  "configs": [
+    {
+      "sweep": 0,
+      "clusters": 1,
+      "tiles": 64,
+      "rounds": 2,
+      "warmups": 0,
+      "samples": 1,
+      "unique_sms_per_launch": 2,
+      "stem": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_grid_scale_smoke_outputs/s0_c1_n64",
+      "pass": true,
+      "digests": [
+        11963153725673055013
+      ],
+      "trace_digests": [
+        7938717863355352352
+      ]
+    },
+    {
+      "sweep": 0,
+      "clusters": 74,
+      "tiles": 64,
+      "rounds": 2,
+      "warmups": 0,
+      "samples": 1,
+      "unique_sms_per_launch": 148,
+      "stem": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_grid_scale_smoke_outputs/s0_c74_n64",
+      "pass": true,
+      "digests": [
+        10446406821590737701
+      ],
+      "trace_digests": [
+        1933684643650580402
+      ]
+    }
+  ],
+  "log_sha256": "25d68f98b5494f5df124d90e95d6aa2e32bacfa037a6cee5c43d2f77609dbcce",
+  "source_sha256": "4813c1a007d03c6a1d495744d8118a7a3aa497bfe7c9c26e128900a821297e92",
+  "no_PTX_JIT": true
+}

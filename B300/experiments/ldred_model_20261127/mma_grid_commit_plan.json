@@ -1,0 +1,80 @@
+{
+  "parent": "ed99c85d1821aa2b965f3ef017209e79348b172a",
+  "files": {
+    "mma_grid_scale.cu": "4813c1a007d03c6a1d495744d8118a7a3aa497bfe7c9c26e128900a821297e92",
+    "prepare_mma_grid_scale.py": "a4a99b1e363121815b51617cc07a95ff8fae6892fb7787c3257d50bcbb7f9f0d",
+    "run_mma_grid_scale.py": "3e35ba441b9e2c5b2ed8c18faf64805ac793f265a671e5b0dab94d775b198d0c",
+    "audit_mma_grid_scale.py": "7e2b2547988ef11e3d295e9bf8c75f6eea5579fd97e54e18f9040982f2207652",
+    "archive_mma_grid_scale.py": "dd8f14543004beaceb24d21af9197b2f42d55318d2abb0fae81f3284b167deae",
+    "verify_mma_grid_scale_archive.py": "659b2828bfc0cd33ea5f1c7f6961c63e752bf3dbaac7a13ceeaaee88a9930685",
+    "mma_grid_scale.sass": "2e923f4b388d85937ac8b861c536f35beb63ca69c10c99332599af43625e5f36",
+    "mma_grid_scale.audit.ptx": "7ad13e189ccc5cae5b9156b10d0357c1508d959b948a5b3ad9e50258f90da908",
+    "mma_grid_scale_plan.json": "955c0477371ddc392dfac52eae3f78cd46f0b3094fe2afd040088495c82f0dda",
+    "mma_grid_scale_static_audit.json": "aac5f72a1a20b071a564c3ccbbb120023a149c2f9038a1b253c8c893d30333fd",
+    "mma_grid_scale_resources.txt": "b1b420f3aff3a3125ac73865b6107dfcade9c607552bb1096845a022cdc95b68",
+    "mma_grid_scale_smoke_runs.json": "5cbdf1526996735ca4a5d3e5cd5b0536636bb43042d6b6bbb87b4443ba3c6219",
+    "mma_grid_scale_full_runs.json": "4de9ef12bc91c0ffa808b3c74472b0a213d48b5baf3d4a22d263c5bfdc4484ae",
+    "mma_grid_scale_summary.json": "b8ba152611daa8a013230be244208020e8012e2e28067a01e194a5885c0059cc",
+    "mma_grid_scale_raw_manifest.json": "e428c0b32f66a2e3fbc23e71545ad3aad52c0667a19808878e13febbb0c47b64",
+    "mma_grid_scale_local_verification.json": "5f0ee127cfa54b2c57fd34457326c497f9315a544f8f0fc3470171e86e674845",
+    "prepare_mma_grid_stress.py": "bda32917a2dbdbf7e9f2cba3f5df4ba48a7bc7e7d6a1963dbea6c71ad423645c",
+    "run_mma_grid_stress.py": "b6431d23cf650c15f5ba8939e7414564deb01c87102008c45faa26089d3546f0",
+    "mma_grid_stress.cu": "8c11e618f0bed98f8a1a2913ea2873ad0a3da7a91839b87aedc476dc50aeafdb",
+    "mma_grid_stress.sass": "2e923f4b388d85937ac8b861c536f35beb63ca69c10c99332599af43625e5f36",
+    "mma_grid_stress_plan.json": "a3b5b298d3fdcff907fc8abba44c067f1133ff418a864d25c1cd33756a2f1d52",
+    "mma_grid_stress_static_audit.json": "91771352153e925bd74e445e61f5c34c3afcf578dd8f73dd9b39b2fcfd5d0ed2",
+    "prepare_mma_grid_sustained.py": "90a80885c79660aff5ac48b6d6571a8592c35a227577d14598b38ffdd8771cb0",
+    "run_mma_grid_sustained.py": "61b34f76bdc52a5cc475c4135126449e2caa52648c07f56946f62cb54a735abe",
+    "audit_mma_grid_sustained.py": "659aa359b256e01ae758c3c32e444d4b0ccf5a804c38c94bb2e9c84805972172",
+    "mma_grid_sustained.cu": "3bfa618e5c883e9e4400e82bfdf1aa0d241f4aadcb8d650323543045340bb17d",
+    "mma_grid_sustained.sass": "2e923f4b388d85937ac8b861c536f35beb63ca69c10c99332599af43625e5f36",
+    "mma_grid_sustained_plan.json": "3098da171a860969f750e1be5147c7114325fdb1f2927383b8e8e5c5c31eb8da",
+    "mma_grid_sustained_static_audit.json": "5874ff0eb6cc01f19dbc637343e5d96c557f5979d6720b31d9e296422eda9137",
+    "mma_grid_sustained_runs.json": "c07c8d9ba9cdaca394a8af1a49801aa50fab2c00046b76a43ced8be18f11a6af",
+    "mma_grid_sustained_summary.json": "6faf9651c33ebfbc7ab597756147f114c9f84721094006a61e0a936c3e7d738f",
+    "archive_mma_grid_load.py": "b92d2fc916a435fcfb22f94bdc003ff5ccbf0d287b3d6482cd08400db3071445",
+    "verify_mma_grid_load_archive.py": "eb5be2f32de5915ed617f74e2654a7352356a7652798869fb99a3af65453154e",
+    "mma_grid_load_raw_manifest.json": "301b37dd81efaa6b64dc408ff864d242f3ac26ea616ff094caabbc31d8aca0dd",
+    "mma_grid_load_local_verification.json": "7f8a3970198b438540701e100847b7ec3d13cb7ef0c2b3846f877625b4b193c9",
+    "ceiling_comparison.py": "fb8e200e00be1335eb48a0a69aa38b284de34b4267a51361269f8a9d1128ece0",
+    "ceiling_comparison.json": "6c35d8c413b2b017f35bcd0f6221124eb2fd44ad83a90b147644a8ec0e6bc6c4",
+    "mma_grid_scale_model_integration.json": "65553116c78f488c4d7be52e77ce6916e44e3a117dc352a06e7bed71d2ff0845",
+    "TENSOR_FULL_DEVICE_CAPACITY.md": "3bf9bb9b32e578647ca495020802f53083ad6bd507f33dcf7077cb09dfb881f3",
+    "THEORETICAL_CEILING.md": "43413e366725da52f4ec0c4438f5736de0c2e4c040cb8dc5254a08fd74dbd572",
+    "CONTINUATION.md": "0df2b97f279ca2ec5e5204ba9059e29bb5d91bbef8173fe4458fbc391214937f",
+    "create_mma_grid_checkpoint.py": "0a680f965524b0ef272804d5ce460b538a5701a0b3b87deb8f9dd8a91b187973",
+    "commit_mma_grid.py": "2a6e06a7c40c81595d052f88a23af392212aea076ff2ed28bf718203fb50fc93"
+  },
+  "normalizations": [
+    {
+      "file": "mma_grid_scale.sass",
+      "raw_sha256": "26f58d7d1d8cb835229ebff44109bd0bb4ffd1bbf62aa8eeb32f66684aff4dd8",
+      "canonical_sha256": "2e923f4b388d85937ac8b861c536f35beb63ca69c10c99332599af43625e5f36"
+    },
+    {
+      "file": "mma_grid_scale.audit.ptx",
+      "raw_sha256": "62340d65d2ac6372ec5badd66306caa8ee0edff750a6ed109d80248706042789",
+      "canonical_sha256": "7ad13e189ccc5cae5b9156b10d0357c1508d959b948a5b3ad9e50258f90da908"
+    },
+    {
+      "file": "mma_grid_stress.sass",
+      "raw_sha256": "26f58d7d1d8cb835229ebff44109bd0bb4ffd1bbf62aa8eeb32f66684aff4dd8",
+      "canonical_sha256": "2e923f4b388d85937ac8b861c536f35beb63ca69c10c99332599af43625e5f36"
+    },
+    {
+      "file": "mma_grid_sustained.sass",
+      "raw_sha256": "26f58d7d1d8cb835229ebff44109bd0bb4ffd1bbf62aa8eeb32f66684aff4dd8",
+      "canonical_sha256": "2e923f4b388d85937ac8b861c536f35beb63ca69c10c99332599af43625e5f36"
+    },
+    {
+      "file": "ceiling_comparison.json",
+      "raw_sha256": "ecb8213bac562b5423f9fc7426bb8158dd266e0b4c3ebfa436b2cb92c233f7dc",
+      "canonical_sha256": "6c35d8c413b2b017f35bcd0f6221124eb2fd44ad83a90b147644a8ec0e6bc6c4"
+    }
+  ],
+  "raw_archives": [
+    "mma_grid_scale_raw.tar.gz",
+    "mma_grid_load_raw.tar.gz"
+  ],
+  "large_outputs": "Preserved in verified raw archives; no duplicated large Git text arrays"
+}

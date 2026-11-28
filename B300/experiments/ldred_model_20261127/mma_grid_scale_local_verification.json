@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "archive_sha256": "f90c5d5489225426c900db0bea87106add0e494e3bae271ec9665186cfbb09aa",
+  "raw_members_verified": 92,
+  "small_members_unpacked": 24,
+  "binary_outputs_retained_in_verified_archive": 68,
+  "all_verified_before_canonical_copy": true,
+  "preserved_local_files": [
+    {
+      "file": "archive_mma_grid_scale.py",
+      "raw_sha256": "dd8f14543004beaceb24d21af9197b2f42d55318d2abb0fae81f3284b167deae",
+      "canonical_sha256": "dd8f14543004beaceb24d21af9197b2f42d55318d2abb0fae81f3284b167deae"
+    },
+    {
+      "file": "audit_mma_grid_scale.py",
+      "raw_sha256": "7e2b2547988ef11e3d295e9bf8c75f6eea5579fd97e54e18f9040982f2207652",
+      "canonical_sha256": "7e2b2547988ef11e3d295e9bf8c75f6eea5579fd97e54e18f9040982f2207652"
+    },
+    {
+      "file": "mma_grid_scale.cu",
+      "raw_sha256": "4813c1a007d03c6a1d495744d8118a7a3aa497bfe7c9c26e128900a821297e92",
+      "canonical_sha256": "4813c1a007d03c6a1d495744d8118a7a3aa497bfe7c9c26e128900a821297e92"
+    },
+    {
+      "file": "prepare_mma_grid_scale.py",
+      "raw_sha256": "a4a99b1e363121815b51617cc07a95ff8fae6892fb7787c3257d50bcbb7f9f0d",
+      "canonical_sha256": "a4a99b1e363121815b51617cc07a95ff8fae6892fb7787c3257d50bcbb7f9f0d"
+    },
+    {
+      "file": "run_mma_grid_scale.py",
+      "raw_sha256": "3e35ba441b9e2c5b2ed8c18faf64805ac793f265a671e5b0dab94d775b198d0c",
+      "canonical_sha256": "3e35ba441b9e2c5b2ed8c18faf64805ac793f265a671e5b0dab94d775b198d0c"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "STATIC PASS; every device instruction and control bit identical",
+  "executable_sha256": "8f3e046cde42837e8657f53d725ead26c8e2d605303cf4393e1796979d9c1d03",
+  "source_sha256": "8c11e618f0bed98f8a1a2913ea2873ad0a3da7a91839b87aedc476dc50aeafdb",
+  "same_device_instruction_count": 1624,
+  "only_host_selected_rounds_and_configurations_changed": true,
+  "parent_executable_sha256": "b1d47a319bdc0a2c643ee6745c4115d7dc709ec5c55b93357b091b7d66bc7270",
+  "no_PTX_fallback": true
+}

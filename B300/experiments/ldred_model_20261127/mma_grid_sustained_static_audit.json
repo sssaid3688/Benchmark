@@ -1,0 +1,11 @@
+{
+  "status": "STATIC PASS; all device words identical",
+  "executable_sha256": "cfae7e0620c84c7487aa22366fb9bb04441a58becea98824f24cf0815d802742",
+  "source_sha256": "3bfa618e5c883e9e4400e82bfdf1aa0d241f4aadcb8d650323543045340bb17d",
+  "same_device_instruction_count": 1624,
+  "only_host_selected_rounds_and_configurations_changed": true,
+  "host_enqueue_policy_changed": true,
+  "disjoint_all20_launch_outputs": true,
+  "parent_executable_sha256": "b1d47a319bdc0a2c643ee6745c4115d7dc709ec5c55b93357b091b7d66bc7270",
+  "no_PTX_fallback": true
+}

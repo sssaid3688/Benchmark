@@ -1,0 +1,131 @@
+{
+  "status": "ALL OUTPUTS AND RECORDS PASS",
+  "ordinary_launches": 80,
+  "retained_windows": 768000,
+  "configurations": [
+    {
+      "sweep": 0,
+      "clusters": 1,
+      "rounds": 512,
+      "tiles": 512,
+      "ordinary_launches": 20,
+      "stats": {
+        "count": 5120,
+        "min": 262478,
+        "median": 262479.0,
+        "mean": 262478.7642578125,
+        "p01": 262478,
+        "p99": 262480,
+        "max": 262490
+      },
+      "predicted_window": 262481,
+      "median_error": -2.0,
+      "all_window_error_range": [
+        -3,
+        9
+      ],
+      "max_absolute_error": 9,
+      "all_windows_within_frozen_tolerance": true
+    },
+    {
+      "sweep": 0,
+      "clusters": 74,
+      "rounds": 512,
+      "tiles": 512,
+      "ordinary_launches": 20,
+      "stats": {
+        "count": 378880,
+        "min": 262477,
+        "median": 262480.0,
+        "mean": 262480.8235430743,
+        "p01": 262478,
+        "p99": 262485,
+        "max": 262493
+      },
+      "predicted_window": 262481,
+      "median_error": -1.0,
+      "all_window_error_range": [
+        -4,
+        12
+      ],
+      "max_absolute_error": 12,
+      "all_windows_within_frozen_tolerance": true
+    },
+    {
+      "sweep": 1,
+      "clusters": 74,
+      "rounds": 512,
+      "tiles": 512,
+      "ordinary_launches": 20,
+      "stats": {
+        "count": 378880,
+        "min": 262477,
+        "median": 262480.0,
+        "mean": 262480.83222920186,
+        "p01": 262478,
+        "p99": 262485,
+        "max": 262490
+      },
+      "predicted_window": 262481,
+      "median_error": -1.0,
+      "all_window_error_range": [
+        -4,
+        9
+      ],
+      "max_absolute_error": 9,
+      "all_windows_within_frozen_tolerance": true
+    },
+    {
+      "sweep": 1,
+      "clusters": 1,
+      "rounds": 512,
+      "tiles": 512,
+      "ordinary_launches": 20,
+      "stats": {
+        "count": 5120,
+        "min": 262478,
+        "median": 262479.0,
+        "mean": 262478.7650390625,
+        "p01": 262478,
+        "p99": 262480,
+        "max": 262484
+      },
+      "predicted_window": 262481,
+      "median_error": -2.0,
+      "all_window_error_range": [
+        -3,
+        3
+      ],
+      "max_absolute_error": 3,
+      "all_windows_within_frozen_tolerance": true
+    }
+  ],
+  "all_full_golden_outputs_and_launch_digests_checked": true,
+  "all_148_SM_checks_passed": true,
+  "same_complete_device_code_as_short_probe": true,
+  "no_full_FA_timing_inputs": true,
+  "new_FA_parameters": [],
+  "telemetry": {
+    "file": "mma_grid_sustained_full.telemetry.jsonl",
+    "sha256": "6af668329be151ba10cc5e0be255742cdba5e73117e7f3da832fa43d57d5ffc3",
+    "samples": 26,
+    "power_w_range": [
+      128.06,
+      634.9
+    ],
+    "sm_clock_mhz_values": [
+      2032.0
+    ],
+    "gpu_util_range": [
+      0.0,
+      100.0
+    ],
+    "samples_over_900W": 0,
+    "samples_over_1000W": 0
+  },
+  "limits": [
+    "Process-level telemetry is not a per-window or per-kernel hardware counter.",
+    "Only one stream length is used here; this is prediction validation, not a new pure-slope fit.",
+    "No softmax/TMA/native operand competition; does not identify full FA bottleneck."
+  ]
+}

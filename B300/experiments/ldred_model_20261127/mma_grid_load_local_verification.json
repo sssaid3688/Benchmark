@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "archive_sha256": "f17c7c31984493a60c6c17cb17701c491a8ba186192b185985268f7d28304052",
+  "raw_members_verified": 38,
+  "small_members_unpacked": 29,
+  "binary_outputs_retained_in_verified_archive": 9,
+  "all_verified_before_canonical_copy": true,
+  "preserved_local_files": [
+    {
+      "file": "archive_mma_grid_load.py",
+      "raw_sha256": "b92d2fc916a435fcfb22f94bdc003ff5ccbf0d287b3d6482cd08400db3071445",
+      "canonical_sha256": "b92d2fc916a435fcfb22f94bdc003ff5ccbf0d287b3d6482cd08400db3071445"
+    },
+    {
+      "file": "audit_mma_grid_stress.py",
+      "raw_sha256": "34f4ede9e0836c6da3bb076bf662e1367213b738806a918c339414d3db9140a1",
+      "canonical_sha256": "34f4ede9e0836c6da3bb076bf662e1367213b738806a918c339414d3db9140a1"
+    },
+    {
+      "file": "audit_mma_grid_sustained.py",
+      "raw_sha256": "659aa359b256e01ae758c3c32e444d4b0ccf5a804c38c94bb2e9c84805972172",
+      "canonical_sha256": "659aa359b256e01ae758c3c32e444d4b0ccf5a804c38c94bb2e9c84805972172"
+    },
+    {
+      "file": "prepare_mma_grid_stress.py",
+      "raw_sha256": "bda32917a2dbdbf7e9f2cba3f5df4ba48a7bc7e7d6a1963dbea6c71ad423645c",
+      "canonical_sha256": "bda32917a2dbdbf7e9f2cba3f5df4ba48a7bc7e7d6a1963dbea6c71ad423645c"
+    },
+    {
+      "file": "prepare_mma_grid_sustained.py",
+      "raw_sha256": "90a80885c79660aff5ac48b6d6571a8592c35a227577d14598b38ffdd8771cb0",
+      "canonical_sha256": "90a80885c79660aff5ac48b6d6571a8592c35a227577d14598b38ffdd8771cb0"
+    },
+    {
+      "file": "run_mma_grid_stress.py",
+      "raw_sha256": "b6431d23cf650c15f5ba8939e7414564deb01c87102008c45faa26089d3546f0",
+      "canonical_sha256": "b6431d23cf650c15f5ba8939e7414564deb01c87102008c45faa26089d3546f0"
+    },
+    {
+      "file": "run_mma_grid_sustained.py",
+      "raw_sha256": "61b34f76bdc52a5cc475c4135126449e2caa52648c07f56946f62cb54a735abe",
+      "canonical_sha256": "61b34f76bdc52a5cc475c4135126449e2caa52648c07f56946f62cb54a735abe"
+    }
+  ]
+}

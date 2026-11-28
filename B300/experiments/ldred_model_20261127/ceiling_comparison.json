@@ -4,6 +4,29 @@
     "scope": "native A ResidualMask steady unmasked body, D=128, equal heads, 2-SM",
     "flops_per_sm_tile": 8388608,
     "tensor_resource_cycles": 512.0,
+    "full_device_TC_capacity_validation": {
+      "same_binary_resident_cluster_counts": [
+        1,
+        8,
+        37,
+        74
+      ],
+      "ordinary_launches": 642,
+      "full_configurations": 32,
+      "full_device_median_slopes_cycles_per_pair": [
+        512.0,
+        512.0
+      ],
+      "full_device_heldout_max_window_error_cycles": 50.0,
+      "raw_summary_sha256": "b8ba152611daa8a013230be244208020e8012e2e28067a01e194a5885c0059cc",
+      "sustained_launches": 80,
+      "sustained_retained_windows": 768000,
+      "sustained_max_window_error_cycles": 12,
+      "sustained_process_max_power_w": 634.9,
+      "sustained_raw_summary_sha256": "6faf9651c33ebfbc7ab597756147f114c9f84721094006a61e0a936c3e7d738f",
+      "power_cap_and_base_clock_regimes_validated": false,
+      "note": "Independent cooperative-grid probe supports 512-cycle service at 148-SM residency; no softmax/TMA/native mixed-resource contention and no new per-KV intercept added"
+    },
     "FP8_conversion_ALU_peak_warp_instructions_per_SMSP_cycle": 0.5,
     "FP8_conversion_capacity_cycles_per_warp_instruction": 2,
     "FP8_C_source_contention_note": "Same-value C-source rotations and FMA duty controls confirm stronger contention for distinct C; effect disappears with FMA replaced by schedule-preserving NOPs. No universal reservation or fixed conversion delay accepted",

@@ -1,0 +1,37 @@
+{
+  "status": "FROZEN BEFORE SUSTAINED DATA",
+  "rounds": 512,
+  "clusters": [
+    1,
+    74
+  ],
+  "tiles": [
+    512
+  ],
+  "sweeps": 2,
+  "warmups": 10,
+  "samples": 10,
+  "host_policy": "Enqueue20independentkernelswithdisjointoutputsbeforereadback",
+  "expected_output": 33554432,
+  "reason": "4096-round accumulation failed golden at67108864vs268435456; rejected, no timing used. Independent reset between kernels prevents that large cumulative range.",
+  "prior_prediction_cycles": 262481,
+  "prospective_tolerance_cycles": 256,
+  "same_device_code_required": true,
+  "limits": [
+    "Compare complete windows against prior prediction; no new pure-slope fit.",
+    "Do not infer physical accumulation precision from one rejected long-accumulation output.",
+    "Same device binary across cluster counts; longer duration and host batching are common conditions."
+  ],
+  "build_command": [
+    "/usr/local/cuda-13.0/bin/nvcc",
+    "-std=c++17",
+    "-O3",
+    "--expt-relaxed-constexpr",
+    "-gencode",
+    "arch=compute_103a,code=sm_103a",
+    "-I/workspace/oyhj/Bench/Benchmark_b300_ldred_model/cutlass/include",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_grid_sustained.cu",
+    "-o",
+    "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/mma_grid_sustained"
+  ]
+}
