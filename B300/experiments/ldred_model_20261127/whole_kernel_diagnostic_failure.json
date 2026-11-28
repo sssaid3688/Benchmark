@@ -1,0 +1,26 @@
+{
+  "status": "First hardware-only NCU attempt failed during kernel preparation; no valid report",
+  "planned_processes": 6,
+  "attempted_processes": 1,
+  "completed_profiles": 0,
+  "return_code": 9,
+  "first_case": {
+    "h": 16,
+    "q": 8192
+  },
+  "error": "Failed to prepare kernel for profiling; Unknown Error on device0",
+  "cause_established": false,
+  "FA_correctness_failure_established": false,
+  "SourceCounters": false,
+  "globaltimer": false,
+  "CUDA_DISABLE_PTX_JIT": "1",
+  "auto_retry": false,
+  "gpu_apps_after_exit": "",
+  "controller_terminal": true,
+  "source_sha256": {
+    "run_whole_kernel_diagnostics.py": "c4557408eabd5be0b933ce6eeea2a6b45ef40bb044dff0542ec708c861ad7702",
+    "whole_kernel_diagnostic_plan.json": "547084c50d48cf3187aa1d1694b6d3316a50d86fb63666b765b9cd83333e75fd",
+    "whole_kernel_forward_h16_q8192.log": "1873492b195b1557a47093936ae5a3416714b9e47e0962f4848f43c7eea531f3",
+    "whole_kernel_forward_h16_q8192.telemetry.jsonl": "7d6486cb9b7adf8b353ccc780d15d31b66432e6e19824bb83f5120dd860a0dfb"
+  }
+}

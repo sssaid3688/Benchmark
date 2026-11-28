@@ -1,0 +1,26 @@
+{
+  "status": "PASS prior state and exact new proofs preserved",
+  "archive": "address_ready_model_raw.zip",
+  "bytes": 534363,
+  "sha256": "70f139a9f9ea68ab721b59d1808da543fdcbe596657bfc9023d5e6af1e22c8f2",
+  "files": {
+    "ceiling_comparison.py": "e656ba685548442134dcbcdda080bd49fe030c8d87bdada85f4dbc39377290b8",
+    "ceiling_comparison_uniform_ready.py": "1fa6d05b134613040c7820226a9caac35200435950d4993eb74e3c7b03a9c8a8",
+    "ceiling_comparison.json": "b4a139713b9725d6b53abcb0cae444a682b8be624c04ca1c8a2f610a92ed1b48",
+    "THEORETICAL_CEILING.md": "6e078e41603f69280ec239aba6023ee52b02bc9a03d0bc9ee597092e8dedb6ed",
+    "CONTINUATION.md": "41c967d57e28ff6a091bde0d8c5969b5d0e3043ecd8507784de830ae2aeb9b0a",
+    "READY_SINGLE_CHECK_NEXT.md": "ff2ba7ff942cb0d61103c86e5886f7f7999de31f4074f99d536ffccada0a6ce6",
+    "ready_address38_validation.json": "87d56141fa95e9bada58f49d9d3803d2198288119597745af00bd4d5a234b757",
+    "pipeline_address_ready_closure_summary.json": "d340e852b186f5c31727cf60c30097df962a9d087b820222c319e23e611a816c",
+    "pipeline_address_ready_fixed_point_audit.json": "55ed291d9568e2956aaa08900101b7af2a5e083cbdc2b5f245b6bf397c72a9b9",
+    "ready_address_graph.py": "41ce2131cd3b499fa23c9a85e976b79ee2f03a85a81fd33c8247b2311d90dcf7",
+    "extend_address_ready_closure.py": "f34626eabded7c2ae24f2ba75064ba728fcdde95c396fb26cac5d0c8ef44115f",
+    "audit_address_ready_fixed_point.py": "e4c7356242c53b9d2f46b2043d7735028f42bbcb0bb870d5496c08b0f4c37e25",
+    "integrate_address_ready.py": "9325d1504614194ca480aafa84c10994ea8b1a11dc262e9d0cced32ddd2c9405",
+    "pipeline_address_ready_round1.json": "6871532ada56448cca3ccad6ec782311fffe098f6d1b5bafcdd61038bb038a3b",
+    "pipeline_address_ready_round2.json": "9ace4c3e89e5683ad464caf73270a213ff56276a6b15cb5acc22f936b297e7dd",
+    "pipeline_address_ready_round3.json": "7e08b3505adff37f8d1eea6f8fbb3c4f52f82e65828993f4727ba816423f35d2",
+    "pipeline_address_ready_round4.json": "1fb1511c824bb25674d45bfce333950d4589c97cd284736b02e4d1a9be61e3c5"
+  },
+  "all_entries_verified": true
+}

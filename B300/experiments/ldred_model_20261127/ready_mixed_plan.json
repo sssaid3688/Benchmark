@@ -1,0 +1,151 @@
+{
+  "status": "STATIC PASS; prospective uniform36 transfer frozen BEFORE any mixed GPU launch",
+  "variants": [
+    {
+      "arm": "d2_g1_early",
+      "delay": 2,
+      "gap": 1,
+      "wait": false,
+      "file": "ready_mixed_d2_g1_early",
+      "sha256": "070e4d1cb0ba359a6748c8d9ac9dacae1a3f2f66fcc924bcaf2dbd839c5ffe8f"
+    },
+    {
+      "arm": "d2_g1_wait",
+      "delay": 2,
+      "gap": 1,
+      "wait": true,
+      "file": "ready_mixed_d2_g1_wait",
+      "sha256": "cc655bc1afd80af38de70b3320c1ab60da910cc9799587ba1ec01a18c66fa5c4"
+    },
+    {
+      "arm": "d2_g7_early",
+      "delay": 2,
+      "gap": 7,
+      "wait": false,
+      "file": "ready_mixed_d2_g7_early",
+      "sha256": "a12cf0e4aff6b860464653197f2a7a3481244ea49062eb97423dc1bf758d4211"
+    },
+    {
+      "arm": "d2_g7_wait",
+      "delay": 2,
+      "gap": 7,
+      "wait": true,
+      "file": "ready_mixed_d2_g7_wait",
+      "sha256": "2f70dba02d40e9bd098f745eb2cadf5f5f3b6db18faa68b988bc9501447af5d5"
+    },
+    {
+      "arm": "d3_g1_early",
+      "delay": 3,
+      "gap": 1,
+      "wait": false,
+      "file": "ready_mixed_d3_g1_early",
+      "sha256": "b2b15ee49cafc6ec7c2c51b7d383f804bca3c7c0d43919d9dd5d0b6ffb727d32"
+    },
+    {
+      "arm": "d3_g1_wait",
+      "delay": 3,
+      "gap": 1,
+      "wait": true,
+      "file": "ready_mixed_d3_g1_wait",
+      "sha256": "4cfccfdd630b2836c963ac4a191bebf9be0f04bbe9d7ed78061663d590ec160b"
+    },
+    {
+      "arm": "d3_g7_early",
+      "delay": 3,
+      "gap": 7,
+      "wait": false,
+      "file": "ready_mixed_d3_g7_early",
+      "sha256": "d2458607c00d66c02bbdc99e6492f52df097eb43b683ef455d27b2bec9aefedb"
+    },
+    {
+      "arm": "d3_g7_wait",
+      "delay": 3,
+      "gap": 7,
+      "wait": true,
+      "file": "ready_mixed_d3_g7_wait",
+      "sha256": "c451e9052a70b74dc20bbc24a3178c72bb7b55059d3f7771b2c7a1abb811d16c"
+    }
+  ],
+  "source_sha256": "4672a077f728a9073fbdc30683dcd5814ad7254fa93fe057ce9f42538997c268",
+  "host_only_device_words_identical": true,
+  "device_instruction_count": 64,
+  "no_PTX_fallback": true,
+  "resource_usage": "\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n Function _Z18ready_single_checkPjPyijijj:\n  REG:24 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[0]:932 TEXTURE:0 SURFACE:0 SAMPLER:0\n",
+  "pair_change": "Exactly one end-clock wait bit; producer delay/start gap separately controlled",
+  "independent_result_prediction": 36,
+  "uniform_summary_sha256": "c303154a10b290db7f152ccea8d901b9904acd871ea5d761a8848a53f9d6420e",
+  "training_on_this_experiment": false,
+  "formula": "early=gap+producer_delay; wait=gap+max(36,producer_delay)",
+  "warmups": 10,
+  "samples": 10,
+  "active_mask": 1,
+  "smoke": {
+    "offsets": [
+      0,
+      64
+    ],
+    "phases": [
+      0,
+      1
+    ],
+    "complete": [
+      0,
+      1
+    ],
+    "windows": 2
+  },
+  "configs": [
+    {
+      "offset": 0,
+      "phase": 0,
+      "windows": 32,
+      "complete": 1
+    },
+    {
+      "offset": 64,
+      "phase": 0,
+      "windows": 128,
+      "complete": 1
+    },
+    {
+      "offset": 0,
+      "phase": 1,
+      "windows": 128,
+      "complete": 0
+    },
+    {
+      "offset": 64,
+      "phase": 1,
+      "windows": 32,
+      "complete": 0
+    }
+  ],
+  "forward_order": [
+    "d2_g1_early",
+    "d2_g1_wait",
+    "d2_g7_early",
+    "d2_g7_wait",
+    "d3_g1_early",
+    "d3_g1_wait",
+    "d3_g7_early",
+    "d3_g7_wait"
+  ],
+  "reverse_order": [
+    "d3_g7_wait",
+    "d3_g7_early",
+    "d3_g1_wait",
+    "d3_g1_early",
+    "d2_g7_wait",
+    "d2_g7_early",
+    "d2_g1_wait",
+    "d2_g1_early"
+  ],
+  "prediction_tolerance_cycles": 1,
+  "acceptance": "All formal min/median within1cycle; all raw outputs/timestamps valid; no outlier discard/no refit.",
+  "ordinary_launches": 1344,
+  "processes": 24,
+  "full_FA_timing_used": false,
+  "SourceCounters": false,
+  "globaltimer": false,
+  "scope": "Ready checks using mixed register+uniform shared address; native URZ form and mixed execution load not yet tested."
+}

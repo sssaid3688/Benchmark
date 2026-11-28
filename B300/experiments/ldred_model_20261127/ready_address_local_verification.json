@@ -1,0 +1,9 @@
+{
+  "status": "PASS local raw address archive",
+  "archive": "ready_address_raw.tar.xz",
+  "sha256": "e9dc500977a9927003a7b7331210aa7114e1d3690742ecb0e304029c1face5f2",
+  "files_verified": 547,
+  "raw_small_files_saved": 142,
+  "all_raw_bytes_verified": true,
+  "gzip_transfer_cancelled_for_smaller_lossless_archive": true
+}

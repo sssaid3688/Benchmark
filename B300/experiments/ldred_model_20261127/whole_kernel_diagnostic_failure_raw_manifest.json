@@ -1,0 +1,13 @@
+{
+  "status": "PASS raw failure archive",
+  "archive": "whole_kernel_diagnostic_failure_raw.tar.xz",
+  "bytes": 3732,
+  "sha256": "768e87b103885412af906619591a67d980cf34b8742b636671bc52226e163578",
+  "files": {
+    "run_whole_kernel_diagnostics.py": "c4557408eabd5be0b933ce6eeea2a6b45ef40bb044dff0542ec708c861ad7702",
+    "whole_kernel_diagnostic_plan.json": "547084c50d48cf3187aa1d1694b6d3316a50d86fb63666b765b9cd83333e75fd",
+    "whole_kernel_forward_h16_q8192.log": "1873492b195b1557a47093936ae5a3416714b9e47e0962f4848f43c7eea531f3",
+    "whole_kernel_forward_h16_q8192.telemetry.jsonl": "7d6486cb9b7adf8b353ccc780d15d31b66432e6e19824bb83f5120dd860a0dfb",
+    "whole_kernel_diagnostic_failure.json": "69609ed09f4b692e2b24beacd710c13df22e802632cfe2ac9845520a7b75fa95"
+  }
+}

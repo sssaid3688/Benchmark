@@ -1,6 +1,6 @@
 {
   "model": {
-    "status": "Current conditional bound with independently calibrated uniform checks; actual bottleneck and tightness unproved",
+    "status": "Current conditional bound with independently calibrated address classes; actual bottleneck and tightness unproved",
     "scope": "native A ResidualMask steady unmasked body, D128, equal heads,2SM",
     "flops_per_sm_tile": 8388608,
     "tensor_resource_cycles": 512.0,
@@ -9,9 +9,9 @@
     "conditional_issue_bound_cycles": 786,
     "ready_check_cycles_used": {
       "uniform": 36,
-      "vector_or_mixed": 0
+      "vector_or_mixed": 38
     },
-    "ready_check_status": "Uniform ready-result calibrated under independent probe conditions; vector/mixed unknown and relaxed to0",
+    "ready_check_status": "Uniform36 and vector/mixed38 conditionally calibrated; native mixed-load transfer remains an assumption",
     "uniform_ready_calibration": {
       "launches": 1024,
       "formal_holdout_configurations": 48,
@@ -22,7 +22,7 @@
         "mma:2f60",
         "mma:2fa0"
       ],
-      "unknown_nodes": [
+      "nodes_requiring_vector_probe": [
         "corr:7c80",
         "corr:7d20",
         "g0:9b30",
@@ -32,12 +32,32 @@
       ],
       "instruction_latency_scope": "Ready-state, uniform address, producer delay2/3, same-SM clock64 and single active warp; native mixed-context transfer not proven"
     },
-    "uniform_ready_graph_exact": "2231/3",
-    "uniform_ready_graph_cycles": 743.6666666666666,
-    "current_graph_resource_closure_fixed_point": false,
+    "historical_uniform_only_graph_exact": "2231/3",
+    "historical_uniform_only_graph_cycles": 743.6666666666666,
+    "current_graph_resource_closure_fixed_point": true,
+    "address_ready_calibration": {
+      "uniform": 36,
+      "vector_mixed": 38,
+      "launches": 3360,
+      "prospective_formal_configurations": 96,
+      "original36_address_transfer_passed": false,
+      "scope": [
+        "Two address scaffolds differ outside timing; the cross-family difference is not a one-bit A/B causal decomposition.",
+        "Each timing pair changes only the end-clock wait bit; native mixed execution and frequency transfer remain conditional.",
+        "The new38 result is distinct from the older rejected38 unrolled-flow model and local-role handoff38.",
+        "Probe producer gaps2/3/7; native first-observation distances>=2. One native producer gap1 with later observation is an additional transfer assumption."
+      ]
+    },
+    "address_ready_graph_exact": "2296/3",
+    "address_ready_graph_cycles": 765.3333333333334,
+    "address_ready_closure_rounds": 4,
+    "address_ready_fixed_point_audit": {
+      "windows": 35192,
+      "maximum_excess_cycles": 0
+    },
     "withdrawn_ready_check_cycles": 61,
-    "prospective38_cycle_model_accepted": false,
-    "independent_recurrence_parameters": {
+    "historical_unroll38_model_accepted": false,
+    "base_ready_zero_recurrence_parameters": {
       "ready_check": 0,
       "shuffle": 26,
       "k32_service": 64,
@@ -103,9 +123,9 @@
       "61-derived controller/phase/loader/window certificates are historical and not used here.",
       "Remaining native handoff/completion/resource parameters retain their independently documented transfer assumptions.",
       "Shared issue capacity, selected path and modulo-four grouping are conditional.",
-      "Unknown arbitration,RF contention,TMA completion,vector-address check latency and late-producer waits remain omitted.",
-      "Uniform36 transfer to mixed native load and the NCU base-clock regime is conditional, not independently established.",
-      "Ready0 closure was fixed; fresh closure of the stronger uniform-ready graph has not been computed.",
+      "Unknown arbitration,RF contention,TMA completion and late-producer waits remain omitted.",
+      "Ready-result transfer to mixed native load and the NCU base-clock regime is conditional, not independently established.",
+      "Address-ready closure is fixed only for131 anchors/three layers of the selected resource-window operator.",
       "The strongest established constraint is not proved to be the actual dominant hardware bottleneck."
     ],
     "finite_shape_note": "Asymptotic steady-state ceiling; NoMask aligned kernel not covered.",
@@ -119,7 +139,10 @@
       "pipeline_ready_relaxed_fixed_point_audit.json": "cc34b7b59ed23effb49fdef879719d67ccba0703e1ea374d02cb694ebfbf958d",
       "pipeline_uniform_ready_extension.json": "be5be32aa2d08c1cd351ca0edaa34195593d9731e8333a4057daa64c3dea4c6f",
       "ready_result_summary.json": "c303154a10b290db7f152ccea8d901b9904acd871ea5d761a8848a53f9d6420e",
-      "native_ready_spacing_audit.json": "5e9632998d84be868f4d5fb911428781df68fb151baf05bef27b1c2997144d7c"
+      "native_ready_spacing_audit.json": "5e9632998d84be868f4d5fb911428781df68fb151baf05bef27b1c2997144d7c",
+      "pipeline_address_ready_closure_summary.json": "d340e852b186f5c31727cf60c30097df962a9d087b820222c319e23e611a816c",
+      "pipeline_address_ready_fixed_point_audit.json": "55ed291d9568e2956aaa08900101b7af2a5e083cbdc2b5f245b6bf397c72a9b9",
+      "ready_address38_validation.json": "87d56141fa95e9bada58f49d9d3803d2198288119597745af00bd4d5a234b757"
     }
   },
   "main_performance_comparison": [

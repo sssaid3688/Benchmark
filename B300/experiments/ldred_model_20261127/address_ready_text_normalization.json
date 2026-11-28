@@ -1,0 +1,110 @@
+{
+  "status": "PASS raw sources preserved before whitespace canonicalization",
+  "archive": "address_ready_text_raw.zip",
+  "archive_sha256": "6692d03b35458d00041af87f3672d7c84198d9e152d200085130d1e9c46b6302",
+  "files": [
+    {
+      "file": "address_ready_continuation.md",
+      "raw_sha256": "09de289195172fc981a84f009ce9bff30f74d846f793b453f7713e40c9ac1c19",
+      "canonical_sha256": "28ac6e500c9685003e1089a8c3bb58590d9b400035803c5f3bf593b2c5fe28dd",
+      "python_AST_identical": false
+    },
+    {
+      "file": "audit_address_ready_fixed_point.py",
+      "raw_sha256": "e4c7356242c53b9d2f46b2043d7735028f42bbcb0bb870d5496c08b0f4c37e25",
+      "canonical_sha256": "f8532b2d4256aa697c95e1132007819b2893a27be8fe267ef22bee604161da48",
+      "python_AST_identical": true
+    },
+    {
+      "file": "audit_ready_mixed_heldout.py",
+      "raw_sha256": "a7fd639a93d47b1286eccc5ff0399e4e1f24661a9f0fc34078e9326a82e7d632",
+      "canonical_sha256": "a0d73c8ec798074176faa59303fa629e6a232e92c49611dc0a664d1d7dd54df7",
+      "python_AST_identical": true
+    },
+    {
+      "file": "audit_ready_vector_v2.py",
+      "raw_sha256": "bdbb607f54f8414d21aad3796fdc1271ec74ce5e3d317062ae01bdbc5803090d",
+      "canonical_sha256": "7e02e111fdc229e4a4063686428b0aa4c9aecdbf6f74222e43889acd1449f779",
+      "python_AST_identical": true
+    },
+    {
+      "file": "build_ready_mixed.py",
+      "raw_sha256": "5ae337c7d9d2ce6d3a5e44b03d9b87e8ae5f3fa9012ebd32529441f04bd8e133",
+      "canonical_sha256": "c4f4fc9dd4b1b21af671986e540d9459d39df1b46b7138f49f86bfa4784ce7af",
+      "python_AST_identical": true
+    },
+    {
+      "file": "build_ready_mixed_heldout.py",
+      "raw_sha256": "a879c6816fffbbfe63d71b10e67ee10328d3442994ffb97bc5353360ee6e84a7",
+      "canonical_sha256": "efe091cd7c44994314524e521dddf57e7227f7ac1dcfa4aad9134974e25ebfc3",
+      "python_AST_identical": true
+    },
+    {
+      "file": "build_ready_vector.py",
+      "raw_sha256": "b4ced202d3e8e4600dabbcbefd5bdd7b107772123adfcb76be40aea62494a730",
+      "canonical_sha256": "87cfdf8e94ce2d9ef871be96f41ebf6c16c41a6b289117bbb16b7a5517c4ff7a",
+      "python_AST_identical": true
+    },
+    {
+      "file": "build_ready_vector_v2.py",
+      "raw_sha256": "4616ae8b17b855b4a98123b3d680abcdfe5c77ea7ed88fc4b762ff5d148deb5a",
+      "canonical_sha256": "f3ae0b17ae1c23ee531ff4ecf823c79d1ed68dfff1a0e0a19769a757e0615329",
+      "python_AST_identical": true
+    },
+    {
+      "file": "extend_address_ready_closure.py",
+      "raw_sha256": "f34626eabded7c2ae24f2ba75064ba728fcdde95c396fb26cac5d0c8ef44115f",
+      "canonical_sha256": "29c9e629eaa0cf92e0de261ca98c8066f07bd4afa0c1f9d511180e4c53fdf0e9",
+      "python_AST_identical": true
+    },
+    {
+      "file": "prepare_ready_mixed_heldout.py",
+      "raw_sha256": "6afa0fb95ce7aec79a23ffd02f7f78126610691d47861e547632d85afa53c91a",
+      "canonical_sha256": "4081d24f6566299a1ec662e3853e2a5ec452bb070429e15b2ae6aa70eb18830e",
+      "python_AST_identical": true
+    },
+    {
+      "file": "prepare_ready_vector_v2.py",
+      "raw_sha256": "6bf07968dde2f55f94232a2dd1a5d6247da02672787eed0f1a516b2224b6b603",
+      "canonical_sha256": "0c0ffc306cece9de06a7e1ff6c320fecf4e091e8d119b48ceb06314c4f7e290d",
+      "python_AST_identical": true
+    },
+    {
+      "file": "ready_mixed_heldout_probe.cu",
+      "raw_sha256": "425f642d6e789dc3c93d68e749a891dfeb3e4e33d8265acb0090c32e529c0ead",
+      "canonical_sha256": "08c0a68599b7758a80733563c2210419ee0187072efb3450b44d911d73080131",
+      "python_AST_identical": false
+    },
+    {
+      "file": "ready_mixed_probe.cu",
+      "raw_sha256": "e77a3a5763564497e3b7e428f3eed6934f04bd02206a83042d60fd26fc3cd7fb",
+      "canonical_sha256": "62c1c9fcfce0a1665a1b141a51affc03319030b22f7b1df5700f187b0ed57bd8",
+      "python_AST_identical": false
+    },
+    {
+      "file": "ready_vector_probe.cu",
+      "raw_sha256": "61b5f15c7e1c99c014be9ff9efead3c13a2028146faae0dfe879a434ed5bd3e7",
+      "canonical_sha256": "1087155b3879714a022efdd2ad231c5e95801debf3faa3c48b36a9baf5f979e5",
+      "python_AST_identical": false
+    },
+    {
+      "file": "ready_vector_v2_probe.cu",
+      "raw_sha256": "8bb7324b549b33824d8fb19cff58617bfefa2c4e29396e16e91617fc577fee7f",
+      "canonical_sha256": "f3bfd50835165f2fc8d265dc673734b0162730353ace5799f94b82167756ad62",
+      "python_AST_identical": false
+    },
+    {
+      "file": "run_ready_mixed_heldout.py",
+      "raw_sha256": "ac7894c6fcb94ce0a83b8484d2b76d6ba2b40b0aef6cd13f57296f6d9f6e3b58",
+      "canonical_sha256": "e171c315e472d640403f83430c5cef5b203fd8bbdd18da52b2a107c8651b24c7",
+      "python_AST_identical": true
+    },
+    {
+      "file": "run_ready_vector_v2.py",
+      "raw_sha256": "038a09e3e651b48e5b129f49163c2517e5e9a92fdacae8c6c777a0fb03fc47ee",
+      "canonical_sha256": "932659548691ce4bbf64055fab067a7c4f022814d07060ae354df8b348637466",
+      "python_AST_identical": true
+    }
+  ],
+  "executed_source_hashes_in_old_proofs_refer_to_preserved_raw_bytes": true
+}

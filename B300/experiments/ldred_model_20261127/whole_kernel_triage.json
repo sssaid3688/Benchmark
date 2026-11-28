@@ -1,0 +1,333 @@
+{
+  "status": "Whole-kernel evidence inventory and new hypotheses; not a fitted latency model",
+  "historical_profile": {
+    "shape": [
+      1,
+      16,
+      170100,
+      128
+    ],
+    "clock_control": "base",
+    "sm_frequency_hz": 1081772953.82,
+    "dram_throughput_pct": 0.12,
+    "l2_hit_pct": 99.49,
+    "issue_active_per_active_cycle": 0.5,
+    "tensor_active_pct_of_elapsed": 39.93,
+    "blocks_per_SM_limit_registers": 1,
+    "blocks_per_SM_limit_shared": 1,
+    "threads_per_block": 512,
+    "resident_warp_ceiling_from_CTA_resources": 16,
+    "active_SM_cycle_min_max_fractional_spread": 0.014480673663320736
+  },
+  "static_uniform_work_geometry": [
+    {
+      "h": 16,
+      "s": 4096,
+      "clusters": 256,
+      "concurrent_cluster_capacity": 74,
+      "waves": 4,
+      "ideal_uniform_wave_efficiency": 0.8648648648648649
+    },
+    {
+      "h": 16,
+      "s": 8192,
+      "clusters": 512,
+      "concurrent_cluster_capacity": 74,
+      "waves": 7,
+      "ideal_uniform_wave_efficiency": 0.9884169884169884
+    },
+    {
+      "h": 16,
+      "s": 16384,
+      "clusters": 1024,
+      "concurrent_cluster_capacity": 74,
+      "waves": 14,
+      "ideal_uniform_wave_efficiency": 0.9884169884169884
+    },
+    {
+      "h": 16,
+      "s": 170100,
+      "clusters": 10640,
+      "concurrent_cluster_capacity": 74,
+      "waves": 144,
+      "ideal_uniform_wave_efficiency": 0.9984984984984985
+    },
+    {
+      "h": 16,
+      "s": 510300,
+      "clusters": 31904,
+      "concurrent_cluster_capacity": 74,
+      "waves": 432,
+      "ideal_uniform_wave_efficiency": 0.997997997997998
+    },
+    {
+      "h": 40,
+      "s": 170100,
+      "clusters": 26600,
+      "concurrent_cluster_capacity": 74,
+      "waves": 360,
+      "ideal_uniform_wave_efficiency": 0.9984984984984985
+    },
+    {
+      "h": 40,
+      "s": 510300,
+      "clusters": 79760,
+      "concurrent_cluster_capacity": 74,
+      "waves": 1078,
+      "ideal_uniform_wave_efficiency": 0.9998495712781427
+    }
+  ],
+  "geometry_assumptions": "One equal-duration work item per2SMcluster,74resident clusters; not an actual scheduling or time measurement.",
+  "local_memory_instructions": [
+    {
+      "pc": "0xde20",
+      "instruction": "STL.64 [R1+0x40], R2",
+      "warp_instructions": 21280,
+      "samples": 0
+    },
+    {
+      "pc": "0xdfb0",
+      "instruction": "STL.64 [R1+0x38], R2",
+      "warp_instructions": 21280,
+      "samples": 0
+    },
+    {
+      "pc": "0xe0f0",
+      "instruction": "STL.64 [R1+0x30], R2",
+      "warp_instructions": 21280,
+      "samples": 0
+    },
+    {
+      "pc": "0xe180",
+      "instruction": "STL.64 [R1+0x28], R2",
+      "warp_instructions": 21280,
+      "samples": 0
+    },
+    {
+      "pc": "0xe220",
+      "instruction": "STL.64 [R1+0x20], R2",
+      "warp_instructions": 21280,
+      "samples": 0
+    },
+    {
+      "pc": "0xe2d0",
+      "instruction": "STL.64 [R1+0x18], R2",
+      "warp_instructions": 21280,
+      "samples": 0
+    },
+    {
+      "pc": "0xe380",
+      "instruction": "STL.64 [R1+0x50], R14",
+      "warp_instructions": 7064960,
+      "samples": 746
+    },
+    {
+      "pc": "0xe390",
+      "instruction": "STL.64 [R1+0x48], R12",
+      "warp_instructions": 7064960,
+      "samples": 462
+    },
+    {
+      "pc": "0xe3a0",
+      "instruction": "LDL.64 R8, [R1+0x40]",
+      "warp_instructions": 7064960,
+      "samples": 567
+    },
+    {
+      "pc": "0xe3b0",
+      "instruction": "LDL.64 R14, [R1+0x38]",
+      "warp_instructions": 7064960,
+      "samples": 414
+    },
+    {
+      "pc": "0xe3c0",
+      "instruction": "LDL.64 R12, [R1+0x30]",
+      "warp_instructions": 7064960,
+      "samples": 377
+    },
+    {
+      "pc": "0xe630",
+      "instruction": "LDL.LU.64 R14, [R1+0x50]",
+      "warp_instructions": 7064960,
+      "samples": 41
+    },
+    {
+      "pc": "0xe660",
+      "instruction": "LDL.LU.64 R12, [R1+0x48]",
+      "warp_instructions": 7064960,
+      "samples": 43
+    },
+    {
+      "pc": "0xe740",
+      "instruction": "LDL.64 R8, [R1+0x28]",
+      "warp_instructions": 7064960,
+      "samples": 1139
+    },
+    {
+      "pc": "0xe750",
+      "instruction": "LDL.64 R10, [R1+0x20]",
+      "warp_instructions": 7064960,
+      "samples": 493
+    },
+    {
+      "pc": "0xea10",
+      "instruction": "LDL.64 R8, [R1+0x18]",
+      "warp_instructions": 7064960,
+      "samples": 482
+    }
+  ],
+  "local_request_total": 70777280,
+  "loader_hot_loop_local_instructions_per_four_KV": {
+    "loads": 8,
+    "stores": 2
+  },
+  "local_memory_interpretation": "Descriptor/carry spills in load warp are a falsifiable candidate; request count is not overhead time.",
+  "long_sb_samples": 1469744,
+  "top_long_sb_samples": [
+    {
+      "pc": "0x7c90",
+      "instruction": "@!P0  BRA 0x7abb9b5c2f90",
+      "samples": 672817,
+      "fraction_of_long_sb_samples": 0.4577783614017135
+    },
+    {
+      "pc": "0x9b90",
+      "instruction": "@!P1  BRA 0x7abb9b5c3180",
+      "samples": 296287,
+      "fraction_of_long_sb_samples": 0.20159088929772803
+    },
+    {
+      "pc": "0x132c0",
+      "instruction": "@!P0  NANOSLEEP.SYNCS 0x989680",
+      "samples": 199321,
+      "fraction_of_long_sb_samples": 0.13561613451049978
+    },
+    {
+      "pc": "0xad30",
+      "instruction": "@!P0  BRA 0x7abb9b5c32c0",
+      "samples": 43136,
+      "fraction_of_long_sb_samples": 0.029349328862713506
+    },
+    {
+      "pc": "0xf230",
+      "instruction": "@!P0  BRA 0x7abb9b5c3900",
+      "samples": 39280,
+      "fraction_of_long_sb_samples": 0.02672574271437747
+    },
+    {
+      "pc": "0xf6c0",
+      "instruction": "@!P0  BRA 0x7abb9b5c39c0",
+      "samples": 36086,
+      "fraction_of_long_sb_samples": 0.024552575142337715
+    },
+    {
+      "pc": "0x9c70",
+      "instruction": "@!P0  BRA 0x7abb9b5c31d0",
+      "samples": 31479,
+      "fraction_of_long_sb_samples": 0.021418015654426893
+    },
+    {
+      "pc": "0xe730",
+      "instruction": "@!P0  BRA 0x7abb9b5c3780",
+      "samples": 30302,
+      "fraction_of_long_sb_samples": 0.02061719591983366
+    },
+    {
+      "pc": "0xed40",
+      "instruction": "@!P0  BRA 0x7abb9b5c3840",
+      "samples": 29772,
+      "fraction_of_long_sb_samples": 0.02025658890255718
+    },
+    {
+      "pc": "0x7d50",
+      "instruction": "@!P1  BRA 0x7abb9b5c2fe0",
+      "samples": 29535,
+      "fraction_of_long_sb_samples": 0.020095336330680717
+    },
+    {
+      "pc": "0xacb0",
+      "instruction": "@!P0  BRA 0x7abb9b5c3270",
+      "samples": 28491,
+      "fraction_of_long_sb_samples": 0.01938500854570592
+    },
+    {
+      "pc": "0x2f70",
+      "instruction": "@!P0  BRA 0x7abb9b5c2d70",
+      "samples": 10209,
+      "fraction_of_long_sb_samples": 0.0069461076214633296
+    },
+    {
+      "pc": "0x2fb0",
+      "instruction": "@!P0  BRA 0x7abb9b5c2dd0",
+      "samples": 2849,
+      "fraction_of_long_sb_samples": 0.0019384328155107283
+    },
+    {
+      "pc": "0x2880",
+      "instruction": "@!P0  BRA 0x7abb9b5c2cb0",
+      "samples": 2779,
+      "fraction_of_long_sb_samples": 0.0018908054736062878
+    },
+    {
+      "pc": "0x2e20",
+      "instruction": "@!P0  BRA 0x7abb9b5c2d10",
+      "samples": 2401,
+      "fraction_of_long_sb_samples": 0.0016336178273223092
+    },
+    {
+      "pc": "0x7b10",
+      "instruction": "@!P0  BRA 0x7abb9b5c2f40",
+      "samples": 1790,
+      "fraction_of_long_sb_samples": 0.001217899171556407
+    },
+    {
+      "pc": "0xf470",
+      "instruction": "@!P0  BRA 0x7abb9b5c3960",
+      "samples": 1599,
+      "fraction_of_long_sb_samples": 0.001087944567217148
+    },
+    {
+      "pc": "0xef80",
+      "instruction": "@!P0  BRA 0x7abb9b5c38a0",
+      "samples": 1542,
+      "fraction_of_long_sb_samples": 0.0010491623030949608
+    },
+    {
+      "pc": "0xea00",
+      "instruction": "@!P0  BRA 0x7abb9b5c37e0",
+      "samples": 1514,
+      "fraction_of_long_sb_samples": 0.0010301113663331845
+    },
+    {
+      "pc": "0xe370",
+      "instruction": "@!P0  BRA 0x7abb9b5c3720",
+      "samples": 1491,
+      "fraction_of_long_sb_samples": 0.0010144623825645827
+    }
+  ],
+  "epilogue_wait": {
+    "pc": "0x132c0",
+    "barrier_offset": "0x2bd50",
+    "producer_arrive_pc": "0x96e0",
+    "resume_pc": "0x10770",
+    "interpretation": "Idle epilogue waits for correction completion; large consumer sampling is not evidence of a causal epilogue bottleneck."
+  },
+  "followup": [
+    "Measure active vs eligible warps with hardware-only whole-kernel counters across shapes and head counts.",
+    "Audit exact compiled register budgets and build provenance before a loader-register/spill A/B.",
+    "Track producer progress and cross-role availability; do not identify the critical path solely by high consumer stall samples.",
+    "Check memory-path latency and cache/TMA demand independently; low DRAM bandwidth does not exclude them."
+  ],
+  "full_FA_timing_used_for_theory": false,
+  "new_hardware_parameters": false,
+  "new_hardware_collection": "Failed preparing first kernel; zero valid new reports; no automatic retry",
+  "source_sha256": {
+    "ncu_model_q170100_raw.csv": "c682461be2e8b0b5230d948adb5f6a95a85a0e9af8344ae51116e7668ab75384",
+    "ncu_model_q170100_details.csv": "c9b62085051c192939b99818786804213a4ab9262866609e43799cd77f16b459",
+    "ncu_model_source.csv": "df37d4fb41795c148bd7b9a4d1059d8f1e0355cfb223fe2bae117d30874902d7",
+    "ncu_model_instruction_source.csv": "eee3cade789d2dd9aadd9fd10d77938377f00072d50b44f088498b8c5d9b72e0",
+    "ldred32.sass": "31a34dc7caa842882440efbe8b34d1f12d045935a09fa2d3cd452bb53533a785",
+    "whole_kernel_triage.py": "4902bd1c9def05b683a7a329771e4633ea3732619e1d3715e3e9b07014b4c39e",
+    "whole_kernel_build_provenance.json": "429968a5b9faedf24dbd1679c32ba7ab1a71479a048da2b9260aa7141c35cada"
+  }
+}

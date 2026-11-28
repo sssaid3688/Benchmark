@@ -1,0 +1,112 @@
+{
+  "status": "STATIC PASS; prospective mixed38 holdout frozen BEFORE any mixed GPU launch",
+  "variants": [
+    {
+      "arm": "d2_g3_early",
+      "delay": 2,
+      "gap": 3,
+      "wait": false,
+      "file": "ready_mixed_heldout_d2_g3_early",
+      "sha256": "e295c26c5b81af07f25b6dbbe444abdc9c6195e4386bbca528d71c57f1d1e1b9"
+    },
+    {
+      "arm": "d2_g3_wait",
+      "delay": 2,
+      "gap": 3,
+      "wait": true,
+      "file": "ready_mixed_heldout_d2_g3_wait",
+      "sha256": "620e2ac9442f2035a394786ceed71cce356c0aac7a6f164dfa0650d74e1ed4ce"
+    },
+    {
+      "arm": "d7_g3_early",
+      "delay": 7,
+      "gap": 3,
+      "wait": false,
+      "file": "ready_mixed_heldout_d7_g3_early",
+      "sha256": "c692bee08cfd30f8f129dd904d1dc2e95b02d58af46c6f0a8a56773e0596e308"
+    },
+    {
+      "arm": "d7_g3_wait",
+      "delay": 7,
+      "gap": 3,
+      "wait": true,
+      "file": "ready_mixed_heldout_d7_g3_wait",
+      "sha256": "b98f32c425cd97858e61a587017ca1661924efea6bf9ad899bf9cdee5969bd6c"
+    }
+  ],
+  "source_sha256": "1aeabfc529e62e468a533350b2283f7fdfe85c4ae3065fc6e9799e2881deb5db",
+  "host_only_device_words_identical": true,
+  "device_instruction_count": 64,
+  "no_PTX_fallback": true,
+  "resource_usage": "\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n Function _Z18ready_single_checkPjPyijijj:\n  REG:24 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[0]:932 TEXTURE:0 SURFACE:0 SAMPLER:0\n",
+  "pair_change": "Exactly one end-clock wait bit; producer delay/start gap separately controlled",
+  "independent_result_prediction": 38,
+  "uniform_summary_sha256": "c303154a10b290db7f152ccea8d901b9904acd871ea5d761a8848a53f9d6420e",
+  "training_on_this_experiment": false,
+  "candidate38_source_sha256": "68fd0a3ab76898c0c39f094c871355411b2d71651cf002671940d596388cfe81",
+  "formula": "early=gap+producer_delay; wait=gap+max(38,producer_delay)",
+  "warmups": 10,
+  "samples": 10,
+  "active_mask": 1,
+  "smoke": {
+    "offsets": [
+      16,
+      32
+    ],
+    "phases": [
+      0,
+      1
+    ],
+    "complete": [
+      0,
+      1
+    ],
+    "windows": 2
+  },
+  "configs": [
+    {
+      "offset": 16,
+      "phase": 0,
+      "windows": 64,
+      "complete": 1
+    },
+    {
+      "offset": 32,
+      "phase": 0,
+      "windows": 64,
+      "complete": 1
+    },
+    {
+      "offset": 16,
+      "phase": 1,
+      "windows": 64,
+      "complete": 0
+    },
+    {
+      "offset": 32,
+      "phase": 1,
+      "windows": 64,
+      "complete": 0
+    }
+  ],
+  "forward_order": [
+    "d2_g3_early",
+    "d2_g3_wait",
+    "d7_g3_early",
+    "d7_g3_wait"
+  ],
+  "reverse_order": [
+    "d7_g3_wait",
+    "d7_g3_early",
+    "d2_g3_wait",
+    "d2_g3_early"
+  ],
+  "prediction_tolerance_cycles": 1,
+  "acceptance": "All formal min/median within1cycle; all raw outputs/timestamps valid; no outlier discard/no refit.",
+  "ordinary_launches": 672,
+  "processes": 12,
+  "full_FA_timing_used": false,
+  "SourceCounters": false,
+  "globaltimer": false,
+  "scope": "Ready checks using mixed register+uniform shared address; native URZ form and mixed execution load not yet tested."
+}

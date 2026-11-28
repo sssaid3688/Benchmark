@@ -1,0 +1,152 @@
+{
+  "status": "STATIC PASS; prospective uniform36 transfer frozen BEFORE any vector-v2 GPU launch",
+  "variants": [
+    {
+      "arm": "d2_g1_early",
+      "delay": 2,
+      "gap": 1,
+      "wait": false,
+      "file": "ready_vector_v2_d2_g1_early",
+      "sha256": "e98e3edbc12577f4d8a9823424729dfea7004ece2fa0926295f387999ebc448f"
+    },
+    {
+      "arm": "d2_g1_wait",
+      "delay": 2,
+      "gap": 1,
+      "wait": true,
+      "file": "ready_vector_v2_d2_g1_wait",
+      "sha256": "baaeb9f14dfe991d7f3a85645c4749c46265ca52dfa4f4022bcab7a82de84f99"
+    },
+    {
+      "arm": "d2_g7_early",
+      "delay": 2,
+      "gap": 7,
+      "wait": false,
+      "file": "ready_vector_v2_d2_g7_early",
+      "sha256": "401a128b5ff9a13939d6615a088731047e2e74d9018d9a1dcef1bb9329b938e4"
+    },
+    {
+      "arm": "d2_g7_wait",
+      "delay": 2,
+      "gap": 7,
+      "wait": true,
+      "file": "ready_vector_v2_d2_g7_wait",
+      "sha256": "e560a672409fd32a3ed6f9869d7211fcb17e2b202a89a633c94b9be45de968df"
+    },
+    {
+      "arm": "d3_g1_early",
+      "delay": 3,
+      "gap": 1,
+      "wait": false,
+      "file": "ready_vector_v2_d3_g1_early",
+      "sha256": "00bf64e3bc6955996aaf2c0b44b83e12ce74554990e0402e37f35d877bf43721"
+    },
+    {
+      "arm": "d3_g1_wait",
+      "delay": 3,
+      "gap": 1,
+      "wait": true,
+      "file": "ready_vector_v2_d3_g1_wait",
+      "sha256": "f958ee971580f8af8b62f1934148088360d4524a1f784b881dfbe25d25508b6d"
+    },
+    {
+      "arm": "d3_g7_early",
+      "delay": 3,
+      "gap": 7,
+      "wait": false,
+      "file": "ready_vector_v2_d3_g7_early",
+      "sha256": "aa00e64bbf5afae0a3ed03ee7e292d2f56c20f213e9531f745b6ade742d76df8"
+    },
+    {
+      "arm": "d3_g7_wait",
+      "delay": 3,
+      "gap": 7,
+      "wait": true,
+      "file": "ready_vector_v2_d3_g7_wait",
+      "sha256": "c2a840036399b1f35fd1cc31d7b65cd7b0a032d8325581e16ad8d05b293a9950"
+    }
+  ],
+  "source_sha256": "391d66cc5ef223da80561cd20d2ab22999900af0312e876d9ba9ad328a9c19ff",
+  "host_output_saved_before_assertions": true,
+  "compiler_vector_address_verified": true,
+  "device_instruction_count": 64,
+  "no_PTX_fallback": true,
+  "resource_usage": "\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n\nFatbin elf code:\n================\narch = sm_103a\ncode version = [1,8]\nhost = linux\ncompile_size = 64bit\n\nResource usage:\n Common:\n  GLOBAL:0\n Function _Z18ready_single_checkPjPyijijj:\n  REG:24 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[0]:932 TEXTURE:0 SURFACE:0 SAMPLER:0\n",
+  "pair_change": "Exactly one end-clock wait bit; producer delay/start gap separately controlled",
+  "independent_result_prediction": 36,
+  "uniform_summary_sha256": "c303154a10b290db7f152ccea8d901b9904acd871ea5d761a8848a53f9d6420e",
+  "training_on_this_experiment": false,
+  "formula": "early=gap+producer_delay; wait=gap+max(36,producer_delay)",
+  "warmups": 10,
+  "samples": 10,
+  "active_mask": 1,
+  "smoke": {
+    "offsets": [
+      0,
+      64
+    ],
+    "phases": [
+      0,
+      1
+    ],
+    "complete": [
+      0,
+      1
+    ],
+    "windows": 2
+  },
+  "configs": [
+    {
+      "offset": 0,
+      "phase": 0,
+      "windows": 32,
+      "complete": 1
+    },
+    {
+      "offset": 64,
+      "phase": 0,
+      "windows": 128,
+      "complete": 1
+    },
+    {
+      "offset": 0,
+      "phase": 1,
+      "windows": 128,
+      "complete": 0
+    },
+    {
+      "offset": 64,
+      "phase": 1,
+      "windows": 32,
+      "complete": 0
+    }
+  ],
+  "forward_order": [
+    "d2_g1_early",
+    "d2_g1_wait",
+    "d2_g7_early",
+    "d2_g7_wait",
+    "d3_g1_early",
+    "d3_g1_wait",
+    "d3_g7_early",
+    "d3_g7_wait"
+  ],
+  "reverse_order": [
+    "d3_g7_wait",
+    "d3_g7_early",
+    "d3_g1_wait",
+    "d3_g1_early",
+    "d2_g7_wait",
+    "d2_g7_early",
+    "d2_g1_wait",
+    "d2_g1_early"
+  ],
+  "prediction_tolerance_cycles": 1,
+  "acceptance": "All formal min/median within1cycle; all raw outputs/timestamps valid; no outlier discard/no refit.",
+  "ordinary_launches": 1344,
+  "processes": 24,
+  "full_FA_timing_used": false,
+  "SourceCounters": false,
+  "globaltimer": false,
+  "scope": "Ready checks using vector+URZ shared address; stable operands, producer delay2/3. Native mixed execution load not yet tested."
+}

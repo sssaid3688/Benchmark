@@ -1,0 +1,18 @@
+{
+  "status": "PROSPECTIVE secondary38 prediction frozen before vector-v2 GPU launches",
+  "candidate_cycles": 38,
+  "mixed_derivation": "All completed mixed waiting windows minus start gap equal38; early controls match explicit spacing.",
+  "mixed_original36_test": "REJECTED and preserved unchanged",
+  "original_vector36_test": "Remains the primary declared transfer test; reported separately.",
+  "mixed38_evidence_status": "Exploratory derivation, not an independent heldout success",
+  "vector38_role": "New-address-form prospective validation, not a single-variable contrast between address families.",
+  "formula": "early=gap+producer_delay; wait=gap+max(38,producer_delay)",
+  "minimum_and_median_tolerance_cycles": 1,
+  "raw_output_validation_required": true,
+  "no_outlier_discard": true,
+  "no_further_retuning": true,
+  "vector_plan_sha256": "d5814005cb7d9d5a9d8e39da8f463bdc65357770df268166695e5e4564343fb4",
+  "mixed_summary_sha256": "c5fa5ef66e98d689f69af7a7046c37336b3dd4264f69a28dcf8c54fece2945b5",
+  "full_FA_timing_used": false,
+  "candidate_accepted_for_FA": false
+}
