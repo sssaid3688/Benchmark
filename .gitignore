@@ -14,3 +14,20 @@ FA/build2cta
 FA/build_ablation
 .agents
 FA/b200_blackwell_fmha_mxfp8/ablation_results_20260622_045904
+# Local experiment artifacts (publication snapshot 2026-12-11)
+**/__pycache__/
+*.pyc
+*.o
+*.so
+*.a
+*.cubin
+*.fatbin
+*.nsys-rep
+*.ncu-rep
+*.sqlite
+*.sqlite-*
+*.bf16
+*.bin
+**/oracle_python_packages/
+**/oracle_wheel_cache/
+**/.venv*/

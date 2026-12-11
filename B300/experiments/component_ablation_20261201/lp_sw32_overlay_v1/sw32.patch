@@ -1,0 +1,12 @@
+--- hw32/cute/flash_fwd_sm100.py
++++ sw32/cute/flash_fwd_sm100.py
+@@ -2959,7 +2959,8 @@
+         tStS_t2r_red = None
+         tScS_t2r_red = None
+         if const_expr(
+-            self.blockscaled
++            False  # Independent sw32 control: ordinary score loads + software max.
++            and self.blockscaled
+             and self.is_sm103
+             and self.m_block_size == 128
+             and self.score_mod is None

@@ -1,0 +1,3 @@
+###### B 1 H 40 H_K 40 Q 510300 K 510300 D 128 Forward None #SM 148
+ [--] tma ws n128 acc fp32 individual  : 1688.63 TFLOPS/s
+       t=3158.25ms, smem=179632b

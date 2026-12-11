@@ -1,0 +1,13 @@
+{
+  "status": "PASS_PUBLICATION_CONTENT_REVIEW",
+  "new_source_files": 2334,
+  "copied_sha256_matches": true,
+  "python_ast_checked": 2063,
+  "python_syntax_errors": 0,
+  "obvious_secret_matches": 0,
+  "linked_text_evidence_added": 3,
+  "existing_tracked_evidence_preserved": true,
+  "cutlass_gitlink": "2e602843e75100d0e03934efb386b3e1e35d7907",
+  "gpu_benchmarks_run": false,
+  "operator_source_modified": false
+}

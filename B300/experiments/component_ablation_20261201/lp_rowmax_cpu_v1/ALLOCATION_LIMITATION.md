@@ -1,0 +1,7 @@
+# 第一轮计时前验证缓冲不对称
+
+worker.py中max_keep仅设置same_common_control=True；scalar_off/plain_load则额外加载max_keep AOT、执行一次reference forward并保留reference.clone()直到计时结束。后者比控制多保留一份BF16输出，两个shape分别为1,741,824,000和5,225,472,000字节。原生源码、被计时函数和数学工作不因此改变，但验证调用、活跃输出缓冲及分配布局不同，不能排除缓存/分配相关的测量混杂。
+
+该发现不能单独证明已出现的毫秒差异由此造成。保留本轮全部worker、性能、counter及监控原件；数值一致性和精确二进制修改证据仍有效。本轮时延/周期不用于最终row_max配对收益结论。
+
+修正版本单独放在lp_rowmax_balanced_v2：三臂都执行同一次共同控制reference调用并保留同样的clone，记录校验后和capture前的torch live/reserved bytes，计时仍在10次预热后仅包含2次主kernel。源代码快照、9个payload、数据流证明完全相同。新worker重新做小shape门和两个完整shape的配对采集，不修改此目录的历史记录。

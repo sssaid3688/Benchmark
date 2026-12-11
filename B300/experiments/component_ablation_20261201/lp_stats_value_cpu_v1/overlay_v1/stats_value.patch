@@ -1,0 +1,34 @@
+--- control/flash_fwd_sm100.py
++++ local_scale/flash_fwd_sm100.py
+@@ -3429,12 +3429,9 @@
+ 
+         if const_expr(not is_first):
+             if const_expr(self.blockscaled):
+-                tSrScale_r2t = cute.make_rmem_tensor(
+-                    thr_tmem_store_scale.partition_S(tScScale).shape, Float32
+-                )
+-                tSrScale_r2t[0] = acc_scale
+-                cute.copy(thr_tmem_store_scale, tSrScale_r2t, tStScale_r2t)
+-                cute.arch.fence_view_async_tmem_store()
++                # Diagnostic A: steady acc_scale is known to be exactly one.
++                # Keep the original stats/P/O synchronization protocol.
++                pass
+             else:
+                 thread_idx = thr_tmem_load.thr_idx
+                 sScale[thread_idx + stage * self.m_block_size] = acc_scale
+@@ -3620,13 +3617,8 @@
+                         # pipeline_sm_stats.consumer_wait_w_index_phase(stage, sm_stats_consumer_phase)
+                         sm_stats_barrier.arrive_and_wait_w_index(index=stage * 4 + warp_idx)
+                         if const_expr(self.blockscaled):
+-                            cute.copy(
+-                                thr_tmem_load_vec,
+-                                tStScales_t2r[stage],
+-                                tSrScale_t2r,
+-                            )
+-                            cute.arch.fence_view_async_tmem_load()
+-                            scale = tSrScale_t2r[0]
++                            # Diagnostic A: same value as the removed scalar TMEM read.
++                            scale = Float32(1.0)
+                         else:
+                             scale = sScale[tidx + stage * self.m_block_size]
+                         should_rescale = cute.arch.vote_ballot_sync(scale < 1.0) != 0

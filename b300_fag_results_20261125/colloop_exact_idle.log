@@ -1,0 +1,45 @@
+CASE q=4096 repeat=1 iterations=100
+###### B 1 H 16 H_K 16 Q 4096 K 4096 D 128 D_VO 128 Backward Full #SM 148
+ [--] tma                              : 1307.45 TFLOPS/s
+       t=0.2628ms, smem=141572b
+status=0
+CASE q=4096 repeat=2 iterations=100
+###### B 1 H 16 H_K 16 Q 4096 K 4096 D 128 D_VO 128 Backward Full #SM 148
+ [--] tma                              : 1308.36 TFLOPS/s
+       t=0.262617ms, smem=141572b
+status=0
+CASE q=4096 repeat=3 iterations=100
+###### B 1 H 16 H_K 16 Q 4096 K 4096 D 128 D_VO 128 Backward Full #SM 148
+ [--] tma                              : 1309.32 TFLOPS/s
+       t=0.262425ms, smem=141572b
+status=0
+CASE q=8192 repeat=1 iterations=50
+###### B 1 H 16 H_K 16 Q 8192 K 8192 D 128 D_VO 128 Backward Full #SM 148
+ [--] tma                              : 1651.37 TFLOPS/s
+       t=0.832275ms, smem=141572b
+status=0
+CASE q=8192 repeat=2 iterations=50
+###### B 1 H 16 H_K 16 Q 8192 K 8192 D 128 D_VO 128 Backward Full #SM 148
+ [--] tma                              : 1652.24 TFLOPS/s
+       t=0.831834ms, smem=141572b
+status=0
+CASE q=8192 repeat=3 iterations=50
+###### B 1 H 16 H_K 16 Q 8192 K 8192 D 128 D_VO 128 Backward Full #SM 148
+ [--] tma                              : 1652.04 TFLOPS/s
+       t=0.831934ms, smem=141572b
+status=0
+CASE q=16384 repeat=1 iterations=20
+###### B 1 H 16 H_K 16 Q 16384 K 16384 D 128 D_VO 128 Backward Full #SM 148
+ [--] tma                              : 1783.98 TFLOPS/s
+       t=3.08162ms, smem=141572b
+status=0
+CASE q=16384 repeat=2 iterations=20
+###### B 1 H 16 H_K 16 Q 16384 K 16384 D 128 D_VO 128 Backward Full #SM 148
+ [--] tma                              : 1783.22 TFLOPS/s
+       t=3.08294ms, smem=141572b
+status=0
+CASE q=16384 repeat=3 iterations=20
+###### B 1 H 16 H_K 16 Q 16384 K 16384 D 128 D_VO 128 Backward Full #SM 148
+ [--] tma                              : 1783.91 TFLOPS/s
+       t=3.08174ms, smem=141572b
+status=0

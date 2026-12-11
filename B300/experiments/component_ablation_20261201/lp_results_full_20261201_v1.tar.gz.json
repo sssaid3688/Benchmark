@@ -1,0 +1,30 @@
+{
+  "status": "PASS_CPU_ARCHIVE_AND_FORMULA_AUDIT",
+  "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_results_full_20261201_v1.tar.gz",
+  "bytes": 419315,
+  "sha256": "a3e0d69fba9108cb62db98180ea3b39107e259d58e7d019acde7a8528c738d20",
+  "source_total_bytes": 2418442,
+  "file_count": 45,
+  "arithmetic": [
+    {
+      "batch": "lp_short_default_170100_v1",
+      "effective_flops": 592568524800000,
+      "best_tflops_decimal": "2316.661012647549403279736636"
+    },
+    {
+      "batch": "lp_short_default_510300_v1",
+      "effective_flops": 5333116723200000,
+      "best_tflops_decimal": "2111.393073366386459886092595"
+    },
+    {
+      "batch": "lp_short_broadcast_170100_v1",
+      "effective_flops": 592568524800000,
+      "best_tflops_decimal": "2348.991801266038260409648668"
+    },
+    {
+      "batch": "lp_short_broadcast_510300_v1",
+      "effective_flops": 5333116723200000,
+      "best_tflops_decimal": "2128.884931902810654002789002"
+    }
+  ]
+}

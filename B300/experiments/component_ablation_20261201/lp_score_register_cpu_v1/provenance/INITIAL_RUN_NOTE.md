@@ -1,0 +1,1 @@
+Initial reload smoke completed its 20 repeat assertions and AOT checks, then failed while reading an assumed parent metadata filename. Original run retained as STOPPED_RETAINED. Corrected worker resolves the authoritative parent artifact manifest path. The corrected smoke uses a new v2 directory; no old sample is overwritten or promoted into a pass.\n

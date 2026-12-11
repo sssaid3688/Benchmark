@@ -1,0 +1,23 @@
+--- lp_1cta_tma_reuse_cpu_v1/tma_supply.cu
++++ lp_1cta_tma_reuse_unroll_v1/tma_supply.cu
+@@ -108,8 +108,9 @@
+        int s=it%Stages;cutlass::arch::ClusterBarrier::wait(full+s,(it/Stages)&1);
+        asm volatile("tcgen05.fence::after_thread_sync;":::"memory");
+        uint64_t off=uint64_t(s)*(STAGE_BYTES/16);
+-       #pragma unroll 1
+-       for(int q=0;q<reuse;q++){
++       #pragma unroll
++       for(int q=0;q<2;q++){
++       if(q<reuse){
+        uint32_t mdst=dst+q*128;
+        SM100::TMEM::UTCCP::SM100_UTCCP_4x32dp128bit_1cta::copy(sfa_desc,dst+320);
+        SM100::TMEM::UTCCP::SM100_UTCCP_4x32dp128bit_1cta::copy(sfb_desc+off,dst+336);
+@@ -121,7 +122,7 @@
+          else {asm volatile("{.reg .pred p; setp.ne.b32 p,1,0; tcgen05.mma.cta_group::1.kind::mxf8f6f4.block_scale [%0],[%1],%2,%3,[%4],[%5],p;}"
+            ::"r"(mdst),"r"(src+k*8),"l"(bd),"r"(ids[k]),"r"(fa[k]),"r"(fb[k]));}
+        }
+-       } // Both accumulators consume the same B before stage release.
++       }} // Both accumulators consume the same B before stage release.
+        uint32_t barptr=cast_smem_ptr_to_uint(empty+s);
+        asm volatile("tcgen05.commit.cta_group::1.mbarrier::arrive::one.shared::cluster.b64 [%0];"::"r"(barptr):"memory");
+      }

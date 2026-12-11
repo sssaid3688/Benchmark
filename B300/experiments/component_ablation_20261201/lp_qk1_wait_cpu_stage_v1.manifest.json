@@ -1,0 +1,881 @@
+{
+  "status": "CPU_ONLY_NO_GPU_LAUNCHES",
+  "files": {
+    "lp_qk1_wait_cpu_v1/DESIGN.md": {
+      "sha256": "f36031100738a21c60578859a7bdc9ca5628552234705c74f2c8ae67994ad110",
+      "bytes": 2373
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/__init__.py": {
+      "sha256": "f0f1a8b8e14d923e56199c0ef36723314b4ff23bd040eb56c18a1a4502b1c431",
+      "bytes": 893
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/benchmarks/__init__.py": {
+      "sha256": "da2c9ba872c9fb7c3880c390aee55c4d82ae8f042be8c233e6617ad6a13a888e",
+      "bytes": 673
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/benchmarks/mxfp8.py": {
+      "sha256": "50ac510533f5b8ef5da88ace285e423c8b7fe68ea72d7883cdbd179c7ea00b21",
+      "bytes": 10908
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/config.py": {
+      "sha256": "9023a07b52c733b438cb4d7fda2ea72faa40673ba7a473427b0b1faad4004935",
+      "bytes": 2657
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/.flake8": {
+      "sha256": "8cb396353fbdedf8028792aa3428849e7bd9c724a6ea4953da32737860570ec9",
+      "bytes": 105
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/AUTHORS": {
+      "sha256": "82b4aba3841946660c3d8be4b565b94477af318dd185368cf1a76aa40d7d84a5",
+      "bytes": 100
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/LICENSE": {
+      "sha256": "8c9ccb96c065e706135b6cbad279b721da6156e51f3a5f27c6b3329af9416d73",
+      "bytes": 1558
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/__init__.py": {
+      "sha256": "5fdcc396dc575d1d274d89675c202f9f5fb31c037141dddc52fdaa1ce542a824",
+      "bytes": 679
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/ampere_helpers.py": {
+      "sha256": "158b458650f9be28c6f75c06e5a7717f3dc029d27f132625add95d9826a6eac0",
+      "bytes": 3716
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/barrier.py": {
+      "sha256": "04c6d9a77d51f63836279ae91ed07f878dd364315cca0982b89c3633a4e1fbe1",
+      "bytes": 2064
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/blackwell_helpers.py": {
+      "sha256": "a4e14e0135fdae17240b693b8e1f60a14b71104b724cecbb934aef5d5e49f909",
+      "bytes": 51678
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/block_info.py": {
+      "sha256": "8e597d4e24b7787927bc03dd5ffa4914c4cb2731ea08062d98cb7d28423f5cf4",
+      "bytes": 6979
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/block_sparse_utils.py": {
+      "sha256": "ef613006efed6e24570df62bbb0d921b01b7db2369eedf1df3255de3b5d5d816",
+      "bytes": 57434
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/block_sparsity.py": {
+      "sha256": "c84f1ad186a12a09395219e3c1465753c488e20789644c965e8500aace4243e0",
+      "bytes": 26295
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/cache_utils.py": {
+      "sha256": "f1d89faa11b252afde328cad16e5589b15266a1ec2093e7aa936abdc7872d7d5",
+      "bytes": 10096
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/compute_block_sparsity.py": {
+      "sha256": "dac8b5bdb69a03b129e080b673399ac47c94eca246cca4d4a73fe48f43f62ced",
+      "bytes": 21817
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/copy_utils.py": {
+      "sha256": "984d72dae384dfff0ebc8e8b528661edc792addce323a1120ad0585346e98581",
+      "bytes": 13227
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/cute_dsl_utils.py": {
+      "sha256": "715bb1c876182917880b0dd4cc1953bd606270824d37d712b921bd5bcf483227",
+      "bytes": 5503
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/fa_logging.py": {
+      "sha256": "c328195797b125adf8e1069de688a473168a773a64421b4611c1d14d372bae0a",
+      "bytes": 2917
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/fast_math.py": {
+      "sha256": "b8fb927266817786769de3503b760dbbd43d1eba86c3cad888db3dd0ca9716e5",
+      "bytes": 502
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_bwd.py": {
+      "sha256": "2b44d2464a525c12bccb8b6c43c5b68f50991426fccab4ce7a9c95a147d79ffd",
+      "bytes": 66856
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_bwd_mla_dk_sm100.py": {
+      "sha256": "81c74d145418e2813f16451093cdcb1b43c5c7d2bbeda9eb505d0b59914502c5",
+      "bytes": 47665
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_bwd_mla_dq_dqv_sm100.py": {
+      "sha256": "fd67f4751e121619271120a84c3a87c0024a7a6a9d232fa7e463d8e14d041219",
+      "bytes": 55332
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_bwd_mla_sm100.py": {
+      "sha256": "2c920086052c90ffc922ada005872d2322768d8b8ea591984dc4da4c99498990",
+      "bytes": 90162
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_bwd_postprocess.py": {
+      "sha256": "ef1e3cc878b532422c910d62c274c3d4013a0d0e15eeabf8a1ad051c8f5ab685",
+      "bytes": 27775
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_bwd_preprocess.py": {
+      "sha256": "4ac2df21856b3fc4a45dae3fc05d7cb95bc3980527c7971e039675094f6befb1",
+      "bytes": 34348
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_bwd_sm100.py": {
+      "sha256": "5cbf866eed8bedf10ef0d3d362ba31e35db12a523e8837998a1831fbafd073ed",
+      "bytes": 333025
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_bwd_sm120.py": {
+      "sha256": "fbf4ae7a54435e2bcffa9d9f24192167b665bb50cfd9d9af2d11ba5b6f6084cb",
+      "bytes": 2047
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_bwd_sm90.py": {
+      "sha256": "14f08a99b6f4d196d268d5a77dc18279caea35cad0f1c401fc25ef8088266301",
+      "bytes": 82818
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_fwd.py": {
+      "sha256": "43c70e37706e35a750e2c5e0456068ac4c99f3844bea47f537d1fffe12f3b61b",
+      "bytes": 52418
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_fwd_combine.py": {
+      "sha256": "9f31ff9a25fcebe7f6a93f12a88e5567d8f67821931e8b9a887895941e900351",
+      "bytes": 31481
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_fwd_mla_sm100.py": {
+      "sha256": "689cc1e709ff252f533482852acf83f3180bfd1b7e63c8712667bc61c593c7a4",
+      "bytes": 136759
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_fwd_sm100.py": {
+      "sha256": "a99eb37bb449f9ee3385ba5548bdabbd2a8bf72e65b23983514c91481133fbe0",
+      "bytes": 208456
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_fwd_sm120.py": {
+      "sha256": "2d9e2d8c985fb5643e5972c5c5eb3888a4529b58eb6bef9525b15306b46993df",
+      "bytes": 2137
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/flash_fwd_sm90.py": {
+      "sha256": "5f3501f1485d9be67faa89e36d2de0c4808ddd81d3d54390cbc87498df53fcfc",
+      "bytes": 67919
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/interface.py": {
+      "sha256": "5c9cee62ebded611151dc1315e13144c64cd20e628e2c117bc34e7e14372b3ef",
+      "bytes": 184470
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/mask.py": {
+      "sha256": "c4a7c9d6e2195837213b2dbab2e96a4c8c704a0a9ab9e5bef5eb602cf96b055b",
+      "bytes": 77846
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/mma_sm100_desc.py": {
+      "sha256": "c539c4efec212802ae966b6ee7293de6d9b2d22584009006075d19f28b9147fb",
+      "bytes": 10910
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/mxfp8.py": {
+      "sha256": "1716eba8743bbda4407eb28b2a64a4a1392570bf1c06ca4a6efe7ee79c2d2574",
+      "bytes": 17677
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/named_barrier.py": {
+      "sha256": "bc9f89d9a452fc92383b2e8ea49503c4d84048e4e068e904a8a42ba412e53f33",
+      "bytes": 1811
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/pack_gqa.py": {
+      "sha256": "28c2404fdb151cd641a9e7cbe60383060a230099c1aa20eac5155b7449a2836d",
+      "bytes": 11571
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/paged_kv.py": {
+      "sha256": "15ac81c2d0162eb941b5a686b0ad42865a0bf09584686af0275e893887c05751",
+      "bytes": 9539
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/pipeline.py": {
+      "sha256": "5bb6c8ca322e1ed0879bf92b7596b9871b717b74d104bb68dfee255bd2d47ac4",
+      "bytes": 14553
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/runtime.py": {
+      "sha256": "c6455ea6d4daa5af2a15109dd770c8e0c628e47b2e699a6bc60dd3113587ae7c",
+      "bytes": 2121
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/seqlen_info.py": {
+      "sha256": "bf8967e452a50bf8d0d9c7328b258ebe89eb700cc6ad063c9c4c82d409764c64",
+      "bytes": 14231
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_backward.py": {
+      "sha256": "7fd37746022610a1bf2bc33ce53e34f40e737b8eed288acfd4597505e03efdce",
+      "bytes": 11015
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_backward_dkdvkernel.py": {
+      "sha256": "7618c7c650557e9ba9957dd1081b6c82d302a34d43b704e30356e4b9be76943c",
+      "bytes": 142034
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_backward_dqkernel.py": {
+      "sha256": "e999062fbd7a85b8e2586be2a70c7b59ee29cc1b463b6ba474d18f42d85de58e",
+      "bytes": 117064
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_forward.py": {
+      "sha256": "7c11db8fe2be169577ddbd3614c1843081b9296f808bc60c530bbb7a98b21519",
+      "bytes": 91162
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/softmax.py": {
+      "sha256": "7e54aefa60a40f117c18f282b095eccce4dba5d76e7949e6f0249ab645dc5789",
+      "bytes": 36513
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/tile_scheduler.py": {
+      "sha256": "a27f43d9b249ebb4cc4e559180f60bc32b0001b689dbe12d5aff4b62cf49d752",
+      "bytes": 75324
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/topk_gather_kv.py": {
+      "sha256": "f6baa7c7980c99e6a8221ffcc37c6c20afab6ff2a7c45cee7d5f62de545b9219",
+      "bytes": 10472
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/both_deferred/lp_fa4/cute/utils.py": {
+      "sha256": "c98490d3f3da49372aaa399cbe341f7d5042a46ebae574280a6b2abfeacdebd0",
+      "bytes": 37477
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/__init__.py": {
+      "sha256": "f0f1a8b8e14d923e56199c0ef36723314b4ff23bd040eb56c18a1a4502b1c431",
+      "bytes": 893
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/benchmarks/__init__.py": {
+      "sha256": "da2c9ba872c9fb7c3880c390aee55c4d82ae8f042be8c233e6617ad6a13a888e",
+      "bytes": 673
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/benchmarks/mxfp8.py": {
+      "sha256": "50ac510533f5b8ef5da88ace285e423c8b7fe68ea72d7883cdbd179c7ea00b21",
+      "bytes": 10908
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/config.py": {
+      "sha256": "9023a07b52c733b438cb4d7fda2ea72faa40673ba7a473427b0b1faad4004935",
+      "bytes": 2657
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/.flake8": {
+      "sha256": "8cb396353fbdedf8028792aa3428849e7bd9c724a6ea4953da32737860570ec9",
+      "bytes": 105
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/AUTHORS": {
+      "sha256": "82b4aba3841946660c3d8be4b565b94477af318dd185368cf1a76aa40d7d84a5",
+      "bytes": 100
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/LICENSE": {
+      "sha256": "8c9ccb96c065e706135b6cbad279b721da6156e51f3a5f27c6b3329af9416d73",
+      "bytes": 1558
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/__init__.py": {
+      "sha256": "5fdcc396dc575d1d274d89675c202f9f5fb31c037141dddc52fdaa1ce542a824",
+      "bytes": 679
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/ampere_helpers.py": {
+      "sha256": "158b458650f9be28c6f75c06e5a7717f3dc029d27f132625add95d9826a6eac0",
+      "bytes": 3716
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/barrier.py": {
+      "sha256": "04c6d9a77d51f63836279ae91ed07f878dd364315cca0982b89c3633a4e1fbe1",
+      "bytes": 2064
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/blackwell_helpers.py": {
+      "sha256": "a4e14e0135fdae17240b693b8e1f60a14b71104b724cecbb934aef5d5e49f909",
+      "bytes": 51678
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/block_info.py": {
+      "sha256": "8e597d4e24b7787927bc03dd5ffa4914c4cb2731ea08062d98cb7d28423f5cf4",
+      "bytes": 6979
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/block_sparse_utils.py": {
+      "sha256": "ef613006efed6e24570df62bbb0d921b01b7db2369eedf1df3255de3b5d5d816",
+      "bytes": 57434
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/block_sparsity.py": {
+      "sha256": "c84f1ad186a12a09395219e3c1465753c488e20789644c965e8500aace4243e0",
+      "bytes": 26295
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/cache_utils.py": {
+      "sha256": "f1d89faa11b252afde328cad16e5589b15266a1ec2093e7aa936abdc7872d7d5",
+      "bytes": 10096
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/compute_block_sparsity.py": {
+      "sha256": "dac8b5bdb69a03b129e080b673399ac47c94eca246cca4d4a73fe48f43f62ced",
+      "bytes": 21817
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/copy_utils.py": {
+      "sha256": "984d72dae384dfff0ebc8e8b528661edc792addce323a1120ad0585346e98581",
+      "bytes": 13227
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/cute_dsl_utils.py": {
+      "sha256": "715bb1c876182917880b0dd4cc1953bd606270824d37d712b921bd5bcf483227",
+      "bytes": 5503
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/fa_logging.py": {
+      "sha256": "c328195797b125adf8e1069de688a473168a773a64421b4611c1d14d372bae0a",
+      "bytes": 2917
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/fast_math.py": {
+      "sha256": "b8fb927266817786769de3503b760dbbd43d1eba86c3cad888db3dd0ca9716e5",
+      "bytes": 502
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_bwd.py": {
+      "sha256": "2b44d2464a525c12bccb8b6c43c5b68f50991426fccab4ce7a9c95a147d79ffd",
+      "bytes": 66856
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_bwd_mla_dk_sm100.py": {
+      "sha256": "81c74d145418e2813f16451093cdcb1b43c5c7d2bbeda9eb505d0b59914502c5",
+      "bytes": 47665
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_bwd_mla_dq_dqv_sm100.py": {
+      "sha256": "fd67f4751e121619271120a84c3a87c0024a7a6a9d232fa7e463d8e14d041219",
+      "bytes": 55332
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_bwd_mla_sm100.py": {
+      "sha256": "2c920086052c90ffc922ada005872d2322768d8b8ea591984dc4da4c99498990",
+      "bytes": 90162
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_bwd_postprocess.py": {
+      "sha256": "ef1e3cc878b532422c910d62c274c3d4013a0d0e15eeabf8a1ad051c8f5ab685",
+      "bytes": 27775
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_bwd_preprocess.py": {
+      "sha256": "4ac2df21856b3fc4a45dae3fc05d7cb95bc3980527c7971e039675094f6befb1",
+      "bytes": 34348
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_bwd_sm100.py": {
+      "sha256": "5cbf866eed8bedf10ef0d3d362ba31e35db12a523e8837998a1831fbafd073ed",
+      "bytes": 333025
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_bwd_sm120.py": {
+      "sha256": "fbf4ae7a54435e2bcffa9d9f24192167b665bb50cfd9d9af2d11ba5b6f6084cb",
+      "bytes": 2047
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_bwd_sm90.py": {
+      "sha256": "14f08a99b6f4d196d268d5a77dc18279caea35cad0f1c401fc25ef8088266301",
+      "bytes": 82818
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_fwd.py": {
+      "sha256": "43c70e37706e35a750e2c5e0456068ac4c99f3844bea47f537d1fffe12f3b61b",
+      "bytes": 52418
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_fwd_combine.py": {
+      "sha256": "9f31ff9a25fcebe7f6a93f12a88e5567d8f67821931e8b9a887895941e900351",
+      "bytes": 31481
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_fwd_mla_sm100.py": {
+      "sha256": "689cc1e709ff252f533482852acf83f3180bfd1b7e63c8712667bc61c593c7a4",
+      "bytes": 136759
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_fwd_sm100.py": {
+      "sha256": "2c265a1eaca170d39a2c468eb42523d142dfa3c7b4855d5245cf8402b50032f3",
+      "bytes": 207352
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_fwd_sm120.py": {
+      "sha256": "2d9e2d8c985fb5643e5972c5c5eb3888a4529b58eb6bef9525b15306b46993df",
+      "bytes": 2137
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/flash_fwd_sm90.py": {
+      "sha256": "5f3501f1485d9be67faa89e36d2de0c4808ddd81d3d54390cbc87498df53fcfc",
+      "bytes": 67919
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/interface.py": {
+      "sha256": "5c9cee62ebded611151dc1315e13144c64cd20e628e2c117bc34e7e14372b3ef",
+      "bytes": 184470
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/mask.py": {
+      "sha256": "c4a7c9d6e2195837213b2dbab2e96a4c8c704a0a9ab9e5bef5eb602cf96b055b",
+      "bytes": 77846
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/mma_sm100_desc.py": {
+      "sha256": "c539c4efec212802ae966b6ee7293de6d9b2d22584009006075d19f28b9147fb",
+      "bytes": 10910
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/mxfp8.py": {
+      "sha256": "1716eba8743bbda4407eb28b2a64a4a1392570bf1c06ca4a6efe7ee79c2d2574",
+      "bytes": 17677
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/named_barrier.py": {
+      "sha256": "bc9f89d9a452fc92383b2e8ea49503c4d84048e4e068e904a8a42ba412e53f33",
+      "bytes": 1811
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/pack_gqa.py": {
+      "sha256": "28c2404fdb151cd641a9e7cbe60383060a230099c1aa20eac5155b7449a2836d",
+      "bytes": 11571
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/paged_kv.py": {
+      "sha256": "15ac81c2d0162eb941b5a686b0ad42865a0bf09584686af0275e893887c05751",
+      "bytes": 9539
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/pipeline.py": {
+      "sha256": "5bb6c8ca322e1ed0879bf92b7596b9871b717b74d104bb68dfee255bd2d47ac4",
+      "bytes": 14553
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/runtime.py": {
+      "sha256": "c6455ea6d4daa5af2a15109dd770c8e0c628e47b2e699a6bc60dd3113587ae7c",
+      "bytes": 2121
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/seqlen_info.py": {
+      "sha256": "bf8967e452a50bf8d0d9c7328b258ebe89eb700cc6ad063c9c4c82d409764c64",
+      "bytes": 14231
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_backward.py": {
+      "sha256": "7fd37746022610a1bf2bc33ce53e34f40e737b8eed288acfd4597505e03efdce",
+      "bytes": 11015
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_backward_dkdvkernel.py": {
+      "sha256": "7618c7c650557e9ba9957dd1081b6c82d302a34d43b704e30356e4b9be76943c",
+      "bytes": 142034
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_backward_dqkernel.py": {
+      "sha256": "e999062fbd7a85b8e2586be2a70c7b59ee29cc1b463b6ba474d18f42d85de58e",
+      "bytes": 117064
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_forward.py": {
+      "sha256": "7c11db8fe2be169577ddbd3614c1843081b9296f808bc60c530bbb7a98b21519",
+      "bytes": 91162
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/softmax.py": {
+      "sha256": "7e54aefa60a40f117c18f282b095eccce4dba5d76e7949e6f0249ab645dc5789",
+      "bytes": 36513
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/tile_scheduler.py": {
+      "sha256": "a27f43d9b249ebb4cc4e559180f60bc32b0001b689dbe12d5aff4b62cf49d752",
+      "bytes": 75324
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/topk_gather_kv.py": {
+      "sha256": "f6baa7c7980c99e6a8221ffcc37c6c20afab6ff2a7c45cee7d5f62de545b9219",
+      "bytes": 10472
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk0_deferred/lp_fa4/cute/utils.py": {
+      "sha256": "c98490d3f3da49372aaa399cbe341f7d5042a46ebae574280a6b2abfeacdebd0",
+      "bytes": 37477
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/constant_p/qk1_wait.patch": {
+      "sha256": "cd75ca50179b5ad91210f6af3e8d96c138dfa986470ff98052857c5956d8a034",
+      "bytes": 2765
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/manifest.json": {
+      "sha256": "416520f75b9a961e11e38297c54a0a410e5285f721561773a82bc54d81ef35ba",
+      "bytes": 22583
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/__init__.py": {
+      "sha256": "f0f1a8b8e14d923e56199c0ef36723314b4ff23bd040eb56c18a1a4502b1c431",
+      "bytes": 893
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/benchmarks/__init__.py": {
+      "sha256": "da2c9ba872c9fb7c3880c390aee55c4d82ae8f042be8c233e6617ad6a13a888e",
+      "bytes": 673
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/benchmarks/mxfp8.py": {
+      "sha256": "50ac510533f5b8ef5da88ace285e423c8b7fe68ea72d7883cdbd179c7ea00b21",
+      "bytes": 10908
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/config.py": {
+      "sha256": "9023a07b52c733b438cb4d7fda2ea72faa40673ba7a473427b0b1faad4004935",
+      "bytes": 2657
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/.flake8": {
+      "sha256": "8cb396353fbdedf8028792aa3428849e7bd9c724a6ea4953da32737860570ec9",
+      "bytes": 105
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/AUTHORS": {
+      "sha256": "82b4aba3841946660c3d8be4b565b94477af318dd185368cf1a76aa40d7d84a5",
+      "bytes": 100
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/LICENSE": {
+      "sha256": "8c9ccb96c065e706135b6cbad279b721da6156e51f3a5f27c6b3329af9416d73",
+      "bytes": 1558
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/__init__.py": {
+      "sha256": "5fdcc396dc575d1d274d89675c202f9f5fb31c037141dddc52fdaa1ce542a824",
+      "bytes": 679
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/ampere_helpers.py": {
+      "sha256": "158b458650f9be28c6f75c06e5a7717f3dc029d27f132625add95d9826a6eac0",
+      "bytes": 3716
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/barrier.py": {
+      "sha256": "04c6d9a77d51f63836279ae91ed07f878dd364315cca0982b89c3633a4e1fbe1",
+      "bytes": 2064
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/blackwell_helpers.py": {
+      "sha256": "a4e14e0135fdae17240b693b8e1f60a14b71104b724cecbb934aef5d5e49f909",
+      "bytes": 51678
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/block_info.py": {
+      "sha256": "8e597d4e24b7787927bc03dd5ffa4914c4cb2731ea08062d98cb7d28423f5cf4",
+      "bytes": 6979
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/block_sparse_utils.py": {
+      "sha256": "ef613006efed6e24570df62bbb0d921b01b7db2369eedf1df3255de3b5d5d816",
+      "bytes": 57434
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/block_sparsity.py": {
+      "sha256": "c84f1ad186a12a09395219e3c1465753c488e20789644c965e8500aace4243e0",
+      "bytes": 26295
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/cache_utils.py": {
+      "sha256": "f1d89faa11b252afde328cad16e5589b15266a1ec2093e7aa936abdc7872d7d5",
+      "bytes": 10096
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/compute_block_sparsity.py": {
+      "sha256": "dac8b5bdb69a03b129e080b673399ac47c94eca246cca4d4a73fe48f43f62ced",
+      "bytes": 21817
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/copy_utils.py": {
+      "sha256": "984d72dae384dfff0ebc8e8b528661edc792addce323a1120ad0585346e98581",
+      "bytes": 13227
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/cute_dsl_utils.py": {
+      "sha256": "715bb1c876182917880b0dd4cc1953bd606270824d37d712b921bd5bcf483227",
+      "bytes": 5503
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/fa_logging.py": {
+      "sha256": "c328195797b125adf8e1069de688a473168a773a64421b4611c1d14d372bae0a",
+      "bytes": 2917
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/fast_math.py": {
+      "sha256": "b8fb927266817786769de3503b760dbbd43d1eba86c3cad888db3dd0ca9716e5",
+      "bytes": 502
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_bwd.py": {
+      "sha256": "2b44d2464a525c12bccb8b6c43c5b68f50991426fccab4ce7a9c95a147d79ffd",
+      "bytes": 66856
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_bwd_mla_dk_sm100.py": {
+      "sha256": "81c74d145418e2813f16451093cdcb1b43c5c7d2bbeda9eb505d0b59914502c5",
+      "bytes": 47665
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_bwd_mla_dq_dqv_sm100.py": {
+      "sha256": "fd67f4751e121619271120a84c3a87c0024a7a6a9d232fa7e463d8e14d041219",
+      "bytes": 55332
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_bwd_mla_sm100.py": {
+      "sha256": "2c920086052c90ffc922ada005872d2322768d8b8ea591984dc4da4c99498990",
+      "bytes": 90162
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_bwd_postprocess.py": {
+      "sha256": "ef1e3cc878b532422c910d62c274c3d4013a0d0e15eeabf8a1ad051c8f5ab685",
+      "bytes": 27775
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_bwd_preprocess.py": {
+      "sha256": "4ac2df21856b3fc4a45dae3fc05d7cb95bc3980527c7971e039675094f6befb1",
+      "bytes": 34348
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_bwd_sm100.py": {
+      "sha256": "5cbf866eed8bedf10ef0d3d362ba31e35db12a523e8837998a1831fbafd073ed",
+      "bytes": 333025
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_bwd_sm120.py": {
+      "sha256": "fbf4ae7a54435e2bcffa9d9f24192167b665bb50cfd9d9af2d11ba5b6f6084cb",
+      "bytes": 2047
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_bwd_sm90.py": {
+      "sha256": "14f08a99b6f4d196d268d5a77dc18279caea35cad0f1c401fc25ef8088266301",
+      "bytes": 82818
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_fwd.py": {
+      "sha256": "43c70e37706e35a750e2c5e0456068ac4c99f3844bea47f537d1fffe12f3b61b",
+      "bytes": 52418
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_fwd_combine.py": {
+      "sha256": "9f31ff9a25fcebe7f6a93f12a88e5567d8f67821931e8b9a887895941e900351",
+      "bytes": 31481
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_fwd_mla_sm100.py": {
+      "sha256": "689cc1e709ff252f533482852acf83f3180bfd1b7e63c8712667bc61c593c7a4",
+      "bytes": 136759
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_fwd_sm100.py": {
+      "sha256": "74d413396e48822c89310e394d57911a35fd477e14a1427e8ae93ec8cd5334ca",
+      "bytes": 207889
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_fwd_sm120.py": {
+      "sha256": "2d9e2d8c985fb5643e5972c5c5eb3888a4529b58eb6bef9525b15306b46993df",
+      "bytes": 2137
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/flash_fwd_sm90.py": {
+      "sha256": "5f3501f1485d9be67faa89e36d2de0c4808ddd81d3d54390cbc87498df53fcfc",
+      "bytes": 67919
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/interface.py": {
+      "sha256": "5c9cee62ebded611151dc1315e13144c64cd20e628e2c117bc34e7e14372b3ef",
+      "bytes": 184470
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/mask.py": {
+      "sha256": "c4a7c9d6e2195837213b2dbab2e96a4c8c704a0a9ab9e5bef5eb602cf96b055b",
+      "bytes": 77846
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/mma_sm100_desc.py": {
+      "sha256": "c539c4efec212802ae966b6ee7293de6d9b2d22584009006075d19f28b9147fb",
+      "bytes": 10910
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/mxfp8.py": {
+      "sha256": "1716eba8743bbda4407eb28b2a64a4a1392570bf1c06ca4a6efe7ee79c2d2574",
+      "bytes": 17677
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/named_barrier.py": {
+      "sha256": "bc9f89d9a452fc92383b2e8ea49503c4d84048e4e068e904a8a42ba412e53f33",
+      "bytes": 1811
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/pack_gqa.py": {
+      "sha256": "28c2404fdb151cd641a9e7cbe60383060a230099c1aa20eac5155b7449a2836d",
+      "bytes": 11571
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/paged_kv.py": {
+      "sha256": "15ac81c2d0162eb941b5a686b0ad42865a0bf09584686af0275e893887c05751",
+      "bytes": 9539
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/pipeline.py": {
+      "sha256": "5bb6c8ca322e1ed0879bf92b7596b9871b717b74d104bb68dfee255bd2d47ac4",
+      "bytes": 14553
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/runtime.py": {
+      "sha256": "c6455ea6d4daa5af2a15109dd770c8e0c628e47b2e699a6bc60dd3113587ae7c",
+      "bytes": 2121
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/seqlen_info.py": {
+      "sha256": "bf8967e452a50bf8d0d9c7328b258ebe89eb700cc6ad063c9c4c82d409764c64",
+      "bytes": 14231
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_backward.py": {
+      "sha256": "7fd37746022610a1bf2bc33ce53e34f40e737b8eed288acfd4597505e03efdce",
+      "bytes": 11015
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_backward_dkdvkernel.py": {
+      "sha256": "7618c7c650557e9ba9957dd1081b6c82d302a34d43b704e30356e4b9be76943c",
+      "bytes": 142034
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_backward_dqkernel.py": {
+      "sha256": "e999062fbd7a85b8e2586be2a70c7b59ee29cc1b463b6ba474d18f42d85de58e",
+      "bytes": 117064
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_forward.py": {
+      "sha256": "7c11db8fe2be169577ddbd3614c1843081b9296f808bc60c530bbb7a98b21519",
+      "bytes": 91162
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/softmax.py": {
+      "sha256": "db34a04b3122587fc0e680a5da3247b8d1c1e517886f41d9ee3d2aa723c990b3",
+      "bytes": 34970
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/tile_scheduler.py": {
+      "sha256": "a27f43d9b249ebb4cc4e559180f60bc32b0001b689dbe12d5aff4b62cf49d752",
+      "bytes": 75324
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/topk_gather_kv.py": {
+      "sha256": "f6baa7c7980c99e6a8221ffcc37c6c20afab6ff2a7c45cee7d5f62de545b9219",
+      "bytes": 10472
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/both_deferred/lp_fa4/cute/utils.py": {
+      "sha256": "c98490d3f3da49372aaa399cbe341f7d5042a46ebae574280a6b2abfeacdebd0",
+      "bytes": 37477
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/__init__.py": {
+      "sha256": "f0f1a8b8e14d923e56199c0ef36723314b4ff23bd040eb56c18a1a4502b1c431",
+      "bytes": 893
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/benchmarks/__init__.py": {
+      "sha256": "da2c9ba872c9fb7c3880c390aee55c4d82ae8f042be8c233e6617ad6a13a888e",
+      "bytes": 673
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/benchmarks/mxfp8.py": {
+      "sha256": "50ac510533f5b8ef5da88ace285e423c8b7fe68ea72d7883cdbd179c7ea00b21",
+      "bytes": 10908
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/config.py": {
+      "sha256": "9023a07b52c733b438cb4d7fda2ea72faa40673ba7a473427b0b1faad4004935",
+      "bytes": 2657
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/.flake8": {
+      "sha256": "8cb396353fbdedf8028792aa3428849e7bd9c724a6ea4953da32737860570ec9",
+      "bytes": 105
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/AUTHORS": {
+      "sha256": "82b4aba3841946660c3d8be4b565b94477af318dd185368cf1a76aa40d7d84a5",
+      "bytes": 100
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/LICENSE": {
+      "sha256": "8c9ccb96c065e706135b6cbad279b721da6156e51f3a5f27c6b3329af9416d73",
+      "bytes": 1558
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/__init__.py": {
+      "sha256": "5fdcc396dc575d1d274d89675c202f9f5fb31c037141dddc52fdaa1ce542a824",
+      "bytes": 679
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/ampere_helpers.py": {
+      "sha256": "158b458650f9be28c6f75c06e5a7717f3dc029d27f132625add95d9826a6eac0",
+      "bytes": 3716
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/barrier.py": {
+      "sha256": "04c6d9a77d51f63836279ae91ed07f878dd364315cca0982b89c3633a4e1fbe1",
+      "bytes": 2064
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/blackwell_helpers.py": {
+      "sha256": "a4e14e0135fdae17240b693b8e1f60a14b71104b724cecbb934aef5d5e49f909",
+      "bytes": 51678
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/block_info.py": {
+      "sha256": "8e597d4e24b7787927bc03dd5ffa4914c4cb2731ea08062d98cb7d28423f5cf4",
+      "bytes": 6979
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/block_sparse_utils.py": {
+      "sha256": "ef613006efed6e24570df62bbb0d921b01b7db2369eedf1df3255de3b5d5d816",
+      "bytes": 57434
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/block_sparsity.py": {
+      "sha256": "c84f1ad186a12a09395219e3c1465753c488e20789644c965e8500aace4243e0",
+      "bytes": 26295
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/cache_utils.py": {
+      "sha256": "f1d89faa11b252afde328cad16e5589b15266a1ec2093e7aa936abdc7872d7d5",
+      "bytes": 10096
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/compute_block_sparsity.py": {
+      "sha256": "dac8b5bdb69a03b129e080b673399ac47c94eca246cca4d4a73fe48f43f62ced",
+      "bytes": 21817
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/copy_utils.py": {
+      "sha256": "984d72dae384dfff0ebc8e8b528661edc792addce323a1120ad0585346e98581",
+      "bytes": 13227
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/cute_dsl_utils.py": {
+      "sha256": "715bb1c876182917880b0dd4cc1953bd606270824d37d712b921bd5bcf483227",
+      "bytes": 5503
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/fa_logging.py": {
+      "sha256": "c328195797b125adf8e1069de688a473168a773a64421b4611c1d14d372bae0a",
+      "bytes": 2917
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/fast_math.py": {
+      "sha256": "b8fb927266817786769de3503b760dbbd43d1eba86c3cad888db3dd0ca9716e5",
+      "bytes": 502
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_bwd.py": {
+      "sha256": "2b44d2464a525c12bccb8b6c43c5b68f50991426fccab4ce7a9c95a147d79ffd",
+      "bytes": 66856
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_bwd_mla_dk_sm100.py": {
+      "sha256": "81c74d145418e2813f16451093cdcb1b43c5c7d2bbeda9eb505d0b59914502c5",
+      "bytes": 47665
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_bwd_mla_dq_dqv_sm100.py": {
+      "sha256": "fd67f4751e121619271120a84c3a87c0024a7a6a9d232fa7e463d8e14d041219",
+      "bytes": 55332
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_bwd_mla_sm100.py": {
+      "sha256": "2c920086052c90ffc922ada005872d2322768d8b8ea591984dc4da4c99498990",
+      "bytes": 90162
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_bwd_postprocess.py": {
+      "sha256": "ef1e3cc878b532422c910d62c274c3d4013a0d0e15eeabf8a1ad051c8f5ab685",
+      "bytes": 27775
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_bwd_preprocess.py": {
+      "sha256": "4ac2df21856b3fc4a45dae3fc05d7cb95bc3980527c7971e039675094f6befb1",
+      "bytes": 34348
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_bwd_sm100.py": {
+      "sha256": "5cbf866eed8bedf10ef0d3d362ba31e35db12a523e8837998a1831fbafd073ed",
+      "bytes": 333025
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_bwd_sm120.py": {
+      "sha256": "fbf4ae7a54435e2bcffa9d9f24192167b665bb50cfd9d9af2d11ba5b6f6084cb",
+      "bytes": 2047
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_bwd_sm90.py": {
+      "sha256": "14f08a99b6f4d196d268d5a77dc18279caea35cad0f1c401fc25ef8088266301",
+      "bytes": 82818
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_fwd.py": {
+      "sha256": "43c70e37706e35a750e2c5e0456068ac4c99f3844bea47f537d1fffe12f3b61b",
+      "bytes": 52418
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_fwd_combine.py": {
+      "sha256": "9f31ff9a25fcebe7f6a93f12a88e5567d8f67821931e8b9a887895941e900351",
+      "bytes": 31481
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_fwd_mla_sm100.py": {
+      "sha256": "689cc1e709ff252f533482852acf83f3180bfd1b7e63c8712667bc61c593c7a4",
+      "bytes": 136759
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_fwd_sm100.py": {
+      "sha256": "c1b70fc47b43a29408cf33701ad40fd752831e57f7222995eca6a23f771c596c",
+      "bytes": 206785
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_fwd_sm120.py": {
+      "sha256": "2d9e2d8c985fb5643e5972c5c5eb3888a4529b58eb6bef9525b15306b46993df",
+      "bytes": 2137
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/flash_fwd_sm90.py": {
+      "sha256": "5f3501f1485d9be67faa89e36d2de0c4808ddd81d3d54390cbc87498df53fcfc",
+      "bytes": 67919
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/interface.py": {
+      "sha256": "5c9cee62ebded611151dc1315e13144c64cd20e628e2c117bc34e7e14372b3ef",
+      "bytes": 184470
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/mask.py": {
+      "sha256": "c4a7c9d6e2195837213b2dbab2e96a4c8c704a0a9ab9e5bef5eb602cf96b055b",
+      "bytes": 77846
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/mma_sm100_desc.py": {
+      "sha256": "c539c4efec212802ae966b6ee7293de6d9b2d22584009006075d19f28b9147fb",
+      "bytes": 10910
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/mxfp8.py": {
+      "sha256": "1716eba8743bbda4407eb28b2a64a4a1392570bf1c06ca4a6efe7ee79c2d2574",
+      "bytes": 17677
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/named_barrier.py": {
+      "sha256": "bc9f89d9a452fc92383b2e8ea49503c4d84048e4e068e904a8a42ba412e53f33",
+      "bytes": 1811
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/pack_gqa.py": {
+      "sha256": "28c2404fdb151cd641a9e7cbe60383060a230099c1aa20eac5155b7449a2836d",
+      "bytes": 11571
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/paged_kv.py": {
+      "sha256": "15ac81c2d0162eb941b5a686b0ad42865a0bf09584686af0275e893887c05751",
+      "bytes": 9539
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/pipeline.py": {
+      "sha256": "5bb6c8ca322e1ed0879bf92b7596b9871b717b74d104bb68dfee255bd2d47ac4",
+      "bytes": 14553
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/runtime.py": {
+      "sha256": "c6455ea6d4daa5af2a15109dd770c8e0c628e47b2e699a6bc60dd3113587ae7c",
+      "bytes": 2121
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/seqlen_info.py": {
+      "sha256": "bf8967e452a50bf8d0d9c7328b258ebe89eb700cc6ad063c9c4c82d409764c64",
+      "bytes": 14231
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_backward.py": {
+      "sha256": "7fd37746022610a1bf2bc33ce53e34f40e737b8eed288acfd4597505e03efdce",
+      "bytes": 11015
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_backward_dkdvkernel.py": {
+      "sha256": "7618c7c650557e9ba9957dd1081b6c82d302a34d43b704e30356e4b9be76943c",
+      "bytes": 142034
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_backward_dqkernel.py": {
+      "sha256": "e999062fbd7a85b8e2586be2a70c7b59ee29cc1b463b6ba474d18f42d85de58e",
+      "bytes": 117064
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/sm100_hd256_2cta_fmha_forward.py": {
+      "sha256": "7c11db8fe2be169577ddbd3614c1843081b9296f808bc60c530bbb7a98b21519",
+      "bytes": 91162
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/softmax.py": {
+      "sha256": "db34a04b3122587fc0e680a5da3247b8d1c1e517886f41d9ee3d2aa723c990b3",
+      "bytes": 34970
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/tile_scheduler.py": {
+      "sha256": "a27f43d9b249ebb4cc4e559180f60bc32b0001b689dbe12d5aff4b62cf49d752",
+      "bytes": 75324
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/topk_gather_kv.py": {
+      "sha256": "f6baa7c7980c99e6a8221ffcc37c6c20afab6ff2a7c45cee7d5f62de545b9219",
+      "bytes": 10472
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk0_deferred/lp_fa4/cute/utils.py": {
+      "sha256": "c98490d3f3da49372aaa399cbe341f7d5042a46ebae574280a6b2abfeacdebd0",
+      "bytes": 37477
+    },
+    "lp_qk1_wait_cpu_v1/overlay_v1/native/qk1_wait.patch": {
+      "sha256": "cd75ca50179b5ad91210f6af3e8d96c138dfa986470ff98052857c5956d8a034",
+      "bytes": 2765
+    },
+    "lp_qk1_wait_cpu_v1/phase_model.json": {
+      "sha256": "5409f3e64ed50e9301c4cd5e3a36fe9465e6130086ab9c2401b2fee44639c274",
+      "bytes": 5546
+    },
+    "lp_qk1_wait_cpu_v1/phase_model.py": {
+      "sha256": "0ff9038ac43d939994fbefc5fbb40d029b8da9087fb42469088a173af918c97a",
+      "bytes": 3275
+    },
+    "lp_qk1_wait_cpu_v1/prepare.py": {
+      "sha256": "377ed7e9711d3e5ae90b8f2563c113c50833143fd3242ff1d950abc41c301fcf",
+      "bytes": 5556
+    }
+  }
+}

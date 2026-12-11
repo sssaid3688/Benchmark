@@ -1,0 +1,2220 @@
+{
+  "status": "CPU_COUNTER_ARCHIVE_COMPLETE_INPUTS_UNCHANGED",
+  "GPU_launches": 0,
+  "archive_bytes": 1207613,
+  "archive_sha256": "892c15190fa137697c0055a4a40519fe71703c0eeb2adf8758a8aab1c912661c",
+  "member_count": 78,
+  "total_uncompressed_bytes": 7186746,
+  "members": [
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_170100_v1/capture.csv",
+      "bytes": 15664,
+      "sha256": "6879354fe3a9e28d7336d5f9839aa11754e912c4fc92f803f1a5a57dfd3b4677"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_170100_v1/capture.ncu-rep",
+      "bytes": 152635,
+      "sha256": "5c091c870a995b43d6bd39ffa067b04bb6b2671310669fd6d6e645701d33d8ab"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_170100_v1/export.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_170100_v1/kernel_sass.txt",
+      "bytes": 466325,
+      "sha256": "1a5bd08b58050e6df3272977bfc6c1bfa86e38c027499243e5f7299d673c6e43"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_170100_v1/latest_telemetry.json",
+      "bytes": 1892,
+      "sha256": "6f3d7340013f9d358c8f68e9fb81da8d51f9bf09d9b31e8fbc69a864851a3607"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_170100_v1/result.json",
+      "bytes": 13488,
+      "sha256": "db75ef99f5389c01a906f95c8f26d7d50263cc5d6322a3d64a8ca454f2ad2e66"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_170100_v1/run.log",
+      "bytes": 2726,
+      "sha256": "f77df00e9ebfe6d20b2fb6dbe161c868da2e8f7e5b9aabb74af1ccd3754b8993"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_170100_v1/status.json",
+      "bytes": 13488,
+      "sha256": "db75ef99f5389c01a906f95c8f26d7d50263cc5d6322a3d64a8ca454f2ad2e66"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_170100_v1/telemetry.jsonl",
+      "bytes": 23762,
+      "sha256": "8876019b26c77e62377faddebf44b568df7872bc0e1afee71f5be684917fe513"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_170100_v1/worker/keep_current_shape.o",
+      "bytes": 154664,
+      "sha256": "23a1b1b813f6d9c8d829fe46134e06b7384ab49c039b55edf547401d445f2654"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_170100_v1/worker/original_current_shape.o",
+      "bytes": 154664,
+      "sha256": "b934345e77ac6740adb03b3767571bcf7884b640eb3fd9768f9f251f905b270a"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_170100_v1/worker/run.json",
+      "bytes": 12117,
+      "sha256": "ea700244738cda61d326d28049a38cef9872372763535cd665ba51f263607875"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_170100_v1/worker/selected_current_shape.o",
+      "bytes": 154664,
+      "sha256": "2690c0ef66f82def64a39bcac2d918d254653811fd94acae1f0da51c3b600206"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_510300_v1/capture.csv",
+      "bytes": 15690,
+      "sha256": "f40e192088980f13a6bf165c6e9a2b6fff6e24e34f15a316359442b948441e9e"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_510300_v1/capture.ncu-rep",
+      "bytes": 152635,
+      "sha256": "13513119f788435387edb3247a3e88423df15b5b39b4c54bb154df72e04cfdbf"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_510300_v1/export.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_510300_v1/kernel_sass.txt",
+      "bytes": 466325,
+      "sha256": "8ae6e6edb0e8338fb7e3d8bd2a58865f0ef8628d7e77dc5dd4c0f7014eccf44d"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_510300_v1/latest_telemetry.json",
+      "bytes": 1897,
+      "sha256": "5128a7cb45a67d414a2eee0b9765cf0cd86a063b111a1c4dafe7ab872fbe8170"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_510300_v1/result.json",
+      "bytes": 13518,
+      "sha256": "097bf3a6ff59a375655971bd64c83e5dfb4e72cb5e7e38ccce5d1e0b04e122ec"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_510300_v1/run.log",
+      "bytes": 2726,
+      "sha256": "523f96fd8c5f5ed9cfddea61c8649dfdb7c8dc245184b510c0ece8e1c069129b"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_510300_v1/status.json",
+      "bytes": 13518,
+      "sha256": "097bf3a6ff59a375655971bd64c83e5dfb4e72cb5e7e38ccce5d1e0b04e122ec"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_510300_v1/telemetry.jsonl",
+      "bytes": 88734,
+      "sha256": "a49aa6cf83d70e32e7e2b8a17e8424c7a147d584a0891a4343a53858fb280c78"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_510300_v1/worker/keep_current_shape.o",
+      "bytes": 154664,
+      "sha256": "23a1b1b813f6d9c8d829fe46134e06b7384ab49c039b55edf547401d445f2654"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_510300_v1/worker/original_current_shape.o",
+      "bytes": 154664,
+      "sha256": "b934345e77ac6740adb03b3767571bcf7884b640eb3fd9768f9f251f905b270a"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_510300_v1/worker/run.json",
+      "bytes": 12118,
+      "sha256": "aec56c43ebc1b93dd6913eb7eeacf2fe5852c043cce9d74ab80affa1ab55a63c"
+    },
+    {
+      "path": "lp_softmax_component_ncu_exp68_skip_510300_v1/worker/selected_current_shape.o",
+      "bytes": 154664,
+      "sha256": "2690c0ef66f82def64a39bcac2d918d254653811fd94acae1f0da51c3b600206"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_170100_v1/capture.csv",
+      "bytes": 15664,
+      "sha256": "aa2067aa7399e0d403bb4d232a2fffa1114cffdd9cde5a3861f120aa01500568"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_170100_v1/capture.ncu-rep",
+      "bytes": 152630,
+      "sha256": "53715f0438a6601a13c4de23fd3d711befd88e1949e559e8bd9b845cb3eaab9c"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_170100_v1/export.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_170100_v1/kernel_sass.txt",
+      "bytes": 466325,
+      "sha256": "d9227684b3733c065048c47552bc4a87c924c7dafb8fcdf43135055c69671e3b"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_170100_v1/latest_telemetry.json",
+      "bytes": 1895,
+      "sha256": "8a56e5825a8bc914049642c3329e68cb456f90a58bd244833005ac14ad1c57ee"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_170100_v1/result.json",
+      "bytes": 13478,
+      "sha256": "267267bdd61e012bdbd7e8a08d1b7c1b399692ec2bee6f416ff24fb638bfa478"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_170100_v1/run.log",
+      "bytes": 2719,
+      "sha256": "6a833512dc991d7addf7a3d1fc6563e78a80bbbb46f241584ae1af87ca0fbddb"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_170100_v1/status.json",
+      "bytes": 13478,
+      "sha256": "267267bdd61e012bdbd7e8a08d1b7c1b399692ec2bee6f416ff24fb638bfa478"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_170100_v1/telemetry.jsonl",
+      "bytes": 23762,
+      "sha256": "bebf0fdc692c1c3066283ee9a768734f9b88275c546effbf0073d5f51823ca77"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_170100_v1/worker/keep_current_shape.o",
+      "bytes": 154664,
+      "sha256": "23a1b1b813f6d9c8d829fe46134e06b7384ab49c039b55edf547401d445f2654"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_170100_v1/worker/original_current_shape.o",
+      "bytes": 154664,
+      "sha256": "b934345e77ac6740adb03b3767571bcf7884b640eb3fd9768f9f251f905b270a"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_170100_v1/worker/run.json",
+      "bytes": 7691,
+      "sha256": "1062a62d6ba11d0226c14f74ce193e80c787f7aa4ebe89612aa3b2a78ea626ae"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_170100_v1/worker/selected_current_shape.o",
+      "bytes": 154664,
+      "sha256": "23a1b1b813f6d9c8d829fe46134e06b7384ab49c039b55edf547401d445f2654"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_510300_v1/capture.csv",
+      "bytes": 15690,
+      "sha256": "8f3d2cfdc7a90fb98a73e8cd4c39739891bb35116ab2486778feb7b313a1f6c1"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_510300_v1/capture.ncu-rep",
+      "bytes": 152630,
+      "sha256": "245f32ebf2d37af3df4c11f7347903f84ed82595f865b725a299518b14db61b0"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_510300_v1/export.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_510300_v1/kernel_sass.txt",
+      "bytes": 466325,
+      "sha256": "082d440c9a9334d70c65b9d3fd82991ca16c52c0361f27a605929c2e585508be"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_510300_v1/latest_telemetry.json",
+      "bytes": 2028,
+      "sha256": "50bbf327f366945ff8065652e9a7b81b4d0236c18d1fa4000bfd0c478dadec8b"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_510300_v1/result.json",
+      "bytes": 13509,
+      "sha256": "2e7eaea39c258e01478db5749cd7c7458f50f31bacb6e1c1cac6f0b018a822b5"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_510300_v1/run.log",
+      "bytes": 2719,
+      "sha256": "2fe261ea3822da013078a0e031fbe9e4cf134b5fc7d5f9cbe4d657bc45016080"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_510300_v1/status.json",
+      "bytes": 13509,
+      "sha256": "2e7eaea39c258e01478db5749cd7c7458f50f31bacb6e1c1cac6f0b018a822b5"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_510300_v1/telemetry.jsonl",
+      "bytes": 88857,
+      "sha256": "ad65dfef4b5c1a29d008bae03143f5f1d119f61baa57c8938ab006f08d864fc7"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_510300_v1/worker/keep_current_shape.o",
+      "bytes": 154664,
+      "sha256": "23a1b1b813f6d9c8d829fe46134e06b7384ab49c039b55edf547401d445f2654"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_510300_v1/worker/original_current_shape.o",
+      "bytes": 154664,
+      "sha256": "b934345e77ac6740adb03b3767571bcf7884b640eb3fd9768f9f251f905b270a"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_510300_v1/worker/run.json",
+      "bytes": 7692,
+      "sha256": "f33ffe37ad70ba6614229f34998e42ef0780c36b79b2c5cf4724701ef26ebdf0"
+    },
+    {
+      "path": "lp_softmax_component_ncu_keep_skip_510300_v1/worker/selected_current_shape.o",
+      "bytes": 154664,
+      "sha256": "23a1b1b813f6d9c8d829fe46134e06b7384ab49c039b55edf547401d445f2654"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_170100_v1/capture.csv",
+      "bytes": 15664,
+      "sha256": "7ccb013a59ea78f91cc2790cb992ce2e671ad91048706a07f041a0aa5853f698"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_170100_v1/capture.ncu-rep",
+      "bytes": 152660,
+      "sha256": "34e8467e8995e45c4e19590cffdb29f233666151f89b87a1abd7d6e52677ab9f"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_170100_v1/export.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_170100_v1/kernel_sass.txt",
+      "bytes": 466325,
+      "sha256": "391a59eb0c0184938bbb95e0ad3731af7201907b4d5f5efe729410aabd51e9a0"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_170100_v1/latest_telemetry.json",
+      "bytes": 1893,
+      "sha256": "bfb1c91f427a080a7f3881cd10da71c568d2f93e6693c316f18abf89d9728b49"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_170100_v1/result.json",
+      "bytes": 13534,
+      "sha256": "f97cf876776c2cb6609c90848b8afe179d0d9753e6583f31c162dea6b8ab34be"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_170100_v1/run.log",
+      "bytes": 2761,
+      "sha256": "ca8605cb485a0b63557b2ad4962d5b423affefee72b39e89aec2d0fdee886acd"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_170100_v1/status.json",
+      "bytes": 13534,
+      "sha256": "f97cf876776c2cb6609c90848b8afe179d0d9753e6583f31c162dea6b8ab34be"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_170100_v1/telemetry.jsonl",
+      "bytes": 23758,
+      "sha256": "d76ce66a513dcb6e4896dd885f09cf0195b3f03b1fdabc22befb8011390746f3"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_170100_v1/worker/keep_current_shape.o",
+      "bytes": 154664,
+      "sha256": "23a1b1b813f6d9c8d829fe46134e06b7384ab49c039b55edf547401d445f2654"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_170100_v1/worker/original_current_shape.o",
+      "bytes": 154664,
+      "sha256": "b934345e77ac6740adb03b3767571bcf7884b640eb3fd9768f9f251f905b270a"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_170100_v1/worker/run.json",
+      "bytes": 14828,
+      "sha256": "9498f1b6bc33fe80c3363645afa19ba8d1c4314efacbc314b6684c8b3dccc2c1"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_170100_v1/worker/selected_current_shape.o",
+      "bytes": 154664,
+      "sha256": "695c029fd2d4d1ed5ff08151a91658f984d3e6bde2d6a176f3705a432f8feeea"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_510300_v1/capture.csv",
+      "bytes": 15690,
+      "sha256": "15a523a41ca2b54799ab13113101dc8f67490fdd40c47f8bc52a8fd45eacb3a3"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_510300_v1/capture.ncu-rep",
+      "bytes": 152660,
+      "sha256": "1b9150182ebdeddb3db72faf0123b61579aec130f84c9a715b978f0ae057571b"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_510300_v1/export.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_510300_v1/kernel_sass.txt",
+      "bytes": 466325,
+      "sha256": "4021ac930234b487b6f17648584628362938b7b6a48c48ca758037c81dd6b5dd"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_510300_v1/latest_telemetry.json",
+      "bytes": 1896,
+      "sha256": "287ddbe219e0cf7658223d778630e2b8d428bc5e5c8f571bc7f821751ee543ab"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_510300_v1/result.json",
+      "bytes": 13562,
+      "sha256": "aff6ebaca7b594af6a0b44deceb7acb2b6189be71c3031156dca95a10492a163"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_510300_v1/run.log",
+      "bytes": 2761,
+      "sha256": "a9c65b842999bc8a511a8a04f7c25ae4038981b946fb97364f52f95b5aadc3e4"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_510300_v1/status.json",
+      "bytes": 13562,
+      "sha256": "aff6ebaca7b594af6a0b44deceb7acb2b6189be71c3031156dca95a10492a163"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_510300_v1/telemetry.jsonl",
+      "bytes": 86693,
+      "sha256": "c6f6340bb9ec2c768423034a865d00dbc9b96cfca12a4bd48a25afd2d0a34a2e"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_510300_v1/worker/keep_current_shape.o",
+      "bytes": 154664,
+      "sha256": "23a1b1b813f6d9c8d829fe46134e06b7384ab49c039b55edf547401d445f2654"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_510300_v1/worker/original_current_shape.o",
+      "bytes": 154664,
+      "sha256": "b934345e77ac6740adb03b3767571bcf7884b640eb3fd9768f9f251f905b270a"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_510300_v1/worker/run.json",
+      "bytes": 14829,
+      "sha256": "86e1e1ceeb2b050ca10f7bf64f6a1c2e9792d13f1a15a6be71827091a9b490eb"
+    },
+    {
+      "path": "lp_softmax_component_ncu_packzero32_skip_510300_v1/worker/selected_current_shape.o",
+      "bytes": 154664,
+      "sha256": "695c029fd2d4d1ed5ff08151a91658f984d3e6bde2d6a176f3705a432f8feeea"
+    }
+  ],
+  "results": [
+    {
+      "directory": "lp_softmax_component_ncu_keep_skip_170100_v1",
+      "result": {
+        "status": "RECORDED_EXACT_SOFTMAX_COMPONENT_COUNTERS",
+        "plan": {
+          "shape": [
+            1,
+            40,
+            170100,
+            128
+          ],
+          "component": "keep",
+          "policy": "skip",
+          "metrics": [
+            "gpu__time_duration.sum",
+            "sm__cycles_elapsed.avg",
+            "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+            "sm__inst_executed_pipe_tensor.sum",
+            "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+            "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+            "sm__mem_tensor_reads_op_ldt.sum",
+            "sm__mem_tensor_writes_op_stt.sum",
+            "smsp__issue_active.avg.per_cycle_active",
+            "smsp__warps_eligible.avg.per_cycle_active"
+          ],
+          "warmup": 10,
+          "worker_calls_in_capture": 2,
+          "selected_ncu_launches": 1,
+          "max_passes": 5,
+          "clock_control": "none",
+          "pipeline_boost_state": "omitted",
+          "globaltimer": false,
+          "original_worker_unchanged": true,
+          "performance_claim": false,
+          "model": {
+            "logical_double_q_tiles": 26600,
+            "kv_steps": 1329,
+            "steps": 35351400,
+            "expected_fp8_ops": 593098073702400,
+            "expected_tensor_instructions": 565622400,
+            "score_reads_logical_B": 4633578700800,
+            "packed_P_writes_logical_B": 1158394675200,
+            "scale_read_write_logical_B": 36172595200,
+            "final_O_read_logical_B": 3486515200,
+            "correction_read_write_logical_B": 0,
+            "raw_unit_factor_hypothesis": 256,
+            "excludes": "MMA/UTCCP TMEM traffic; this models only LDT/STT payloads",
+            "same_for_component_variants": true,
+            "read_logical_B": 4673237811200,
+            "write_logical_B": 1194567270400,
+            "predicted_raw_read": 18254835200,
+            "predicted_raw_write": 4666278400,
+            "predictions_equal_measured": false
+          },
+          "availability": {
+            "requested": [
+              "gpu__time_duration.sum",
+              "sm__cycles_elapsed.avg",
+              "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+              "sm__inst_executed_pipe_tensor.sum",
+              "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_reads_op_ldt.sum",
+              "sm__mem_tensor_writes_op_stt.sum",
+              "smsp__issue_active.avg.per_cycle_active",
+              "smsp__warps_eligible.avg.per_cycle_active"
+            ],
+            "available": [
+              "gpu__time_duration.sum",
+              "sm__cycles_elapsed.avg",
+              "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+              "sm__inst_executed_pipe_tensor.sum",
+              "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_reads_op_ldt.sum",
+              "sm__mem_tensor_writes_op_stt.sum",
+              "smsp__issue_active.avg.per_cycle_active",
+              "smsp__warps_eligible.avg.per_cycle_active"
+            ],
+            "missing_or_unverified": [],
+            "catalog_sha256": {
+              "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/ordinary_query_v1/availability.json": "01c3113c72edd2f2f466cb6aa849469193f93d8d3987427b2ba41f66e00b5db8",
+              "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_memory_1cta_suffix.csv": "5d1339318e7c91e70fa6d7e3292baca94b187e6b77f01d90dc15f92f7de7816a"
+            },
+            "matrix_b_policy": "1CTA only; never substitute scope_2cta",
+            "metadata_queries_launch_kernels": false
+          },
+          "command": [
+            "/opt/nvidia/nsight-compute/2025.3.1/ncu",
+            "--config-file",
+            "off",
+            "--clock-control",
+            "none",
+            "--cache-control",
+            "none",
+            "--profile-from-start",
+            "off",
+            "--replay-mode",
+            "kernel",
+            "--kernel-name-base",
+            "demangled",
+            "--kernel-name",
+            "regex:.*FlashAttentionForwardSm100.*",
+            "--launch-count",
+            "1",
+            "--metrics",
+            "gpu__time_duration.sum,sm__cycles_elapsed.avg,sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum,sm__inst_executed_pipe_tensor.sum,sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,sm__mem_tensor_reads_op_ldt.sum,sm__mem_tensor_writes_op_stt.sum,smsp__issue_active.avg.per_cycle_active,smsp__warps_eligible.avg.per_cycle_active",
+            "--export",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_ncu_keep_skip_170100_v1/capture",
+            "/workspace/oyhj/ads_model_kernel_library_lp_fa4_b300_20261201/.venv-cu13/bin/python",
+            "-u",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/run_lp_softmax_component.py",
+            "--run",
+            "--worker",
+            "--phase",
+            "perf",
+            "--component",
+            "keep",
+            "--policy",
+            "skip",
+            "--sequence",
+            "170100",
+            "--smoke-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_smoke_keep_skip_v1/smoke.json",
+            "--identity-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_identity_keep_skip_v1/identity.json",
+            "--parent-smoke-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_guard_smoke_skip_v1/smoke.json",
+            "--out-dir",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_ncu_keep_skip_170100_v1/worker"
+          ],
+          "gates": [
+            {
+              "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_smoke_keep_skip_v1/smoke.json",
+              "sha256": "e8a8debe8d6af8cf63944b5e2ac0c50f84f3d5c4bd792a4fe8481e1cd47731a7"
+            },
+            {
+              "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_identity_keep_skip_v1/identity.json",
+              "sha256": "cbc059ac8cd5a619227117301e6b4e864552633b54086fd22b7d4fff2fb89e71"
+            }
+          ],
+          "parent_smoke": {
+            "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_guard_smoke_skip_v1/smoke.json",
+            "sha256": "0a21ccf50f11c2aef833b358869d9bc66b6f486869ae4f13ae7abc087d919bfe"
+          },
+          "provenance": {
+            "driver_sha256": "3db0e7668e7ddcb242a3f8276f38778125cad2659a3266c6a31a80d1b37d54e6",
+            "guard_driver_sha256": "5e6874d44cc20591616359e5cf4b63f196bdb03f2a64becadf585b435950f0df",
+            "patch_manifest_sha256": "7985a84a7db8d5a4607efa0b1d4476d45e852b50ab160b7b4d4f389387f8c862",
+            "parent_guard_provenance": {
+              "driver_sha256": "5e6874d44cc20591616359e5cf4b63f196bdb03f2a64becadf585b435950f0df",
+              "patch_manifest_sha256": "3df3f073f7ecbe58093f67f2cc82749803a78761a4e903b5a365a52c7fd984fa",
+              "export_complete_sha256": "e56e44c18738aaf000a2070c7c3568e3e9ffbbf0369e64d6f40f3ef959593bbc",
+              "baseline_cubin_sha256": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+              "policies": {
+                "native": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+                "skip": "683e21c2be7183d1f55ca15ef55951293c080aa2e4235f26328bf165c3144aab",
+                "execute": "61b2c50ccabaaaf0b8ca3460daaad047b81fd5ecde4a545ebd2531214b006501"
+              },
+              "shape_family": {
+                "b": 1,
+                "h": 40,
+                "d": 128
+              },
+              "original_loaded_function_sha256": "53669f419badbb2cda14d2b69a4c503b7a531083a3596abd4a33af624b5b44d2"
+            },
+            "original_cubin_sha256": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+            "variants": {
+              "keep_o_native": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+              "exp68_o_native": "ac496f93722ffacce79d451d85f5757d8e8d6039f961c8afbac5e141a45a79c9",
+              "packzero32_o_native": "194efc8a8c27c0cbc15632e48fd7acb495ae6c024f0f747cbaba50040cb3261c",
+              "keep_o_skip": "683e21c2be7183d1f55ca15ef55951293c080aa2e4235f26328bf165c3144aab",
+              "exp68_o_skip": "f30609c11299605fec40b5bfdb71f5bfb50eb15c910f379785e064d12707c6d6",
+              "packzero32_o_skip": "28a15ee4d04598826d9720be916e58f09a7725be47160bc886d498c1e5d91dcc",
+              "keep_o_execute": "61b2c50ccabaaaf0b8ca3460daaad047b81fd5ecde4a545ebd2531214b006501",
+              "exp68_o_execute": "7ea9fff0e8d9d3fcda031059d3ce0df54e9a45e0e7711567b3a79c9f3412a6e3",
+              "packzero32_o_execute": "7e4cadd3cd93c41168d4ff4b6e43e0d087b5326dd052136405ee7bfa78f6d505"
+            },
+            "shape_family": {
+              "b": 1,
+              "h": 40,
+              "d": 128
+            },
+            "shared_helper_sha256": {
+              "prepare_lp_correction_patch.py": "cfc0a22c7faa25f6d6771e40517438a95152d23f9d4ca5e942258b701d576239",
+              "prepare_recompiled_corr_policy.py": "7c0e0137843aa81d5f4c0b5c2b4a13535f913fa28d03c1566358693b6271a6cc",
+              "run_own_h40_opportunistic.py": "febb567817d4a5419cf4ba1f05c37d5e7e93fa973a78b2e1b772e9d025b7d443"
+            }
+          },
+          "arm": "keep_o_skip"
+        },
+        "wrapper_sha256": "ab068c0de8aacaec7452b3f869cea184c079b9159ca946e5933c22c6d0ce8eb9",
+        "pid": 247841,
+        "metrics": {
+          "gpu__time_duration.sum": "250628160",
+          "sm__cycles_elapsed.avg": "406407438.89",
+          "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum": "593098073702400",
+          "sm__inst_executed_pipe_tensor.sum": "565622400",
+          "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "60.18",
+          "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "71.89",
+          "sm__mem_tensor_reads_op_ldt.sum": "18396134400",
+          "sm__mem_tensor_writes_op_stt.sum": "4807577600",
+          "smsp__issue_active.avg.per_cycle_active": "0.51",
+          "smsp__warps_eligible.avg.per_cycle_active": "0.58"
+        },
+        "units": {
+          "gpu__time_duration.sum": "ns",
+          "sm__cycles_elapsed.avg": "cycle",
+          "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum": "",
+          "sm__inst_executed_pipe_tensor.sum": "inst",
+          "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "%",
+          "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "%",
+          "sm__mem_tensor_reads_op_ldt.sum": "byte",
+          "sm__mem_tensor_writes_op_stt.sum": "byte",
+          "smsp__issue_active.avg.per_cycle_active": "",
+          "smsp__warps_eligible.avg.per_cycle_active": "warp"
+        },
+        "passes": 4,
+        "model": {
+          "logical_double_q_tiles": 26600,
+          "kv_steps": 1329,
+          "steps": 35351400,
+          "expected_fp8_ops": 593098073702400,
+          "expected_tensor_instructions": 565622400,
+          "score_reads_logical_B": 4633578700800,
+          "packed_P_writes_logical_B": 1158394675200,
+          "scale_read_write_logical_B": 36172595200,
+          "final_O_read_logical_B": 3486515200,
+          "correction_read_write_logical_B": 0,
+          "raw_unit_factor_hypothesis": 256,
+          "excludes": "MMA/UTCCP TMEM traffic; this models only LDT/STT payloads",
+          "same_for_component_variants": true,
+          "read_logical_B": 4673237811200,
+          "write_logical_B": 1194567270400,
+          "predicted_raw_read": 18254835200,
+          "predicted_raw_write": 4666278400,
+          "predictions_equal_measured": false
+        },
+        "normalized": {
+          "SM_elapsed_cycles_per_logical_double_Q_KV_step": 1701.440422606177,
+          "TC_active_cycles_per_logical_step": 1023.9268463243974,
+          "TMEM_active_cycles_per_logical_step": 1223.1655198115807,
+          "total_KV_steps": 35351400,
+          "physical_SM_count": 148,
+          "note": "Global work-normalized counts, not a sampled CTA timeline; overlapping active percentages must not be added."
+        },
+        "observation": {
+          "labels": [
+            "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+          ],
+          "foreign_active_pids": [],
+          "foreign_unknown_pids": [],
+          "foreign_idle_resident_pids": [],
+          "configured_clock_power": [
+            "2032, 3996, 1100.00"
+          ],
+          "sample_count": 23,
+          "max_sample_gap_seconds": 0.651172943,
+          "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+        },
+        "sampled_clocks": {
+          "whole_process": {
+            "samples": 25,
+            "SM_MHz": [
+              120.0,
+              2032.0
+            ],
+            "MEM_MHz": [
+              3996.0,
+              3996.0
+            ]
+          },
+          "util_ge50_samples": {
+            "samples": 8,
+            "SM_MHz": [
+              1530.0,
+              2025.0
+            ],
+            "MEM_MHz": [
+              3996.0,
+              3996.0
+            ]
+          },
+          "scope": "Whole process including preparation/warmups/replay and second unprofiled forward; not exact selected kernel"
+        },
+        "duration_unit_validation": {
+          "raw_unit": "ns",
+          "accepted_units": [
+            "ns",
+            "nsecond"
+          ],
+          "normalized_unit": "ns",
+          "scale_to_ns": 1
+        },
+        "average_SM_cycles_over_duration_MHz": 1621.555370673431,
+        "exact_loaded_function_verified": true,
+        "selected_source_matches_expected": true,
+        "report_sha256": "53715f0438a6601a13c4de23fd3d711befd88e1949e559e8bd9b845cb3eaab9c",
+        "worker_sha256": "1062a62d6ba11d0226c14f74ce193e80c787f7aa4ebe89612aa3b2a78ea626ae",
+        "monitor_scope": "whole profiled process, not exact selected launch",
+        "timing": "NCU diagnostic only; compare matched policy NSYS for performance. Frequency differences must be reported; packzero changes operand switching/power and timing change is not solely conversion cost."
+      }
+    },
+    {
+      "directory": "lp_softmax_component_ncu_keep_skip_510300_v1",
+      "result": {
+        "status": "RECORDED_EXACT_SOFTMAX_COMPONENT_COUNTERS",
+        "plan": {
+          "shape": [
+            1,
+            40,
+            510300,
+            128
+          ],
+          "component": "keep",
+          "policy": "skip",
+          "metrics": [
+            "gpu__time_duration.sum",
+            "sm__cycles_elapsed.avg",
+            "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+            "sm__inst_executed_pipe_tensor.sum",
+            "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+            "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+            "sm__mem_tensor_reads_op_ldt.sum",
+            "sm__mem_tensor_writes_op_stt.sum",
+            "smsp__issue_active.avg.per_cycle_active",
+            "smsp__warps_eligible.avg.per_cycle_active"
+          ],
+          "warmup": 10,
+          "worker_calls_in_capture": 2,
+          "selected_ncu_launches": 1,
+          "max_passes": 5,
+          "clock_control": "none",
+          "pipeline_boost_state": "omitted",
+          "globaltimer": false,
+          "original_worker_unchanged": true,
+          "performance_claim": false,
+          "model": {
+            "logical_double_q_tiles": 79760,
+            "kv_steps": 3987,
+            "steps": 318003120,
+            "expected_fp8_ops": 5335207032913920,
+            "expected_tensor_instructions": 5088049920,
+            "score_reads_logical_B": 41681304944640,
+            "packed_P_writes_logical_B": 10420326236160,
+            "scale_read_write_logical_B": 325553520640,
+            "final_O_read_logical_B": 10454302720,
+            "correction_read_write_logical_B": 0,
+            "raw_unit_factor_hypothesis": 256,
+            "excludes": "MMA/UTCCP TMEM traffic; this models only LDT/STT payloads",
+            "same_for_component_variants": true,
+            "read_logical_B": 42017312768000,
+            "write_logical_B": 10745879756800,
+            "predicted_raw_read": 164130128000,
+            "predicted_raw_write": 41976092800,
+            "predictions_equal_measured": false
+          },
+          "availability": {
+            "requested": [
+              "gpu__time_duration.sum",
+              "sm__cycles_elapsed.avg",
+              "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+              "sm__inst_executed_pipe_tensor.sum",
+              "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_reads_op_ldt.sum",
+              "sm__mem_tensor_writes_op_stt.sum",
+              "smsp__issue_active.avg.per_cycle_active",
+              "smsp__warps_eligible.avg.per_cycle_active"
+            ],
+            "available": [
+              "gpu__time_duration.sum",
+              "sm__cycles_elapsed.avg",
+              "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+              "sm__inst_executed_pipe_tensor.sum",
+              "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_reads_op_ldt.sum",
+              "sm__mem_tensor_writes_op_stt.sum",
+              "smsp__issue_active.avg.per_cycle_active",
+              "smsp__warps_eligible.avg.per_cycle_active"
+            ],
+            "missing_or_unverified": [],
+            "catalog_sha256": {
+              "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/ordinary_query_v1/availability.json": "01c3113c72edd2f2f466cb6aa849469193f93d8d3987427b2ba41f66e00b5db8",
+              "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_memory_1cta_suffix.csv": "5d1339318e7c91e70fa6d7e3292baca94b187e6b77f01d90dc15f92f7de7816a"
+            },
+            "matrix_b_policy": "1CTA only; never substitute scope_2cta",
+            "metadata_queries_launch_kernels": false
+          },
+          "command": [
+            "/opt/nvidia/nsight-compute/2025.3.1/ncu",
+            "--config-file",
+            "off",
+            "--clock-control",
+            "none",
+            "--cache-control",
+            "none",
+            "--profile-from-start",
+            "off",
+            "--replay-mode",
+            "kernel",
+            "--kernel-name-base",
+            "demangled",
+            "--kernel-name",
+            "regex:.*FlashAttentionForwardSm100.*",
+            "--launch-count",
+            "1",
+            "--metrics",
+            "gpu__time_duration.sum,sm__cycles_elapsed.avg,sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum,sm__inst_executed_pipe_tensor.sum,sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,sm__mem_tensor_reads_op_ldt.sum,sm__mem_tensor_writes_op_stt.sum,smsp__issue_active.avg.per_cycle_active,smsp__warps_eligible.avg.per_cycle_active",
+            "--export",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_ncu_keep_skip_510300_v1/capture",
+            "/workspace/oyhj/ads_model_kernel_library_lp_fa4_b300_20261201/.venv-cu13/bin/python",
+            "-u",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/run_lp_softmax_component.py",
+            "--run",
+            "--worker",
+            "--phase",
+            "perf",
+            "--component",
+            "keep",
+            "--policy",
+            "skip",
+            "--sequence",
+            "510300",
+            "--smoke-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_smoke_keep_skip_v1/smoke.json",
+            "--identity-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_identity_keep_skip_v1/identity.json",
+            "--parent-smoke-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_guard_smoke_skip_v1/smoke.json",
+            "--out-dir",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_ncu_keep_skip_510300_v1/worker"
+          ],
+          "gates": [
+            {
+              "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_smoke_keep_skip_v1/smoke.json",
+              "sha256": "e8a8debe8d6af8cf63944b5e2ac0c50f84f3d5c4bd792a4fe8481e1cd47731a7"
+            },
+            {
+              "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_identity_keep_skip_v1/identity.json",
+              "sha256": "cbc059ac8cd5a619227117301e6b4e864552633b54086fd22b7d4fff2fb89e71"
+            }
+          ],
+          "parent_smoke": {
+            "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_guard_smoke_skip_v1/smoke.json",
+            "sha256": "0a21ccf50f11c2aef833b358869d9bc66b6f486869ae4f13ae7abc087d919bfe"
+          },
+          "provenance": {
+            "driver_sha256": "3db0e7668e7ddcb242a3f8276f38778125cad2659a3266c6a31a80d1b37d54e6",
+            "guard_driver_sha256": "5e6874d44cc20591616359e5cf4b63f196bdb03f2a64becadf585b435950f0df",
+            "patch_manifest_sha256": "7985a84a7db8d5a4607efa0b1d4476d45e852b50ab160b7b4d4f389387f8c862",
+            "parent_guard_provenance": {
+              "driver_sha256": "5e6874d44cc20591616359e5cf4b63f196bdb03f2a64becadf585b435950f0df",
+              "patch_manifest_sha256": "3df3f073f7ecbe58093f67f2cc82749803a78761a4e903b5a365a52c7fd984fa",
+              "export_complete_sha256": "e56e44c18738aaf000a2070c7c3568e3e9ffbbf0369e64d6f40f3ef959593bbc",
+              "baseline_cubin_sha256": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+              "policies": {
+                "native": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+                "skip": "683e21c2be7183d1f55ca15ef55951293c080aa2e4235f26328bf165c3144aab",
+                "execute": "61b2c50ccabaaaf0b8ca3460daaad047b81fd5ecde4a545ebd2531214b006501"
+              },
+              "shape_family": {
+                "b": 1,
+                "h": 40,
+                "d": 128
+              },
+              "original_loaded_function_sha256": "53669f419badbb2cda14d2b69a4c503b7a531083a3596abd4a33af624b5b44d2"
+            },
+            "original_cubin_sha256": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+            "variants": {
+              "keep_o_native": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+              "exp68_o_native": "ac496f93722ffacce79d451d85f5757d8e8d6039f961c8afbac5e141a45a79c9",
+              "packzero32_o_native": "194efc8a8c27c0cbc15632e48fd7acb495ae6c024f0f747cbaba50040cb3261c",
+              "keep_o_skip": "683e21c2be7183d1f55ca15ef55951293c080aa2e4235f26328bf165c3144aab",
+              "exp68_o_skip": "f30609c11299605fec40b5bfdb71f5bfb50eb15c910f379785e064d12707c6d6",
+              "packzero32_o_skip": "28a15ee4d04598826d9720be916e58f09a7725be47160bc886d498c1e5d91dcc",
+              "keep_o_execute": "61b2c50ccabaaaf0b8ca3460daaad047b81fd5ecde4a545ebd2531214b006501",
+              "exp68_o_execute": "7ea9fff0e8d9d3fcda031059d3ce0df54e9a45e0e7711567b3a79c9f3412a6e3",
+              "packzero32_o_execute": "7e4cadd3cd93c41168d4ff4b6e43e0d087b5326dd052136405ee7bfa78f6d505"
+            },
+            "shape_family": {
+              "b": 1,
+              "h": 40,
+              "d": 128
+            },
+            "shared_helper_sha256": {
+              "prepare_lp_correction_patch.py": "cfc0a22c7faa25f6d6771e40517438a95152d23f9d4ca5e942258b701d576239",
+              "prepare_recompiled_corr_policy.py": "7c0e0137843aa81d5f4c0b5c2b4a13535f913fa28d03c1566358693b6271a6cc",
+              "run_own_h40_opportunistic.py": "febb567817d4a5419cf4ba1f05c37d5e7e93fa973a78b2e1b772e9d025b7d443"
+            }
+          },
+          "arm": "keep_o_skip"
+        },
+        "wrapper_sha256": "ab068c0de8aacaec7452b3f869cea184c079b9159ca946e5933c22c6d0ce8eb9",
+        "pid": 256103,
+        "metrics": {
+          "gpu__time_duration.sum": "2465415680",
+          "sm__cycles_elapsed.avg": "3650100766.28",
+          "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum": "5335207032913920",
+          "sm__inst_executed_pipe_tensor.sum": "5088049920",
+          "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "60.28",
+          "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "72.01",
+          "sm__mem_tensor_reads_op_ldt.sum": "165401821440",
+          "sm__mem_tensor_writes_op_stt.sum": "43247786240",
+          "smsp__issue_active.avg.per_cycle_active": "0.51",
+          "smsp__warps_eligible.avg.per_cycle_active": "0.58"
+        },
+        "units": {
+          "gpu__time_duration.sum": "ns",
+          "sm__cycles_elapsed.avg": "cycle",
+          "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum": "",
+          "sm__inst_executed_pipe_tensor.sum": "inst",
+          "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "%",
+          "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "%",
+          "sm__mem_tensor_reads_op_ldt.sum": "byte",
+          "sm__mem_tensor_writes_op_stt.sum": "byte",
+          "smsp__issue_active.avg.per_cycle_active": "",
+          "smsp__warps_eligible.avg.per_cycle_active": "warp"
+        },
+        "passes": 4,
+        "model": {
+          "logical_double_q_tiles": 79760,
+          "kv_steps": 3987,
+          "steps": 318003120,
+          "expected_fp8_ops": 5335207032913920,
+          "expected_tensor_instructions": 5088049920,
+          "score_reads_logical_B": 41681304944640,
+          "packed_P_writes_logical_B": 10420326236160,
+          "scale_read_write_logical_B": 325553520640,
+          "final_O_read_logical_B": 10454302720,
+          "correction_read_write_logical_B": 0,
+          "raw_unit_factor_hypothesis": 256,
+          "excludes": "MMA/UTCCP TMEM traffic; this models only LDT/STT payloads",
+          "same_for_component_variants": true,
+          "read_logical_B": 42017312768000,
+          "write_logical_B": 10745879756800,
+          "predicted_raw_read": 164130128000,
+          "predicted_raw_write": 41976092800,
+          "predictions_equal_measured": false
+        },
+        "normalized": {
+          "SM_elapsed_cycles_per_logical_double_Q_KV_step": 1698.7723686781437,
+          "TC_active_cycles_per_logical_step": 1024.019983839185,
+          "TMEM_active_cycles_per_logical_step": 1223.2859826851313,
+          "total_KV_steps": 318003120,
+          "physical_SM_count": 148,
+          "note": "Global work-normalized counts, not a sampled CTA timeline; overlapping active percentages must not be added."
+        },
+        "observation": {
+          "labels": [
+            "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+          ],
+          "foreign_active_pids": [],
+          "foreign_unknown_pids": [],
+          "foreign_idle_resident_pids": [],
+          "configured_clock_power": [
+            "2032, 3996, 1100.00"
+          ],
+          "sample_count": 87,
+          "max_sample_gap_seconds": 0.644044934,
+          "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+        },
+        "sampled_clocks": {
+          "whole_process": {
+            "samples": 89,
+            "SM_MHz": [
+              120.0,
+              2032.0
+            ],
+            "MEM_MHz": [
+              3996.0,
+              3996.0
+            ]
+          },
+          "util_ge50_samples": {
+            "samples": 72,
+            "SM_MHz": [
+              1440.0,
+              2032.0
+            ],
+            "MEM_MHz": [
+              3996.0,
+              3996.0
+            ]
+          },
+          "scope": "Whole process including preparation/warmups/replay and second unprofiled forward; not exact selected kernel"
+        },
+        "duration_unit_validation": {
+          "raw_unit": "ns",
+          "accepted_units": [
+            "ns",
+            "nsecond"
+          ],
+          "normalized_unit": "ns",
+          "scale_to_ns": 1
+        },
+        "average_SM_cycles_over_duration_MHz": 1480.5214373748124,
+        "exact_loaded_function_verified": true,
+        "selected_source_matches_expected": true,
+        "report_sha256": "245f32ebf2d37af3df4c11f7347903f84ed82595f865b725a299518b14db61b0",
+        "worker_sha256": "f33ffe37ad70ba6614229f34998e42ef0780c36b79b2c5cf4724701ef26ebdf0",
+        "monitor_scope": "whole profiled process, not exact selected launch",
+        "timing": "NCU diagnostic only; compare matched policy NSYS for performance. Frequency differences must be reported; packzero changes operand switching/power and timing change is not solely conversion cost."
+      }
+    },
+    {
+      "directory": "lp_softmax_component_ncu_exp68_skip_170100_v1",
+      "result": {
+        "status": "RECORDED_EXACT_SOFTMAX_COMPONENT_COUNTERS",
+        "plan": {
+          "shape": [
+            1,
+            40,
+            170100,
+            128
+          ],
+          "component": "exp68",
+          "policy": "skip",
+          "metrics": [
+            "gpu__time_duration.sum",
+            "sm__cycles_elapsed.avg",
+            "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+            "sm__inst_executed_pipe_tensor.sum",
+            "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+            "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+            "sm__mem_tensor_reads_op_ldt.sum",
+            "sm__mem_tensor_writes_op_stt.sum",
+            "smsp__issue_active.avg.per_cycle_active",
+            "smsp__warps_eligible.avg.per_cycle_active"
+          ],
+          "warmup": 10,
+          "worker_calls_in_capture": 2,
+          "selected_ncu_launches": 1,
+          "max_passes": 5,
+          "clock_control": "none",
+          "pipeline_boost_state": "omitted",
+          "globaltimer": false,
+          "original_worker_unchanged": true,
+          "performance_claim": false,
+          "model": {
+            "logical_double_q_tiles": 26600,
+            "kv_steps": 1329,
+            "steps": 35351400,
+            "expected_fp8_ops": 593098073702400,
+            "expected_tensor_instructions": 565622400,
+            "score_reads_logical_B": 4633578700800,
+            "packed_P_writes_logical_B": 1158394675200,
+            "scale_read_write_logical_B": 36172595200,
+            "final_O_read_logical_B": 3486515200,
+            "correction_read_write_logical_B": 0,
+            "raw_unit_factor_hypothesis": 256,
+            "excludes": "MMA/UTCCP TMEM traffic; this models only LDT/STT payloads",
+            "same_for_component_variants": true,
+            "read_logical_B": 4673237811200,
+            "write_logical_B": 1194567270400,
+            "predicted_raw_read": 18254835200,
+            "predicted_raw_write": 4666278400,
+            "predictions_equal_measured": false
+          },
+          "availability": {
+            "requested": [
+              "gpu__time_duration.sum",
+              "sm__cycles_elapsed.avg",
+              "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+              "sm__inst_executed_pipe_tensor.sum",
+              "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_reads_op_ldt.sum",
+              "sm__mem_tensor_writes_op_stt.sum",
+              "smsp__issue_active.avg.per_cycle_active",
+              "smsp__warps_eligible.avg.per_cycle_active"
+            ],
+            "available": [
+              "gpu__time_duration.sum",
+              "sm__cycles_elapsed.avg",
+              "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+              "sm__inst_executed_pipe_tensor.sum",
+              "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_reads_op_ldt.sum",
+              "sm__mem_tensor_writes_op_stt.sum",
+              "smsp__issue_active.avg.per_cycle_active",
+              "smsp__warps_eligible.avg.per_cycle_active"
+            ],
+            "missing_or_unverified": [],
+            "catalog_sha256": {
+              "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/ordinary_query_v1/availability.json": "01c3113c72edd2f2f466cb6aa849469193f93d8d3987427b2ba41f66e00b5db8",
+              "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_memory_1cta_suffix.csv": "5d1339318e7c91e70fa6d7e3292baca94b187e6b77f01d90dc15f92f7de7816a"
+            },
+            "matrix_b_policy": "1CTA only; never substitute scope_2cta",
+            "metadata_queries_launch_kernels": false
+          },
+          "command": [
+            "/opt/nvidia/nsight-compute/2025.3.1/ncu",
+            "--config-file",
+            "off",
+            "--clock-control",
+            "none",
+            "--cache-control",
+            "none",
+            "--profile-from-start",
+            "off",
+            "--replay-mode",
+            "kernel",
+            "--kernel-name-base",
+            "demangled",
+            "--kernel-name",
+            "regex:.*FlashAttentionForwardSm100.*",
+            "--launch-count",
+            "1",
+            "--metrics",
+            "gpu__time_duration.sum,sm__cycles_elapsed.avg,sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum,sm__inst_executed_pipe_tensor.sum,sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,sm__mem_tensor_reads_op_ldt.sum,sm__mem_tensor_writes_op_stt.sum,smsp__issue_active.avg.per_cycle_active,smsp__warps_eligible.avg.per_cycle_active",
+            "--export",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_ncu_exp68_skip_170100_v1/capture",
+            "/workspace/oyhj/ads_model_kernel_library_lp_fa4_b300_20261201/.venv-cu13/bin/python",
+            "-u",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/run_lp_softmax_component.py",
+            "--run",
+            "--worker",
+            "--phase",
+            "perf",
+            "--component",
+            "exp68",
+            "--policy",
+            "skip",
+            "--sequence",
+            "170100",
+            "--smoke-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_smoke_exp68_skip_v1/smoke.json",
+            "--identity-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_identity_exp68_skip_v1/identity.json",
+            "--parent-smoke-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_guard_smoke_skip_v1/smoke.json",
+            "--out-dir",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_ncu_exp68_skip_170100_v1/worker"
+          ],
+          "gates": [
+            {
+              "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_smoke_exp68_skip_v1/smoke.json",
+              "sha256": "08748d842c4b43e9e587530259d1b0c1e94180474106bfa725073ec4e65ebdd0"
+            },
+            {
+              "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_identity_exp68_skip_v1/identity.json",
+              "sha256": "2a50d126abdb1cb2dfc311ea2806409417732a4b381fc590c585aa5af4f3d2a3"
+            }
+          ],
+          "parent_smoke": {
+            "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_guard_smoke_skip_v1/smoke.json",
+            "sha256": "0a21ccf50f11c2aef833b358869d9bc66b6f486869ae4f13ae7abc087d919bfe"
+          },
+          "provenance": {
+            "driver_sha256": "3db0e7668e7ddcb242a3f8276f38778125cad2659a3266c6a31a80d1b37d54e6",
+            "guard_driver_sha256": "5e6874d44cc20591616359e5cf4b63f196bdb03f2a64becadf585b435950f0df",
+            "patch_manifest_sha256": "7985a84a7db8d5a4607efa0b1d4476d45e852b50ab160b7b4d4f389387f8c862",
+            "parent_guard_provenance": {
+              "driver_sha256": "5e6874d44cc20591616359e5cf4b63f196bdb03f2a64becadf585b435950f0df",
+              "patch_manifest_sha256": "3df3f073f7ecbe58093f67f2cc82749803a78761a4e903b5a365a52c7fd984fa",
+              "export_complete_sha256": "e56e44c18738aaf000a2070c7c3568e3e9ffbbf0369e64d6f40f3ef959593bbc",
+              "baseline_cubin_sha256": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+              "policies": {
+                "native": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+                "skip": "683e21c2be7183d1f55ca15ef55951293c080aa2e4235f26328bf165c3144aab",
+                "execute": "61b2c50ccabaaaf0b8ca3460daaad047b81fd5ecde4a545ebd2531214b006501"
+              },
+              "shape_family": {
+                "b": 1,
+                "h": 40,
+                "d": 128
+              },
+              "original_loaded_function_sha256": "53669f419badbb2cda14d2b69a4c503b7a531083a3596abd4a33af624b5b44d2"
+            },
+            "original_cubin_sha256": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+            "variants": {
+              "keep_o_native": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+              "exp68_o_native": "ac496f93722ffacce79d451d85f5757d8e8d6039f961c8afbac5e141a45a79c9",
+              "packzero32_o_native": "194efc8a8c27c0cbc15632e48fd7acb495ae6c024f0f747cbaba50040cb3261c",
+              "keep_o_skip": "683e21c2be7183d1f55ca15ef55951293c080aa2e4235f26328bf165c3144aab",
+              "exp68_o_skip": "f30609c11299605fec40b5bfdb71f5bfb50eb15c910f379785e064d12707c6d6",
+              "packzero32_o_skip": "28a15ee4d04598826d9720be916e58f09a7725be47160bc886d498c1e5d91dcc",
+              "keep_o_execute": "61b2c50ccabaaaf0b8ca3460daaad047b81fd5ecde4a545ebd2531214b006501",
+              "exp68_o_execute": "7ea9fff0e8d9d3fcda031059d3ce0df54e9a45e0e7711567b3a79c9f3412a6e3",
+              "packzero32_o_execute": "7e4cadd3cd93c41168d4ff4b6e43e0d087b5326dd052136405ee7bfa78f6d505"
+            },
+            "shape_family": {
+              "b": 1,
+              "h": 40,
+              "d": 128
+            },
+            "shared_helper_sha256": {
+              "prepare_lp_correction_patch.py": "cfc0a22c7faa25f6d6771e40517438a95152d23f9d4ca5e942258b701d576239",
+              "prepare_recompiled_corr_policy.py": "7c0e0137843aa81d5f4c0b5c2b4a13535f913fa28d03c1566358693b6271a6cc",
+              "run_own_h40_opportunistic.py": "febb567817d4a5419cf4ba1f05c37d5e7e93fa973a78b2e1b772e9d025b7d443"
+            }
+          },
+          "arm": "exp68_o_skip"
+        },
+        "wrapper_sha256": "ab068c0de8aacaec7452b3f869cea184c079b9159ca946e5933c22c6d0ce8eb9",
+        "pid": 250600,
+        "metrics": {
+          "gpu__time_duration.sum": "246061696",
+          "sm__cycles_elapsed.avg": "398835645.68",
+          "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum": "593098073702400",
+          "sm__inst_executed_pipe_tensor.sum": "565622400",
+          "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "61.33",
+          "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "73.16",
+          "sm__mem_tensor_reads_op_ldt.sum": "18396134400",
+          "sm__mem_tensor_writes_op_stt.sum": "4807577600",
+          "smsp__issue_active.avg.per_cycle_active": "0.51",
+          "smsp__warps_eligible.avg.per_cycle_active": "0.59"
+        },
+        "units": {
+          "gpu__time_duration.sum": "ns",
+          "sm__cycles_elapsed.avg": "cycle",
+          "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum": "",
+          "sm__inst_executed_pipe_tensor.sum": "inst",
+          "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "%",
+          "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "%",
+          "sm__mem_tensor_reads_op_ldt.sum": "byte",
+          "sm__mem_tensor_writes_op_stt.sum": "byte",
+          "smsp__issue_active.avg.per_cycle_active": "",
+          "smsp__warps_eligible.avg.per_cycle_active": "warp"
+        },
+        "passes": 4,
+        "model": {
+          "logical_double_q_tiles": 26600,
+          "kv_steps": 1329,
+          "steps": 35351400,
+          "expected_fp8_ops": 593098073702400,
+          "expected_tensor_instructions": 565622400,
+          "score_reads_logical_B": 4633578700800,
+          "packed_P_writes_logical_B": 1158394675200,
+          "scale_read_write_logical_B": 36172595200,
+          "final_O_read_logical_B": 3486515200,
+          "correction_read_write_logical_B": 0,
+          "raw_unit_factor_hypothesis": 256,
+          "excludes": "MMA/UTCCP TMEM traffic; this models only LDT/STT payloads",
+          "same_for_component_variants": true,
+          "read_logical_B": 4673237811200,
+          "write_logical_B": 1194567270400,
+          "predicted_raw_read": 18254835200,
+          "predicted_raw_write": 4666278400,
+          "predictions_equal_measured": false
+        },
+        "normalized": {
+          "SM_elapsed_cycles_per_logical_double_Q_KV_step": 1669.7408182035224,
+          "TC_active_cycles_per_logical_step": 1024.0520438042204,
+          "TMEM_active_cycles_per_logical_step": 1221.582382597697,
+          "total_KV_steps": 35351400,
+          "physical_SM_count": 148,
+          "note": "Global work-normalized counts, not a sampled CTA timeline; overlapping active percentages must not be added."
+        },
+        "observation": {
+          "labels": [
+            "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+          ],
+          "foreign_active_pids": [],
+          "foreign_unknown_pids": [],
+          "foreign_idle_resident_pids": [],
+          "configured_clock_power": [
+            "2032, 3996, 1100.00"
+          ],
+          "sample_count": 23,
+          "max_sample_gap_seconds": 0.652666873,
+          "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+        },
+        "sampled_clocks": {
+          "whole_process": {
+            "samples": 25,
+            "SM_MHz": [
+              187.0,
+              2032.0
+            ],
+            "MEM_MHz": [
+              3996.0,
+              3996.0
+            ]
+          },
+          "util_ge50_samples": {
+            "samples": 7,
+            "SM_MHz": [
+              1537.0,
+              1830.0
+            ],
+            "MEM_MHz": [
+              3996.0,
+              3996.0
+            ]
+          },
+          "scope": "Whole process including preparation/warmups/replay and second unprofiled forward; not exact selected kernel"
+        },
+        "duration_unit_validation": {
+          "raw_unit": "ns",
+          "accepted_units": [
+            "ns",
+            "nsecond"
+          ],
+          "normalized_unit": "ns",
+          "scale_to_ns": 1
+        },
+        "average_SM_cycles_over_duration_MHz": 1620.8766019397021,
+        "exact_loaded_function_verified": true,
+        "selected_source_matches_expected": true,
+        "report_sha256": "5c091c870a995b43d6bd39ffa067b04bb6b2671310669fd6d6e645701d33d8ab",
+        "worker_sha256": "ea700244738cda61d326d28049a38cef9872372763535cd665ba51f263607875",
+        "monitor_scope": "whole profiled process, not exact selected launch",
+        "timing": "NCU diagnostic only; compare matched policy NSYS for performance. Frequency differences must be reported; packzero changes operand switching/power and timing change is not solely conversion cost."
+      }
+    },
+    {
+      "directory": "lp_softmax_component_ncu_exp68_skip_510300_v1",
+      "result": {
+        "status": "RECORDED_EXACT_SOFTMAX_COMPONENT_COUNTERS",
+        "plan": {
+          "shape": [
+            1,
+            40,
+            510300,
+            128
+          ],
+          "component": "exp68",
+          "policy": "skip",
+          "metrics": [
+            "gpu__time_duration.sum",
+            "sm__cycles_elapsed.avg",
+            "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+            "sm__inst_executed_pipe_tensor.sum",
+            "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+            "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+            "sm__mem_tensor_reads_op_ldt.sum",
+            "sm__mem_tensor_writes_op_stt.sum",
+            "smsp__issue_active.avg.per_cycle_active",
+            "smsp__warps_eligible.avg.per_cycle_active"
+          ],
+          "warmup": 10,
+          "worker_calls_in_capture": 2,
+          "selected_ncu_launches": 1,
+          "max_passes": 5,
+          "clock_control": "none",
+          "pipeline_boost_state": "omitted",
+          "globaltimer": false,
+          "original_worker_unchanged": true,
+          "performance_claim": false,
+          "model": {
+            "logical_double_q_tiles": 79760,
+            "kv_steps": 3987,
+            "steps": 318003120,
+            "expected_fp8_ops": 5335207032913920,
+            "expected_tensor_instructions": 5088049920,
+            "score_reads_logical_B": 41681304944640,
+            "packed_P_writes_logical_B": 10420326236160,
+            "scale_read_write_logical_B": 325553520640,
+            "final_O_read_logical_B": 10454302720,
+            "correction_read_write_logical_B": 0,
+            "raw_unit_factor_hypothesis": 256,
+            "excludes": "MMA/UTCCP TMEM traffic; this models only LDT/STT payloads",
+            "same_for_component_variants": true,
+            "read_logical_B": 42017312768000,
+            "write_logical_B": 10745879756800,
+            "predicted_raw_read": 164130128000,
+            "predicted_raw_write": 41976092800,
+            "predictions_equal_measured": false
+          },
+          "availability": {
+            "requested": [
+              "gpu__time_duration.sum",
+              "sm__cycles_elapsed.avg",
+              "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+              "sm__inst_executed_pipe_tensor.sum",
+              "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_reads_op_ldt.sum",
+              "sm__mem_tensor_writes_op_stt.sum",
+              "smsp__issue_active.avg.per_cycle_active",
+              "smsp__warps_eligible.avg.per_cycle_active"
+            ],
+            "available": [
+              "gpu__time_duration.sum",
+              "sm__cycles_elapsed.avg",
+              "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+              "sm__inst_executed_pipe_tensor.sum",
+              "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_reads_op_ldt.sum",
+              "sm__mem_tensor_writes_op_stt.sum",
+              "smsp__issue_active.avg.per_cycle_active",
+              "smsp__warps_eligible.avg.per_cycle_active"
+            ],
+            "missing_or_unverified": [],
+            "catalog_sha256": {
+              "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/ordinary_query_v1/availability.json": "01c3113c72edd2f2f466cb6aa849469193f93d8d3987427b2ba41f66e00b5db8",
+              "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_memory_1cta_suffix.csv": "5d1339318e7c91e70fa6d7e3292baca94b187e6b77f01d90dc15f92f7de7816a"
+            },
+            "matrix_b_policy": "1CTA only; never substitute scope_2cta",
+            "metadata_queries_launch_kernels": false
+          },
+          "command": [
+            "/opt/nvidia/nsight-compute/2025.3.1/ncu",
+            "--config-file",
+            "off",
+            "--clock-control",
+            "none",
+            "--cache-control",
+            "none",
+            "--profile-from-start",
+            "off",
+            "--replay-mode",
+            "kernel",
+            "--kernel-name-base",
+            "demangled",
+            "--kernel-name",
+            "regex:.*FlashAttentionForwardSm100.*",
+            "--launch-count",
+            "1",
+            "--metrics",
+            "gpu__time_duration.sum,sm__cycles_elapsed.avg,sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum,sm__inst_executed_pipe_tensor.sum,sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,sm__mem_tensor_reads_op_ldt.sum,sm__mem_tensor_writes_op_stt.sum,smsp__issue_active.avg.per_cycle_active,smsp__warps_eligible.avg.per_cycle_active",
+            "--export",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_ncu_exp68_skip_510300_v1/capture",
+            "/workspace/oyhj/ads_model_kernel_library_lp_fa4_b300_20261201/.venv-cu13/bin/python",
+            "-u",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/run_lp_softmax_component.py",
+            "--run",
+            "--worker",
+            "--phase",
+            "perf",
+            "--component",
+            "exp68",
+            "--policy",
+            "skip",
+            "--sequence",
+            "510300",
+            "--smoke-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_smoke_exp68_skip_v1/smoke.json",
+            "--identity-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_identity_exp68_skip_v1/identity.json",
+            "--parent-smoke-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_guard_smoke_skip_v1/smoke.json",
+            "--out-dir",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_ncu_exp68_skip_510300_v1/worker"
+          ],
+          "gates": [
+            {
+              "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_smoke_exp68_skip_v1/smoke.json",
+              "sha256": "08748d842c4b43e9e587530259d1b0c1e94180474106bfa725073ec4e65ebdd0"
+            },
+            {
+              "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_identity_exp68_skip_v1/identity.json",
+              "sha256": "2a50d126abdb1cb2dfc311ea2806409417732a4b381fc590c585aa5af4f3d2a3"
+            }
+          ],
+          "parent_smoke": {
+            "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_guard_smoke_skip_v1/smoke.json",
+            "sha256": "0a21ccf50f11c2aef833b358869d9bc66b6f486869ae4f13ae7abc087d919bfe"
+          },
+          "provenance": {
+            "driver_sha256": "3db0e7668e7ddcb242a3f8276f38778125cad2659a3266c6a31a80d1b37d54e6",
+            "guard_driver_sha256": "5e6874d44cc20591616359e5cf4b63f196bdb03f2a64becadf585b435950f0df",
+            "patch_manifest_sha256": "7985a84a7db8d5a4607efa0b1d4476d45e852b50ab160b7b4d4f389387f8c862",
+            "parent_guard_provenance": {
+              "driver_sha256": "5e6874d44cc20591616359e5cf4b63f196bdb03f2a64becadf585b435950f0df",
+              "patch_manifest_sha256": "3df3f073f7ecbe58093f67f2cc82749803a78761a4e903b5a365a52c7fd984fa",
+              "export_complete_sha256": "e56e44c18738aaf000a2070c7c3568e3e9ffbbf0369e64d6f40f3ef959593bbc",
+              "baseline_cubin_sha256": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+              "policies": {
+                "native": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+                "skip": "683e21c2be7183d1f55ca15ef55951293c080aa2e4235f26328bf165c3144aab",
+                "execute": "61b2c50ccabaaaf0b8ca3460daaad047b81fd5ecde4a545ebd2531214b006501"
+              },
+              "shape_family": {
+                "b": 1,
+                "h": 40,
+                "d": 128
+              },
+              "original_loaded_function_sha256": "53669f419badbb2cda14d2b69a4c503b7a531083a3596abd4a33af624b5b44d2"
+            },
+            "original_cubin_sha256": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+            "variants": {
+              "keep_o_native": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+              "exp68_o_native": "ac496f93722ffacce79d451d85f5757d8e8d6039f961c8afbac5e141a45a79c9",
+              "packzero32_o_native": "194efc8a8c27c0cbc15632e48fd7acb495ae6c024f0f747cbaba50040cb3261c",
+              "keep_o_skip": "683e21c2be7183d1f55ca15ef55951293c080aa2e4235f26328bf165c3144aab",
+              "exp68_o_skip": "f30609c11299605fec40b5bfdb71f5bfb50eb15c910f379785e064d12707c6d6",
+              "packzero32_o_skip": "28a15ee4d04598826d9720be916e58f09a7725be47160bc886d498c1e5d91dcc",
+              "keep_o_execute": "61b2c50ccabaaaf0b8ca3460daaad047b81fd5ecde4a545ebd2531214b006501",
+              "exp68_o_execute": "7ea9fff0e8d9d3fcda031059d3ce0df54e9a45e0e7711567b3a79c9f3412a6e3",
+              "packzero32_o_execute": "7e4cadd3cd93c41168d4ff4b6e43e0d087b5326dd052136405ee7bfa78f6d505"
+            },
+            "shape_family": {
+              "b": 1,
+              "h": 40,
+              "d": 128
+            },
+            "shared_helper_sha256": {
+              "prepare_lp_correction_patch.py": "cfc0a22c7faa25f6d6771e40517438a95152d23f9d4ca5e942258b701d576239",
+              "prepare_recompiled_corr_policy.py": "7c0e0137843aa81d5f4c0b5c2b4a13535f913fa28d03c1566358693b6271a6cc",
+              "run_own_h40_opportunistic.py": "febb567817d4a5419cf4ba1f05c37d5e7e93fa973a78b2e1b772e9d025b7d443"
+            }
+          },
+          "arm": "exp68_o_skip"
+        },
+        "wrapper_sha256": "ab068c0de8aacaec7452b3f869cea184c079b9159ca946e5933c22c6d0ce8eb9",
+        "pid": 264995,
+        "metrics": {
+          "gpu__time_duration.sum": "2442749344",
+          "sm__cycles_elapsed.avg": "3582147533.69",
+          "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum": "5335207032913920",
+          "sm__inst_executed_pipe_tensor.sum": "5088049920",
+          "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "61.42",
+          "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "73.27",
+          "sm__mem_tensor_reads_op_ldt.sum": "165401821440",
+          "sm__mem_tensor_writes_op_stt.sum": "43247786240",
+          "smsp__issue_active.avg.per_cycle_active": "0.51",
+          "smsp__warps_eligible.avg.per_cycle_active": "0.59"
+        },
+        "units": {
+          "gpu__time_duration.sum": "ns",
+          "sm__cycles_elapsed.avg": "cycle",
+          "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum": "",
+          "sm__inst_executed_pipe_tensor.sum": "inst",
+          "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "%",
+          "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "%",
+          "sm__mem_tensor_reads_op_ldt.sum": "byte",
+          "sm__mem_tensor_writes_op_stt.sum": "byte",
+          "smsp__issue_active.avg.per_cycle_active": "",
+          "smsp__warps_eligible.avg.per_cycle_active": "warp"
+        },
+        "passes": 4,
+        "model": {
+          "logical_double_q_tiles": 79760,
+          "kv_steps": 3987,
+          "steps": 318003120,
+          "expected_fp8_ops": 5335207032913920,
+          "expected_tensor_instructions": 5088049920,
+          "score_reads_logical_B": 41681304944640,
+          "packed_P_writes_logical_B": 10420326236160,
+          "scale_read_write_logical_B": 325553520640,
+          "final_O_read_logical_B": 10454302720,
+          "correction_read_write_logical_B": 0,
+          "raw_unit_factor_hypothesis": 256,
+          "excludes": "MMA/UTCCP TMEM traffic; this models only LDT/STT payloads",
+          "same_for_component_variants": true,
+          "read_logical_B": 42017312768000,
+          "write_logical_B": 10745879756800,
+          "predicted_raw_read": 164130128000,
+          "predicted_raw_write": 41976092800,
+          "predictions_equal_measured": false
+        },
+        "normalized": {
+          "SM_elapsed_cycles_per_logical_double_Q_KV_step": 1667.1466461905154,
+          "TC_active_cycles_per_logical_step": 1023.9614700902146,
+          "TMEM_active_cycles_per_logical_step": 1221.5183476637906,
+          "total_KV_steps": 318003120,
+          "physical_SM_count": 148,
+          "note": "Global work-normalized counts, not a sampled CTA timeline; overlapping active percentages must not be added."
+        },
+        "observation": {
+          "labels": [
+            "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+          ],
+          "foreign_active_pids": [],
+          "foreign_unknown_pids": [],
+          "foreign_idle_resident_pids": [],
+          "configured_clock_power": [
+            "2032, 3996, 1100.00"
+          ],
+          "sample_count": 87,
+          "max_sample_gap_seconds": 0.681496892,
+          "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+        },
+        "sampled_clocks": {
+          "whole_process": {
+            "samples": 89,
+            "SM_MHz": [
+              120.0,
+              2032.0
+            ],
+            "MEM_MHz": [
+              3996.0,
+              3996.0
+            ]
+          },
+          "util_ge50_samples": {
+            "samples": 71,
+            "SM_MHz": [
+              1395.0,
+              1695.0
+            ],
+            "MEM_MHz": [
+              3996.0,
+              3996.0
+            ]
+          },
+          "scope": "Whole process including preparation/warmups/replay and second unprofiled forward; not exact selected kernel"
+        },
+        "duration_unit_validation": {
+          "raw_unit": "ns",
+          "accepted_units": [
+            "ns",
+            "nsecond"
+          ],
+          "normalized_unit": "ns",
+          "scale_to_ns": 1
+        },
+        "average_SM_cycles_over_duration_MHz": 1466.440894760097,
+        "exact_loaded_function_verified": true,
+        "selected_source_matches_expected": true,
+        "report_sha256": "13513119f788435387edb3247a3e88423df15b5b39b4c54bb154df72e04cfdbf",
+        "worker_sha256": "aec56c43ebc1b93dd6913eb7eeacf2fe5852c043cce9d74ab80affa1ab55a63c",
+        "monitor_scope": "whole profiled process, not exact selected launch",
+        "timing": "NCU diagnostic only; compare matched policy NSYS for performance. Frequency differences must be reported; packzero changes operand switching/power and timing change is not solely conversion cost."
+      }
+    },
+    {
+      "directory": "lp_softmax_component_ncu_packzero32_skip_170100_v1",
+      "result": {
+        "status": "RECORDED_EXACT_SOFTMAX_COMPONENT_COUNTERS",
+        "plan": {
+          "shape": [
+            1,
+            40,
+            170100,
+            128
+          ],
+          "component": "packzero32",
+          "policy": "skip",
+          "metrics": [
+            "gpu__time_duration.sum",
+            "sm__cycles_elapsed.avg",
+            "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+            "sm__inst_executed_pipe_tensor.sum",
+            "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+            "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+            "sm__mem_tensor_reads_op_ldt.sum",
+            "sm__mem_tensor_writes_op_stt.sum",
+            "smsp__issue_active.avg.per_cycle_active",
+            "smsp__warps_eligible.avg.per_cycle_active"
+          ],
+          "warmup": 10,
+          "worker_calls_in_capture": 2,
+          "selected_ncu_launches": 1,
+          "max_passes": 5,
+          "clock_control": "none",
+          "pipeline_boost_state": "omitted",
+          "globaltimer": false,
+          "original_worker_unchanged": true,
+          "performance_claim": false,
+          "model": {
+            "logical_double_q_tiles": 26600,
+            "kv_steps": 1329,
+            "steps": 35351400,
+            "expected_fp8_ops": 593098073702400,
+            "expected_tensor_instructions": 565622400,
+            "score_reads_logical_B": 4633578700800,
+            "packed_P_writes_logical_B": 1158394675200,
+            "scale_read_write_logical_B": 36172595200,
+            "final_O_read_logical_B": 3486515200,
+            "correction_read_write_logical_B": 0,
+            "raw_unit_factor_hypothesis": 256,
+            "excludes": "MMA/UTCCP TMEM traffic; this models only LDT/STT payloads",
+            "same_for_component_variants": true,
+            "read_logical_B": 4673237811200,
+            "write_logical_B": 1194567270400,
+            "predicted_raw_read": 18254835200,
+            "predicted_raw_write": 4666278400,
+            "predictions_equal_measured": false
+          },
+          "availability": {
+            "requested": [
+              "gpu__time_duration.sum",
+              "sm__cycles_elapsed.avg",
+              "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+              "sm__inst_executed_pipe_tensor.sum",
+              "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_reads_op_ldt.sum",
+              "sm__mem_tensor_writes_op_stt.sum",
+              "smsp__issue_active.avg.per_cycle_active",
+              "smsp__warps_eligible.avg.per_cycle_active"
+            ],
+            "available": [
+              "gpu__time_duration.sum",
+              "sm__cycles_elapsed.avg",
+              "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+              "sm__inst_executed_pipe_tensor.sum",
+              "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_reads_op_ldt.sum",
+              "sm__mem_tensor_writes_op_stt.sum",
+              "smsp__issue_active.avg.per_cycle_active",
+              "smsp__warps_eligible.avg.per_cycle_active"
+            ],
+            "missing_or_unverified": [],
+            "catalog_sha256": {
+              "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/ordinary_query_v1/availability.json": "01c3113c72edd2f2f466cb6aa849469193f93d8d3987427b2ba41f66e00b5db8",
+              "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_memory_1cta_suffix.csv": "5d1339318e7c91e70fa6d7e3292baca94b187e6b77f01d90dc15f92f7de7816a"
+            },
+            "matrix_b_policy": "1CTA only; never substitute scope_2cta",
+            "metadata_queries_launch_kernels": false
+          },
+          "command": [
+            "/opt/nvidia/nsight-compute/2025.3.1/ncu",
+            "--config-file",
+            "off",
+            "--clock-control",
+            "none",
+            "--cache-control",
+            "none",
+            "--profile-from-start",
+            "off",
+            "--replay-mode",
+            "kernel",
+            "--kernel-name-base",
+            "demangled",
+            "--kernel-name",
+            "regex:.*FlashAttentionForwardSm100.*",
+            "--launch-count",
+            "1",
+            "--metrics",
+            "gpu__time_duration.sum,sm__cycles_elapsed.avg,sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum,sm__inst_executed_pipe_tensor.sum,sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,sm__mem_tensor_reads_op_ldt.sum,sm__mem_tensor_writes_op_stt.sum,smsp__issue_active.avg.per_cycle_active,smsp__warps_eligible.avg.per_cycle_active",
+            "--export",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_ncu_packzero32_skip_170100_v1/capture",
+            "/workspace/oyhj/ads_model_kernel_library_lp_fa4_b300_20261201/.venv-cu13/bin/python",
+            "-u",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/run_lp_softmax_component.py",
+            "--run",
+            "--worker",
+            "--phase",
+            "perf",
+            "--component",
+            "packzero32",
+            "--policy",
+            "skip",
+            "--sequence",
+            "170100",
+            "--smoke-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_smoke_packzero32_skip_v1/smoke.json",
+            "--identity-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_identity_packzero32_skip_v1/identity.json",
+            "--parent-smoke-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_guard_smoke_skip_v1/smoke.json",
+            "--out-dir",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_ncu_packzero32_skip_170100_v1/worker"
+          ],
+          "gates": [
+            {
+              "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_smoke_packzero32_skip_v1/smoke.json",
+              "sha256": "cb7328f2e3e758cec8b00fa23ba8651ccbdb6fe2c3cd43cfb712dfd93c43acea"
+            },
+            {
+              "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_identity_packzero32_skip_v1/identity.json",
+              "sha256": "3051509c672ceef2ac3f564568b360d43e0c73a3e4eb0425e3d8663e867e1893"
+            }
+          ],
+          "parent_smoke": {
+            "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_guard_smoke_skip_v1/smoke.json",
+            "sha256": "0a21ccf50f11c2aef833b358869d9bc66b6f486869ae4f13ae7abc087d919bfe"
+          },
+          "provenance": {
+            "driver_sha256": "3db0e7668e7ddcb242a3f8276f38778125cad2659a3266c6a31a80d1b37d54e6",
+            "guard_driver_sha256": "5e6874d44cc20591616359e5cf4b63f196bdb03f2a64becadf585b435950f0df",
+            "patch_manifest_sha256": "7985a84a7db8d5a4607efa0b1d4476d45e852b50ab160b7b4d4f389387f8c862",
+            "parent_guard_provenance": {
+              "driver_sha256": "5e6874d44cc20591616359e5cf4b63f196bdb03f2a64becadf585b435950f0df",
+              "patch_manifest_sha256": "3df3f073f7ecbe58093f67f2cc82749803a78761a4e903b5a365a52c7fd984fa",
+              "export_complete_sha256": "e56e44c18738aaf000a2070c7c3568e3e9ffbbf0369e64d6f40f3ef959593bbc",
+              "baseline_cubin_sha256": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+              "policies": {
+                "native": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+                "skip": "683e21c2be7183d1f55ca15ef55951293c080aa2e4235f26328bf165c3144aab",
+                "execute": "61b2c50ccabaaaf0b8ca3460daaad047b81fd5ecde4a545ebd2531214b006501"
+              },
+              "shape_family": {
+                "b": 1,
+                "h": 40,
+                "d": 128
+              },
+              "original_loaded_function_sha256": "53669f419badbb2cda14d2b69a4c503b7a531083a3596abd4a33af624b5b44d2"
+            },
+            "original_cubin_sha256": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+            "variants": {
+              "keep_o_native": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+              "exp68_o_native": "ac496f93722ffacce79d451d85f5757d8e8d6039f961c8afbac5e141a45a79c9",
+              "packzero32_o_native": "194efc8a8c27c0cbc15632e48fd7acb495ae6c024f0f747cbaba50040cb3261c",
+              "keep_o_skip": "683e21c2be7183d1f55ca15ef55951293c080aa2e4235f26328bf165c3144aab",
+              "exp68_o_skip": "f30609c11299605fec40b5bfdb71f5bfb50eb15c910f379785e064d12707c6d6",
+              "packzero32_o_skip": "28a15ee4d04598826d9720be916e58f09a7725be47160bc886d498c1e5d91dcc",
+              "keep_o_execute": "61b2c50ccabaaaf0b8ca3460daaad047b81fd5ecde4a545ebd2531214b006501",
+              "exp68_o_execute": "7ea9fff0e8d9d3fcda031059d3ce0df54e9a45e0e7711567b3a79c9f3412a6e3",
+              "packzero32_o_execute": "7e4cadd3cd93c41168d4ff4b6e43e0d087b5326dd052136405ee7bfa78f6d505"
+            },
+            "shape_family": {
+              "b": 1,
+              "h": 40,
+              "d": 128
+            },
+            "shared_helper_sha256": {
+              "prepare_lp_correction_patch.py": "cfc0a22c7faa25f6d6771e40517438a95152d23f9d4ca5e942258b701d576239",
+              "prepare_recompiled_corr_policy.py": "7c0e0137843aa81d5f4c0b5c2b4a13535f913fa28d03c1566358693b6271a6cc",
+              "run_own_h40_opportunistic.py": "febb567817d4a5419cf4ba1f05c37d5e7e93fa973a78b2e1b772e9d025b7d443"
+            }
+          },
+          "arm": "packzero32_o_skip"
+        },
+        "wrapper_sha256": "ab068c0de8aacaec7452b3f869cea184c079b9159ca946e5933c22c6d0ce8eb9",
+        "pid": 253293,
+        "metrics": {
+          "gpu__time_duration.sum": "237891904",
+          "sm__cycles_elapsed.avg": "400938600.28",
+          "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum": "593098073702400",
+          "sm__inst_executed_pipe_tensor.sum": "565622400",
+          "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "61.01",
+          "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "72.83",
+          "sm__mem_tensor_reads_op_ldt.sum": "18396134400",
+          "sm__mem_tensor_writes_op_stt.sum": "4807577600",
+          "smsp__issue_active.avg.per_cycle_active": "0.51",
+          "smsp__warps_eligible.avg.per_cycle_active": "0.59"
+        },
+        "units": {
+          "gpu__time_duration.sum": "ns",
+          "sm__cycles_elapsed.avg": "cycle",
+          "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum": "",
+          "sm__inst_executed_pipe_tensor.sum": "inst",
+          "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "%",
+          "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "%",
+          "sm__mem_tensor_reads_op_ldt.sum": "byte",
+          "sm__mem_tensor_writes_op_stt.sum": "byte",
+          "smsp__issue_active.avg.per_cycle_active": "",
+          "smsp__warps_eligible.avg.per_cycle_active": "warp"
+        },
+        "passes": 4,
+        "model": {
+          "logical_double_q_tiles": 26600,
+          "kv_steps": 1329,
+          "steps": 35351400,
+          "expected_fp8_ops": 593098073702400,
+          "expected_tensor_instructions": 565622400,
+          "score_reads_logical_B": 4633578700800,
+          "packed_P_writes_logical_B": 1158394675200,
+          "scale_read_write_logical_B": 36172595200,
+          "final_O_read_logical_B": 3486515200,
+          "correction_read_write_logical_B": 0,
+          "raw_unit_factor_hypothesis": 256,
+          "excludes": "MMA/UTCCP TMEM traffic; this models only LDT/STT payloads",
+          "same_for_component_variants": true,
+          "read_logical_B": 4673237811200,
+          "write_logical_B": 1194567270400,
+          "predicted_raw_read": 18254835200,
+          "predicted_raw_write": 4666278400,
+          "predictions_equal_measured": false
+        },
+        "normalized": {
+          "SM_elapsed_cycles_per_logical_double_Q_KV_step": 1678.5449187709678,
+          "TC_active_cycles_per_logical_step": 1024.0802549421674,
+          "TMEM_active_cycles_per_logical_step": 1222.4842643408958,
+          "total_KV_steps": 35351400,
+          "physical_SM_count": 148,
+          "note": "Global work-normalized counts, not a sampled CTA timeline; overlapping active percentages must not be added."
+        },
+        "observation": {
+          "labels": [
+            "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+          ],
+          "foreign_active_pids": [],
+          "foreign_unknown_pids": [],
+          "foreign_idle_resident_pids": [],
+          "configured_clock_power": [
+            "2032, 3996, 1100.00"
+          ],
+          "sample_count": 23,
+          "max_sample_gap_seconds": 0.624960068,
+          "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+        },
+        "sampled_clocks": {
+          "whole_process": {
+            "samples": 25,
+            "SM_MHz": [
+              120.0,
+              2032.0
+            ],
+            "MEM_MHz": [
+              3996.0,
+              3996.0
+            ]
+          },
+          "util_ge50_samples": {
+            "samples": 8,
+            "SM_MHz": [
+              1590.0,
+              1935.0
+            ],
+            "MEM_MHz": [
+              3996.0,
+              3996.0
+            ]
+          },
+          "scope": "Whole process including preparation/warmups/replay and second unprofiled forward; not exact selected kernel"
+        },
+        "duration_unit_validation": {
+          "raw_unit": "ns",
+          "accepted_units": [
+            "ns",
+            "nsecond"
+          ],
+          "normalized_unit": "ns",
+          "scale_to_ns": 1
+        },
+        "average_SM_cycles_over_duration_MHz": 1685.3814423209626,
+        "exact_loaded_function_verified": true,
+        "selected_source_matches_expected": true,
+        "report_sha256": "34e8467e8995e45c4e19590cffdb29f233666151f89b87a1abd7d6e52677ab9f",
+        "worker_sha256": "9498f1b6bc33fe80c3363645afa19ba8d1c4314efacbc314b6684c8b3dccc2c1",
+        "monitor_scope": "whole profiled process, not exact selected launch",
+        "timing": "NCU diagnostic only; compare matched policy NSYS for performance. Frequency differences must be reported; packzero changes operand switching/power and timing change is not solely conversion cost."
+      }
+    },
+    {
+      "directory": "lp_softmax_component_ncu_packzero32_skip_510300_v1",
+      "result": {
+        "status": "RECORDED_EXACT_SOFTMAX_COMPONENT_COUNTERS",
+        "plan": {
+          "shape": [
+            1,
+            40,
+            510300,
+            128
+          ],
+          "component": "packzero32",
+          "policy": "skip",
+          "metrics": [
+            "gpu__time_duration.sum",
+            "sm__cycles_elapsed.avg",
+            "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+            "sm__inst_executed_pipe_tensor.sum",
+            "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+            "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+            "sm__mem_tensor_reads_op_ldt.sum",
+            "sm__mem_tensor_writes_op_stt.sum",
+            "smsp__issue_active.avg.per_cycle_active",
+            "smsp__warps_eligible.avg.per_cycle_active"
+          ],
+          "warmup": 10,
+          "worker_calls_in_capture": 2,
+          "selected_ncu_launches": 1,
+          "max_passes": 5,
+          "clock_control": "none",
+          "pipeline_boost_state": "omitted",
+          "globaltimer": false,
+          "original_worker_unchanged": true,
+          "performance_claim": false,
+          "model": {
+            "logical_double_q_tiles": 79760,
+            "kv_steps": 3987,
+            "steps": 318003120,
+            "expected_fp8_ops": 5335207032913920,
+            "expected_tensor_instructions": 5088049920,
+            "score_reads_logical_B": 41681304944640,
+            "packed_P_writes_logical_B": 10420326236160,
+            "scale_read_write_logical_B": 325553520640,
+            "final_O_read_logical_B": 10454302720,
+            "correction_read_write_logical_B": 0,
+            "raw_unit_factor_hypothesis": 256,
+            "excludes": "MMA/UTCCP TMEM traffic; this models only LDT/STT payloads",
+            "same_for_component_variants": true,
+            "read_logical_B": 42017312768000,
+            "write_logical_B": 10745879756800,
+            "predicted_raw_read": 164130128000,
+            "predicted_raw_write": 41976092800,
+            "predictions_equal_measured": false
+          },
+          "availability": {
+            "requested": [
+              "gpu__time_duration.sum",
+              "sm__cycles_elapsed.avg",
+              "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+              "sm__inst_executed_pipe_tensor.sum",
+              "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_reads_op_ldt.sum",
+              "sm__mem_tensor_writes_op_stt.sum",
+              "smsp__issue_active.avg.per_cycle_active",
+              "smsp__warps_eligible.avg.per_cycle_active"
+            ],
+            "available": [
+              "gpu__time_duration.sum",
+              "sm__cycles_elapsed.avg",
+              "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum",
+              "sm__inst_executed_pipe_tensor.sum",
+              "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed",
+              "sm__mem_tensor_reads_op_ldt.sum",
+              "sm__mem_tensor_writes_op_stt.sum",
+              "smsp__issue_active.avg.per_cycle_active",
+              "smsp__warps_eligible.avg.per_cycle_active"
+            ],
+            "missing_or_unverified": [],
+            "catalog_sha256": {
+              "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/ordinary_query_v1/availability.json": "01c3113c72edd2f2f466cb6aa849469193f93d8d3987427b2ba41f66e00b5db8",
+              "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_memory_1cta_suffix.csv": "5d1339318e7c91e70fa6d7e3292baca94b187e6b77f01d90dc15f92f7de7816a"
+            },
+            "matrix_b_policy": "1CTA only; never substitute scope_2cta",
+            "metadata_queries_launch_kernels": false
+          },
+          "command": [
+            "/opt/nvidia/nsight-compute/2025.3.1/ncu",
+            "--config-file",
+            "off",
+            "--clock-control",
+            "none",
+            "--cache-control",
+            "none",
+            "--profile-from-start",
+            "off",
+            "--replay-mode",
+            "kernel",
+            "--kernel-name-base",
+            "demangled",
+            "--kernel-name",
+            "regex:.*FlashAttentionForwardSm100.*",
+            "--launch-count",
+            "1",
+            "--metrics",
+            "gpu__time_duration.sum,sm__cycles_elapsed.avg,sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum,sm__inst_executed_pipe_tensor.sum,sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,sm__mem_tensor_reads_op_ldt.sum,sm__mem_tensor_writes_op_stt.sum,smsp__issue_active.avg.per_cycle_active,smsp__warps_eligible.avg.per_cycle_active",
+            "--export",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_ncu_packzero32_skip_510300_v1/capture",
+            "/workspace/oyhj/ads_model_kernel_library_lp_fa4_b300_20261201/.venv-cu13/bin/python",
+            "-u",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/run_lp_softmax_component.py",
+            "--run",
+            "--worker",
+            "--phase",
+            "perf",
+            "--component",
+            "packzero32",
+            "--policy",
+            "skip",
+            "--sequence",
+            "510300",
+            "--smoke-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_smoke_packzero32_skip_v1/smoke.json",
+            "--identity-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_identity_packzero32_skip_v1/identity.json",
+            "--parent-smoke-gate",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_guard_smoke_skip_v1/smoke.json",
+            "--out-dir",
+            "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_ncu_packzero32_skip_510300_v1/worker"
+          ],
+          "gates": [
+            {
+              "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_smoke_packzero32_skip_v1/smoke.json",
+              "sha256": "cb7328f2e3e758cec8b00fa23ba8651ccbdb6fe2c3cd43cfb712dfd93c43acea"
+            },
+            {
+              "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_softmax_component_identity_packzero32_skip_v1/identity.json",
+              "sha256": "3051509c672ceef2ac3f564568b360d43e0c73a3e4eb0425e3d8663e867e1893"
+            }
+          ],
+          "parent_smoke": {
+            "path": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_guard_smoke_skip_v1/smoke.json",
+            "sha256": "0a21ccf50f11c2aef833b358869d9bc66b6f486869ae4f13ae7abc087d919bfe"
+          },
+          "provenance": {
+            "driver_sha256": "3db0e7668e7ddcb242a3f8276f38778125cad2659a3266c6a31a80d1b37d54e6",
+            "guard_driver_sha256": "5e6874d44cc20591616359e5cf4b63f196bdb03f2a64becadf585b435950f0df",
+            "patch_manifest_sha256": "7985a84a7db8d5a4607efa0b1d4476d45e852b50ab160b7b4d4f389387f8c862",
+            "parent_guard_provenance": {
+              "driver_sha256": "5e6874d44cc20591616359e5cf4b63f196bdb03f2a64becadf585b435950f0df",
+              "patch_manifest_sha256": "3df3f073f7ecbe58093f67f2cc82749803a78761a4e903b5a365a52c7fd984fa",
+              "export_complete_sha256": "e56e44c18738aaf000a2070c7c3568e3e9ffbbf0369e64d6f40f3ef959593bbc",
+              "baseline_cubin_sha256": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+              "policies": {
+                "native": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+                "skip": "683e21c2be7183d1f55ca15ef55951293c080aa2e4235f26328bf165c3144aab",
+                "execute": "61b2c50ccabaaaf0b8ca3460daaad047b81fd5ecde4a545ebd2531214b006501"
+              },
+              "shape_family": {
+                "b": 1,
+                "h": 40,
+                "d": 128
+              },
+              "original_loaded_function_sha256": "53669f419badbb2cda14d2b69a4c503b7a531083a3596abd4a33af624b5b44d2"
+            },
+            "original_cubin_sha256": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+            "variants": {
+              "keep_o_native": "1fa1d5c2e94186237a40fe87f438dc0cc5d409871be87ed132bc046ec3ef4145",
+              "exp68_o_native": "ac496f93722ffacce79d451d85f5757d8e8d6039f961c8afbac5e141a45a79c9",
+              "packzero32_o_native": "194efc8a8c27c0cbc15632e48fd7acb495ae6c024f0f747cbaba50040cb3261c",
+              "keep_o_skip": "683e21c2be7183d1f55ca15ef55951293c080aa2e4235f26328bf165c3144aab",
+              "exp68_o_skip": "f30609c11299605fec40b5bfdb71f5bfb50eb15c910f379785e064d12707c6d6",
+              "packzero32_o_skip": "28a15ee4d04598826d9720be916e58f09a7725be47160bc886d498c1e5d91dcc",
+              "keep_o_execute": "61b2c50ccabaaaf0b8ca3460daaad047b81fd5ecde4a545ebd2531214b006501",
+              "exp68_o_execute": "7ea9fff0e8d9d3fcda031059d3ce0df54e9a45e0e7711567b3a79c9f3412a6e3",
+              "packzero32_o_execute": "7e4cadd3cd93c41168d4ff4b6e43e0d087b5326dd052136405ee7bfa78f6d505"
+            },
+            "shape_family": {
+              "b": 1,
+              "h": 40,
+              "d": 128
+            },
+            "shared_helper_sha256": {
+              "prepare_lp_correction_patch.py": "cfc0a22c7faa25f6d6771e40517438a95152d23f9d4ca5e942258b701d576239",
+              "prepare_recompiled_corr_policy.py": "7c0e0137843aa81d5f4c0b5c2b4a13535f913fa28d03c1566358693b6271a6cc",
+              "run_own_h40_opportunistic.py": "febb567817d4a5419cf4ba1f05c37d5e7e93fa973a78b2e1b772e9d025b7d443"
+            }
+          },
+          "arm": "packzero32_o_skip"
+        },
+        "wrapper_sha256": "ab068c0de8aacaec7452b3f869cea184c079b9159ca946e5933c22c6d0ce8eb9",
+        "pid": 273539,
+        "metrics": {
+          "gpu__time_duration.sum": "2355517408",
+          "sm__cycles_elapsed.avg": "3598570743.70",
+          "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum": "5335207032913920",
+          "sm__inst_executed_pipe_tensor.sum": "5088049920",
+          "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "61.14",
+          "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "73.01",
+          "sm__mem_tensor_reads_op_ldt.sum": "165401821440",
+          "sm__mem_tensor_writes_op_stt.sum": "43247786240",
+          "smsp__issue_active.avg.per_cycle_active": "0.51",
+          "smsp__warps_eligible.avg.per_cycle_active": "0.59"
+        },
+        "units": {
+          "gpu__time_duration.sum": "ns",
+          "sm__cycles_elapsed.avg": "cycle",
+          "sm__ops_path_tensor_op_utcqmma_src_fp8_dst_fp32_sparsity_off.sum": "",
+          "sm__inst_executed_pipe_tensor.sum": "inst",
+          "sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "%",
+          "sm__mem_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed": "%",
+          "sm__mem_tensor_reads_op_ldt.sum": "byte",
+          "sm__mem_tensor_writes_op_stt.sum": "byte",
+          "smsp__issue_active.avg.per_cycle_active": "",
+          "smsp__warps_eligible.avg.per_cycle_active": "warp"
+        },
+        "passes": 4,
+        "model": {
+          "logical_double_q_tiles": 79760,
+          "kv_steps": 3987,
+          "steps": 318003120,
+          "expected_fp8_ops": 5335207032913920,
+          "expected_tensor_instructions": 5088049920,
+          "score_reads_logical_B": 41681304944640,
+          "packed_P_writes_logical_B": 10420326236160,
+          "scale_read_write_logical_B": 325553520640,
+          "final_O_read_logical_B": 10454302720,
+          "correction_read_write_logical_B": 0,
+          "raw_unit_factor_hypothesis": 256,
+          "excludes": "MMA/UTCCP TMEM traffic; this models only LDT/STT payloads",
+          "same_for_component_variants": true,
+          "read_logical_B": 42017312768000,
+          "write_logical_B": 10745879756800,
+          "predicted_raw_read": 164130128000,
+          "predicted_raw_write": 41976092800,
+          "predictions_equal_measured": false
+        },
+        "normalized": {
+          "SM_elapsed_cycles_per_logical_double_Q_KV_step": 1674.7900777438913,
+          "TC_active_cycles_per_logical_step": 1023.9666535326152,
+          "TMEM_active_cycles_per_logical_step": 1222.7642357608152,
+          "total_KV_steps": 318003120,
+          "physical_SM_count": 148,
+          "note": "Global work-normalized counts, not a sampled CTA timeline; overlapping active percentages must not be added."
+        },
+        "observation": {
+          "labels": [
+            "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+          ],
+          "foreign_active_pids": [],
+          "foreign_unknown_pids": [],
+          "foreign_idle_resident_pids": [],
+          "configured_clock_power": [
+            "2032, 3996, 1100.00"
+          ],
+          "sample_count": 85,
+          "max_sample_gap_seconds": 0.63813957,
+          "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+        },
+        "sampled_clocks": {
+          "whole_process": {
+            "samples": 87,
+            "SM_MHz": [
+              120.0,
+              2032.0
+            ],
+            "MEM_MHz": [
+              3996.0,
+              3996.0
+            ]
+          },
+          "util_ge50_samples": {
+            "samples": 71,
+            "SM_MHz": [
+              1440.0,
+              2032.0
+            ],
+            "MEM_MHz": [
+              3996.0,
+              3996.0
+            ]
+          },
+          "scope": "Whole process including preparation/warmups/replay and second unprofiled forward; not exact selected kernel"
+        },
+        "duration_unit_validation": {
+          "raw_unit": "ns",
+          "accepted_units": [
+            "ns",
+            "nsecond"
+          ],
+          "normalized_unit": "ns",
+          "scale_to_ns": 1
+        },
+        "average_SM_cycles_over_duration_MHz": 1527.719868033342,
+        "exact_loaded_function_verified": true,
+        "selected_source_matches_expected": true,
+        "report_sha256": "1b9150182ebdeddb3db72faf0123b61579aec130f84c9a715b978f0ae057571b",
+        "worker_sha256": "86e1e1ceeb2b050ca10f7bf64f6a1c2e9792d13f1a15a6be71827091a9b490eb",
+        "monitor_scope": "whole profiled process, not exact selected launch",
+        "timing": "NCU diagnostic only; compare matched policy NSYS for performance. Frequency differences must be reported; packzero changes operand switching/power and timing change is not solely conversion cost."
+      }
+    }
+  ]
+}

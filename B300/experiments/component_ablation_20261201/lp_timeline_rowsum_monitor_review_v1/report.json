@@ -1,0 +1,325 @@
+{
+  "status": "CPU_REASSESSMENT_COMPLETE",
+  "script_sha256": "edfcc081fe673a100c8fb28f6b0870040f8c9255747ca90b0a30546d2aad7ba2",
+  "GPU_launches": 0,
+  "reviews": [
+    {
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s170100_v1/0_off_keep",
+      "status": "REVIEWED_HEADERLESS_FINAL_IDLE_ROW",
+      "original_observation": {
+        "labels": [
+          "PROCESS_ACTIVITY_OBSERVATION_UNKNOWN"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 23,
+        "max_sample_gap_seconds": 0.709350736,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      },
+      "original_eligibility": false,
+      "original_assessment_reproduced": {
+        "labels": [
+          "PROCESS_ACTIVITY_OBSERVATION_UNKNOWN"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 23,
+        "max_sample_gap_seconds": 0.709350736,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      },
+      "individual_reviews": [
+        {
+          "index": 24,
+          "last_sample": true,
+          "qualifies": true,
+          "rejections": []
+        }
+      ],
+      "accepted_sample_indices": [
+        24
+      ],
+      "new_independent_assessment": {
+        "labels": [
+          "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 23,
+        "max_sample_gap_seconds": 0.709350736,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      },
+      "review_scope": "Same saved whole-profiled-process start/stop boundaries as original result",
+      "all_saved_samples_have_same_clock_config": true,
+      "new_reviewed_sampled_no_foreign_observation": true,
+      "nsys_order": {
+        "status": "NSYS_NORMALIZED_EXPORT_CROSSCHECKED",
+        "normalized_sqlite_sha256": "2412edf65661ee3c32d7421563eecd5e16d24ba616ccc46fe5735727a61ed653",
+        "raw_sqlite_sha256": "ac9927d6b1d92165d095161bcd45607fb72f559dc68ed43092dd76facddc6f82",
+        "report_sha256": "4b4c17ac43c1b92575f8c721b54a841acfba4cef7e28992f87a0707d8a948b33",
+        "kernel_count": 2,
+        "UTC_offset_ns": 1796144906405974611,
+        "normalized_offset_matches_capture_epoch": true,
+        "wall_to_monotonic_offset_interval_intersection_ns": [
+          1795389319303788572,
+          1795389319413704613
+        ],
+        "sampled_wall_monotonic_alignment_consistent": true,
+        "rows": [
+          {
+            "sample_index": 24,
+            "query_wall_start_lower_bound_ns": 1796144910557844722,
+            "last_measured_kernel_end_utc_ns": 1796144906939372330,
+            "minimum_query_after_kernel_seconds": 3.618472392,
+            "query_after_last_measured_kernel": true,
+            "minimum_margin_after_optional_one_second_pmon_lookback_seconds": 2.618472392,
+            "caveat": "The one-second pmon lookback is a conservative descriptive allowance, not a proven hardware sampling boundary."
+          }
+        ],
+        "measured_capture_order_proven": true,
+        "source": "https://docs.nvidia.com/nsight-systems/UserGuide/index.html#cli-export-command-switch-options",
+        "scope": "Timestamped query occurs after measured kernel interval; does not establish exclusivity during capture."
+      },
+      "input_sha256_before": {
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s170100_v1/0_off_keep/telemetry.jsonl": "6ba25c7e09b03bad12488297b6f41857b3b050eb8131339ccecb53331e5c2304",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s170100_v1/0_off_keep/result.json": "c857279539a2f9bc53f21e8ecec12db98f659afba91bee9569cbf5807ceb3c0f",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/idle_resident_monitor.py": "96309899f291793c0f44acfeb090fcfa2eff789e6ec86f0a0ab8eb1b699867be",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s170100_v1/0_off_keep/capture.sqlite": "ac9927d6b1d92165d095161bcd45607fb72f559dc68ed43092dd76facddc6f82",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s170100_v1/0_off_keep/capture.nsys-rep": "4b4c17ac43c1b92575f8c721b54a841acfba4cef7e28992f87a0707d8a948b33"
+      },
+      "input_sha256_after": {
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s170100_v1/0_off_keep/telemetry.jsonl": "6ba25c7e09b03bad12488297b6f41857b3b050eb8131339ccecb53331e5c2304",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s170100_v1/0_off_keep/result.json": "c857279539a2f9bc53f21e8ecec12db98f659afba91bee9569cbf5807ceb3c0f",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/idle_resident_monitor.py": "96309899f291793c0f44acfeb090fcfa2eff789e6ec86f0a0ab8eb1b699867be",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s170100_v1/0_off_keep/capture.sqlite": "ac9927d6b1d92165d095161bcd45607fb72f559dc68ed43092dd76facddc6f82",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s170100_v1/0_off_keep/capture.nsys-rep": "4b4c17ac43c1b92575f8c721b54a841acfba4cef7e28992f87a0707d8a948b33"
+      },
+      "raw_inputs_unchanged": true,
+      "policy": "Only one final rc0/stderr-empty GPU0+11dash pmon row, global-util0, no foreign lists, no pmon pids, and only owned No-data contexts or empty apps.",
+      "limitation": "This reclassifies a narrowly recognized empty observation, not GPU exclusivity or clean performance. It does not erase old UNKNOWN or change gates. Nonzero-util, unknown apps, malformed rows, other errors, insufficient coverage, and foreign activity remain excluded."
+    },
+    {
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/1_probe_keep",
+      "status": "REVIEWED_HEADERLESS_FINAL_IDLE_ROW",
+      "original_observation": {
+        "labels": [
+          "PROCESS_ACTIVITY_OBSERVATION_UNKNOWN"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 71,
+        "max_sample_gap_seconds": 0.637948658,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      },
+      "original_eligibility": false,
+      "original_assessment_reproduced": {
+        "labels": [
+          "PROCESS_ACTIVITY_OBSERVATION_UNKNOWN"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 71,
+        "max_sample_gap_seconds": 0.637948658,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      },
+      "individual_reviews": [
+        {
+          "index": 72,
+          "last_sample": true,
+          "qualifies": true,
+          "rejections": []
+        }
+      ],
+      "accepted_sample_indices": [
+        72
+      ],
+      "new_independent_assessment": {
+        "labels": [
+          "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 71,
+        "max_sample_gap_seconds": 0.637948658,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      },
+      "review_scope": "Same saved whole-profiled-process start/stop boundaries as original result",
+      "all_saved_samples_have_same_clock_config": true,
+      "new_reviewed_sampled_no_foreign_observation": true,
+      "nsys_order": {
+        "status": "NSYS_NORMALIZED_EXPORT_CROSSCHECKED",
+        "normalized_sqlite_sha256": "9a6bc1000bc1c68a3854eb2711989602301de317482eab37455a91f2e5283546",
+        "raw_sqlite_sha256": "4dc4886486b5c0a17ac9e9cc51c5fa5e5c8db45c34f51dc4d5914350d79dca1b",
+        "report_sha256": "73b5e80c12636597606957e1d9d55523a5d18460e1194ee670690a88981b70d9",
+        "kernel_count": 2,
+        "UTC_offset_ns": 1796145039268336853,
+        "normalized_offset_matches_capture_epoch": true,
+        "wall_to_monotonic_offset_interval_intersection_ns": [
+          1795389319304255933,
+          1795389319406067616
+        ],
+        "sampled_wall_monotonic_alignment_consistent": true,
+        "rows": [
+          {
+            "sample_index": 72,
+            "query_wall_start_lower_bound_ns": 1796145047944837802,
+            "last_measured_kernel_end_utc_ns": 1796145044331551279,
+            "minimum_query_after_kernel_seconds": 3.613286523,
+            "query_after_last_measured_kernel": true,
+            "minimum_margin_after_optional_one_second_pmon_lookback_seconds": 2.613286523,
+            "caveat": "The one-second pmon lookback is a conservative descriptive allowance, not a proven hardware sampling boundary."
+          }
+        ],
+        "measured_capture_order_proven": true,
+        "source": "https://docs.nvidia.com/nsight-systems/UserGuide/index.html#cli-export-command-switch-options",
+        "scope": "Timestamped query occurs after measured kernel interval; does not establish exclusivity during capture."
+      },
+      "input_sha256_before": {
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/1_probe_keep/telemetry.jsonl": "886d6ecb5d75462089c04905a8287049ee527195c19fb7ac13badeecbbf05e9a",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/1_probe_keep/result.json": "3d516727c7b02c2aadfb27ba3fe675b9a678d10985eb974977878a8cfbeeb27c",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/idle_resident_monitor.py": "96309899f291793c0f44acfeb090fcfa2eff789e6ec86f0a0ab8eb1b699867be",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/1_probe_keep/capture.sqlite": "4dc4886486b5c0a17ac9e9cc51c5fa5e5c8db45c34f51dc4d5914350d79dca1b",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/1_probe_keep/capture.nsys-rep": "73b5e80c12636597606957e1d9d55523a5d18460e1194ee670690a88981b70d9"
+      },
+      "input_sha256_after": {
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/1_probe_keep/telemetry.jsonl": "886d6ecb5d75462089c04905a8287049ee527195c19fb7ac13badeecbbf05e9a",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/1_probe_keep/result.json": "3d516727c7b02c2aadfb27ba3fe675b9a678d10985eb974977878a8cfbeeb27c",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/idle_resident_monitor.py": "96309899f291793c0f44acfeb090fcfa2eff789e6ec86f0a0ab8eb1b699867be",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/1_probe_keep/capture.sqlite": "4dc4886486b5c0a17ac9e9cc51c5fa5e5c8db45c34f51dc4d5914350d79dca1b",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/1_probe_keep/capture.nsys-rep": "73b5e80c12636597606957e1d9d55523a5d18460e1194ee670690a88981b70d9"
+      },
+      "raw_inputs_unchanged": true,
+      "policy": "Only one final rc0/stderr-empty GPU0+11dash pmon row, global-util0, no foreign lists, no pmon pids, and only owned No-data contexts or empty apps.",
+      "limitation": "This reclassifies a narrowly recognized empty observation, not GPU exclusivity or clean performance. It does not erase old UNKNOWN or change gates. Nonzero-util, unknown apps, malformed rows, other errors, insufficient coverage, and foreign activity remain excluded."
+    },
+    {
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/3_off_freeze",
+      "status": "REVIEWED_HEADERLESS_FINAL_IDLE_ROW",
+      "original_observation": {
+        "labels": [
+          "PROCESS_ACTIVITY_OBSERVATION_UNKNOWN"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 69,
+        "max_sample_gap_seconds": 0.646244062,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      },
+      "original_eligibility": false,
+      "original_assessment_reproduced": {
+        "labels": [
+          "PROCESS_ACTIVITY_OBSERVATION_UNKNOWN"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 69,
+        "max_sample_gap_seconds": 0.646244062,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      },
+      "individual_reviews": [
+        {
+          "index": 70,
+          "last_sample": true,
+          "qualifies": true,
+          "rejections": []
+        }
+      ],
+      "accepted_sample_indices": [
+        70
+      ],
+      "new_independent_assessment": {
+        "labels": [
+          "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 69,
+        "max_sample_gap_seconds": 0.646244062,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      },
+      "review_scope": "Same saved whole-profiled-process start/stop boundaries as original result",
+      "all_saved_samples_have_same_clock_config": true,
+      "new_reviewed_sampled_no_foreign_observation": true,
+      "nsys_order": {
+        "status": "NSYS_NORMALIZED_EXPORT_CROSSCHECKED",
+        "normalized_sqlite_sha256": "8c90464c840c323b0ca24f97c5e93eb289871a005569b54df426598c72c819d8",
+        "raw_sqlite_sha256": "60b006f7a26b8c1c9866b3d70253560ebd9383f66c468ec76862f1aa3ee94000",
+        "report_sha256": "1b3f36600553068e71fde98db00f908c5d1b42199a0cc846b8a9f1dbae4bb9dd",
+        "kernel_count": 2,
+        "UTC_offset_ns": 1796145127374439743,
+        "normalized_offset_matches_capture_epoch": true,
+        "wall_to_monotonic_offset_interval_intersection_ns": [
+          1795389319303684432,
+          1795389319409064249
+        ],
+        "sampled_wall_monotonic_alignment_consistent": true,
+        "rows": [
+          {
+            "sample_index": 70,
+            "query_wall_start_lower_bound_ns": 1796145135847981958,
+            "last_measured_kernel_end_utc_ns": 1796145132208311546,
+            "minimum_query_after_kernel_seconds": 3.639670412,
+            "query_after_last_measured_kernel": true,
+            "minimum_margin_after_optional_one_second_pmon_lookback_seconds": 2.639670412,
+            "caveat": "The one-second pmon lookback is a conservative descriptive allowance, not a proven hardware sampling boundary."
+          }
+        ],
+        "measured_capture_order_proven": true,
+        "source": "https://docs.nvidia.com/nsight-systems/UserGuide/index.html#cli-export-command-switch-options",
+        "scope": "Timestamped query occurs after measured kernel interval; does not establish exclusivity during capture."
+      },
+      "input_sha256_before": {
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/3_off_freeze/telemetry.jsonl": "0ee98c5137c4f3f4cac71845181e372bfb33054d2bc09dd7bc7e4f46b2a88205",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/3_off_freeze/result.json": "6bc90ae98d2bcddf3eab93e6e09fb02d1e0f775ab13dd7b34281d4f284b1cce9",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/idle_resident_monitor.py": "96309899f291793c0f44acfeb090fcfa2eff789e6ec86f0a0ab8eb1b699867be",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/3_off_freeze/capture.sqlite": "60b006f7a26b8c1c9866b3d70253560ebd9383f66c468ec76862f1aa3ee94000",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/3_off_freeze/capture.nsys-rep": "1b3f36600553068e71fde98db00f908c5d1b42199a0cc846b8a9f1dbae4bb9dd"
+      },
+      "input_sha256_after": {
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/3_off_freeze/telemetry.jsonl": "0ee98c5137c4f3f4cac71845181e372bfb33054d2bc09dd7bc7e4f46b2a88205",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/3_off_freeze/result.json": "6bc90ae98d2bcddf3eab93e6e09fb02d1e0f775ab13dd7b34281d4f284b1cce9",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/idle_resident_monitor.py": "96309899f291793c0f44acfeb090fcfa2eff789e6ec86f0a0ab8eb1b699867be",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/3_off_freeze/capture.sqlite": "60b006f7a26b8c1c9866b3d70253560ebd9383f66c468ec76862f1aa3ee94000",
+        "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/3_off_freeze/capture.nsys-rep": "1b3f36600553068e71fde98db00f908c5d1b42199a0cc846b8a9f1dbae4bb9dd"
+      },
+      "raw_inputs_unchanged": true,
+      "policy": "Only one final rc0/stderr-empty GPU0+11dash pmon row, global-util0, no foreign lists, no pmon pids, and only owned No-data contexts or empty apps.",
+      "limitation": "This reclassifies a narrowly recognized empty observation, not GPU exclusivity or clean performance. It does not erase old UNKNOWN or change gates. Nonzero-util, unknown apps, malformed rows, other errors, insufficient coverage, and foreign activity remain excluded."
+    }
+  ]
+}

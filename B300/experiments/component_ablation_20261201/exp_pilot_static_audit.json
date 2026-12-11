@@ -1,0 +1,2203 @@
+{
+  "status": "STATIC_PASS_RUNTIME_PENDING",
+  "baseline_sha256": "c7d7ece104b2cb8d755bcaa6c5c3e6472d2447df6fb816374c9b705b9facddb7",
+  "function": "_ZN7cutlass13device_kernelINS_4fmha6kernel36Sm100FmhaFwdKernelTmaWarpspecializedIN4cute5tupleIJiiiNS5_IJNS5_IJiiEEEiEEEEEENS1_10collective43Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8INS_12float_e4m3_tEffNS5_IJNS4_1CILi128EEESD_SD_EEENS5_IJlNSC_ILi1EEENS5_IJNS5_IJllEEElEEEEEENS5_IJlSF_NS5_IJNS5_IJNSC_ILi0EEElEEElEEEEEESM_NS9_12ResidualMaskENS5_IJSF_SF_SF_EEENSC_ILb0EEEEENS9_38Sm100FmhaFwdEpilogueTmaWarpspecializedINS_6half_tEfSE_SI_NS5_IJSF_SH_EEESP_EENS2_23IndividualTileSchedulerENS2_52Sm100FmhaCtxKernelWarpspecializedScheduleSingleStageEEEEEvNT_6ParamsE",
+  "function_file_offset": 6161432,
+  "full_function_bytes": 78976,
+  "plan": {
+    "polynomial_internal_counts": {
+      "FMNMX.FTZ": 12,
+      "FADD2.FTZ.RM": 6,
+      "FADD2.FTZ": 12,
+      "FFMA2.FTZ": 18
+    },
+    "common_reconstruction_pcs": [
+      "0xa540",
+      "0xa640",
+      "0xa670",
+      "0xa680",
+      "0xa830",
+      "0xa8b0",
+      "0xa980",
+      "0xa9a0",
+      "0xa9c0",
+      "0xa9e0",
+      "0xaa00",
+      "0xaa20"
+    ],
+    "hw_inplace_predoff_count": 48,
+    "hw_preserved_out_of_place": [
+      {
+        "pc": "0xa390",
+        "asm": "MUFU.EX2 R94, R66"
+      },
+      {
+        "pc": "0xa3a0",
+        "asm": "MUFU.EX2 R95, R67"
+      },
+      {
+        "pc": "0xa560",
+        "asm": "MUFU.EX2 R76, R8"
+      },
+      {
+        "pc": "0xa5e0",
+        "asm": "MUFU.EX2 R77, R9"
+      }
+    ],
+    "defuse": {
+      "scope": "straight-line dataflow 0x9dc0..0xae20, F32x2 expanded",
+      "external_divergence_sinks": [],
+      "persistent_sum_and_max_registers_not_tainted": true,
+      "scratch_at_exit": [
+        21,
+        44,
+        45,
+        52,
+        53,
+        60,
+        61,
+        66,
+        67,
+        86,
+        87,
+        88,
+        89,
+        92,
+        93
+      ],
+      "limitation": "Auxiliary local def-use check, not a complete instruction interpreter; runtime pair digests remain mandatory"
+    }
+  },
+  "variants": [
+    {
+      "arm": "original",
+      "filename": "exp_pilot_original",
+      "sha256": "c7d7ece104b2cb8d755bcaa6c5c3e6472d2447df6fb816374c9b705b9facddb7",
+      "text_filename": "exp_pilot_original.function_text.bin",
+      "function_text_sha256": "e07dcf79c46b89bcf39c834c0462cf935e1b9f49e7d595dc71493f5a3ea3c9ee",
+      "function_text_bytes": 78976,
+      "changes": [],
+      "changed_instructions": 0,
+      "changed_bytes": 0,
+      "all_non_target_bytes_identical": true,
+      "all_other_functions_identical": true,
+      "resources_and_ptx_identical": true,
+      "all_scheduling_fields_preserved": true
+    },
+    {
+      "arm": "poly_const_output_compute_kept",
+      "filename": "exp_pilot_poly_const_output_compute_kept",
+      "sha256": "f0f6e2427600597479bd3fa2598ba7b473ed26b58499db02f032df7be635df22",
+      "text_filename": "exp_pilot_poly_const_output_compute_kept.function_text.bin",
+      "function_text_sha256": "7b767373148eab01d0339b803310f0fc53d162720726ae295c547717fec0a2cb",
+      "function_text_bytes": 78976,
+      "changes": [
+        {
+          "pc": "0xa540",
+          "before": "LEA R90, R44, R90, 0x17",
+          "after": "MOV R90, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x5a2c5a7211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f800000005a7802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa640",
+          "before": "LEA R91, R45, R91, 0x17",
+          "after": "MOV R91, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x5b2d5b7211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f800000005b7802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa670",
+          "before": "LEA R38, R52, R38, 0x17",
+          "after": "MOV R38, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2634267211",
+          "before_hi": "0xfc400078eb8ff",
+          "after_lo": "0x3f80000000267802",
+          "after_hi": "0xfc40000000f00"
+        },
+        {
+          "pc": "0xa680",
+          "before": "LEA R39, R53, R39, 0x17",
+          "after": "MOV R39, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2735277211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f80000000277802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa830",
+          "before": "LEA R42, R60, R42, 0x17",
+          "after": "MOV R42, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2a3c2a7211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f800000002a7802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa8b0",
+          "before": "LEA R43, R61, R43, 0x17",
+          "after": "MOV R43, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2b3d2b7211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f800000002b7802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa980",
+          "before": "LEA R96, R86, R96, 0x17",
+          "after": "MOV R96, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x6056607211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f80000000607802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa9a0",
+          "before": "LEA R97, R87, R97, 0x17",
+          "after": "MOV R97, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x6157617211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f80000000617802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa9c0",
+          "before": "LEA R40, R88, R40, 0x17",
+          "after": "MOV R40, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2858287211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f80000000287802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa9e0",
+          "before": "LEA R41, R89, R41, 0x17",
+          "after": "MOV R41, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2959297211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f80000000297802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xaa00",
+          "before": "LEA R36, R20, R36, 0x17",
+          "after": "MOV R36, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2414247211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f80000000247802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xaa20",
+          "before": "LEA R37, R21, R37, 0x17",
+          "after": "MOV R37, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2515257211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f80000000257802",
+          "after_hi": "0xfe20000000f00"
+        }
+      ],
+      "changed_instructions": 12,
+      "changed_bytes": 120,
+      "all_non_target_bytes_identical": true,
+      "all_other_functions_identical": true,
+      "resources_and_ptx_identical": true,
+      "all_scheduling_fields_preserved": true
+    },
+    {
+      "arm": "poly_const_output_arithmetic_nop",
+      "filename": "exp_pilot_poly_const_output_arithmetic_nop",
+      "sha256": "4b612315c248f5ec521ae318e55035d068fa6c71cca031c43f6ae2a72dbe8e47",
+      "text_filename": "exp_pilot_poly_const_output_arithmetic_nop.function_text.bin",
+      "function_text_sha256": "b9ee429ea977d3cd858b10b9d501a6ea3b99650cbb9e9770c404bf520412ca5e",
+      "function_text_bytes": 78976,
+      "changes": [
+        {
+          "pc": "0x9df0",
+          "before": "FMNMX.FTZ R90, R44, -127, !PT",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xc2fe00002c5a7809",
+          "before_hi": "0xfe20007810000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0x9e10",
+          "before": "FMNMX.FTZ R91, R45, -127, !PT",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xc2fe00002d5b7809",
+          "before_hi": "0xfe20007810000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0x9e30",
+          "before": "FMNMX.FTZ R87, R53, -127, !PT",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xc2fe000035577809",
+          "before_hi": "0xfe20007810000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0x9e50",
+          "before": "FMNMX.FTZ R89, R61, -127, !PT",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xc2fe00003d597809",
+          "before_hi": "0xfe20007810000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0x9e70",
+          "before": "FADD2.FTZ.RM R44, R90.F32x2.HI_LO, 12582912",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x4b4000005a2c744b",
+          "before_hi": "0xfe20000214000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0x9e80",
+          "before": "FMNMX.FTZ R96, R4, -127, !PT",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xc2fe000004607809",
+          "before_hi": "0xfe20007810000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0x9eb0",
+          "before": "FADD2.FTZ R92, R44.F32x2.HI_LO, -12582912",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xcb4000002c5c744b",
+          "before_hi": "0xfe20000210000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0x9ec0",
+          "before": "FMNMX.FTZ R97, R5, -127, !PT",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xc2fe000005617809",
+          "before_hi": "0xfe20007810000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0x9ee0",
+          "before": "FADD2.FTZ R90, R90.F32x2.HI_LO, -R92.F32x2.HI_LO",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x8000005c5a5a724b",
+          "before_hi": "0xfe40000010000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000"
+        },
+        {
+          "pc": "0x9f40",
+          "before": "FMNMX.FTZ R86, R52, -127, !PT",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 2
+          },
+          "before_lo": "0xc2fe000034567809",
+          "before_hi": "0x2fe20007810000",
+          "after_lo": "0x7918",
+          "after_hi": "0x2fe20000000000"
+        },
+        {
+          "pc": "0x9f60",
+          "before": "FMNMX.FTZ R88, R60, -127, !PT",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xc2fe00003c587809",
+          "before_hi": "0xfe20007810000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0x9f90",
+          "before": "FADD2.FTZ.RM R52, R86.F32x2.HI_LO, 12582912",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x4b4000005634744b",
+          "before_hi": "0xfc40000214000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000"
+        },
+        {
+          "pc": "0x9fa0",
+          "before": "FADD2.FTZ.RM R60, R88.F32x2.HI_LO, 12582912",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x4b400000583c744b",
+          "before_hi": "0xfe20000214000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0x9fc0",
+          "before": "FADD2.FTZ R92, R52.F32x2.HI_LO, -12582912",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xcb400000345c744b",
+          "before_hi": "0xfe40000210000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000"
+        },
+        {
+          "pc": "0x9fd0",
+          "before": "FADD2.FTZ R98, R60.F32x2.HI_LO, -12582912",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xcb4000003c62744b",
+          "before_hi": "0xfe20000210000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0x9ff0",
+          "before": "FADD2.FTZ R4, R86.F32x2.HI_LO, -R92.F32x2.HI_LO",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x8000005c5604724b",
+          "before_hi": "0xfe20000010000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa000",
+          "before": "FMNMX.FTZ R92, R12, -127, !PT",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xc2fe00000c5c7809",
+          "before_hi": "0xfe20007810000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa020",
+          "before": "FMNMX.FTZ R93, R13, -127, !PT",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xc2fe00000d5d7809",
+          "before_hi": "0xfe20007810000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa0c0",
+          "before": "FADD2.FTZ.RM R86, R96.F32x2.HI_LO, 12582912",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x4b4000006056744b",
+          "before_hi": "0xfe20000214000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa0e0",
+          "before": "FADD2.FTZ R12, R88.F32x2.HI_LO, -R98.F32x2.HI_LO",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x80000062580c724b",
+          "before_hi": "0xfe20000010000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa0f0",
+          "before": "FMNMX.FTZ R98, R20, -127, !PT",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xc2fe000014627809",
+          "before_hi": "0xfe20007810000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa100",
+          "before": "FADD2.FTZ R100, R86.F32x2.HI_LO, -12582912",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xcb4000005664744b",
+          "before_hi": "0xfe20000210000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa110",
+          "before": "FMNMX.FTZ R99, R21, -127, !PT",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xc2fe000015637809",
+          "before_hi": "0xfe20007810000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa120",
+          "before": "FADD2.FTZ.RM R88, R92.F32x2.HI_LO, 12582912",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x4b4000005c58744b",
+          "before_hi": "0xfe20000214000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa280",
+          "before": "FADD2.FTZ R96, R96.F32x2.HI_LO, -R100.F32x2.HI_LO",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x800000646060724b",
+          "before_hi": "0xfe20000010000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa2a0",
+          "before": "FADD2.FTZ R100, R88.F32x2.HI_LO, -12582912",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xcb4000005864744b",
+          "before_hi": "0xfc40000210000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000"
+        },
+        {
+          "pc": "0xa2b0",
+          "before": "FADD2.FTZ.RM R20, R98.F32x2.HI_LO, 12582912",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x4b4000006214744b",
+          "before_hi": "0xfe20000214000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa2d0",
+          "before": "FADD2.FTZ R92, R92.F32x2.HI_LO, -R100.F32x2.HI_LO",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x800000645c5c724b",
+          "before_hi": "0xfe40000010000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000"
+        },
+        {
+          "pc": "0xa2e0",
+          "before": "FFMA2.FTZ R100, R90.F32x2.HI_LO, R85.F32, 0.22756439447402954102",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3e6906a45a647449",
+          "before_hi": "0xfe20001210055",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa300",
+          "before": "FFMA2.FTZ R100, R100.F32x2.HI_LO, R90.F32x2.HI_LO, 0.69514614343643188477",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3f31f51964647449",
+          "before_hi": "0xfe2000021005a",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa3b0",
+          "before": "FADD2.FTZ R66, R20.F32x2.HI_LO, -12582912",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 32
+          },
+          "before_lo": "0xcb4000001442744b",
+          "before_hi": "0x20fc80000210000",
+          "after_lo": "0x7918",
+          "after_hi": "0x20fc80000000000"
+        },
+        {
+          "pc": "0xa3c0",
+          "before": "FADD2.FTZ R66, R98.F32x2.HI_LO, -R66.F32x2.HI_LO",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x800000426242724b",
+          "before_hi": "0xfe40000010000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000"
+        },
+        {
+          "pc": "0xa450",
+          "before": "FFMA2.FTZ R90, R100.F32x2.HI_LO, R90.F32x2.HI_LO, 1",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3f800000645a7449",
+          "before_hi": "0xfe2000021005a",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa4d0",
+          "before": "FFMA2.FTZ R46, R4.F32x2.HI_LO, R85.F32, 0.22756439447402954102",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3e6906a4042e7449",
+          "before_hi": "0xfe20001210055",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa530",
+          "before": "FFMA2.FTZ R46, R46.F32x2.HI_LO, R4.F32x2.HI_LO, 0.69514614343643188477",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3f31f5192e2e7449",
+          "before_hi": "0xfe20000210004",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa540",
+          "before": "LEA R90, R44, R90, 0x17",
+          "after": "MOV R90, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x5a2c5a7211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f800000005a7802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa570",
+          "before": "FFMA2.FTZ R38, R46.F32x2.HI_LO, R4.F32x2.HI_LO, 1",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3f8000002e267449",
+          "before_hi": "0xfe20000210004",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa5b0",
+          "before": "FFMA2.FTZ R4, R12.F32x2.HI_LO, R85.F32, 0.22756439447402954102",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3e6906a40c047449",
+          "before_hi": "0xfe20001210055",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa640",
+          "before": "LEA R91, R45, R91, 0x17",
+          "after": "MOV R91, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x5b2d5b7211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f800000005b7802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa670",
+          "before": "LEA R38, R52, R38, 0x17",
+          "after": "MOV R38, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2634267211",
+          "before_hi": "0xfc400078eb8ff",
+          "after_lo": "0x3f80000000267802",
+          "after_hi": "0xfc40000000f00"
+        },
+        {
+          "pc": "0xa680",
+          "before": "LEA R39, R53, R39, 0x17",
+          "after": "MOV R39, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2735277211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f80000000277802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa6c0",
+          "before": "FFMA2.FTZ R8, R4.F32x2.HI_LO, R12.F32x2.HI_LO, 0.69514614343643188477",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 2
+          },
+          "before_lo": "0x3f31f51904087449",
+          "before_hi": "0x2fe2000021000c",
+          "after_lo": "0x7918",
+          "after_hi": "0x2fe20000000000"
+        },
+        {
+          "pc": "0xa700",
+          "before": "FFMA2.FTZ R42, R8.F32x2.HI_LO, R12.F32x2.HI_LO, 1",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3f800000082a7449",
+          "before_hi": "0xfe2000021000c",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa760",
+          "before": "FFMA2.FTZ R8, R96.F32x2.HI_LO, R85.reuse.F32, 0.22756439447402954102",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3e6906a460087449",
+          "before_hi": "0x80fe20001210055",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa7a0",
+          "before": "FFMA2.FTZ R10, R92.F32x2.HI_LO, R85.reuse.F32, 0.22756439447402954102",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3e6906a45c0a7449",
+          "before_hi": "0x80fe20001210055",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa7c0",
+          "before": "FFMA2.FTZ R36, R66.F32x2.HI_LO, R85.F32, 0.22756439447402954102",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3e6906a442247449",
+          "before_hi": "0xfe20001210055",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa7e0",
+          "before": "FFMA2.FTZ R8, R8.F32x2.HI_LO, R96.F32x2.HI_LO, 0.69514614343643188477",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3f31f51908087449",
+          "before_hi": "0xfe20000210060",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa800",
+          "before": "FFMA2.FTZ R40, R10.F32x2.HI_LO, R92.F32x2.HI_LO, 0.69514614343643188477",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3f31f5190a287449",
+          "before_hi": "0xfe2000021005c",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa820",
+          "before": "FFMA2.FTZ R36, R36.F32x2.HI_LO, R66.F32x2.HI_LO, 0.69514614343643188477",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3f31f51924247449",
+          "before_hi": "0xfe20000210042",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa830",
+          "before": "LEA R42, R60, R42, 0x17",
+          "after": "MOV R42, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2a3c2a7211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f800000002a7802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa840",
+          "before": "FFMA2.FTZ R96, R8.F32x2.HI_LO, R96.F32x2.HI_LO, 1",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3f80000008607449",
+          "before_hi": "0xfe20000210060",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa880",
+          "before": "FFMA2.FTZ R40, R40.F32x2.HI_LO, R92.F32x2.HI_LO, 1",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3f80000028287449",
+          "before_hi": "0xfe2000021005c",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa8a0",
+          "before": "FFMA2.FTZ R36, R36.F32x2.HI_LO, R66.F32x2.HI_LO, 1",
+          "after": "NOP",
+          "reason": "suppress software-exp internal arithmetic only",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3f80000024247449",
+          "before_hi": "0xfe20000210042",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000"
+        },
+        {
+          "pc": "0xa8b0",
+          "before": "LEA R43, R61, R43, 0x17",
+          "after": "MOV R43, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2b3d2b7211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f800000002b7802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa980",
+          "before": "LEA R96, R86, R96, 0x17",
+          "after": "MOV R96, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x6056607211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f80000000607802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa9a0",
+          "before": "LEA R97, R87, R97, 0x17",
+          "after": "MOV R97, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x6157617211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f80000000617802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa9c0",
+          "before": "LEA R40, R88, R40, 0x17",
+          "after": "MOV R40, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2858287211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f80000000287802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xa9e0",
+          "before": "LEA R41, R89, R41, 0x17",
+          "after": "MOV R41, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2959297211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f80000000297802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xaa00",
+          "before": "LEA R36, R20, R36, 0x17",
+          "after": "MOV R36, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2414247211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f80000000247802",
+          "after_hi": "0xfe20000000f00"
+        },
+        {
+          "pc": "0xaa20",
+          "before": "LEA R37, R21, R37, 0x17",
+          "after": "MOV R37, 0x3f800000",
+          "reason": "common final software-exp output forced to finite FP32 1.0",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2515257211",
+          "before_hi": "0xfe200078eb8ff",
+          "after_lo": "0x3f80000000257802",
+          "after_hi": "0xfe20000000f00"
+        }
+      ],
+      "changed_instructions": 60,
+      "changed_bytes": 524,
+      "all_non_target_bytes_identical": true,
+      "all_other_functions_identical": true,
+      "resources_and_ptx_identical": true,
+      "all_scheduling_fields_preserved": true
+    },
+    {
+      "arm": "hw_exp48_predoff",
+      "filename": "exp_pilot_hw_exp48_predoff",
+      "sha256": "98c6e176a53c1c1f047055762acdc42700b5caecb52aad3f1a6287b3fb37608f",
+      "text_filename": "exp_pilot_hw_exp48_predoff.function_text.bin",
+      "function_text_sha256": "b43d3dae1a1f07ae6022708d4de7b057fc9f3605b751be38a40980b98419a153",
+      "function_text_bytes": 78976,
+      "changes": [
+        {
+          "pc": "0x9f10",
+          "before": "MUFU.EX2 R36, R36",
+          "after": "@!PT MUFU.EX2 R36, R36",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 3,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2400247308",
+          "before_hi": "0xee20000000800",
+          "after_lo": "0x240024f308",
+          "after_hi": "0xee20000000800"
+        },
+        {
+          "pc": "0x9f80",
+          "before": "MUFU.EX2 R37, R37",
+          "after": "@!PT MUFU.EX2 R37, R37",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2500257308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x250025f308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0x9fb0",
+          "before": "MUFU.EX2 R38, R38",
+          "after": "@!PT MUFU.EX2 R38, R38",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 2,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2600267308",
+          "before_hi": "0xea20000000800",
+          "after_lo": "0x260026f308",
+          "after_hi": "0xea20000000800"
+        },
+        {
+          "pc": "0x9fe0",
+          "before": "MUFU.EX2 R39, R39",
+          "after": "@!PT MUFU.EX2 R39, R39",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 4,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2700277308",
+          "before_hi": "0xf220000000800",
+          "after_lo": "0x270027f308",
+          "after_hi": "0xf220000000800"
+        },
+        {
+          "pc": "0xa040",
+          "before": "MUFU.EX2 R40, R40",
+          "after": "@!PT MUFU.EX2 R40, R40",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2800287308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x280028f308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa070",
+          "before": "MUFU.EX2 R41, R41",
+          "after": "@!PT MUFU.EX2 R41, R41",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2900297308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x290029f308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa0a0",
+          "before": "MUFU.EX2 R42, R42",
+          "after": "@!PT MUFU.EX2 R42, R42",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2a002a7308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x2a002af308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa0d0",
+          "before": "MUFU.EX2 R43, R43",
+          "after": "@!PT MUFU.EX2 R43, R43",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2b002b7308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x2b002bf308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa130",
+          "before": "MUFU.EX2 R46, R46",
+          "after": "@!PT MUFU.EX2 R46, R46",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2e002e7308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x2e002ef308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa160",
+          "before": "MUFU.EX2 R47, R47",
+          "after": "@!PT MUFU.EX2 R47, R47",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2f002f7308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x2f002ff308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa190",
+          "before": "MUFU.EX2 R48, R48",
+          "after": "@!PT MUFU.EX2 R48, R48",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3000307308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x300030f308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa1c0",
+          "before": "MUFU.EX2 R49, R49",
+          "after": "@!PT MUFU.EX2 R49, R49",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3100317308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x310031f308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa1f0",
+          "before": "MUFU.EX2 R50, R50",
+          "after": "@!PT MUFU.EX2 R50, R50",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3200327308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x320032f308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa220",
+          "before": "MUFU.EX2 R51, R51",
+          "after": "@!PT MUFU.EX2 R51, R51",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3300337308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x330033f308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa250",
+          "before": "MUFU.EX2 R54, R54",
+          "after": "@!PT MUFU.EX2 R54, R54",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3600367308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x360036f308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa290",
+          "before": "MUFU.EX2 R55, R55",
+          "after": "@!PT MUFU.EX2 R55, R55",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3700377308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x370037f308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa2c0",
+          "before": "MUFU.EX2 R56, R56",
+          "after": "@!PT MUFU.EX2 R56, R56",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3800387308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x380038f308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa2f0",
+          "before": "MUFU.EX2 R57, R57",
+          "after": "@!PT MUFU.EX2 R57, R57",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 3,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3900397308",
+          "before_hi": "0xe660000000800",
+          "after_lo": "0x390039f308",
+          "after_hi": "0xe660000000800"
+        },
+        {
+          "pc": "0xa310",
+          "before": "MUFU.EX2 R58, R58",
+          "after": "@!PT MUFU.EX2 R58, R58",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3a003a7308",
+          "before_hi": "0xe680000000800",
+          "after_lo": "0x3a003af308",
+          "after_hi": "0xe680000000800"
+        },
+        {
+          "pc": "0xa320",
+          "before": "MUFU.EX2 R59, R59",
+          "after": "@!PT MUFU.EX2 R59, R59",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3b003b7308",
+          "before_hi": "0xe680000000800",
+          "after_lo": "0x3b003bf308",
+          "after_hi": "0xe680000000800"
+        },
+        {
+          "pc": "0xa330",
+          "before": "MUFU.EX2 R62, R62",
+          "after": "@!PT MUFU.EX2 R62, R62",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3e003e7308",
+          "before_hi": "0xe680000000800",
+          "after_lo": "0x3e003ef308",
+          "after_hi": "0xe680000000800"
+        },
+        {
+          "pc": "0xa340",
+          "before": "MUFU.EX2 R63, R63",
+          "after": "@!PT MUFU.EX2 R63, R63",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x3f003f7308",
+          "before_hi": "0xe680000000800",
+          "after_lo": "0x3f003ff308",
+          "after_hi": "0xe680000000800"
+        },
+        {
+          "pc": "0xa350",
+          "before": "MUFU.EX2 R64, R64",
+          "after": "@!PT MUFU.EX2 R64, R64",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x4000407308",
+          "before_hi": "0xe680000000800",
+          "after_lo": "0x400040f308",
+          "after_hi": "0xe680000000800"
+        },
+        {
+          "pc": "0xa360",
+          "before": "MUFU.EX2 R65, R65",
+          "after": "@!PT MUFU.EX2 R65, R65",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x4100417308",
+          "before_hi": "0xe680000000800",
+          "after_lo": "0x410041f308",
+          "after_hi": "0xe680000000800"
+        },
+        {
+          "pc": "0xa370",
+          "before": "MUFU.EX2 R6, R6",
+          "after": "@!PT MUFU.EX2 R6, R6",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x600067308",
+          "before_hi": "0xe680000000800",
+          "after_lo": "0x60006f308",
+          "after_hi": "0xe680000000800"
+        },
+        {
+          "pc": "0xa380",
+          "before": "MUFU.EX2 R7, R7",
+          "after": "@!PT MUFU.EX2 R7, R7",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x700077308",
+          "before_hi": "0xe680000000800",
+          "after_lo": "0x70007f308",
+          "after_hi": "0xe680000000800"
+        },
+        {
+          "pc": "0xa4e0",
+          "before": "MUFU.EX2 R10, R10",
+          "after": "@!PT MUFU.EX2 R10, R10",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xa000a7308",
+          "before_hi": "0xfe20000000800",
+          "after_lo": "0xa000af308",
+          "after_hi": "0xfe20000000800"
+        },
+        {
+          "pc": "0xa520",
+          "before": "MUFU.EX2 R11, R11",
+          "after": "@!PT MUFU.EX2 R11, R11",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 2,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xb000b7308",
+          "before_hi": "0xea20000000800",
+          "after_lo": "0xb000bf308",
+          "after_hi": "0xea20000000800"
+        },
+        {
+          "pc": "0xa620",
+          "before": "MUFU.EX2 R18, R18",
+          "after": "@!PT MUFU.EX2 R18, R18",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x1200127308",
+          "before_hi": "0xfe20000000800",
+          "after_lo": "0x120012f308",
+          "after_hi": "0xfe20000000800"
+        },
+        {
+          "pc": "0xa660",
+          "before": "MUFU.EX2 R19, R19",
+          "after": "@!PT MUFU.EX2 R19, R19",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 2,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x1300137308",
+          "before_hi": "0xea20000000800",
+          "after_lo": "0x130013f308",
+          "after_hi": "0xea20000000800"
+        },
+        {
+          "pc": "0xa690",
+          "before": "MUFU.EX2 R14, R14",
+          "after": "@!PT MUFU.EX2 R14, R14",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xe000e7308",
+          "before_hi": "0xfe20000000800",
+          "after_lo": "0xe000ef308",
+          "after_hi": "0xfe20000000800"
+        },
+        {
+          "pc": "0xa6d0",
+          "before": "MUFU.EX2 R15, R15",
+          "after": "@!PT MUFU.EX2 R15, R15",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0xf000f7308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0xf000ff308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa710",
+          "before": "MUFU.EX2 R16, R16",
+          "after": "@!PT MUFU.EX2 R16, R16",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x1000107308",
+          "before_hi": "0xfe20000000800",
+          "after_lo": "0x100010f308",
+          "after_hi": "0xfe20000000800"
+        },
+        {
+          "pc": "0xa750",
+          "before": "MUFU.EX2 R17, R17",
+          "after": "@!PT MUFU.EX2 R17, R17",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 3,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x1100117308",
+          "before_hi": "0xee20000000800",
+          "after_lo": "0x110011f308",
+          "after_hi": "0xee20000000800"
+        },
+        {
+          "pc": "0xa790",
+          "before": "MUFU.EX2 R22, R22",
+          "after": "@!PT MUFU.EX2 R22, R22",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x1600167308",
+          "before_hi": "0xfe20000000800",
+          "after_lo": "0x160016f308",
+          "after_hi": "0xfe20000000800"
+        },
+        {
+          "pc": "0xa7d0",
+          "before": "MUFU.EX2 R23, R23",
+          "after": "@!PT MUFU.EX2 R23, R23",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x1700177308",
+          "before_hi": "0xfe20000000800",
+          "after_lo": "0x170017f308",
+          "after_hi": "0xfe20000000800"
+        },
+        {
+          "pc": "0xa810",
+          "before": "MUFU.EX2 R26, R26",
+          "after": "@!PT MUFU.EX2 R26, R26",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x1a001a7308",
+          "before_hi": "0xfe20000000800",
+          "after_lo": "0x1a001af308",
+          "after_hi": "0xfe20000000800"
+        },
+        {
+          "pc": "0xa850",
+          "before": "MUFU.EX2 R27, R27",
+          "after": "@!PT MUFU.EX2 R27, R27",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 2,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x1b001b7308",
+          "before_hi": "0xea20000000800",
+          "after_lo": "0x1b001bf308",
+          "after_hi": "0xea20000000800"
+        },
+        {
+          "pc": "0xa890",
+          "before": "MUFU.EX2 R30, R30",
+          "after": "@!PT MUFU.EX2 R30, R30",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x1e001e7308",
+          "before_hi": "0xfe20000000800",
+          "after_lo": "0x1e001ef308",
+          "after_hi": "0xfe20000000800"
+        },
+        {
+          "pc": "0xa8d0",
+          "before": "MUFU.EX2 R31, R31",
+          "after": "@!PT MUFU.EX2 R31, R31",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x1f001f7308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x1f001ff308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xa910",
+          "before": "MUFU.EX2 R34, R34",
+          "after": "@!PT MUFU.EX2 R34, R34",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2200227308",
+          "before_hi": "0xfe20000000800",
+          "after_lo": "0x220022f308",
+          "after_hi": "0xfe20000000800"
+        },
+        {
+          "pc": "0xa950",
+          "before": "MUFU.EX2 R35, R35",
+          "after": "@!PT MUFU.EX2 R35, R35",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 2,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2300237308",
+          "before_hi": "0xea20000000800",
+          "after_lo": "0x230023f308",
+          "after_hi": "0xea20000000800"
+        },
+        {
+          "pc": "0xa990",
+          "before": "MUFU.EX2 R24, R24",
+          "after": "@!PT MUFU.EX2 R24, R24",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x1800187308",
+          "before_hi": "0xfe20000000800",
+          "after_lo": "0x180018f308",
+          "after_hi": "0xfe20000000800"
+        },
+        {
+          "pc": "0xa9d0",
+          "before": "MUFU.EX2 R25, R25",
+          "after": "@!PT MUFU.EX2 R25, R25",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 3,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x1900197308",
+          "before_hi": "0xee20000000800",
+          "after_lo": "0x190019f308",
+          "after_hi": "0xee20000000800"
+        },
+        {
+          "pc": "0xaa10",
+          "before": "MUFU.EX2 R28, R28",
+          "after": "@!PT MUFU.EX2 R28, R28",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x1c001c7308",
+          "before_hi": "0xfe20000000800",
+          "after_lo": "0x1c001cf308",
+          "after_hi": "0xfe20000000800"
+        },
+        {
+          "pc": "0xaa50",
+          "before": "MUFU.EX2 R29, R29",
+          "after": "@!PT MUFU.EX2 R29, R29",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 1,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x1d001d7308",
+          "before_hi": "0xe620000000800",
+          "after_lo": "0x1d001df308",
+          "after_hi": "0xe620000000800"
+        },
+        {
+          "pc": "0xaa90",
+          "before": "MUFU.EX2 R32, R32",
+          "after": "@!PT MUFU.EX2 R32, R32",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2000207308",
+          "before_hi": "0xfe20000000800",
+          "after_lo": "0x200020f308",
+          "after_hi": "0xfe20000000800"
+        },
+        {
+          "pc": "0xaad0",
+          "before": "MUFU.EX2 R33, R33",
+          "after": "@!PT MUFU.EX2 R33, R33",
+          "reason": "always-false predicate on in-place point-exp; retain finite exponent argument",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 2,
+            "rdbar": 7,
+            "wait_mask": 0
+          },
+          "before_lo": "0x2100217308",
+          "before_hi": "0xea20000000800",
+          "after_lo": "0x210021f308",
+          "after_hi": "0xea20000000800"
+        }
+      ],
+      "changed_instructions": 48,
+      "changed_bytes": 48,
+      "all_non_target_bytes_identical": true,
+      "all_other_functions_identical": true,
+      "resources_and_ptx_identical": true,
+      "all_scheduling_fields_preserved": true
+    }
+  ],
+  "polynomial_matched_pair": {
+    "arms": [
+      "poly_const_output_compute_kept",
+      "poly_const_output_arithmetic_nop"
+    ],
+    "only_pair_differences": "48 arithmetic instructions to schedule-preserving NOP",
+    "expected_runtime_O_LSE_digests_identical": true,
+    "common_output": "12 software-exp values/row/steady tile forced to FP32 1.0"
+  },
+  "runtime_requirements": [
+    "Unset both CUDA_DISABLE_PTX_JIT and CUDA_FORCE_PTX_JIT in all arms",
+    "Native baseline golden required; all ablated outputs are intentionally non-attention",
+    "For polynomial pair require identical O/LSE digests and finite outputs, per seed/shape/repeat",
+    "Before hardware-predicate timings, run one bounded smoke with at least one steady tile (S=129 or257), then S=8193; verify normal termination and finite output",
+    "Always-false MUFU scoreboard semantics are a pending runtime smoke question, not proven by the CVT predicate precedent",
+    "NCU report for each arm must contain exact expected full function text; static cuobjdump predicate support alone does not prove execution"
+  ],
+  "limitations": [
+    "Hardware pilot suppresses 48 of52 point MUFUs; four out-of-place MUFUs, software exp and both rescale mechanisms remain",
+    "The remaining4 MUFUs must not be predicate-disabled without defining their destinations; R94/R95 are not defined earlier in the steady iteration",
+    "Polynomial comparison uses a common forced-output diagnostic baseline; it is not a correct FA optimization",
+    "NOP and false-predicate instructions retain PCs, issue slots, original stalls, waits and register allocation",
+    "Only steady unmasked ResidualMask loop modified; masked tail remains native",
+    "Hardware-predicate arm changes P/row_sum/O values; max chain and correction trigger inputs remain unchanged by source dataflow",
+    "Polynomial def-use audit is bounded and cannot replace runtime output equality",
+    "No GPU execution is performed by this preparation script"
+  ]
+}

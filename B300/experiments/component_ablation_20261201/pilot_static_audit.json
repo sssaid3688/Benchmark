@@ -1,0 +1,4061 @@
+{
+  "status": "STATIC_PASS_RUNTIME_PENDING",
+  "baseline_sha256": "c7d7ece104b2cb8d755bcaa6c5c3e6472d2447df6fb816374c9b705b9facddb7",
+  "baseline_path": "/tmp/b300_fa_ldred_model_build/b200_blackwell_fmha_mxfp8/b300_fa_ldred32",
+  "function": "_ZN7cutlass13device_kernelINS_4fmha6kernel36Sm100FmhaFwdKernelTmaWarpspecializedIN4cute5tupleIJiiiNS5_IJNS5_IJiiEEEiEEEEEENS1_10collective43Sm100FmhaFwdMainloopTmaWarpspecializedMxfp8INS_12float_e4m3_tEffNS5_IJNS4_1CILi128EEESD_SD_EEENS5_IJlNSC_ILi1EEENS5_IJNS5_IJllEEElEEEEEENS5_IJlSF_NS5_IJNS5_IJNSC_ILi0EEElEEElEEEEEESM_NS9_12ResidualMaskENS5_IJSF_SF_SF_EEENSC_ILb0EEEEENS9_38Sm100FmhaFwdEpilogueTmaWarpspecializedINS_6half_tEfSE_SI_NS5_IJSF_SH_EEESP_EENS2_23IndividualTileSchedulerENS2_52Sm100FmhaCtxKernelWarpspecializedScheduleSingleStageEEEEEvNT_6ParamsE",
+  "function_file_offset": 6161432,
+  "original_function_text_sha256": "e07dcf79c46b89bcf39c834c0462cf935e1b9f49e7d595dc71493f5a3ea3c9ee",
+  "full_function_bytes": 78976,
+  "target_regions": {
+    "row_sum": "ResidualMask unmasked loop, 35 bare FADD2, 0xa470..0xac20",
+    "correction": "Conditional rescale body, 64 in-place FMUL2, 0x7e00..0x82c0"
+  },
+  "preserved_items": [
+    "score LDTM.STAT and row-max chain",
+    "softmax hardware and polynomial exp2",
+    "FP8 P conversion and STTM",
+    "row-sum rescale and final scalar FADD at 0xac40",
+    "masked-tail softmax arithmetic",
+    "O TMEM loads/stores and rescale EX2",
+    "correction vote and branch operands",
+    "final output epilogue",
+    "all synchronization/phase/commit instructions",
+    "all PC/control/resource/PTX bytes outside target opcode fields"
+  ],
+  "runtime_requirements": [
+    "No ablated arm is a mathematically valid attention kernel",
+    "Require native baseline golden; ablated arms need termination/finite-output checks, not a misleading golden-pass claim",
+    "Unset CUDA_DISABLE_PTX_JIT and CUDA_FORCE_PTX_JIT for all arms because preparation kernels can require PTX fallback; verify each arm in NCU by its exact full native function text",
+    "Collect rescale-path execution evidence if using dynamic-count assertions",
+    "Do not patch a new binary by stale PC positions; all hashes and disassembly assertions are mandatory"
+  ],
+  "limitations": [
+    "NOP keeps issue slots, static stalls, wait masks and register allocation; this is arithmetic-duty suppression, not ideal removal/rescheduling",
+    "row_sum changes affect later row_sum arithmetic and final normalization inputs; final zero/NaN-sensitive behavior can differ and must be reported",
+    "O values change but do not feed QK scores or the max-derived correction branch; only arithmetic is removed from the conditional body",
+    "The scalar row-sum finish and its rescale remain, so row_sum_add_nop is not removal of the entire row_sum component",
+    "Native register reuse bits outside the control field disappear on target NOPs; non-target instruction encodings remain identical",
+    "No proof of dynamic timing equivalence beyond explicit non-target bytes; this script performs no GPU execution"
+  ],
+  "variants": [
+    {
+      "arm": "original",
+      "filename": "component_pilot_original",
+      "sha256": "c7d7ece104b2cb8d755bcaa6c5c3e6472d2447df6fb816374c9b705b9facddb7",
+      "text_filename": "component_pilot_original.function_text.bin",
+      "function_text_filename": "component_pilot_original.function_text.bin",
+      "function_text_sha256": "e07dcf79c46b89bcf39c834c0462cf935e1b9f49e7d595dc71493f5a3ea3c9ee",
+      "function_text_bytes": 78976,
+      "sass_filename": "component_pilot_original.sass",
+      "removed_arithmetic_count": 0,
+      "changed_bytes": 0,
+      "changes": [],
+      "all_other_file_bytes_identical": true,
+      "all_other_functions_identical": true,
+      "resources_identical": true,
+      "embedded_ptx_identical": true,
+      "scheduling_fields_identical": true,
+      "opcode_counts": {
+        "LDC": 7,
+        "IADD3": 100,
+        "S2R": 10,
+        "LDCU": 22,
+        "PLOP3.LUT": 20,
+        "UPLOP3.LUT": 33,
+        "IMAD.X": 80,
+        "SHF.R.U32.HI": 2,
+        "SHFL.IDX": 12,
+        "SHF.R.S32.HI": 5,
+        "LEA.HI": 1,
+        "ISETP.NE.AND": 26,
+        "@!P2": 8,
+        "@!P0": 252,
+        "@P0": 51,
+        "HFMA2": 59,
+        "BRA": 80,
+        "IMAD.MOV.U32": 79,
+        "ELECT": 28,
+        "BSSY.RECONVERGENT": 9,
+        "@P4": 1,
+        "LDCU.64": 72,
+        "UIADD3": 326,
+        "UIADD3.X": 43,
+        "UTMACCTL.PF": 6,
+        "NOP": 49,
+        "BSYNC.RECONVERGENT": 9,
+        "VOTEU.ALL": 4,
+        "IMAD.U32": 120,
+        "@!UP0": 4,
+        "S2UR": 37,
+        "UMOV": 317,
+        "ULEA": 69,
+        "USHF.L.U32": 46,
+        "FENCE.VIEW.ASYNC.S": 13,
+        "SYNCS.EXCH.64": 48,
+        "CS2R.32": 4,
+        "IMAD": 18,
+        "R2UR": 123,
+        "@P3": 2,
+        "I2FP.F32.U32": 2,
+        "RPCMOV.32": 4,
+        "FMUL": 2,
+        "@!UP2": 9,
+        "F2I.U32.TRUNC.NTZ": 2,
+        "ISETP.NE.OR": 2,
+        "PRMT": 5,
+        "UIMAD": 12,
+        "@!UP1": 10,
+        "@UP3": 12,
+        "ULOP3.LUT": 86,
+        "BAR.SYNC.DEFER_BLOCKING": 8,
+        "UISETP.EQ.U32.AND": 1,
+        "USEL": 71,
+        "SEL": 14,
+        "BRA.U": 41,
+        "@!PT": 16,
+        "MEMBAR.ALL.CTA": 4,
+        "MEMBAR.ALL.GPU": 2,
+        "ERRBAR": 1,
+        "CGAERRBAR": 1,
+        "UCGABAR_ARV": 1,
+        "UCGABAR_WAIT": 1,
+        "CCTL.IVALL": 1,
+        "ISETP.GT.AND": 1,
+        "ISETP.GE.U32.AND": 6,
+        "USETMAXREG.DEALLOC.CTAPOOL": 5,
+        "ISETP.LE.U32.AND": 66,
+        "LDS.U8": 1,
+        "UISETP.NE.U32.AND": 4,
+        "BSSY": 2,
+        "DEPBAR.LE": 3,
+        "UTCATOMSWS.2CTA.FIND_AND_SET.ALIGN": 2,
+        "MOV": 204,
+        "NANOSLEEP": 1,
+        "LDS": 11,
+        "SHF.L.U32": 67,
+        "SYNCS.PHASECHK.TRANS64.TRYWAIT": 129,
+        "UPRMT": 11,
+        "VIADD": 11,
+        "SYNCS.ARRIVE.TRANS64.RED": 1,
+        "STS": 8,
+        "STAS": 1,
+        "ATOMS.OR": 4,
+        "ATOMS.XOR": 2,
+        "BSYNC": 2,
+        "BRA.DIV": 1,
+        "@!P6": 1,
+        "IMAD.SHL.U32": 6,
+        "SYNCS.ARRIVE.TRANS64.RED.A1T0": 11,
+        "CALL.REL.NOINC": 3,
+        "WARPSYNC.ALL": 1,
+        "UISETP.NE.AND": 45,
+        "UISETP.EQ.OR": 1,
+        "USHF.R.U32.HI": 38,
+        "UTCCP.T.S.2CTA.4x32dp128bit": 8,
+        "UIADD3.64": 17,
+        "UTCQMMA.2CTA": 16,
+        "UTCBAR.2CTA.MULTICAST": 11,
+        "UISETP.GE.AND": 5,
+        "USHF.R.S32.HI": 13,
+        "ULEA.HI": 5,
+        "UISETP.LT.AND": 3,
+        "LOP3.LUT": 145,
+        "@UP1": 9,
+        "@P1": 17,
+        "ULEA.HI.X.SX32": 3,
+        "@!UPT": 1,
+        "UISETP.GT.AND": 2,
+        "UVIRTCOUNT.DEALLOC.SMPOOL": 1,
+        "STS.U8": 1,
+        "EXIT": 6,
+        "LEA": 42,
+        "LDC.64": 69,
+        "STL.64": 14,
+        "LEPC": 60,
+        "CALL.ABS.NOINC": 60,
+        "STL": 40,
+        "CS2R": 17,
+        "IMAD.WIDE.U32": 8,
+        "SHF.R.U64": 80,
+        "ST.E": 64,
+        "ISETP.NE.U32.AND": 3,
+        "ISETP.NE.AND.EX": 1,
+        "ISETP.GE.AND": 2,
+        "I2F.U32.RP": 4,
+        "MUFU.RCP": 4,
+        "F2I.FTZ.U32.TRUNC.NTZ": 4,
+        "IMAD.HI.U32": 4,
+        "@P2": 7,
+        "IMAD.MOV": 2,
+        "LEA.HI.X": 2,
+        "STG.E": 2,
+        "SYNCS.ARRIVE.TRANS64.A1T0": 11,
+        "LDTM.x2": 2,
+        "FSETP.NEU.FTZ.AND": 8,
+        "VOTE.ANY": 1,
+        "@!P1": 19,
+        "FADD.FTZ": 5,
+        "FMUL.FTZ": 6,
+        "MUFU.EX2": 105,
+        "LDTM.x16": 16,
+        "FMUL2": 128,
+        "STTM.x16": 10,
+        "FENCE.VIEW.ASYNC.T": 3,
+        "F2FP.F16.F32.PACK_AB": 64,
+        "ST.E.128": 16,
+        "UISETP.NE.AND.EX": 1,
+        "MUFU.LG2": 1,
+        "FFMA.FTZ": 1,
+        "USETMAXREG.TRY_ALLOC.CTAPOOL": 1,
+        "UISETP.GE.U32.OR": 2,
+        "@UP0": 2,
+        "LDTM.STAT.x32.MAX.F32": 4,
+        "FMNMX3.FTZ": 36,
+        "FSEL": 70,
+        "FFMA2": 64,
+        "FMNMX.FTZ": 24,
+        "FADD2.FTZ.RM": 12,
+        "FADD2.FTZ": 24,
+        "FFMA2.FTZ": 36,
+        "STTM.x2": 4,
+        "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C": 64,
+        "FADD2": 70,
+        "UISETP.GT.U32.AND": 1,
+        "UISETP.LT.OR": 1,
+        "VIADDMNMX.U32": 1,
+        "BRX": 1,
+        "UIMAD.WIDE.U32": 4,
+        "UISETP.GE.U32.AND": 5,
+        "@UP2": 3,
+        "@!P4": 2,
+        "UTMALDG.5D.2CTA": 1,
+        "UTMALDG.4D.2CTA": 13,
+        "@!P3": 24,
+        "UTMALDG.4D.MULTICAST.2CTA": 12,
+        "LDL.64": 6,
+        "MOV.SPILL": 47,
+        "R2UR.FILL": 47,
+        "LDL.LU.64": 2,
+        "UTMAPF.L2.4D": 5,
+        "UTMASTG.5D": 32,
+        "UTMACMDFLUSH": 1,
+        "VOTEU.ANY": 1,
+        "UFLO.U32": 1,
+        "REDUX": 2,
+        "UTCATOMSWS.AND": 1,
+        "ISETP.EQ.U32.AND": 1,
+        "WARPSYNC.COLLECTIVE": 1,
+        "ENDCOLLECTIVE": 1,
+        "BPT.TRAP": 3,
+        "RET.REL.NODEC": 3
+      }
+    },
+    {
+      "arm": "row_sum_add_nop",
+      "filename": "component_pilot_row_sum_add_nop",
+      "sha256": "26969c85858d4a6c0269f9deff29d34b36530a2a7d26c80dc70118d21138b14c",
+      "text_filename": "component_pilot_row_sum_add_nop.function_text.bin",
+      "function_text_filename": "component_pilot_row_sum_add_nop.function_text.bin",
+      "function_text_sha256": "54f7cd85b11012d5a71944d956daf6bdb77655aed800e9d7a0e0aac474a3823c",
+      "function_text_bytes": 78976,
+      "sass_filename": "component_pilot_row_sum_add_nop.sass",
+      "removed_arithmetic_count": 35,
+      "changed_bytes": 179,
+      "changes": [
+        {
+          "pc": "0xa470",
+          "before": "FADD2 R38, R38.F32x2.HI_LO, RZ.F32",
+          "after": "NOP",
+          "before_lo": "0xff2626724b",
+          "before_hi": "0xfe20000200000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa490",
+          "before": "FADD2 R42, R42.F32x2.HI_LO, RZ.F32",
+          "after": "NOP",
+          "before_lo": "0xff2a2a724b",
+          "before_hi": "0xfe20000200000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa4b0",
+          "before": "FADD2 R38, R38.F32x2.HI_LO, R46.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2e2626724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa4f0",
+          "before": "FADD2 R42, R42.F32x2.HI_LO, R50.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x322a2a724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa510",
+          "before": "FADD2 R50, R38.F32x2.HI_LO, R54.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x362632724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa550",
+          "before": "FADD2 R50, R50.F32x2.HI_LO, R62.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3e3232724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa590",
+          "before": "FADD2 R42, R42.F32x2.HI_LO, R58.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3a2a2a724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa5d0",
+          "before": "FADD2 R50, R50.F32x2.HI_LO, R6.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x63232724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa5f0",
+          "before": "FADD2 R6, R40.F32x2.HI_LO, RZ.F32",
+          "after": "NOP",
+          "before_lo": "0xff2806724b",
+          "before_hi": "0xfe20000200000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa610",
+          "before": "FADD2 R54, R99.F32, R36.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x246336724b",
+          "before_hi": "0xfe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa630",
+          "before": "FADD2 R6, R6.F32x2.HI_LO, R48.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x300606724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa6a0",
+          "before": "FADD2 R54, R54.F32x2.HI_LO, R90.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x5a3636724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa6e0",
+          "before": "FADD2 R4, R42.F32x2.HI_LO, R94.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x5e2a04724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa720",
+          "before": "FADD2 R46, R4.F32x2.HI_LO, R10.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xa042e724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa740",
+          "before": "FADD2 R10, R6.F32x2.HI_LO, R56.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x38060a724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa780",
+          "before": "FADD2 R12, R10.F32x2.HI_LO, R64.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x400a0c724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa860",
+          "before": "FADD2 R48, R12.F32x2.HI_LO, R76.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x4c0c30724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa8c0",
+          "before": "FADD2 R50, R50.F32x2.HI_LO, R14.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xe3232724b",
+          "before_hi": "0x2fe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0x2fe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 2
+          }
+        },
+        {
+          "pc": "0xa8f0",
+          "before": "FADD2 R54, R54.F32x2.HI_LO, R38.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x263636724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa920",
+          "before": "FADD2 R48, R48.F32x2.HI_LO, R16.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x103030724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa940",
+          "before": "FADD2 R46, R46.F32x2.HI_LO, R18.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x122e2e724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa970",
+          "before": "FADD2 R54, R54.F32x2.HI_LO, R42.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2a3636724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa9b0",
+          "before": "FADD2 R50, R50.F32x2.HI_LO, R22.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x163232724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa9f0",
+          "before": "FADD2 R54, R54.F32x2.HI_LO, R96.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x603636724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xaa30",
+          "before": "FADD2 R54, R54.F32x2.HI_LO, R40.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x283636724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xaa70",
+          "before": "FADD2 R46, R46.F32x2.HI_LO, R26.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1a2e2e724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xaab0",
+          "before": "FADD2 R48, R48.F32x2.HI_LO, R24.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x183030724b",
+          "before_hi": "0x8fe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0x8fe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 8
+          }
+        },
+        {
+          "pc": "0xaaf0",
+          "before": "FADD2 R54, R54.F32x2.HI_LO, R36.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x243636724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xab10",
+          "before": "FADD2 R50, R50.F32x2.HI_LO, R30.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1e3232724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xab30",
+          "before": "FADD2 R46, R46.F32x2.HI_LO, R34.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x222e2e724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xab50",
+          "before": "FADD2 R54, R54.F32x2.HI_LO, R28.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1c3636724b",
+          "before_hi": "0x2fe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0x2fe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 2
+          }
+        },
+        {
+          "pc": "0xab80",
+          "before": "FADD2 R50, R54.F32x2.HI_LO, R50.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x323632724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xaba0",
+          "before": "FADD2 R48, R48.F32x2.HI_LO, R32.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x203030724b",
+          "before_hi": "0x4fe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0x4fe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 4
+          }
+        },
+        {
+          "pc": "0xabd0",
+          "before": "FADD2 R46, R48.F32x2.HI_LO, R46.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2e302e724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xac20",
+          "before": "FADD2 R46, R50.F32x2.HI_LO, R46.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2e322e724b",
+          "before_hi": "0xfc60000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc60000000000",
+          "controls": {
+            "stall": 3,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        }
+      ],
+      "all_other_file_bytes_identical": true,
+      "all_other_functions_identical": true,
+      "resources_identical": true,
+      "embedded_ptx_identical": true,
+      "scheduling_fields_identical": true,
+      "opcode_counts": {
+        "LDC": 7,
+        "IADD3": 100,
+        "S2R": 10,
+        "LDCU": 22,
+        "PLOP3.LUT": 20,
+        "UPLOP3.LUT": 33,
+        "IMAD.X": 80,
+        "SHF.R.U32.HI": 2,
+        "SHFL.IDX": 12,
+        "SHF.R.S32.HI": 5,
+        "LEA.HI": 1,
+        "ISETP.NE.AND": 26,
+        "@!P2": 8,
+        "@!P0": 252,
+        "@P0": 51,
+        "HFMA2": 59,
+        "BRA": 80,
+        "IMAD.MOV.U32": 79,
+        "ELECT": 28,
+        "BSSY.RECONVERGENT": 9,
+        "@P4": 1,
+        "LDCU.64": 72,
+        "UIADD3": 326,
+        "UIADD3.X": 43,
+        "UTMACCTL.PF": 6,
+        "NOP": 84,
+        "BSYNC.RECONVERGENT": 9,
+        "VOTEU.ALL": 4,
+        "IMAD.U32": 120,
+        "@!UP0": 4,
+        "S2UR": 37,
+        "UMOV": 317,
+        "ULEA": 69,
+        "USHF.L.U32": 46,
+        "FENCE.VIEW.ASYNC.S": 13,
+        "SYNCS.EXCH.64": 48,
+        "CS2R.32": 4,
+        "IMAD": 18,
+        "R2UR": 123,
+        "@P3": 2,
+        "I2FP.F32.U32": 2,
+        "RPCMOV.32": 4,
+        "FMUL": 2,
+        "@!UP2": 9,
+        "F2I.U32.TRUNC.NTZ": 2,
+        "ISETP.NE.OR": 2,
+        "PRMT": 5,
+        "UIMAD": 12,
+        "@!UP1": 10,
+        "@UP3": 12,
+        "ULOP3.LUT": 86,
+        "BAR.SYNC.DEFER_BLOCKING": 8,
+        "UISETP.EQ.U32.AND": 1,
+        "USEL": 71,
+        "SEL": 14,
+        "BRA.U": 41,
+        "@!PT": 16,
+        "MEMBAR.ALL.CTA": 4,
+        "MEMBAR.ALL.GPU": 2,
+        "ERRBAR": 1,
+        "CGAERRBAR": 1,
+        "UCGABAR_ARV": 1,
+        "UCGABAR_WAIT": 1,
+        "CCTL.IVALL": 1,
+        "ISETP.GT.AND": 1,
+        "ISETP.GE.U32.AND": 6,
+        "USETMAXREG.DEALLOC.CTAPOOL": 5,
+        "ISETP.LE.U32.AND": 66,
+        "LDS.U8": 1,
+        "UISETP.NE.U32.AND": 4,
+        "BSSY": 2,
+        "DEPBAR.LE": 3,
+        "UTCATOMSWS.2CTA.FIND_AND_SET.ALIGN": 2,
+        "MOV": 204,
+        "NANOSLEEP": 1,
+        "LDS": 11,
+        "SHF.L.U32": 67,
+        "SYNCS.PHASECHK.TRANS64.TRYWAIT": 129,
+        "UPRMT": 11,
+        "VIADD": 11,
+        "SYNCS.ARRIVE.TRANS64.RED": 1,
+        "STS": 8,
+        "STAS": 1,
+        "ATOMS.OR": 4,
+        "ATOMS.XOR": 2,
+        "BSYNC": 2,
+        "BRA.DIV": 1,
+        "@!P6": 1,
+        "IMAD.SHL.U32": 6,
+        "SYNCS.ARRIVE.TRANS64.RED.A1T0": 11,
+        "CALL.REL.NOINC": 3,
+        "WARPSYNC.ALL": 1,
+        "UISETP.NE.AND": 45,
+        "UISETP.EQ.OR": 1,
+        "USHF.R.U32.HI": 38,
+        "UTCCP.T.S.2CTA.4x32dp128bit": 8,
+        "UIADD3.64": 17,
+        "UTCQMMA.2CTA": 16,
+        "UTCBAR.2CTA.MULTICAST": 11,
+        "UISETP.GE.AND": 5,
+        "USHF.R.S32.HI": 13,
+        "ULEA.HI": 5,
+        "UISETP.LT.AND": 3,
+        "LOP3.LUT": 145,
+        "@UP1": 9,
+        "@P1": 17,
+        "ULEA.HI.X.SX32": 3,
+        "@!UPT": 1,
+        "UISETP.GT.AND": 2,
+        "UVIRTCOUNT.DEALLOC.SMPOOL": 1,
+        "STS.U8": 1,
+        "EXIT": 6,
+        "LEA": 42,
+        "LDC.64": 69,
+        "STL.64": 14,
+        "LEPC": 60,
+        "CALL.ABS.NOINC": 60,
+        "STL": 40,
+        "CS2R": 17,
+        "IMAD.WIDE.U32": 8,
+        "SHF.R.U64": 80,
+        "ST.E": 64,
+        "ISETP.NE.U32.AND": 3,
+        "ISETP.NE.AND.EX": 1,
+        "ISETP.GE.AND": 2,
+        "I2F.U32.RP": 4,
+        "MUFU.RCP": 4,
+        "F2I.FTZ.U32.TRUNC.NTZ": 4,
+        "IMAD.HI.U32": 4,
+        "@P2": 7,
+        "IMAD.MOV": 2,
+        "LEA.HI.X": 2,
+        "STG.E": 2,
+        "SYNCS.ARRIVE.TRANS64.A1T0": 11,
+        "LDTM.x2": 2,
+        "FSETP.NEU.FTZ.AND": 8,
+        "VOTE.ANY": 1,
+        "@!P1": 19,
+        "FADD.FTZ": 5,
+        "FMUL.FTZ": 6,
+        "MUFU.EX2": 105,
+        "LDTM.x16": 16,
+        "FMUL2": 128,
+        "STTM.x16": 10,
+        "FENCE.VIEW.ASYNC.T": 3,
+        "F2FP.F16.F32.PACK_AB": 64,
+        "ST.E.128": 16,
+        "UISETP.NE.AND.EX": 1,
+        "MUFU.LG2": 1,
+        "FFMA.FTZ": 1,
+        "USETMAXREG.TRY_ALLOC.CTAPOOL": 1,
+        "UISETP.GE.U32.OR": 2,
+        "@UP0": 2,
+        "LDTM.STAT.x32.MAX.F32": 4,
+        "FMNMX3.FTZ": 36,
+        "FSEL": 70,
+        "FFMA2": 64,
+        "FMNMX.FTZ": 24,
+        "FADD2.FTZ.RM": 12,
+        "FADD2.FTZ": 24,
+        "FFMA2.FTZ": 36,
+        "STTM.x2": 4,
+        "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C": 64,
+        "UISETP.GT.U32.AND": 1,
+        "FADD2": 35,
+        "UISETP.LT.OR": 1,
+        "VIADDMNMX.U32": 1,
+        "BRX": 1,
+        "UIMAD.WIDE.U32": 4,
+        "UISETP.GE.U32.AND": 5,
+        "@UP2": 3,
+        "@!P4": 2,
+        "UTMALDG.5D.2CTA": 1,
+        "UTMALDG.4D.2CTA": 13,
+        "@!P3": 24,
+        "UTMALDG.4D.MULTICAST.2CTA": 12,
+        "LDL.64": 6,
+        "MOV.SPILL": 47,
+        "R2UR.FILL": 47,
+        "LDL.LU.64": 2,
+        "UTMAPF.L2.4D": 5,
+        "UTMASTG.5D": 32,
+        "UTMACMDFLUSH": 1,
+        "VOTEU.ANY": 1,
+        "UFLO.U32": 1,
+        "REDUX": 2,
+        "UTCATOMSWS.AND": 1,
+        "ISETP.EQ.U32.AND": 1,
+        "WARPSYNC.COLLECTIVE": 1,
+        "ENDCOLLECTIVE": 1,
+        "BPT.TRAP": 3,
+        "RET.REL.NODEC": 3
+      }
+    },
+    {
+      "arm": "corr_mul_nop",
+      "filename": "component_pilot_corr_mul_nop",
+      "sha256": "a1dda96076e37d8fdb3e37437f0d5d8ca6e2e6a32c9cf3290286b73f6897cdb9",
+      "text_filename": "component_pilot_corr_mul_nop.function_text.bin",
+      "function_text_filename": "component_pilot_corr_mul_nop.function_text.bin",
+      "function_text_sha256": "95ca8131da3ae3020d490394935311314fdf4a312f7a8a5b4511b7e491f7529c",
+      "function_text_bytes": 78976,
+      "sass_filename": "component_pilot_corr_mul_nop.sass",
+      "removed_arithmetic_count": 64,
+      "changed_bytes": 436,
+      "changes": [
+        {
+          "pc": "0x7e00",
+          "before": "FMUL2 R52, R75.reuse.F32, R52.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x344b34724a",
+          "before_hi": "0x42fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x2fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 2
+          }
+        },
+        {
+          "pc": "0x7e10",
+          "before": "FMUL2 R54, R75.reuse.F32, R54.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x364b36724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e20",
+          "before": "FMUL2 R56, R75.reuse.F32, R56.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x384b38724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e30",
+          "before": "FMUL2 R58, R75.F32, R58.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3a4b3a724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e40",
+          "before": "FMUL2 R60, R75.reuse.F32, R60.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3c4b3c724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e50",
+          "before": "FMUL2 R62, R75.reuse.F32, R62.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3e4b3e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e60",
+          "before": "FMUL2 R64, R75.reuse.F32, R64.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x404b40724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e70",
+          "before": "FMUL2 R66, R75.reuse.F32, R66.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x424b42724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e80",
+          "before": "FMUL2 R36, R75.reuse.F32, R36.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x244b24724a",
+          "before_hi": "0x48fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x8fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 8
+          }
+        },
+        {
+          "pc": "0x7e90",
+          "before": "FMUL2 R38, R75.reuse.F32, R38.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x264b26724a",
+          "before_hi": "0x40fe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7eb0",
+          "before": "FMUL2 R40, R75.reuse.F32, R40.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x284b28724a",
+          "before_hi": "0x40fe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7ed0",
+          "before": "FMUL2 R42, R75.F32, R42.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2a4b2a724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7ee0",
+          "before": "FMUL2 R44, R75.reuse.F32, R44.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2c4b2c724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7ef0",
+          "before": "FMUL2 R46, R75.reuse.F32, R46.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2e4b2e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7f00",
+          "before": "FMUL2 R48, R75.reuse.F32, R48.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x304b30724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7f10",
+          "before": "FMUL2 R50, R75.F32, R50.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x324b32724a",
+          "before_hi": "0xfc80000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc80000000000",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7f40",
+          "before": "FMUL2 R20, R75.reuse.F32, R20.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x144b14724a",
+          "before_hi": "0x42fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x2fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 2
+          }
+        },
+        {
+          "pc": "0x7f50",
+          "before": "FMUL2 R22, R75.reuse.F32, R22.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x164b16724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7f60",
+          "before": "FMUL2 R24, R75.reuse.F32, R24.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x184b18724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7f70",
+          "before": "FMUL2 R26, R75.reuse.F32, R26.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1a4b1a724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7f80",
+          "before": "FMUL2 R28, R75.F32, R28.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1c4b1c724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7f90",
+          "before": "FMUL2 R30, R75.reuse.F32, R30.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1e4b1e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7fa0",
+          "before": "FMUL2 R32, R75.reuse.F32, R32.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x204b20724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7fb0",
+          "before": "FMUL2 R34, R75.reuse.F32, R34.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x224b22724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7fc0",
+          "before": "FMUL2 R4, R75.reuse.F32, R4.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x44b04724a",
+          "before_hi": "0x44fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x4fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 4
+          }
+        },
+        {
+          "pc": "0x7fd0",
+          "before": "FMUL2 R6, R75.reuse.F32, R6.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x64b06724a",
+          "before_hi": "0x40fe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7ff0",
+          "before": "FMUL2 R8, R75.reuse.F32, R8.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x84b08724a",
+          "before_hi": "0x40fe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8010",
+          "before": "FMUL2 R10, R75.F32, R10.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xa4b0a724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8020",
+          "before": "FMUL2 R12, R75.reuse.F32, R12.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xc4b0c724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8030",
+          "before": "FMUL2 R14, R75.reuse.F32, R14.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xe4b0e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8040",
+          "before": "FMUL2 R16, R75.reuse.F32, R16.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x104b10724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8050",
+          "before": "FMUL2 R18, R75.F32, R18.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x124b12724a",
+          "before_hi": "0xfc80000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc80000000000",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8080",
+          "before": "FMUL2 R52, R75.reuse.F32, R52.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x344b34724a",
+          "before_hi": "0x42fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x2fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 2
+          }
+        },
+        {
+          "pc": "0x8090",
+          "before": "FMUL2 R54, R75.reuse.F32, R54.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x364b36724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x80a0",
+          "before": "FMUL2 R56, R75.reuse.F32, R56.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x384b38724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x80b0",
+          "before": "FMUL2 R58, R75.reuse.F32, R58.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3a4b3a724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x80c0",
+          "before": "FMUL2 R60, R75.F32, R60.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3c4b3c724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x80d0",
+          "before": "FMUL2 R62, R75.reuse.F32, R62.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3e4b3e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x80e0",
+          "before": "FMUL2 R64, R75.reuse.F32, R64.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x404b40724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x80f0",
+          "before": "FMUL2 R66, R75.reuse.F32, R66.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x424b42724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8100",
+          "before": "FMUL2 R36, R75.reuse.F32, R36.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x244b24724a",
+          "before_hi": "0x44fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x4fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 4
+          }
+        },
+        {
+          "pc": "0x8110",
+          "before": "FMUL2 R38, R75.reuse.F32, R38.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x264b26724a",
+          "before_hi": "0x40fe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8130",
+          "before": "FMUL2 R40, R75.reuse.F32, R40.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x284b28724a",
+          "before_hi": "0x40fe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8150",
+          "before": "FMUL2 R42, R75.F32, R42.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2a4b2a724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8160",
+          "before": "FMUL2 R44, R75.reuse.F32, R44.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2c4b2c724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8170",
+          "before": "FMUL2 R46, R75.reuse.F32, R46.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2e4b2e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8180",
+          "before": "FMUL2 R48, R75.reuse.F32, R48.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x304b30724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8190",
+          "before": "FMUL2 R50, R75.F32, R50.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x324b32724a",
+          "before_hi": "0xfc80000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc80000000000",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x81c0",
+          "before": "FMUL2 R20, R75.reuse.F32, R20.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x144b14724a",
+          "before_hi": "0x42fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x2fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 2
+          }
+        },
+        {
+          "pc": "0x81d0",
+          "before": "FMUL2 R22, R75.reuse.F32, R22.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x164b16724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x81e0",
+          "before": "FMUL2 R24, R75.reuse.F32, R24.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x184b18724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x81f0",
+          "before": "FMUL2 R26, R75.reuse.F32, R26.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1a4b1a724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8200",
+          "before": "FMUL2 R28, R75.F32, R28.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1c4b1c724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8210",
+          "before": "FMUL2 R30, R75.reuse.F32, R30.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1e4b1e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8220",
+          "before": "FMUL2 R32, R75.reuse.F32, R32.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x204b20724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8230",
+          "before": "FMUL2 R34, R75.reuse.F32, R34.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x224b22724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8240",
+          "before": "FMUL2 R4, R75.reuse.F32, R4.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x44b04724a",
+          "before_hi": "0x44fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x4fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 4
+          }
+        },
+        {
+          "pc": "0x8250",
+          "before": "FMUL2 R6, R75.reuse.F32, R6.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x64b06724a",
+          "before_hi": "0x40fe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8270",
+          "before": "FMUL2 R8, R75.F32, R8.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x84b08724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8280",
+          "before": "FMUL2 R10, R75.reuse.F32, R10.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xa4b0a724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8290",
+          "before": "FMUL2 R12, R75.reuse.F32, R12.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xc4b0c724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x82a0",
+          "before": "FMUL2 R14, R75.reuse.F32, R14.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xe4b0e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x82b0",
+          "before": "FMUL2 R16, R75.reuse.F32, R16.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x104b10724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x82c0",
+          "before": "FMUL2 R18, R75.F32, R18.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x124b12724a",
+          "before_hi": "0xfc80000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc80000000000",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        }
+      ],
+      "all_other_file_bytes_identical": true,
+      "all_other_functions_identical": true,
+      "resources_identical": true,
+      "embedded_ptx_identical": true,
+      "scheduling_fields_identical": true,
+      "opcode_counts": {
+        "LDC": 7,
+        "IADD3": 100,
+        "S2R": 10,
+        "LDCU": 22,
+        "PLOP3.LUT": 20,
+        "UPLOP3.LUT": 33,
+        "IMAD.X": 80,
+        "SHF.R.U32.HI": 2,
+        "SHFL.IDX": 12,
+        "SHF.R.S32.HI": 5,
+        "LEA.HI": 1,
+        "ISETP.NE.AND": 26,
+        "@!P2": 8,
+        "@!P0": 252,
+        "@P0": 51,
+        "HFMA2": 59,
+        "BRA": 80,
+        "IMAD.MOV.U32": 79,
+        "ELECT": 28,
+        "BSSY.RECONVERGENT": 9,
+        "@P4": 1,
+        "LDCU.64": 72,
+        "UIADD3": 326,
+        "UIADD3.X": 43,
+        "UTMACCTL.PF": 6,
+        "NOP": 113,
+        "BSYNC.RECONVERGENT": 9,
+        "VOTEU.ALL": 4,
+        "IMAD.U32": 120,
+        "@!UP0": 4,
+        "S2UR": 37,
+        "UMOV": 317,
+        "ULEA": 69,
+        "USHF.L.U32": 46,
+        "FENCE.VIEW.ASYNC.S": 13,
+        "SYNCS.EXCH.64": 48,
+        "CS2R.32": 4,
+        "IMAD": 18,
+        "R2UR": 123,
+        "@P3": 2,
+        "I2FP.F32.U32": 2,
+        "RPCMOV.32": 4,
+        "FMUL": 2,
+        "@!UP2": 9,
+        "F2I.U32.TRUNC.NTZ": 2,
+        "ISETP.NE.OR": 2,
+        "PRMT": 5,
+        "UIMAD": 12,
+        "@!UP1": 10,
+        "@UP3": 12,
+        "ULOP3.LUT": 86,
+        "BAR.SYNC.DEFER_BLOCKING": 8,
+        "UISETP.EQ.U32.AND": 1,
+        "USEL": 71,
+        "SEL": 14,
+        "BRA.U": 41,
+        "@!PT": 16,
+        "MEMBAR.ALL.CTA": 4,
+        "MEMBAR.ALL.GPU": 2,
+        "ERRBAR": 1,
+        "CGAERRBAR": 1,
+        "UCGABAR_ARV": 1,
+        "UCGABAR_WAIT": 1,
+        "CCTL.IVALL": 1,
+        "ISETP.GT.AND": 1,
+        "ISETP.GE.U32.AND": 6,
+        "USETMAXREG.DEALLOC.CTAPOOL": 5,
+        "ISETP.LE.U32.AND": 66,
+        "LDS.U8": 1,
+        "UISETP.NE.U32.AND": 4,
+        "BSSY": 2,
+        "DEPBAR.LE": 3,
+        "UTCATOMSWS.2CTA.FIND_AND_SET.ALIGN": 2,
+        "MOV": 204,
+        "NANOSLEEP": 1,
+        "LDS": 11,
+        "SHF.L.U32": 67,
+        "SYNCS.PHASECHK.TRANS64.TRYWAIT": 129,
+        "UPRMT": 11,
+        "VIADD": 11,
+        "SYNCS.ARRIVE.TRANS64.RED": 1,
+        "STS": 8,
+        "STAS": 1,
+        "ATOMS.OR": 4,
+        "ATOMS.XOR": 2,
+        "BSYNC": 2,
+        "BRA.DIV": 1,
+        "@!P6": 1,
+        "IMAD.SHL.U32": 6,
+        "SYNCS.ARRIVE.TRANS64.RED.A1T0": 11,
+        "CALL.REL.NOINC": 3,
+        "WARPSYNC.ALL": 1,
+        "UISETP.NE.AND": 45,
+        "UISETP.EQ.OR": 1,
+        "USHF.R.U32.HI": 38,
+        "UTCCP.T.S.2CTA.4x32dp128bit": 8,
+        "UIADD3.64": 17,
+        "UTCQMMA.2CTA": 16,
+        "UTCBAR.2CTA.MULTICAST": 11,
+        "UISETP.GE.AND": 5,
+        "USHF.R.S32.HI": 13,
+        "ULEA.HI": 5,
+        "UISETP.LT.AND": 3,
+        "LOP3.LUT": 145,
+        "@UP1": 9,
+        "@P1": 17,
+        "ULEA.HI.X.SX32": 3,
+        "@!UPT": 1,
+        "UISETP.GT.AND": 2,
+        "UVIRTCOUNT.DEALLOC.SMPOOL": 1,
+        "STS.U8": 1,
+        "EXIT": 6,
+        "LEA": 42,
+        "LDC.64": 69,
+        "STL.64": 14,
+        "LEPC": 60,
+        "CALL.ABS.NOINC": 60,
+        "STL": 40,
+        "CS2R": 17,
+        "IMAD.WIDE.U32": 8,
+        "SHF.R.U64": 80,
+        "ST.E": 64,
+        "ISETP.NE.U32.AND": 3,
+        "ISETP.NE.AND.EX": 1,
+        "ISETP.GE.AND": 2,
+        "I2F.U32.RP": 4,
+        "MUFU.RCP": 4,
+        "F2I.FTZ.U32.TRUNC.NTZ": 4,
+        "IMAD.HI.U32": 4,
+        "@P2": 7,
+        "IMAD.MOV": 2,
+        "LEA.HI.X": 2,
+        "STG.E": 2,
+        "SYNCS.ARRIVE.TRANS64.A1T0": 11,
+        "LDTM.x2": 2,
+        "FSETP.NEU.FTZ.AND": 8,
+        "VOTE.ANY": 1,
+        "@!P1": 19,
+        "FADD.FTZ": 5,
+        "FMUL.FTZ": 6,
+        "MUFU.EX2": 105,
+        "LDTM.x16": 16,
+        "STTM.x16": 10,
+        "FENCE.VIEW.ASYNC.T": 3,
+        "FMUL2": 64,
+        "F2FP.F16.F32.PACK_AB": 64,
+        "ST.E.128": 16,
+        "UISETP.NE.AND.EX": 1,
+        "MUFU.LG2": 1,
+        "FFMA.FTZ": 1,
+        "USETMAXREG.TRY_ALLOC.CTAPOOL": 1,
+        "UISETP.GE.U32.OR": 2,
+        "@UP0": 2,
+        "LDTM.STAT.x32.MAX.F32": 4,
+        "FMNMX3.FTZ": 36,
+        "FSEL": 70,
+        "FFMA2": 64,
+        "FMNMX.FTZ": 24,
+        "FADD2.FTZ.RM": 12,
+        "FADD2.FTZ": 24,
+        "FFMA2.FTZ": 36,
+        "STTM.x2": 4,
+        "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C": 64,
+        "FADD2": 70,
+        "UISETP.GT.U32.AND": 1,
+        "UISETP.LT.OR": 1,
+        "VIADDMNMX.U32": 1,
+        "BRX": 1,
+        "UIMAD.WIDE.U32": 4,
+        "UISETP.GE.U32.AND": 5,
+        "@UP2": 3,
+        "@!P4": 2,
+        "UTMALDG.5D.2CTA": 1,
+        "UTMALDG.4D.2CTA": 13,
+        "@!P3": 24,
+        "UTMALDG.4D.MULTICAST.2CTA": 12,
+        "LDL.64": 6,
+        "MOV.SPILL": 47,
+        "R2UR.FILL": 47,
+        "LDL.LU.64": 2,
+        "UTMAPF.L2.4D": 5,
+        "UTMASTG.5D": 32,
+        "UTMACMDFLUSH": 1,
+        "VOTEU.ANY": 1,
+        "UFLO.U32": 1,
+        "REDUX": 2,
+        "UTCATOMSWS.AND": 1,
+        "ISETP.EQ.U32.AND": 1,
+        "WARPSYNC.COLLECTIVE": 1,
+        "ENDCOLLECTIVE": 1,
+        "BPT.TRAP": 3,
+        "RET.REL.NODEC": 3
+      }
+    },
+    {
+      "arm": "row_sum_add_and_corr_mul_nop",
+      "filename": "component_pilot_row_sum_add_and_corr_mul_nop",
+      "sha256": "f630a63e2819f32e54954e604af1a479320e99761df19b1f8a501754b95ed016",
+      "text_filename": "component_pilot_row_sum_add_and_corr_mul_nop.function_text.bin",
+      "function_text_filename": "component_pilot_row_sum_add_and_corr_mul_nop.function_text.bin",
+      "function_text_sha256": "2d75e22f76abfcdbb6ddb368c9b3a1c7db4bd21e055391dc06374bbb419361f1",
+      "function_text_bytes": 78976,
+      "sass_filename": "component_pilot_row_sum_add_and_corr_mul_nop.sass",
+      "removed_arithmetic_count": 99,
+      "changed_bytes": 615,
+      "changes": [
+        {
+          "pc": "0xa470",
+          "before": "FADD2 R38, R38.F32x2.HI_LO, RZ.F32",
+          "after": "NOP",
+          "before_lo": "0xff2626724b",
+          "before_hi": "0xfe20000200000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa490",
+          "before": "FADD2 R42, R42.F32x2.HI_LO, RZ.F32",
+          "after": "NOP",
+          "before_lo": "0xff2a2a724b",
+          "before_hi": "0xfe20000200000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa4b0",
+          "before": "FADD2 R38, R38.F32x2.HI_LO, R46.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2e2626724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa4f0",
+          "before": "FADD2 R42, R42.F32x2.HI_LO, R50.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x322a2a724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa510",
+          "before": "FADD2 R50, R38.F32x2.HI_LO, R54.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x362632724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa550",
+          "before": "FADD2 R50, R50.F32x2.HI_LO, R62.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3e3232724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa590",
+          "before": "FADD2 R42, R42.F32x2.HI_LO, R58.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3a2a2a724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa5d0",
+          "before": "FADD2 R50, R50.F32x2.HI_LO, R6.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x63232724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa5f0",
+          "before": "FADD2 R6, R40.F32x2.HI_LO, RZ.F32",
+          "after": "NOP",
+          "before_lo": "0xff2806724b",
+          "before_hi": "0xfe20000200000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa610",
+          "before": "FADD2 R54, R99.F32, R36.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x246336724b",
+          "before_hi": "0xfe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa630",
+          "before": "FADD2 R6, R6.F32x2.HI_LO, R48.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x300606724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa6a0",
+          "before": "FADD2 R54, R54.F32x2.HI_LO, R90.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x5a3636724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa6e0",
+          "before": "FADD2 R4, R42.F32x2.HI_LO, R94.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x5e2a04724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa720",
+          "before": "FADD2 R46, R4.F32x2.HI_LO, R10.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xa042e724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa740",
+          "before": "FADD2 R10, R6.F32x2.HI_LO, R56.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x38060a724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa780",
+          "before": "FADD2 R12, R10.F32x2.HI_LO, R64.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x400a0c724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa860",
+          "before": "FADD2 R48, R12.F32x2.HI_LO, R76.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x4c0c30724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa8c0",
+          "before": "FADD2 R50, R50.F32x2.HI_LO, R14.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xe3232724b",
+          "before_hi": "0x2fe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0x2fe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 2
+          }
+        },
+        {
+          "pc": "0xa8f0",
+          "before": "FADD2 R54, R54.F32x2.HI_LO, R38.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x263636724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa920",
+          "before": "FADD2 R48, R48.F32x2.HI_LO, R16.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x103030724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa940",
+          "before": "FADD2 R46, R46.F32x2.HI_LO, R18.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x122e2e724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa970",
+          "before": "FADD2 R54, R54.F32x2.HI_LO, R42.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2a3636724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa9b0",
+          "before": "FADD2 R50, R50.F32x2.HI_LO, R22.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x163232724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xa9f0",
+          "before": "FADD2 R54, R54.F32x2.HI_LO, R96.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x603636724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xaa30",
+          "before": "FADD2 R54, R54.F32x2.HI_LO, R40.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x283636724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xaa70",
+          "before": "FADD2 R46, R46.F32x2.HI_LO, R26.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1a2e2e724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xaab0",
+          "before": "FADD2 R48, R48.F32x2.HI_LO, R24.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x183030724b",
+          "before_hi": "0x8fe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0x8fe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 8
+          }
+        },
+        {
+          "pc": "0xaaf0",
+          "before": "FADD2 R54, R54.F32x2.HI_LO, R36.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x243636724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xab10",
+          "before": "FADD2 R50, R50.F32x2.HI_LO, R30.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1e3232724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xab30",
+          "before": "FADD2 R46, R46.F32x2.HI_LO, R34.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x222e2e724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xab50",
+          "before": "FADD2 R54, R54.F32x2.HI_LO, R28.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1c3636724b",
+          "before_hi": "0x2fe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0x2fe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 2
+          }
+        },
+        {
+          "pc": "0xab80",
+          "before": "FADD2 R50, R54.F32x2.HI_LO, R50.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x323632724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xaba0",
+          "before": "FADD2 R48, R48.F32x2.HI_LO, R32.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x203030724b",
+          "before_hi": "0x4fe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0x4fe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 4
+          }
+        },
+        {
+          "pc": "0xabd0",
+          "before": "FADD2 R46, R48.F32x2.HI_LO, R46.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2e302e724b",
+          "before_hi": "0xfe20000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0xac20",
+          "before": "FADD2 R46, R50.F32x2.HI_LO, R46.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2e322e724b",
+          "before_hi": "0xfc60000000000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc60000000000",
+          "controls": {
+            "stall": 3,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e00",
+          "before": "FMUL2 R52, R75.reuse.F32, R52.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x344b34724a",
+          "before_hi": "0x42fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x2fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 2
+          }
+        },
+        {
+          "pc": "0x7e10",
+          "before": "FMUL2 R54, R75.reuse.F32, R54.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x364b36724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e20",
+          "before": "FMUL2 R56, R75.reuse.F32, R56.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x384b38724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e30",
+          "before": "FMUL2 R58, R75.F32, R58.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3a4b3a724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e40",
+          "before": "FMUL2 R60, R75.reuse.F32, R60.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3c4b3c724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e50",
+          "before": "FMUL2 R62, R75.reuse.F32, R62.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3e4b3e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e60",
+          "before": "FMUL2 R64, R75.reuse.F32, R64.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x404b40724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e70",
+          "before": "FMUL2 R66, R75.reuse.F32, R66.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x424b42724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7e80",
+          "before": "FMUL2 R36, R75.reuse.F32, R36.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x244b24724a",
+          "before_hi": "0x48fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x8fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 8
+          }
+        },
+        {
+          "pc": "0x7e90",
+          "before": "FMUL2 R38, R75.reuse.F32, R38.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x264b26724a",
+          "before_hi": "0x40fe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7eb0",
+          "before": "FMUL2 R40, R75.reuse.F32, R40.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x284b28724a",
+          "before_hi": "0x40fe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7ed0",
+          "before": "FMUL2 R42, R75.F32, R42.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2a4b2a724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7ee0",
+          "before": "FMUL2 R44, R75.reuse.F32, R44.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2c4b2c724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7ef0",
+          "before": "FMUL2 R46, R75.reuse.F32, R46.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2e4b2e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7f00",
+          "before": "FMUL2 R48, R75.reuse.F32, R48.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x304b30724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7f10",
+          "before": "FMUL2 R50, R75.F32, R50.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x324b32724a",
+          "before_hi": "0xfc80000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc80000000000",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7f40",
+          "before": "FMUL2 R20, R75.reuse.F32, R20.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x144b14724a",
+          "before_hi": "0x42fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x2fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 2
+          }
+        },
+        {
+          "pc": "0x7f50",
+          "before": "FMUL2 R22, R75.reuse.F32, R22.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x164b16724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7f60",
+          "before": "FMUL2 R24, R75.reuse.F32, R24.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x184b18724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7f70",
+          "before": "FMUL2 R26, R75.reuse.F32, R26.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1a4b1a724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7f80",
+          "before": "FMUL2 R28, R75.F32, R28.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1c4b1c724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7f90",
+          "before": "FMUL2 R30, R75.reuse.F32, R30.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1e4b1e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7fa0",
+          "before": "FMUL2 R32, R75.reuse.F32, R32.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x204b20724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7fb0",
+          "before": "FMUL2 R34, R75.reuse.F32, R34.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x224b22724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7fc0",
+          "before": "FMUL2 R4, R75.reuse.F32, R4.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x44b04724a",
+          "before_hi": "0x44fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x4fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 4
+          }
+        },
+        {
+          "pc": "0x7fd0",
+          "before": "FMUL2 R6, R75.reuse.F32, R6.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x64b06724a",
+          "before_hi": "0x40fe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x7ff0",
+          "before": "FMUL2 R8, R75.reuse.F32, R8.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x84b08724a",
+          "before_hi": "0x40fe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8010",
+          "before": "FMUL2 R10, R75.F32, R10.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xa4b0a724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8020",
+          "before": "FMUL2 R12, R75.reuse.F32, R12.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xc4b0c724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8030",
+          "before": "FMUL2 R14, R75.reuse.F32, R14.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xe4b0e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8040",
+          "before": "FMUL2 R16, R75.reuse.F32, R16.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x104b10724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8050",
+          "before": "FMUL2 R18, R75.F32, R18.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x124b12724a",
+          "before_hi": "0xfc80000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc80000000000",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8080",
+          "before": "FMUL2 R52, R75.reuse.F32, R52.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x344b34724a",
+          "before_hi": "0x42fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x2fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 2
+          }
+        },
+        {
+          "pc": "0x8090",
+          "before": "FMUL2 R54, R75.reuse.F32, R54.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x364b36724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x80a0",
+          "before": "FMUL2 R56, R75.reuse.F32, R56.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x384b38724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x80b0",
+          "before": "FMUL2 R58, R75.reuse.F32, R58.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3a4b3a724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x80c0",
+          "before": "FMUL2 R60, R75.F32, R60.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3c4b3c724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x80d0",
+          "before": "FMUL2 R62, R75.reuse.F32, R62.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x3e4b3e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x80e0",
+          "before": "FMUL2 R64, R75.reuse.F32, R64.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x404b40724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x80f0",
+          "before": "FMUL2 R66, R75.reuse.F32, R66.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x424b42724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8100",
+          "before": "FMUL2 R36, R75.reuse.F32, R36.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x244b24724a",
+          "before_hi": "0x44fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x4fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 4
+          }
+        },
+        {
+          "pc": "0x8110",
+          "before": "FMUL2 R38, R75.reuse.F32, R38.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x264b26724a",
+          "before_hi": "0x40fe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8130",
+          "before": "FMUL2 R40, R75.reuse.F32, R40.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x284b28724a",
+          "before_hi": "0x40fe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8150",
+          "before": "FMUL2 R42, R75.F32, R42.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2a4b2a724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8160",
+          "before": "FMUL2 R44, R75.reuse.F32, R44.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2c4b2c724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8170",
+          "before": "FMUL2 R46, R75.reuse.F32, R46.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x2e4b2e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8180",
+          "before": "FMUL2 R48, R75.reuse.F32, R48.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x304b30724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8190",
+          "before": "FMUL2 R50, R75.F32, R50.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x324b32724a",
+          "before_hi": "0xfc80000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc80000000000",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x81c0",
+          "before": "FMUL2 R20, R75.reuse.F32, R20.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x144b14724a",
+          "before_hi": "0x42fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x2fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 2
+          }
+        },
+        {
+          "pc": "0x81d0",
+          "before": "FMUL2 R22, R75.reuse.F32, R22.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x164b16724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x81e0",
+          "before": "FMUL2 R24, R75.reuse.F32, R24.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x184b18724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x81f0",
+          "before": "FMUL2 R26, R75.reuse.F32, R26.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1a4b1a724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8200",
+          "before": "FMUL2 R28, R75.F32, R28.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1c4b1c724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8210",
+          "before": "FMUL2 R30, R75.reuse.F32, R30.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x1e4b1e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8220",
+          "before": "FMUL2 R32, R75.reuse.F32, R32.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x204b20724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8230",
+          "before": "FMUL2 R34, R75.reuse.F32, R34.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x224b22724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8240",
+          "before": "FMUL2 R4, R75.reuse.F32, R4.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x44b04724a",
+          "before_hi": "0x44fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0x4fe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 4
+          }
+        },
+        {
+          "pc": "0x8250",
+          "before": "FMUL2 R6, R75.reuse.F32, R6.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x64b06724a",
+          "before_hi": "0x40fe20000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe20000000000",
+          "controls": {
+            "stall": 1,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8270",
+          "before": "FMUL2 R8, R75.F32, R8.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x84b08724a",
+          "before_hi": "0xfc40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8280",
+          "before": "FMUL2 R10, R75.reuse.F32, R10.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xa4b0a724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x8290",
+          "before": "FMUL2 R12, R75.reuse.F32, R12.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xc4b0c724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x82a0",
+          "before": "FMUL2 R14, R75.reuse.F32, R14.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0xe4b0e724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x82b0",
+          "before": "FMUL2 R16, R75.reuse.F32, R16.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x104b10724a",
+          "before_hi": "0x40fe40000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfe40000000000",
+          "controls": {
+            "stall": 2,
+            "yield_raw": 1,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        },
+        {
+          "pc": "0x82c0",
+          "before": "FMUL2 R18, R75.F32, R18.F32x2.HI_LO",
+          "after": "NOP",
+          "before_lo": "0x124b12724a",
+          "before_hi": "0xfc80000040000",
+          "after_lo": "0x7918",
+          "after_hi": "0xfc80000000000",
+          "controls": {
+            "stall": 4,
+            "yield_raw": 0,
+            "wrbar": 7,
+            "rdbar": 7,
+            "wait_mask": 0
+          }
+        }
+      ],
+      "all_other_file_bytes_identical": true,
+      "all_other_functions_identical": true,
+      "resources_identical": true,
+      "embedded_ptx_identical": true,
+      "scheduling_fields_identical": true,
+      "opcode_counts": {
+        "LDC": 7,
+        "IADD3": 100,
+        "S2R": 10,
+        "LDCU": 22,
+        "PLOP3.LUT": 20,
+        "UPLOP3.LUT": 33,
+        "IMAD.X": 80,
+        "SHF.R.U32.HI": 2,
+        "SHFL.IDX": 12,
+        "SHF.R.S32.HI": 5,
+        "LEA.HI": 1,
+        "ISETP.NE.AND": 26,
+        "@!P2": 8,
+        "@!P0": 252,
+        "@P0": 51,
+        "HFMA2": 59,
+        "BRA": 80,
+        "IMAD.MOV.U32": 79,
+        "ELECT": 28,
+        "BSSY.RECONVERGENT": 9,
+        "@P4": 1,
+        "LDCU.64": 72,
+        "UIADD3": 326,
+        "UIADD3.X": 43,
+        "UTMACCTL.PF": 6,
+        "NOP": 148,
+        "BSYNC.RECONVERGENT": 9,
+        "VOTEU.ALL": 4,
+        "IMAD.U32": 120,
+        "@!UP0": 4,
+        "S2UR": 37,
+        "UMOV": 317,
+        "ULEA": 69,
+        "USHF.L.U32": 46,
+        "FENCE.VIEW.ASYNC.S": 13,
+        "SYNCS.EXCH.64": 48,
+        "CS2R.32": 4,
+        "IMAD": 18,
+        "R2UR": 123,
+        "@P3": 2,
+        "I2FP.F32.U32": 2,
+        "RPCMOV.32": 4,
+        "FMUL": 2,
+        "@!UP2": 9,
+        "F2I.U32.TRUNC.NTZ": 2,
+        "ISETP.NE.OR": 2,
+        "PRMT": 5,
+        "UIMAD": 12,
+        "@!UP1": 10,
+        "@UP3": 12,
+        "ULOP3.LUT": 86,
+        "BAR.SYNC.DEFER_BLOCKING": 8,
+        "UISETP.EQ.U32.AND": 1,
+        "USEL": 71,
+        "SEL": 14,
+        "BRA.U": 41,
+        "@!PT": 16,
+        "MEMBAR.ALL.CTA": 4,
+        "MEMBAR.ALL.GPU": 2,
+        "ERRBAR": 1,
+        "CGAERRBAR": 1,
+        "UCGABAR_ARV": 1,
+        "UCGABAR_WAIT": 1,
+        "CCTL.IVALL": 1,
+        "ISETP.GT.AND": 1,
+        "ISETP.GE.U32.AND": 6,
+        "USETMAXREG.DEALLOC.CTAPOOL": 5,
+        "ISETP.LE.U32.AND": 66,
+        "LDS.U8": 1,
+        "UISETP.NE.U32.AND": 4,
+        "BSSY": 2,
+        "DEPBAR.LE": 3,
+        "UTCATOMSWS.2CTA.FIND_AND_SET.ALIGN": 2,
+        "MOV": 204,
+        "NANOSLEEP": 1,
+        "LDS": 11,
+        "SHF.L.U32": 67,
+        "SYNCS.PHASECHK.TRANS64.TRYWAIT": 129,
+        "UPRMT": 11,
+        "VIADD": 11,
+        "SYNCS.ARRIVE.TRANS64.RED": 1,
+        "STS": 8,
+        "STAS": 1,
+        "ATOMS.OR": 4,
+        "ATOMS.XOR": 2,
+        "BSYNC": 2,
+        "BRA.DIV": 1,
+        "@!P6": 1,
+        "IMAD.SHL.U32": 6,
+        "SYNCS.ARRIVE.TRANS64.RED.A1T0": 11,
+        "CALL.REL.NOINC": 3,
+        "WARPSYNC.ALL": 1,
+        "UISETP.NE.AND": 45,
+        "UISETP.EQ.OR": 1,
+        "USHF.R.U32.HI": 38,
+        "UTCCP.T.S.2CTA.4x32dp128bit": 8,
+        "UIADD3.64": 17,
+        "UTCQMMA.2CTA": 16,
+        "UTCBAR.2CTA.MULTICAST": 11,
+        "UISETP.GE.AND": 5,
+        "USHF.R.S32.HI": 13,
+        "ULEA.HI": 5,
+        "UISETP.LT.AND": 3,
+        "LOP3.LUT": 145,
+        "@UP1": 9,
+        "@P1": 17,
+        "ULEA.HI.X.SX32": 3,
+        "@!UPT": 1,
+        "UISETP.GT.AND": 2,
+        "UVIRTCOUNT.DEALLOC.SMPOOL": 1,
+        "STS.U8": 1,
+        "EXIT": 6,
+        "LEA": 42,
+        "LDC.64": 69,
+        "STL.64": 14,
+        "LEPC": 60,
+        "CALL.ABS.NOINC": 60,
+        "STL": 40,
+        "CS2R": 17,
+        "IMAD.WIDE.U32": 8,
+        "SHF.R.U64": 80,
+        "ST.E": 64,
+        "ISETP.NE.U32.AND": 3,
+        "ISETP.NE.AND.EX": 1,
+        "ISETP.GE.AND": 2,
+        "I2F.U32.RP": 4,
+        "MUFU.RCP": 4,
+        "F2I.FTZ.U32.TRUNC.NTZ": 4,
+        "IMAD.HI.U32": 4,
+        "@P2": 7,
+        "IMAD.MOV": 2,
+        "LEA.HI.X": 2,
+        "STG.E": 2,
+        "SYNCS.ARRIVE.TRANS64.A1T0": 11,
+        "LDTM.x2": 2,
+        "FSETP.NEU.FTZ.AND": 8,
+        "VOTE.ANY": 1,
+        "@!P1": 19,
+        "FADD.FTZ": 5,
+        "FMUL.FTZ": 6,
+        "MUFU.EX2": 105,
+        "LDTM.x16": 16,
+        "STTM.x16": 10,
+        "FENCE.VIEW.ASYNC.T": 3,
+        "FMUL2": 64,
+        "F2FP.F16.F32.PACK_AB": 64,
+        "ST.E.128": 16,
+        "UISETP.NE.AND.EX": 1,
+        "MUFU.LG2": 1,
+        "FFMA.FTZ": 1,
+        "USETMAXREG.TRY_ALLOC.CTAPOOL": 1,
+        "UISETP.GE.U32.OR": 2,
+        "@UP0": 2,
+        "LDTM.STAT.x32.MAX.F32": 4,
+        "FMNMX3.FTZ": 36,
+        "FSEL": 70,
+        "FFMA2": 64,
+        "FMNMX.FTZ": 24,
+        "FADD2.FTZ.RM": 12,
+        "FADD2.FTZ": 24,
+        "FFMA2.FTZ": 36,
+        "STTM.x2": 4,
+        "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C": 64,
+        "UISETP.GT.U32.AND": 1,
+        "FADD2": 35,
+        "UISETP.LT.OR": 1,
+        "VIADDMNMX.U32": 1,
+        "BRX": 1,
+        "UIMAD.WIDE.U32": 4,
+        "UISETP.GE.U32.AND": 5,
+        "@UP2": 3,
+        "@!P4": 2,
+        "UTMALDG.5D.2CTA": 1,
+        "UTMALDG.4D.2CTA": 13,
+        "@!P3": 24,
+        "UTMALDG.4D.MULTICAST.2CTA": 12,
+        "LDL.64": 6,
+        "MOV.SPILL": 47,
+        "R2UR.FILL": 47,
+        "LDL.LU.64": 2,
+        "UTMAPF.L2.4D": 5,
+        "UTMASTG.5D": 32,
+        "UTMACMDFLUSH": 1,
+        "VOTEU.ANY": 1,
+        "UFLO.U32": 1,
+        "REDUX": 2,
+        "UTCATOMSWS.AND": 1,
+        "ISETP.EQ.U32.AND": 1,
+        "WARPSYNC.COLLECTIVE": 1,
+        "ENDCOLLECTIVE": 1,
+        "BPT.TRAP": 3,
+        "RET.REL.NODEC": 3
+      }
+    }
+  ]
+}

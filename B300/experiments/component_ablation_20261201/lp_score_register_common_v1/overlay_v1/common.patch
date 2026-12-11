@@ -1,0 +1,76 @@
+--- parent/cute/flash_fwd_sm100.py
++++ common/cute/flash_fwd_sm100.py
+@@ -42,7 +42,7 @@
+ import lp_fa4.cute.pipeline as pipeline_custom
+ import cutlass.pipeline as cutlass_pipeline
+ from lp_fa4.cute.mask import AttentionMask
+-from lp_fa4.cute.softmax import SoftmaxSm100, apply_score_mod_inner
++from lp_fa4.cute.softmax import diagnostic_score_switch, SoftmaxSm100, apply_score_mod_inner
+ from lp_fa4.cute.seqlen_info import SeqlenInfoQK
+ from lp_fa4.cute.block_info import BlockInfo
+ from lp_fa4.cute.block_sparsity import BlockSparseTensors
+@@ -106,7 +106,7 @@
+     (True, False, 192, False): {"ex2_emu_freq": 16, "ex2_emu_start_frg": 0, "num_regs_softmax": 184, "num_regs_correction": 80},
+     (False, True, 192, False): {"ex2_emu_freq": 32, "ex2_emu_start_frg": 1, "num_regs_softmax": 192, "num_regs_correction": 72},
+     (True, False, 128, True): {"ex2_emu_freq": 0, "ex2_emu_start_frg": 0, "num_regs_softmax": 176, "num_regs_correction": 80},
+-    (False, True, 128, True): {"ex2_emu_freq": 0, "ex2_emu_start_frg": 0, "num_regs_softmax": 176, "num_regs_correction": 64},
++    (False, True, 128, True): {"ex2_emu_freq": 0, "ex2_emu_start_frg": 0, "num_regs_softmax": 192, "num_regs_correction": 64},
+     (True, False, 192, True): {"ex2_emu_freq": 0, "ex2_emu_start_frg": 0, "num_regs_softmax": 176, "num_regs_correction": 64},
+     (False, True, 192, True): {"ex2_emu_freq": 0, "ex2_emu_start_frg": 0, "num_regs_softmax": 176, "num_regs_correction": 72},
+     (True, False, 256, False): {"ex2_emu_freq": 14, "ex2_emu_res": 6, "ex2_emu_start_frg": 0, "num_regs_softmax": 256, "num_regs_correction": 160},
+@@ -3089,6 +3089,7 @@
+                 max_offset=max_offset,
+             )
+             softmax.reset()
++            diagnostic_switch = diagnostic_score_switch()
+             diagnostic_scores = cute.make_rmem_tensor(
+                 thr_tmem_load.partition_D(tScS).shape, self.qk_acc_dtype
+             )
+@@ -3114,6 +3115,7 @@
+                 self.softmax_step,
+                 softmax=softmax,
+                 diagnostic_scores=diagnostic_scores,
++                diagnostic_switch=diagnostic_switch,
+                 thr_mma_qk=thr_mma_qk,
+                 pipeline_s_p_o=pipeline_s_p_o,
+                 pipeline_p_lastsplit=pipeline_p_lastsplit,
+@@ -3302,6 +3304,7 @@
+         n_block: Int32,
+         softmax: SoftmaxSm100,
+         diagnostic_scores: cute.Tensor,
++        diagnostic_switch: Int32,
+         thr_mma_qk: cute.ThrMma,
+         pipeline_s_p_o: pipeline.PipelineAsync,
+         pipeline_p_lastsplit: pipeline.PipelineAsync,
+@@ -3376,8 +3379,11 @@
+                 hw_row_max = cute.arch.fmax(hw_row_max, tSrS_t2r_max[i])
+         else:
+             tSrS_t2r = diagnostic_scores
+-            if const_expr(is_first or False):
++            if const_expr(is_first):
+                 cute.copy(thr_tmem_load, tStS_t2r, tSrS_t2r)
++            else:
++                if (diagnostic_switch & Int32(1)) == Int32(0):
++                    cute.copy(thr_tmem_load, tStS_t2r, tSrS_t2r)
+             hw_row_max = None
+         if const_expr(self.blockscaled and self.q_stage == 2):
+             if stage == 0:
+--- parent/cute/softmax.py
++++ common/cute/softmax.py
+@@ -34,6 +34,16 @@
+             asm_dialect=llvm.AsmDialect.AD_ATT,
+         )
+     )
++
++
++@dsl_user_op
++def diagnostic_score_switch(*, loc=None, ip=None):
++    # Uniform within a CTA. Captured binaries replace this one source slot
++    # with MOV 0 / MOV 1; all other instructions and resource config match.
++    return cutlass.Int32(llvm.inline_asm(
++        T.i32(), [], "mov.u32 $0, %smid;", "=r",
++        has_side_effects=True, is_align_stack=False,
++        asm_dialect=llvm.AsmDialect.AD_ATT))
+ 
+ 
+ E4M3_MAX_NORM_RCP = 1.0 / 448.0

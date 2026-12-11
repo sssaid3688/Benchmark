@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "runs": 63,
+  "time": 1796125713.4233642,
+  "arms": [
+    "original",
+    "max0_ldred_keep",
+    "max0_ldred_merge_nop",
+    "max0_ldred_merge_update_nop",
+    "max0_load32_merge_update_nop",
+    "pconst_pack16_keep",
+    "pconst_pack16_nop"
+  ],
+  "groups": {
+    "max0": [
+      "max0_ldred_keep",
+      "max0_ldred_merge_nop",
+      "max0_ldred_merge_update_nop",
+      "max0_load32_merge_update_nop"
+    ],
+    "pconst": [
+      "pconst_pack16_keep",
+      "pconst_pack16_nop"
+    ]
+  },
+  "matched_output_checks": true,
+  "native_identity_verified": true,
+  "source_counters": false,
+  "globaltimer": false
+}

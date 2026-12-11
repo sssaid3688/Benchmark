@@ -1,0 +1,16 @@
+--- oneadd_keep_loads/cute/flash_fwd_sm100.py
++++ oneadd_zero_bypass_score/cute/flash_fwd_sm100.py
+@@ -3373,7 +3373,12 @@
+             tSrS_t2r = cute.make_rmem_tensor(
+                 thr_tmem_load.partition_D(tScS).shape, self.qk_acc_dtype
+             )
+-            cute.copy(thr_tmem_load, tStS_t2r, tSrS_t2r)
++            if const_expr(self.blockscaled and not is_first):
++                # Diagnostic: no steady score TMEM load. Every register is
++                # explicitly initialized before the unchanged volatile add.
++                tSrS_t2r.fill(Float32(0.0))
++            else:
++                cute.copy(thr_tmem_load, tStS_t2r, tSrS_t2r)
+             hw_row_max = None
+         if const_expr(self.blockscaled and self.q_stage == 2):
+             if stage == 0:

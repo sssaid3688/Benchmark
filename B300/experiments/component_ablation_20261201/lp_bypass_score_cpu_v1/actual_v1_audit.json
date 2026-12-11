@@ -1,0 +1,203 @@
+{
+  "status": "PASS_CPU_ACTUAL_WIDE_CONSTANT_P_AUDIT",
+  "GPU_launches": 0,
+  "rows": [
+    {
+      "arm": "oneadd_keep_loads",
+      "function_sha256": "1748e4dc6faa75680b2ac3c7f4d6f093f0b171bbc7c65bbecf9629c006769e2e",
+      "cubin_sha256": "bb8909ceaf8a8d629af6d08d825f2f93e3d84f637b97c8e901197fcd3494efad",
+      "full_instruction_count": 3912,
+      "resource_usage": "\nResource usage:\n Common:\n  GLOBAL:0\n Function kernel_cutlass_kernel_lp_fa4cuteflash_fwd_sm100FlashAttentionForwardSm100_object_at__tensor000o111012_tensor000o111012_tensor000o101112_tensor0000o1073741824214748364711101213_None_tensor_0:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[0]:2184 TEXTURE:0 SURFACE:0 SAMPLER:0\n",
+      "loop_start_pc": 42288,
+      "loop_backedge_pc": 46032,
+      "loop_instruction_count": 235,
+      "loop_opcode_counts": {
+        "MOV": 3,
+        "SHF.L.U32": 2,
+        "SYNCS.PHASECHK.TRANS64.TRYWAIT": 2,
+        "BRA": 2,
+        "R2UR": 7,
+        "UIADD3": 1,
+        "UISETP.NE.U32.AND": 1,
+        "PLOP3.LUT": 4,
+        "LDTM.x32": 4,
+        "FADD": 128,
+        "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C": 64,
+        "NOP": 2,
+        "BAR.ARV": 3,
+        "HFMA2": 1,
+        "STTM": 1,
+        "FENCE.VIEW.ASYNC.T": 2,
+        "STTM.x8": 4,
+        "SYNCS.ARRIVE.TRANS64.A1T0": 1,
+        "ULOP3.LUT": 2,
+        "BRA.U": 1
+      },
+      "finite": true,
+      "repeat": true,
+      "AOT_roundtrip": true
+    },
+    {
+      "arm": "oneadd_zero_bypass_score",
+      "function_sha256": "09dcd55b5c5a1330802dceffbde6aab54189b437982ee73dc6e1fc9f47be2bb8",
+      "cubin_sha256": "3a71e5b459f4ffbc0b07456dce3514cdd830111af6de9d72e6cd95b7be90a29c",
+      "full_instruction_count": 3736,
+      "resource_usage": "\nResource usage:\n Common:\n  GLOBAL:0\n Function kernel_cutlass_kernel_lp_fa4cuteflash_fwd_sm100FlashAttentionForwardSm100_object_at__tensor000o111012_tensor000o111012_tensor000o101112_tensor0000o1073741824214748364711101213_None_tensor_0:\n  REG:128 STACK:0 SHARED:1024 LOCAL:0 CONSTANT[0]:2184 TEXTURE:0 SURFACE:0 SAMPLER:0\n",
+      "loop_start_pc": 42288,
+      "loop_backedge_pc": 43280,
+      "loop_instruction_count": 63,
+      "loop_opcode_counts": {
+        "IMAD.U32": 2,
+        "PLOP3.LUT": 4,
+        "SHF.L.U32": 2,
+        "SYNCS.PHASECHK.TRANS64.TRYWAIT": 2,
+        "BRA": 2,
+        "NOP": 2,
+        "BAR.ARV": 3,
+        "IMAD.MOV.U32": 16,
+        "R2UR": 5,
+        "F2FP.SATFINITE.E4M3.F32.PACK_AB_MERGE_C": 1,
+        "UIADD3": 1,
+        "MOV": 10,
+        "PRMT": 1,
+        "UISETP.NE.U32.AND": 1,
+        "STTM": 1,
+        "FENCE.VIEW.ASYNC.T": 2,
+        "STTM.x8": 4,
+        "SYNCS.ARRIVE.TRANS64.A1T0": 1,
+        "ULOP3.LUT": 2,
+        "BRA.U": 1
+      },
+      "finite": true,
+      "repeat": true,
+      "AOT_roundtrip": true
+    }
+  ],
+  "first_KV_four_score_loads_retained": [
+    {
+      "pc": 32752,
+      "asm": "LDTM.x32 R100, tmem[UR18]",
+      "lo": 77315996142,
+      "hi": 4050600973828096
+    },
+    {
+      "pc": 32768,
+      "asm": "LDTM.x32 R68, tmem[UR11]",
+      "lo": 47249127918,
+      "hi": 4120969718005760
+    },
+    {
+      "pc": 32784,
+      "asm": "LDTM.x32 R36, tmem[UR10+0x40]",
+      "lo": 70411696241134,
+      "hi": 4191338462183424
+    },
+    {
+      "pc": 32800,
+      "asm": "LDTM.x32 R4, tmem[UR9+0x60]",
+      "lo": 105591771265518,
+      "hi": 4261707206361088
+    }
+  ],
+  "steady_score_loads": 0,
+  "steady_scalar_ADD": 0,
+  "steady_FP8_pack": 1,
+  "steady_P_stores": [
+    {
+      "pc": 42880,
+      "source_registers": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "payload": "eight 32-bit words, each four FP8(1) values"
+    },
+    {
+      "pc": 43088,
+      "source_registers": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "payload": "eight 32-bit words, each four FP8(1) values"
+    },
+    {
+      "pc": 43152,
+      "source_registers": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "payload": "eight 32-bit words, each four FP8(1) values"
+    },
+    {
+      "pc": 43168,
+      "source_registers": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "payload": "eight 32-bit words, each four FP8(1) values"
+    }
+  ],
+  "static_producer_sequences": [
+    {
+      "opcode": "UTCQMMA",
+      "control_count": 48,
+      "bypass_count": 48,
+      "sequence_assembly_equal": true,
+      "sequence_instruction_bytes_equal": true
+    },
+    {
+      "opcode": "UTCCP.T.S.4x32dp128bit",
+      "control_count": 24,
+      "bypass_count": 24,
+      "sequence_assembly_equal": true,
+      "sequence_instruction_bytes_equal": true
+    },
+    {
+      "opcode": "UTMALDG.3D",
+      "control_count": 12,
+      "bypass_count": 12,
+      "sequence_assembly_equal": true,
+      "sequence_instruction_bytes_equal": true
+    },
+    {
+      "opcode": "UTMASTG.4D",
+      "control_count": 4,
+      "bypass_count": 4,
+      "sequence_assembly_equal": true,
+      "sequence_instruction_bytes_equal": true
+    },
+    {
+      "opcode": "UTCBAR",
+      "control_count": 18,
+      "bypass_count": 18,
+      "sequence_assembly_equal": true,
+      "sequence_instruction_bytes_equal": true
+    }
+  ],
+  "strict_score_load_only": false,
+  "dynamic_QK_PV_work_retention_proven": false,
+  "note": "Static producer instruction preservation is not dynamic-work proof. Wide constant-P ablation changes score loads, ADD, packing, operand values and compiler schedule; actual counters remain required."
+}

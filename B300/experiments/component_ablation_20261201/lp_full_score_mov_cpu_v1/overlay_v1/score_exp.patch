@@ -1,0 +1,31 @@
+--- control/softmax.py
++++ score_mov/softmax.py
+@@ -17,6 +17,17 @@
+ from quack.cute_dsl_utils import ParamsBase
+ from lp_fa4.cute.seqlen_info import SeqlenInfoQK
+ from lp_fa4.cute.utils import AuxData
++
++
++@dsl_user_op
++def diagnostic_score_noexp_f32(a: Float32, *, loc=None, ip=None) -> Float32:
++    # Opaque identity keeps each score as a dependency. Masked scores may
++    # remain -inf and the result is deliberately NOT correct softmax.
++    return Float32(llvm.inline_asm(
++        T.f32(), [Float32(a).ir_value(loc=loc, ip=ip)],
++        "mov.b32 $0, $1;", "=f,f",
++        has_side_effects=True, is_align_stack=False,
++        asm_dialect=llvm.AsmDialect.AD_ATT))
+ 
+ 
+ E4M3_MAX_NORM_RCP = 1.0 / 448.0
+@@ -556,8 +567,8 @@
+                 # acc_S_row_frg[k, j] = cute.math.exp2(acc_S_row_frg[k, j], fastmath=True)
+                 # acc_S_row_frg[k + 1, j] = cute.math.exp2(acc_S_row_frg[k + 1, j], fastmath=True)
+                 if cutlass.const_expr(ex2_emu_freq == 0):
+-                    acc_S_row_frg[k, j] = cute.math.exp2(acc_S_row_frg[k, j], fastmath=True)
+-                    acc_S_row_frg[k + 1, j] = cute.math.exp2(acc_S_row_frg[k + 1, j], fastmath=True)
++                    acc_S_row_frg[k, j] = diagnostic_score_noexp_f32(acc_S_row_frg[k, j])
++                    acc_S_row_frg[k + 1, j] = diagnostic_score_noexp_f32(acc_S_row_frg[k + 1, j])
+                 else:
+                     if cutlass.const_expr(
+                         k % ex2_emu_freq < ex2_emu_freq - ex2_emu_res

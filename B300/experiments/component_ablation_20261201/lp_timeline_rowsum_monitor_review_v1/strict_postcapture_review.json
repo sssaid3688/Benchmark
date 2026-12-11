@@ -1,0 +1,68 @@
+{
+  "status": "CPU_STRICT_POSTCAPTURE_ORDER_REVIEW_PASS",
+  "GPU_launches": 0,
+  "original_labels_and_gates_unchanged": true,
+  "no_clean_claim": true,
+  "reviews": [
+    {
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s170100_v1/0_off_keep",
+      "original_labels": [
+        "PROCESS_ACTIVITY_OBSERVATION_UNKNOWN"
+      ],
+      "original_eligibility": false,
+      "supplementary_label": "FINAL_HEADERLESS_EMPTY_OBSERVATION_PROVEN_AFTER_CAPTURE",
+      "raw_inputs_unchanged": true,
+      "rows": [
+        {
+          "sample_index": 24,
+          "query_wall_start_lower_bound_ns": 1796144910557844722,
+          "last_measured_kernel_end_utc_ns": 1796144906939372330,
+          "minimum_query_after_kernel_seconds": 3.618472392,
+          "query_after_last_measured_kernel": true,
+          "minimum_margin_after_optional_one_second_pmon_lookback_seconds": 2.618472392,
+          "caveat": "The one-second pmon lookback is a conservative descriptive allowance, not a proven hardware sampling boundary."
+        }
+      ]
+    },
+    {
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/1_probe_keep",
+      "original_labels": [
+        "PROCESS_ACTIVITY_OBSERVATION_UNKNOWN"
+      ],
+      "original_eligibility": false,
+      "supplementary_label": "FINAL_HEADERLESS_EMPTY_OBSERVATION_PROVEN_AFTER_CAPTURE",
+      "raw_inputs_unchanged": true,
+      "rows": [
+        {
+          "sample_index": 72,
+          "query_wall_start_lower_bound_ns": 1796145047944837802,
+          "last_measured_kernel_end_utc_ns": 1796145044331551279,
+          "minimum_query_after_kernel_seconds": 3.613286523,
+          "query_after_last_measured_kernel": true,
+          "minimum_margin_after_optional_one_second_pmon_lookback_seconds": 2.613286523,
+          "caveat": "The one-second pmon lookback is a conservative descriptive allowance, not a proven hardware sampling boundary."
+        }
+      ]
+    },
+    {
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_timeline_rowsum_s510300_v1/3_off_freeze",
+      "original_labels": [
+        "PROCESS_ACTIVITY_OBSERVATION_UNKNOWN"
+      ],
+      "original_eligibility": false,
+      "supplementary_label": "FINAL_HEADERLESS_EMPTY_OBSERVATION_PROVEN_AFTER_CAPTURE",
+      "raw_inputs_unchanged": true,
+      "rows": [
+        {
+          "sample_index": 70,
+          "query_wall_start_lower_bound_ns": 1796145135847981958,
+          "last_measured_kernel_end_utc_ns": 1796145132208311546,
+          "minimum_query_after_kernel_seconds": 3.639670412,
+          "query_after_last_measured_kernel": true,
+          "minimum_margin_after_optional_one_second_pmon_lookback_seconds": 2.639670412,
+          "caveat": "The one-second pmon lookback is a conservative descriptive allowance, not a proven hardware sampling boundary."
+        }
+      ]
+    }
+  ]
+}

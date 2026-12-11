@@ -1,0 +1,21 @@
+--- control/flash_fwd_sm100.py
++++ skip_interior_wait/flash_fwd_sm100.py
+@@ -3485,7 +3485,17 @@
+             pipeline_s_p_o.consumer_release_w_index(stage)
+         if const_expr(self.unroll_kv and (not self.blockscaled or is_first)):
+             softmax.update_row_sum(tSrS_t2r.load(), acc_scale, is_first)
+-        pipeline_sm_stats.producer_acquire_w_index_phase(stage, sm_stats_producer_phase)
++        if const_expr(
++            self.blockscaled and self.q_stage == 2 and not is_first
++            and not self.is_causal and not self.is_local
++            and not self.is_split_kv and not self.use_block_sparsity
++        ):
++            # Diagnostic: local scale=1 leaves no steady stats payload.
++            # Keep the last wait before final SMEM stats/named-barrier reuse.
++            if n_block == 0:
++                pipeline_sm_stats.producer_acquire_w_index_phase(stage, sm_stats_producer_phase)
++        else:
++            pipeline_sm_stats.producer_acquire_w_index_phase(stage, sm_stats_producer_phase)
+         if const_expr(not self.unroll_kv and (not self.blockscaled or is_first)):
+             softmax.update_row_sum(tSrS_t2r.load(), acc_scale, is_first)
+         # acc_scale = cute.math.exp2(acc_scale_, fastmath=True)

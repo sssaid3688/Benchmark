@@ -1,0 +1,27 @@
+--- control/flash_fwd_sm100.py
++++ defer_qk0_wait/flash_fwd_sm100.py
+@@ -2509,6 +2509,13 @@
+                             mma_kv_release_state.advance()
+                         # End of GEMM_PV00 (P0 * V0 -> O0_partial)
+ 
++                        # QK0 and PV1 have disjoint TMEM data/scale ranges.
++                        # Retain QK0 completion before any following QK1 copy/MMA.
++                        if const_expr(self.external_mx and self.blockscaled and self.q_stage == 2 and not self.is_causal and not self.is_local and not self.is_split_kv and not self.use_block_sparsity and stage == 1):
++                            pipeline_s_p_o.sync_object_full.wait(
++                                0, s_full_producer_phase
++                            )
++
+                         # GEMM_QK0i (Q0 * Ki -> S0)
+                         # 1. wait for Ki
+                         if const_expr(stage == 0):
+@@ -2594,8 +2601,8 @@
+                         # gemm_Si[stage](tCrB=tSrK[None, None, None, Ki_index])
+                         # 3. release S0 / S1
+                         pipeline_s_p_o.producer_commit_w_index(stage)
+-                        if const_expr(self.external_mx):
+-                            # QK and the next PV reuse adjacent TMEM scale storage.
++                        if const_expr(self.external_mx and not (self.external_mx and self.blockscaled and self.q_stage == 2 and not self.is_causal and not self.is_local and not self.is_split_kv and not self.use_block_sparsity and stage == 0)):
++                            # Stage1 and every non-target path retain the original wait.
+                             pipeline_s_p_o.sync_object_full.wait(
+                                 stage, s_full_producer_phase
+                             )

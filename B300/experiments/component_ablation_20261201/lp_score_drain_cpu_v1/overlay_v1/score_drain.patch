@@ -1,0 +1,76 @@
+--- control/flash_fwd_sm100.py
++++ skip_steady_drain/flash_fwd_sm100.py
+@@ -2540,16 +2540,25 @@
+                                 Ki_index if const_expr(self.external_mx) else 0,
+                             )
+                             if const_expr(self.q_stage == 2):
+-                                if stage == 0:
+-                                    cute.arch.barrier(
+-                                        barrier_id=self.mbar_mma_p1_id,
+-                                        number_of_threads=self.mbar_mma_threads,
+-                                    )
++                                if const_expr(self.external_mx and self.blockscaled and self.q_stage == 2 and not self.is_causal and not self.is_local and not self.is_split_kv and not self.use_block_sparsity):
++                                    # Constant-P diagnostic: first S1 still has a real reader.
++                                    if const_expr(stage == 0):
++                                        if i == 0:
++                                            cute.arch.barrier(
++                                                barrier_id=self.mbar_mma_p1_id,
++                                                number_of_threads=self.mbar_mma_threads,
++                                            )
+                                 else:
+-                                    cute.arch.barrier(
+-                                        barrier_id=self.mbar_mma_p0_id,
+-                                        number_of_threads=self.mbar_mma_threads,
+-                                    )
++                                    if stage == 0:
++                                        cute.arch.barrier(
++                                            barrier_id=self.mbar_mma_p1_id,
++                                            number_of_threads=self.mbar_mma_threads,
++                                        )
++                                    else:
++                                        cute.arch.barrier(
++                                            barrier_id=self.mbar_mma_p0_id,
++                                            number_of_threads=self.mbar_mma_threads,
++                                        )
+                                 cute.copy(
+                                     tiled_copy_sfq,
+                                     sSFQ_compact[sfq_coord],
+@@ -3386,16 +3395,31 @@
+                     pass
+                 else:
+                     cute.arch.fence_view_async_tmem_load()
++                    if const_expr(not (self.external_mx and self.blockscaled and self.q_stage == 2 and not self.is_causal and not self.is_local and not self.is_split_kv and not self.use_block_sparsity) or is_first):
++                        cute.arch.barrier_arrive(
++                            barrier_id=self.mbar_mma_p0_id,
++                            number_of_threads=self.mbar_mma_threads,
++                        )
++            else:
++                cute.arch.fence_view_async_tmem_load()
++                if const_expr(self.external_mx and self.blockscaled and self.q_stage == 2 and not self.is_causal and not self.is_local and not self.is_split_kv and not self.use_block_sparsity):
++                    # Keep the tail token consumed by the next persistent tile.
++                    if const_expr(is_first):
++                        cute.arch.barrier_arrive(
++                            barrier_id=self.mbar_mma_p1_id,
++                            number_of_threads=self.mbar_mma_threads,
++                        )
++                    else:
++                        if n_block == 0:
++                            cute.arch.barrier_arrive(
++                                barrier_id=self.mbar_mma_p1_id,
++                                number_of_threads=self.mbar_mma_threads,
++                            )
++                else:
+                     cute.arch.barrier_arrive(
+-                        barrier_id=self.mbar_mma_p0_id,
++                        barrier_id=self.mbar_mma_p1_id,
+                         number_of_threads=self.mbar_mma_threads,
+                     )
+-            else:
+-                cute.arch.fence_view_async_tmem_load()
+-                cute.arch.barrier_arrive(
+-                    barrier_id=self.mbar_mma_p1_id,
+-                    number_of_threads=self.mbar_mma_threads,
+-                )
+         # tSrS_t2r = copy_utils.load_t2r(thr_tmem_load, tScS_shape, tStS_t2r)
+         if cutlass.const_expr(self.score_mod is not None):
+             self.apply_score_mod(

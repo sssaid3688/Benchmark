@@ -1,0 +1,247 @@
+{
+  "status": "CPU_COMPARISON_OF_SIX_RECORDED_COUNTERS",
+  "records": [
+    {
+      "sequence": 170100,
+      "component": "keep",
+      "policy": "skip",
+      "NCU_ms": 250.62816,
+      "average_SM_MHz": 1621.555370673431,
+      "SM_elapsed_cycles": 406407438.89,
+      "SM_elapsed_cycle_reduction_pct": 0.0,
+      "frequency_change_pct": 0.0,
+      "NCU_time_reduction_pct": 0.0,
+      "work_counts_equal_matching_keep": true,
+      "normalized": {
+        "SM_elapsed_cycles_per_logical_double_Q_KV_step": 1701.440422606177,
+        "TC_active_cycles_per_logical_step": 1023.9268463243974,
+        "TMEM_active_cycles_per_logical_step": 1223.1655198115807,
+        "total_KV_steps": 35351400,
+        "physical_SM_count": 148,
+        "note": "Global work-normalized counts, not a sampled CTA timeline; overlapping active percentages must not be added."
+      },
+      "original_model_prediction_match": false,
+      "original_model_raw_read_write_residual": [
+        141299200,
+        141299200
+      ],
+      "ratio_consistency_check": true,
+      "observation": {
+        "labels": [
+          "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 23,
+        "max_sample_gap_seconds": 0.651172943,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      }
+    },
+    {
+      "sequence": 170100,
+      "component": "exp68",
+      "policy": "skip",
+      "NCU_ms": 246.061696,
+      "average_SM_MHz": 1620.8766019397021,
+      "SM_elapsed_cycles": 398835645.68,
+      "SM_elapsed_cycle_reduction_pct": 1.8631039900943835,
+      "frequency_change_pct": -0.04185911539037468,
+      "NCU_time_reduction_pct": 1.8220075509471911,
+      "work_counts_equal_matching_keep": true,
+      "normalized": {
+        "SM_elapsed_cycles_per_logical_double_Q_KV_step": 1669.7408182035224,
+        "TC_active_cycles_per_logical_step": 1024.0520438042204,
+        "TMEM_active_cycles_per_logical_step": 1221.582382597697,
+        "total_KV_steps": 35351400,
+        "physical_SM_count": 148,
+        "note": "Global work-normalized counts, not a sampled CTA timeline; overlapping active percentages must not be added."
+      },
+      "original_model_prediction_match": false,
+      "original_model_raw_read_write_residual": [
+        141299200,
+        141299200
+      ],
+      "ratio_consistency_check": true,
+      "observation": {
+        "labels": [
+          "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 23,
+        "max_sample_gap_seconds": 0.652666873,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      }
+    },
+    {
+      "sequence": 170100,
+      "component": "packzero32",
+      "policy": "skip",
+      "NCU_ms": 237.891904,
+      "average_SM_MHz": 1685.3814423209626,
+      "SM_elapsed_cycles": 400938600.28,
+      "SM_elapsed_cycle_reduction_pct": 1.3456541604988326,
+      "frequency_change_pct": 3.936101893395394,
+      "NCU_time_reduction_pct": 5.081733832303604,
+      "work_counts_equal_matching_keep": true,
+      "normalized": {
+        "SM_elapsed_cycles_per_logical_double_Q_KV_step": 1678.5449187709678,
+        "TC_active_cycles_per_logical_step": 1024.0802549421674,
+        "TMEM_active_cycles_per_logical_step": 1222.4842643408958,
+        "total_KV_steps": 35351400,
+        "physical_SM_count": 148,
+        "note": "Global work-normalized counts, not a sampled CTA timeline; overlapping active percentages must not be added."
+      },
+      "original_model_prediction_match": false,
+      "original_model_raw_read_write_residual": [
+        141299200,
+        141299200
+      ],
+      "ratio_consistency_check": true,
+      "observation": {
+        "labels": [
+          "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 23,
+        "max_sample_gap_seconds": 0.624960068,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      }
+    },
+    {
+      "sequence": 510300,
+      "component": "keep",
+      "policy": "skip",
+      "NCU_ms": 2465.41568,
+      "average_SM_MHz": 1480.5214373748124,
+      "SM_elapsed_cycles": 3650100766.28,
+      "SM_elapsed_cycle_reduction_pct": 0.0,
+      "frequency_change_pct": 0.0,
+      "NCU_time_reduction_pct": 0.0,
+      "work_counts_equal_matching_keep": true,
+      "normalized": {
+        "SM_elapsed_cycles_per_logical_double_Q_KV_step": 1698.7723686781437,
+        "TC_active_cycles_per_logical_step": 1024.019983839185,
+        "TMEM_active_cycles_per_logical_step": 1223.2859826851313,
+        "total_KV_steps": 318003120,
+        "physical_SM_count": 148,
+        "note": "Global work-normalized counts, not a sampled CTA timeline; overlapping active percentages must not be added."
+      },
+      "original_model_prediction_match": false,
+      "original_model_raw_read_write_residual": [
+        1271693440,
+        1271693440
+      ],
+      "ratio_consistency_check": true,
+      "observation": {
+        "labels": [
+          "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 87,
+        "max_sample_gap_seconds": 0.644044934,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      }
+    },
+    {
+      "sequence": 510300,
+      "component": "exp68",
+      "policy": "skip",
+      "NCU_ms": 2442.749344,
+      "average_SM_MHz": 1466.440894760097,
+      "SM_elapsed_cycles": 3582147533.69,
+      "SM_elapsed_cycle_reduction_pct": 1.8616810039262188,
+      "frequency_change_pct": -0.9510529371112852,
+      "NCU_time_reduction_pct": 0.9193717791232681,
+      "work_counts_equal_matching_keep": true,
+      "normalized": {
+        "SM_elapsed_cycles_per_logical_double_Q_KV_step": 1667.1466461905154,
+        "TC_active_cycles_per_logical_step": 1023.9614700902146,
+        "TMEM_active_cycles_per_logical_step": 1221.5183476637906,
+        "total_KV_steps": 318003120,
+        "physical_SM_count": 148,
+        "note": "Global work-normalized counts, not a sampled CTA timeline; overlapping active percentages must not be added."
+      },
+      "original_model_prediction_match": false,
+      "original_model_raw_read_write_residual": [
+        1271693440,
+        1271693440
+      ],
+      "ratio_consistency_check": true,
+      "observation": {
+        "labels": [
+          "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 87,
+        "max_sample_gap_seconds": 0.681496892,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      }
+    },
+    {
+      "sequence": 510300,
+      "component": "packzero32",
+      "policy": "skip",
+      "NCU_ms": 2355.517408,
+      "average_SM_MHz": 1527.719868033342,
+      "SM_elapsed_cycles": 3598570743.7,
+      "SM_elapsed_cycle_reduction_pct": 1.4117424662913436,
+      "frequency_change_pct": 3.187959962418341,
+      "NCU_time_reduction_pct": 4.457596051307666,
+      "work_counts_equal_matching_keep": true,
+      "normalized": {
+        "SM_elapsed_cycles_per_logical_double_Q_KV_step": 1674.7900777438913,
+        "TC_active_cycles_per_logical_step": 1023.9666535326152,
+        "TMEM_active_cycles_per_logical_step": 1222.7642357608152,
+        "total_KV_steps": 318003120,
+        "physical_SM_count": 148,
+        "note": "Global work-normalized counts, not a sampled CTA timeline; overlapping active percentages must not be added."
+      },
+      "original_model_prediction_match": false,
+      "original_model_raw_read_write_residual": [
+        1271693440,
+        1271693440
+      ],
+      "ratio_consistency_check": true,
+      "observation": {
+        "labels": [
+          "NO_FOREIGN_ACTIVITY_OBSERVED_IN_SAMPLES"
+        ],
+        "foreign_active_pids": [],
+        "foreign_unknown_pids": [],
+        "foreign_idle_resident_pids": [],
+        "configured_clock_power": [
+          "2032, 3996, 1100.00"
+        ],
+        "sample_count": 85,
+        "max_sample_gap_seconds": 0.63813957,
+        "limitation": "pmon is sampled at roughly one second; zero is not proof of no work between samples. Short (<2s) captures remain unknown. Resident contexts alone are allowed; no exclusivity claim."
+      }
+    }
+  ],
+  "archive_sha256": "892c15190fa137697c0055a4a40519fe71703c0eeb2adf8758a8aab1c912661c",
+  "no_new_GPU_launches": true
+}

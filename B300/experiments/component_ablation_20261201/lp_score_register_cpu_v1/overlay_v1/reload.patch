@@ -1,0 +1,42 @@
+--- parent/cute/flash_fwd_sm100.py
++++ reload/cute/flash_fwd_sm100.py
+@@ -3089,6 +3089,9 @@
+                 max_offset=max_offset,
+             )
+             softmax.reset()
++            diagnostic_scores = cute.make_rmem_tensor(
++                thr_tmem_load.partition_D(tScS).shape, self.qk_acc_dtype
++            )
+ 
+             if const_expr(self.use_block_sparsity):
+                 tile_block_count = get_total_block_count(
+@@ -3110,6 +3113,7 @@
+             softmax_step = partial(
+                 self.softmax_step,
+                 softmax=softmax,
++                diagnostic_scores=diagnostic_scores,
+                 thr_mma_qk=thr_mma_qk,
+                 pipeline_s_p_o=pipeline_s_p_o,
+                 pipeline_p_lastsplit=pipeline_p_lastsplit,
+@@ -3297,6 +3301,7 @@
+         s0_s1_sequence_phase: Int32,
+         n_block: Int32,
+         softmax: SoftmaxSm100,
++        diagnostic_scores: cute.Tensor,
+         thr_mma_qk: cute.ThrMma,
+         pipeline_s_p_o: pipeline.PipelineAsync,
+         pipeline_p_lastsplit: pipeline.PipelineAsync,
+@@ -3370,10 +3375,9 @@
+             for i in cutlass.range_constexpr(1, cute.size(tSrS_t2r_max)):
+                 hw_row_max = cute.arch.fmax(hw_row_max, tSrS_t2r_max[i])
+         else:
+-            tSrS_t2r = cute.make_rmem_tensor(
+-                thr_tmem_load.partition_D(tScS).shape, self.qk_acc_dtype
+-            )
+-            cute.copy(thr_tmem_load, tStS_t2r, tSrS_t2r)
++            tSrS_t2r = diagnostic_scores
++            if const_expr(is_first or True):
++                cute.copy(thr_tmem_load, tStS_t2r, tSrS_t2r)
+             hw_row_max = None
+         if const_expr(self.blockscaled and self.q_stage == 2):
+             if stage == 0:

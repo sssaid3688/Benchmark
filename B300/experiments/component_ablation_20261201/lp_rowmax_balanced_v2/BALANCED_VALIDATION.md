@@ -1,0 +1,5 @@
+# 对称验证版本
+
+本版本沿用v1的源码、9个机器码payload与数据流证明，且逐文件SHA相同。仅修正计时外验证：全部三臂都加载共同控制、执行1次reference forward、保留相同reference clone，并保存校验后/capture前live与reserved bytes。逐次真实加载函数和MMA/TMEM计数照旧验证。
+
+主kernel计时仍是预热10次后的2次设备起止时间。每shape每O策略内，三臂的capture前live bytes必须精确相同；reserved bytes全部保留，不将其等同物理页/缓存映射一致。独立进程的物理地址和实际频率仍可能不同。原v1的时延/周期因验证缓冲不对称而保留为非最终证据，不与v2混用取最优。

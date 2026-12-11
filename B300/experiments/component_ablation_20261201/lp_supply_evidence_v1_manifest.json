@@ -1,0 +1,1139 @@
+{
+  "status": "FROZEN_COMPLETE_SINGLE_CTA_SUPPLY_EVIDENCE",
+  "directories": [
+    "lp_1cta_supply_cpu_v1",
+    "lp_1cta_sf_cpu_v1",
+    "lp_1cta_sf_destination_v1"
+  ],
+  "files": [
+    {
+      "path": "LP_H40_FINDINGS_20261202.md",
+      "bytes": 53265,
+      "sha256": "e378abddaf79c1f12478a553fa353afb8e186ae917ce9b3e5c9a07dd8c8a8173",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/LP_H40_FINDINGS_20261202.md"
+    },
+    {
+      "path": "NEXT_TMA_SUPPLY_DESIGN.md",
+      "bytes": 2560,
+      "sha256": "92fb90f3f3efde2646f5be447d85a92be38e4aaf3112b7bfa4d4d325f7d9cb70",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/NEXT_TMA_SUPPLY_DESIGN.md"
+    },
+    {
+      "path": "SUPPLY_FINDINGS_20261202.md",
+      "bytes": 5350,
+      "sha256": "0c25fe628327d6651c90276b53e5a2e16a5115ed5d765de1944f4dfe94c5164f",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/SUPPLY_FINDINGS_20261202.md"
+    },
+    {
+      "path": "archive_supply_evidence.py",
+      "bytes": 2119,
+      "sha256": "d353426710261d789578de0bd290e4ec1800f3c0d0b99dca0ec54f572cc88e97",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/archive_supply_evidence.py"
+    },
+    {
+      "path": "idle_resident_monitor.py",
+      "bytes": 5908,
+      "sha256": "96309899f291793c0f44acfeb090fcfa2eff789e6ec86f0a0ab8eb1b699867be",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/idle_resident_monitor.py"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/DESIGN.md",
+      "bytes": 1499,
+      "sha256": "5324504162e57072a51e70e89c6e4df6a6c0941e3d57ba1e3680a07591c1dce0",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/DESIGN.md"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/PREPARATION.json",
+      "bytes": 404,
+      "sha256": "956576c9b03cfa13e68fb2f7f91af1ffa7617de410668342d241fcb04905a712",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/PREPARATION.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/RESULTS.md",
+      "bytes": 2472,
+      "sha256": "ac2d16f5112aa733029b7e17fa5e405cc0deb0be03368a627f86b110fa5ed655",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/RESULTS.md"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/SUMMARY.json",
+      "bytes": 244080,
+      "sha256": "5c758208a9b8a72754d97c8642db05326514e312bedb52e49b0f91ff35c9ab38",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/SUMMARY.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/audit.log",
+      "bytes": 3015,
+      "sha256": "4c43bd4b40e426b49f097e9190bc5f27497f79b95a9a9ca528cc3e51ef9ffb13",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/audit.log"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/audit.py",
+      "bytes": 2378,
+      "sha256": "889ddbc6b76fe68e286f0a988d7a2c36b18479415a1cafe1837983c046844984",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/audit.py"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/build.log"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/build.py",
+      "bytes": 1423,
+      "sha256": "6e9e8d2b1418bbc081649351d22b0f39f02df80ff3f7b55c8ba2661979b075f4",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/build.py"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/build_manifest.json",
+      "bytes": 1414,
+      "sha256": "7a92f62eefa4d877de3e4f02aa85f3478a8f1c6f3ba01d4a88af261e28c00c6a",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/build_manifest.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/control_flow_review.json",
+      "bytes": 40822,
+      "sha256": "54f3aa1da8a54e83ad194719603c2c9ed2ef975b19cd261eb88a54fb45f7c1c5",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/control_flow_review.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ss_refresh_v1/capture.csv",
+      "bytes": 15274,
+      "sha256": "dea4569bf90ffb4bb42f19b906905b7a2f17fd10752e6f3f53825aa89e9edccd",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ss_refresh_v1/capture.csv"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ss_refresh_v1/profile/capture.ncu-rep",
+      "bytes": 319993,
+      "sha256": "058e95b89a5e7d4411be2e7da5aa1e2712391fe41c7f05f00e199a00c335ad12",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ss_refresh_v1/profile/capture.ncu-rep"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ss_refresh_v1/profile/latest_telemetry.json",
+      "bytes": 1936,
+      "sha256": "e8ba9fdfc8ceb3dc439d825b52133079a2ae7662a889b01fa0ec76d20c1b43d4",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ss_refresh_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ss_refresh_v1/profile/run.log",
+      "bytes": 3754,
+      "sha256": "719744c5940321cefa55e4e448e69d8ce62e5816f53e860ea4b66f6aaefea01e",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ss_refresh_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ss_refresh_v1/profile/status.json",
+      "bytes": 2757,
+      "sha256": "78dd1a2b897bdf8389ec9f86eae39e480c8e6861593ed163041332934f4af040",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ss_refresh_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ss_refresh_v1/profile/telemetry.jsonl",
+      "bytes": 5323,
+      "sha256": "3034da3472318f4b9916449bb97514eab37152c535e6994fca3b04aaee22ef8d",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ss_refresh_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ss_refresh_v1/result.json",
+      "bytes": 6198,
+      "sha256": "b916f3272d4abb53e73ae9ecb66f14a1e0200e59fb9bff5c377b38160a40e745",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ss_refresh_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ss_resident_v1/capture.csv",
+      "bytes": 15256,
+      "sha256": "00bdbe95df62b4a612eb3767725b2e280f9d5e309a3a1db1bde2941bc59b8999",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ss_resident_v1/capture.csv"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ss_resident_v1/profile/capture.ncu-rep",
+      "bytes": 319994,
+      "sha256": "ee6e43c4e031540f0af73e0b3fc7a8dbf9dc121a6a6ee96a150594b78c583567",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ss_resident_v1/profile/capture.ncu-rep"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ss_resident_v1/profile/latest_telemetry.json",
+      "bytes": 1932,
+      "sha256": "cf65c6f2ee5f8aeadf83c4ecade8d4813a7dd5641766c334ff1783884c75c0e4",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ss_resident_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ss_resident_v1/profile/run.log",
+      "bytes": 3756,
+      "sha256": "c193e0fba6648ba7d6b8e380ca752d447d826f4b4c8943128b19421b8c73ae52",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ss_resident_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ss_resident_v1/profile/status.json",
+      "bytes": 2754,
+      "sha256": "7a91bbac62d4db2478e6626275cdaf4c0d705eedc1a49b1e5ee55159e4e5fde9",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ss_resident_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ss_resident_v1/profile/telemetry.jsonl",
+      "bytes": 4473,
+      "sha256": "980a489d73b1998962f305b1b5c01e01e65091fe2fe2e1b1b2d09e045340bec4",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ss_resident_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ss_resident_v1/result.json",
+      "bytes": 6198,
+      "sha256": "73db81614032df6d7d28ff84739b9e4ff761de56fb956d3b90ba74865691f7d7",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ss_resident_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ts_refresh_v1/capture.csv",
+      "bytes": 15252,
+      "sha256": "906a7a2e04de41414681f8465a0a09e0bd22ed0286e940bce6d677aab5f76722",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ts_refresh_v1/capture.csv"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ts_refresh_v1/profile/capture.ncu-rep",
+      "bytes": 319993,
+      "sha256": "fe07fa90836e59ef69e9b3e63cc86b424c2d376a0b8f937e923875d867349d75",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ts_refresh_v1/profile/capture.ncu-rep"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ts_refresh_v1/profile/latest_telemetry.json",
+      "bytes": 1935,
+      "sha256": "e9d6e2a8dd7e1426623192fd1ce498b6f566285e79882654c3ca96b5d9eabd78",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ts_refresh_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ts_refresh_v1/profile/run.log",
+      "bytes": 3754,
+      "sha256": "a982838375dc2b787fdbb843c46fafeb1806865f26739c179c76ef96f76dcf7e",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ts_refresh_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ts_refresh_v1/profile/status.json",
+      "bytes": 2756,
+      "sha256": "a10f2d5ceb88a5f6f013d6088b63a017dcbd0486168c377190eb9ea24b85bc43",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ts_refresh_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ts_refresh_v1/profile/telemetry.jsonl",
+      "bytes": 4480,
+      "sha256": "8048e6cb126ab6b0ac0bc331d27e56bed02c8f078fbdcd940dd03c9930e6c4d7",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ts_refresh_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ts_refresh_v1/result.json",
+      "bytes": 6198,
+      "sha256": "12c9cd05f113a9d61f2d16476cd92843f44a61b360e9ca571d6dc337229a3ec5",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ts_refresh_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ts_resident_v1/capture.csv",
+      "bytes": 15238,
+      "sha256": "98cce2904b5be5bb75cc161fe8eb9183459e07ce7834fdd4b58ff4c387e30f30",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ts_resident_v1/capture.csv"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ts_resident_v1/profile/capture.ncu-rep",
+      "bytes": 319994,
+      "sha256": "67972bbb5b293a8772d83debd44306e760a784d7779dfa12ca757763e1f237df",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ts_resident_v1/profile/capture.ncu-rep"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ts_resident_v1/profile/latest_telemetry.json",
+      "bytes": 1937,
+      "sha256": "116b5a06eca39895a6d4de82d44f7b063945087f666780f60e4d017b92ecdc0f",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ts_resident_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ts_resident_v1/profile/run.log",
+      "bytes": 3756,
+      "sha256": "689b1709710bb348cde0bef392b36d48be453cc4386637f812b5cc7999c008d5",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ts_resident_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ts_resident_v1/profile/status.json",
+      "bytes": 2755,
+      "sha256": "ec98eb0105cbd0328fabea9c95be28a0c8bd8440b3192e72071e1ad9b1092d2a",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ts_resident_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ts_resident_v1/profile/telemetry.jsonl",
+      "bytes": 4477,
+      "sha256": "603215718236490f06dbb736e57fbc02053d67b40bdbf973ff7d514478d4709c",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ts_resident_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/counter_ts_resident_v1/result.json",
+      "bytes": 6200,
+      "sha256": "388342012c130d109742fd0e56548aec4e464b45a87a906c1cdc4563d0f108bb",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/counter_ts_resident_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/layout.txt",
+      "bytes": 257,
+      "sha256": "33345af16a82ec6065c8df1dfe47a8c5f36868561c66f60cfad593c36ab9b6c4",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/layout.txt"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/matrix_v1/profile/latest_telemetry.json",
+      "bytes": 2067,
+      "sha256": "febf64a48a91c9bf1bbcc0884ebc96d949bcf557550b6ebe4f73f475a8a4d02b",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/matrix_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/matrix_v1/profile/run.log",
+      "bytes": 476999,
+      "sha256": "e327d97ce5808d353132cb5aba907d104485b785addf3aa3929db9d100b72c0e",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/matrix_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/matrix_v1/profile/status.json",
+      "bytes": 2756,
+      "sha256": "e4936c0642662c01064ae74d3c1ba13dc8541a01d14367ad02b26d2c255cdf42",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/matrix_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/matrix_v1/profile/telemetry.jsonl",
+      "bytes": 13030,
+      "sha256": "24d005b32e8f4c8489a98a53d5db18a0747ed74259e216623bcabc8a0b3671f8",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/matrix_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/matrix_v1/result.json",
+      "bytes": 1130029,
+      "sha256": "f5690ea5ed09f6321b52f7776efa10a2bb43010aff2018abaf670e72a08f89bd",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/matrix_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/mma_supply",
+      "bytes": 1293416,
+      "sha256": "a66d68f559c9212603ccc8ead59a81cc8fdc676d0ef156379da5fa252c34e3c4",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/mma_supply"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/mma_supply.cu",
+      "bytes": 11958,
+      "sha256": "704a26a9651d5b442119f4d86ce60b5ab457b09d1cd111e7dbd456d8a4314d67",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/mma_supply.cu"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/resident_gap.py",
+      "bytes": 2619,
+      "sha256": "8b90e891956cf9413eb8047953de6035fda4fc68eb9781ca81a2f807b7c6c6c6",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/resident_gap.py"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/resources.txt",
+      "bytes": 839,
+      "sha256": "ab9bd0a8a7ce9d62cb181d02014a8eba738ca44bb4904fee2dbd05131462ff60",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/resources.txt"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/run.py",
+      "bytes": 3122,
+      "sha256": "c07112b791d84caa6ed26e2938dc1d49a182b5f755f5fe557f477467e318a079",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/run.py"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/sass.txt",
+      "bytes": 1114463,
+      "sha256": "431e0e250e36dd020e41c26c29d301e7b81b2d48da61d02f2200ade0e022cae7",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/sass.txt"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/smoke_v1/profile/latest_telemetry.json",
+      "bytes": 2064,
+      "sha256": "48d4ff276bb31446717191d9945c1c92f70b2f01348dc6b080a8a0240a6c4b91",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/smoke_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/smoke_v1/profile/run.log",
+      "bytes": 346178,
+      "sha256": "afa87deade9190a8ce9e57b83c30f7bbd92eff26926d00e4094c0ba1dc65c567",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/smoke_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/smoke_v1/profile/status.json",
+      "bytes": 2756,
+      "sha256": "b76a61dcf9991cc6ce541708c35fb8fece17b44752e4ddaef75d33509e2d8e67",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/smoke_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/smoke_v1/profile/telemetry.jsonl",
+      "bytes": 9929,
+      "sha256": "51933132cc5bfd559a931bf835438d0bdf5e760c8cb9489505509eba03303001",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/smoke_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/smoke_v1/result.json",
+      "bytes": 836198,
+      "sha256": "ec56d87bafdbce24db5e6c5c925b68c181f3386d6160a722a5cc3e8cdf57fb7b",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/smoke_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_sf_cpu_v1/static_audit.json",
+      "bytes": 45244,
+      "sha256": "1e1494d2325e1f91af916b975b6af7d0e80aa409ed107e42faa7bb7710f2d074",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_cpu_v1/static_audit.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/DESIGN.md",
+      "bytes": 1128,
+      "sha256": "884b7cf328cd062da0ad60756e578cdc029f9daf57bf7578e8c191816fafb617",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/DESIGN.md"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/PREPARATION.json",
+      "bytes": 388,
+      "sha256": "b7ce57024f28f8453f1bbe69362076aa03c84da19ae27e96401b5b038c1f3e6e",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/PREPARATION.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/RESULTS.md",
+      "bytes": 2659,
+      "sha256": "ee34f1ba4011f7881d2e530c805a224c7300f3c68102af47daba22e860087078",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/RESULTS.md"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/SUMMARY.json",
+      "bytes": 368605,
+      "sha256": "c61097f1027511e9d95e7e09132889acdd2cf05c219492aa8e2c11e06ac54209",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/SUMMARY.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/audit.log",
+      "bytes": 3163,
+      "sha256": "421dd9c53828af53890749d15a43c84edc2705c60a97cfb38d5f6ca70b2e03f7",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/audit.log"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/audit.py",
+      "bytes": 2378,
+      "sha256": "889ddbc6b76fe68e286f0a988d7a2c36b18479415a1cafe1837983c046844984",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/audit.py"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/build.log"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/build.py",
+      "bytes": 1423,
+      "sha256": "6e9e8d2b1418bbc081649351d22b0f39f02df80ff3f7b55c8ba2661979b075f4",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/build.py"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/build_manifest.json",
+      "bytes": 1430,
+      "sha256": "e49f555986af85b1e8f8cd7ee81741fbef6610331804d46df5b7bfeedee8a36a",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/build_manifest.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/control_flow_review.json",
+      "bytes": 43143,
+      "sha256": "864dd5341ce4660ee9b9e92265358a0c40166ad2bdd94e530ee130b583f64739",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/control_flow_review.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_refresh_v1/capture.csv",
+      "bytes": 15274,
+      "sha256": "5244bc0421b4f334c9cd01ee40b795361fe6654b5094a705b9de0f8b0904803f",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_refresh_v1/capture.csv"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_refresh_v1/profile/capture.ncu-rep",
+      "bytes": 330915,
+      "sha256": "f9b5805fc13e2d60ae00357d36e514d1772130e34beac80ae0527739d2ed8f98",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_refresh_v1/profile/capture.ncu-rep"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_refresh_v1/profile/latest_telemetry.json",
+      "bytes": 1944,
+      "sha256": "f8ed312298415ec54dae885cb2b813c55e3e86031da336f778870fe49ce45999",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_refresh_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_refresh_v1/profile/run.log",
+      "bytes": 3778,
+      "sha256": "e3debc87e8b41822bedccbd5e5219fbde1c0731fdad39f068ca689de5db389bc",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_refresh_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_refresh_v1/profile/status.json",
+      "bytes": 2756,
+      "sha256": "d1e70222c6943ec1f0c7dac7ff12cd4c9bd06227210e9054856573915e6b4b7c",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_refresh_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_refresh_v1/profile/telemetry.jsonl",
+      "bytes": 4490,
+      "sha256": "1c0ef29195d2b8538ab33581479afc6c3f88daf24e607e00eea7018dadab2457",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_refresh_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_refresh_v1/result.json",
+      "bytes": 6198,
+      "sha256": "fa6079f8cb09683f7957939026e0389e3abe6b4d3824cab8797a5d10e6862b66",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_refresh_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_resident_v1/capture.csv",
+      "bytes": 15256,
+      "sha256": "c7f98f81b7bccd9952b8fce16c570d90b96fb9c1cbfc83bfe3252611df46f0fb",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_resident_v1/capture.csv"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_resident_v1/profile/capture.ncu-rep",
+      "bytes": 330916,
+      "sha256": "21e7c174b6b9557b27bba60ee1ad635a01f1854a669debc4ab0ee95ca9c16714",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_resident_v1/profile/capture.ncu-rep"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_resident_v1/profile/latest_telemetry.json",
+      "bytes": 1943,
+      "sha256": "4053cb9c0d099735e43e43223d668c571d6a5ada2e94dabf9b1a9202c936d8b8",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_resident_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_resident_v1/profile/run.log",
+      "bytes": 3780,
+      "sha256": "a81e97c71b6c4e330ec333015e7c932162bc2905e09789eaf8189bdb95e040ef",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_resident_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_resident_v1/profile/status.json",
+      "bytes": 2754,
+      "sha256": "ac3b136d1bea46c23574ae3bde6983cc59f750457aa60cb0bc233d47c3cdb394",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_resident_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_resident_v1/profile/telemetry.jsonl",
+      "bytes": 4484,
+      "sha256": "5a85006102b03ef9be941c8c72293ac2eb25e6404b465f610cae049bf2715baf",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_resident_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_resident_v1/result.json",
+      "bytes": 6198,
+      "sha256": "937286a04d4337c0e793a5131ab51904efc24c1e977fea9ec3788fd16536b6f5",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_resident_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_scratch_v1/capture.csv",
+      "bytes": 15274,
+      "sha256": "c36d7e4bd569bc8a87c7aae0fd1dbfcd7dfd35db5d0dbaeb7428fac2f69b8790",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_scratch_v1/capture.csv"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_scratch_v1/profile/capture.ncu-rep",
+      "bytes": 330915,
+      "sha256": "24d08fc593e5b9b66752e890b825c110a2ec0877b4171e4485a2acea77aa0480",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_scratch_v1/profile/capture.ncu-rep"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_scratch_v1/profile/latest_telemetry.json",
+      "bytes": 1923,
+      "sha256": "742256d431dd10cd2279c498e65c4733d465f423bb9c7f3dcd8d83341b8dfd24",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_scratch_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_scratch_v1/profile/run.log",
+      "bytes": 3778,
+      "sha256": "43dfc0f5193ff059c85c348f339fe94ddb6f2f4ed934812f8e3578061f9dcdc1",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_scratch_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_scratch_v1/profile/status.json",
+      "bytes": 2756,
+      "sha256": "52f17c43c692581cad132984b375e9bd350662aefa0295cbcc481cb97e126f37",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_scratch_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_scratch_v1/profile/telemetry.jsonl",
+      "bytes": 3606,
+      "sha256": "9e65a43241ebea6287011e24d1a70f02d6d94ca18d36a52a96b53f916c27642b",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_scratch_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ss_scratch_v1/result.json",
+      "bytes": 6198,
+      "sha256": "690ce986e1f9980ad8585f236a5a913bed2b9673b291d8be19be1de77c6fe325",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ss_scratch_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_refresh_v1/capture.csv",
+      "bytes": 15252,
+      "sha256": "52963420d0192dec3c5b9c9d25b2de1b91297a146e1fabfac8b5d67c31bf1a00",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_refresh_v1/capture.csv"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_refresh_v1/profile/capture.ncu-rep",
+      "bytes": 330915,
+      "sha256": "0fd5f7baa417c5bdb31d2ebfd5320119f2d2bba6001e47b354e84b603cf672c2",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_refresh_v1/profile/capture.ncu-rep"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_refresh_v1/profile/latest_telemetry.json",
+      "bytes": 1920,
+      "sha256": "06d5d0b87e42e6ab1737fe28f5031ffcd31dfb63dad9cc17488187b5d9e79023",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_refresh_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_refresh_v1/profile/run.log",
+      "bytes": 3778,
+      "sha256": "969bab46d97e81f3cbd5e010c237e14201661418d6c9f5d2bb9d621fce5c59ef",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_refresh_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_refresh_v1/profile/status.json",
+      "bytes": 2754,
+      "sha256": "14c5b8ead31eb2f6e99d7cd5dd94ccc8779fa55f93d064aeba37272c2a617a3f",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_refresh_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_refresh_v1/profile/telemetry.jsonl",
+      "bytes": 3601,
+      "sha256": "88b3e2f5e32b6ccd6666054c26d0d1fcc9de317005803213be5720e323d240f4",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_refresh_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_refresh_v1/result.json",
+      "bytes": 6198,
+      "sha256": "7849f985914191234b18949db8ccc23119f8c80345e1f8e3221e3c507ab2a92c",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_refresh_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_resident_v1/capture.csv",
+      "bytes": 15238,
+      "sha256": "c5d13736c83e012a6dfcf850c06dbdf9298ca7dc7eb2e89f21c8270517279cbf",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_resident_v1/capture.csv"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_resident_v1/profile/capture.ncu-rep",
+      "bytes": 330916,
+      "sha256": "bbf56a95d3bdc0947e62cb17939d20ceeff072035bc587a42de0fe606ec9e4bd",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_resident_v1/profile/capture.ncu-rep"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_resident_v1/profile/latest_telemetry.json",
+      "bytes": 1943,
+      "sha256": "6511d5dc5a71c8ab6b6e25d087b1d58e01f9779a90310cc923afe09bbf18b55a",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_resident_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_resident_v1/profile/run.log",
+      "bytes": 3780,
+      "sha256": "97a87c794388f254f0ecc155658a95cde77ea383b07ff784aa95f5542dade001",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_resident_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_resident_v1/profile/status.json",
+      "bytes": 2755,
+      "sha256": "0561ebec28641558e5fc4186ac3a88dbcc57dcf4a34631914709ed8d28f003db",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_resident_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_resident_v1/profile/telemetry.jsonl",
+      "bytes": 4486,
+      "sha256": "31e97ef1e25ee9124f5a677865d2981cb10f93b9c8df9460139d61bc30d1e6b7",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_resident_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_resident_v1/result.json",
+      "bytes": 6198,
+      "sha256": "32c2710ee68120cba7132bbc227f7cd76f3891f594989e5e5c2ad498b1939b24",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_resident_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_scratch_v1/capture.csv",
+      "bytes": 15252,
+      "sha256": "1df7e21d884cada17d35f317ca5d4315a3c4998cb7500a9148bd7a4e67a43613",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_scratch_v1/capture.csv"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_scratch_v1/profile/capture.ncu-rep",
+      "bytes": 330915,
+      "sha256": "013e81b2c660d9736596074f7dcd5fd09224c5bba2fe4d9bc89e72ca3abd22bd",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_scratch_v1/profile/capture.ncu-rep"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_scratch_v1/profile/latest_telemetry.json",
+      "bytes": 1944,
+      "sha256": "3185938440b07d1a44b1d7aaff38bc28667d23e1debf0fe6d393d6dc3d3e60b5",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_scratch_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_scratch_v1/profile/run.log",
+      "bytes": 3778,
+      "sha256": "91e65615b795b002ac0a47eb51487f9f4c88cdce262312fdf089fba570b7eae2",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_scratch_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_scratch_v1/profile/status.json",
+      "bytes": 2757,
+      "sha256": "bdb9b25794be493f9668d86a3ed7495d73c245e704339da773c30ec490a75857",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_scratch_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_scratch_v1/profile/telemetry.jsonl",
+      "bytes": 5331,
+      "sha256": "36a83360eea030431edf2359379017af31a0024b6baec53cae03b513f759809d",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_scratch_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/counter_ts_scratch_v1/result.json",
+      "bytes": 6198,
+      "sha256": "9318322d56978e558166bca0d4cad449a6a2c2ebc4595b96ed9f7352904a5434",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/counter_ts_scratch_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/figures/sf_destination_control.png",
+      "bytes": 212574,
+      "sha256": "9eb148838b38412e8d6d535c4ea34d3576581d35ecdd6f69d68f8f73d79a9691",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/figures/sf_destination_control.png"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/figures/sf_destination_control.svg",
+      "bytes": 104570,
+      "sha256": "c931b4ede54ea5192bd7ea9e5ff4cf015dfc4de648a8760b6d0bca72d0fd5c31",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/figures/sf_destination_control.svg"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/layout.txt",
+      "bytes": 257,
+      "sha256": "33345af16a82ec6065c8df1dfe47a8c5f36868561c66f60cfad593c36ab9b6c4",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/layout.txt"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/matrix_v1/profile/latest_telemetry.json",
+      "bytes": 1904,
+      "sha256": "bba93b21395d32408c035115ca519cc33079926cafbb49ac202925cedccc3f4f",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/matrix_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/matrix_v1/profile/run.log",
+      "bytes": 715135,
+      "sha256": "83aac3b83d6c159050e66c65915274a4a398a3f63dde568f374d55b9a3b3df38",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/matrix_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/matrix_v1/profile/status.json",
+      "bytes": 2759,
+      "sha256": "7fae0c7f5e4ee1696849bc70cf4bf38bb237ee9731bd6dc4de27c645925d741e",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/matrix_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/matrix_v1/profile/telemetry.jsonl",
+      "bytes": 18142,
+      "sha256": "293bcaf442de2734f92273930f766ef4db16ea5880baa387b6c89dcfa6f14c6e",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/matrix_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/matrix_v1/result.json",
+      "bytes": 1694173,
+      "sha256": "791cd49b75610b1c6bdc13d2ea49c46c7c6a64ed93dd5ca9637a2726b8051925",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/matrix_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/mma_supply",
+      "bytes": 1305704,
+      "sha256": "d0618196541ff73ae6bdcb1e51cc50250cee47ef4c7a322e2b40e1f17676f4f1",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/mma_supply"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/mma_supply.cu",
+      "bytes": 12377,
+      "sha256": "494f5f4893c18c68912d6e81c0285b90107caf6aa38ff81e4773add4caea4435",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/mma_supply.cu"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/resident_gap.py",
+      "bytes": 2619,
+      "sha256": "8b90e891956cf9413eb8047953de6035fda4fc68eb9781ca81a2f807b7c6c6c6",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/resident_gap.py"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/resources.txt",
+      "bytes": 855,
+      "sha256": "66d94fb9a5dc569a7a33f72b12d87814aaa1cbc70727dbabf7ab742183e077b4",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/resources.txt"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/run.py",
+      "bytes": 3124,
+      "sha256": "fce2f557477a462d8eeeef1ed3d90f5823478d4a35260606058b35853e80d1bb",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/run.py"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/sass.txt",
+      "bytes": 1150479,
+      "sha256": "51aa9dcd822066679f2f5523c5ce5eb27f455722a319b4403bdab0033b5892d9",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/sass.txt"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/smoke_v1/profile/latest_telemetry.json",
+      "bytes": 1901,
+      "sha256": "bc665dfa65422def2109c612ff44d9be66ffac650be7c7dbe15a9015ee7bb82c",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/smoke_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/smoke_v1/profile/run.log",
+      "bytes": 461530,
+      "sha256": "4067f7ad5685a1850b78972c31a01274befcfa47eeb4e31d1c5c9e4f39cb7c44",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/smoke_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/smoke_v1/profile/status.json",
+      "bytes": 2756,
+      "sha256": "4245f9f9202fb3d9ec5713de9b9fde0f404c92ea0d803ec1902fe39575b71209",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/smoke_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/smoke_v1/profile/telemetry.jsonl",
+      "bytes": 13966,
+      "sha256": "5f8896cc13c59e0619dfb7b2a6532447afd50fdd620375677e36e0a42e9f7f81",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/smoke_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/smoke_v1/result.json",
+      "bytes": 1114550,
+      "sha256": "919ae21bbf1dee8a1496d137f167a0fd60687cfcada410a7402fc39e4be86ce2",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/smoke_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_sf_destination_v1/static_audit.json",
+      "bytes": 47721,
+      "sha256": "373d3dd9c8932a2ccde9abe419d6ee5e011978c9bda023689b37d675a5eb493c",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_sf_destination_v1/static_audit.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/DESIGN.md",
+      "bytes": 2619,
+      "sha256": "d0e4d479f3ade718c84fb734686c76b0f8d5d2af87ec065761c23609e893b924",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/DESIGN.md"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/RESULTS.md",
+      "bytes": 2917,
+      "sha256": "e95dc1c697db5fb288e03fd6ef51626dc01dc5ac359c24a330e860f83ac870f6",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/RESULTS.md"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/SUMMARY.json",
+      "bytes": 122749,
+      "sha256": "3991ccc2606d7e9ee10fd4c40960bf1d0e4d50bd4d6344b1ba8f3265da3560a1",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/SUMMARY.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/audit.py",
+      "bytes": 2219,
+      "sha256": "6d2aad69f91b2fcd4871ebd8aedee1eb1d4be5feb8291ca41c89efe121d253d9",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/audit.py"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/build.log"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/build.py",
+      "bytes": 1423,
+      "sha256": "6e9e8d2b1418bbc081649351d22b0f39f02df80ff3f7b55c8ba2661979b075f4",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/build.py"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/build_manifest.json",
+      "bytes": 1422,
+      "sha256": "0adebf5377e7a82c3edea54b46a16711e490787a5e317866c469e24f0f6b9dac",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/build_manifest.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/control_flow_review.json",
+      "bytes": 33545,
+      "sha256": "fb7d4c1f9b86f5a8627e05a084f789241cc7abd5acb3a1f1b26f45689cb9f575",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/control_flow_review.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/counter_ss_v1/capture.csv",
+      "bytes": 13815,
+      "sha256": "2e21a3e5f39f62de86a1a9236ee202c4a1ea8ccbf05ef0f15f317ba93b7f31b4",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/counter_ss_v1/capture.csv"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/counter_ss_v1/profile/capture.ncu-rep",
+      "bytes": 305446,
+      "sha256": "6b4fc3b7bfbf9ff461a6b698b3c4238def4a5db88303c94e6fcf73f46827f411",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/counter_ss_v1/profile/capture.ncu-rep"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/counter_ss_v1/profile/latest_telemetry.json",
+      "bytes": 1941,
+      "sha256": "ab1448d212c899cd0625aa063fccdcf50e6f0a39b59f70b4157c9b50e522806c",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/counter_ss_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/counter_ss_v1/profile/run.log",
+      "bytes": 3500,
+      "sha256": "98c1dcc1d768e5c0efc75e640d4ed358d77391fc4288de257bbb58e54267be3e",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/counter_ss_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/counter_ss_v1/profile/status.json",
+      "bytes": 2755,
+      "sha256": "e8822a6535170890c4ac87b02909f9439f168f64e5626b474aabe958de94edbd",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/counter_ss_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/counter_ss_v1/profile/telemetry.jsonl",
+      "bytes": 4484,
+      "sha256": "7f38672ca9893c9094dd3ee8d79e208ed7cb30240e442aa1cbfd186b7154a456",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/counter_ss_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/counter_ss_v1/result.json",
+      "bytes": 6130,
+      "sha256": "c4603e5501b9d2ff6126252ea0c7a74f4e041db8d54a1648142f55c516faf343",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/counter_ss_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/counter_ts_v1/capture.csv",
+      "bytes": 13812,
+      "sha256": "ad880add5eb59ce5b25208c422317d43efba27d8b4c632678239df095809d91a",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/counter_ts_v1/capture.csv"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/counter_ts_v1/profile/capture.ncu-rep",
+      "bytes": 305446,
+      "sha256": "96ee999af28fdc1cd1c485b4248653ce10eeceaeea3a8350282d37175294b370",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/counter_ts_v1/profile/capture.ncu-rep"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/counter_ts_v1/profile/latest_telemetry.json",
+      "bytes": 1941,
+      "sha256": "eb56cac9909f64a4c178ad06643d8983bf804f9d444511e44b545763a96abd18",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/counter_ts_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/counter_ts_v1/profile/run.log",
+      "bytes": 3500,
+      "sha256": "e9ff3d0acbf34aea7dcfb10eff63642a4ea57823ea3685f27d01068333f5cd98",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/counter_ts_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/counter_ts_v1/profile/status.json",
+      "bytes": 2754,
+      "sha256": "f9290e831fc3246046058e1453abe9ed8c1b77b3cda2a1e45fad3cb01eef3749",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/counter_ts_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/counter_ts_v1/profile/telemetry.jsonl",
+      "bytes": 4484,
+      "sha256": "f5938e831629f2ac1a1fdae119519cfe0a0a993de98a032b471523cebde47347",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/counter_ts_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/counter_ts_v1/result.json",
+      "bytes": 6129,
+      "sha256": "c4e7043ad5b16b6eeb8c2b98dc8449f4325206e6164603828b5bdfeb027be4e1",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/counter_ts_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/elf.txt",
+      "bytes": 901233,
+      "sha256": "fe1f6b4efc0fa384d74055baaf4be23d3e59cad2d527e255b88dd038f4fa4747",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/elf.txt"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/figures/single_cta_mma_service.png",
+      "bytes": 170863,
+      "sha256": "e887d8a87d4fbc0e1f9769ff8d235cf10d4668f800e8d6fa4e6f5459eee559d9",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/figures/single_cta_mma_service.png"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/figures/single_cta_mma_service.svg",
+      "bytes": 94480,
+      "sha256": "51d60b16e3547be17d0b9ef50dc979fc0da2305450999d52dc959790edd49464",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/figures/single_cta_mma_service.svg"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/layout.txt",
+      "bytes": 257,
+      "sha256": "67f0b3f469cabb67a07605a4144d7ec56e0696dc587c32e399ecc2f6ce51e7fb",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/layout.txt"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/matrix_v1/profile/latest_telemetry.json",
+      "bytes": 2073,
+      "sha256": "240d909e8d9c48ba2513f9a83c37dfd3a1f461080fc6fccca43612e064ca6735",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/matrix_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/matrix_v1/profile/run.log",
+      "bytes": 230215,
+      "sha256": "acfd2ea4a0a0317026a222451d6ed9b7810ef5bbab10b209d1ad998228259f9d",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/matrix_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/matrix_v1/profile/status.json",
+      "bytes": 2758,
+      "sha256": "00c8972325810c7843c7a7fa01d3baca6f2a6a561d747e405348c772da98f76a",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/matrix_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/matrix_v1/profile/telemetry.jsonl",
+      "bytes": 8932,
+      "sha256": "61b2d70a9f146d22212ae11e8356d2e4725e24c9ae40a45ba1d8b925e0bcafe6",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/matrix_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/matrix_v1/result.json",
+      "bytes": 552232,
+      "sha256": "8827e6a586c5a3be210cab5b0298fe924137ef80a4ec26a4f3fb64a54d2c2294",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/matrix_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/mma_supply",
+      "bytes": 1272504,
+      "sha256": "e3f0ae49522ac8c97d925ab7fbff3cc9365ba11fbe40f00c8973085c4360450f",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/mma_supply"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/mma_supply.cu",
+      "bytes": 10763,
+      "sha256": "855c72465b9f2c92b7fa796317634836f4a7c5f2ba10327dd08cbd13a7dd84fd",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/mma_supply.cu"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/plot.py",
+      "bytes": 1800,
+      "sha256": "7ff8fb5cf02f866fabbe63e93476fe9f318a471ceee7aee967dcb4bd5f93d627",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/plot.py"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/resident_gap.py",
+      "bytes": 2619,
+      "sha256": "8b90e891956cf9413eb8047953de6035fda4fc68eb9781ca81a2f807b7c6c6c6",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/resident_gap.py"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/resources.txt",
+      "bytes": 845,
+      "sha256": "2adcbdf69eb766a1574e3cd82701cd609301476b1bbb2bfe42ef3018ff9db1cd",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/resources.txt"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/run.py",
+      "bytes": 2804,
+      "sha256": "d542a839973239357415f42dd542d2ad813410ec560887c7660a62b956a6f142",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/run.py"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/sass.txt",
+      "bytes": 1056869,
+      "sha256": "6878c5efe8d0a9f1d4a29f8f18bc5fcd7187b1241f127fb718a36fa0e0691089",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/sass.txt"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/smoke_v1/profile/latest_telemetry.json",
+      "bytes": 1898,
+      "sha256": "19fa493ac15e5a41ae5d968feee2e202d71aa6ef200127ca61bdfe69e8be19c9",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/smoke_v1/profile/latest_telemetry.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/smoke_v1/profile/run.log",
+      "bytes": 111462,
+      "sha256": "c54d7655695be8ae2d44402fdd6289fdcd47db0e67da753b2d20d3de8d07c717",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/smoke_v1/profile/run.log"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/smoke_v1/profile/status.json",
+      "bytes": 2757,
+      "sha256": "2e05f8101f0003f5f65c8e4f90e9777b46604da852cd24c6066ca3f7f6ab5a5e",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/smoke_v1/profile/status.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/smoke_v1/profile/telemetry.jsonl",
+      "bytes": 5651,
+      "sha256": "79f43f681fc5e41d12aa1987840737437edf90164a8ec7d4506f8c14cb315a35",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/smoke_v1/profile/telemetry.jsonl"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/smoke_v1/result.json",
+      "bytes": 272967,
+      "sha256": "51c6dcc2ab8a605bd6805b7d4d73f7f341cc474f1283d5a2007b2b33dd9cdb9d",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/smoke_v1/result.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/static_audit.json",
+      "bytes": 37624,
+      "sha256": "ea3ae694ced670cf096c36581d43ae6397577f44c47352c13500235e8668e1ee",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/static_audit.json"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/summarize.py",
+      "bytes": 8312,
+      "sha256": "65a9ee92da307daa6d43716800fb54ba9217952310881c55be223476c76818d9",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/summarize.py"
+    },
+    {
+      "path": "lp_1cta_supply_cpu_v1/summary.log",
+      "bytes": 18601,
+      "sha256": "d2cf1c7830913e39ba663a9d526638a1fa1e894e7c8b6d7eea36ad8b39405fb5",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/lp_1cta_supply_cpu_v1/summary.log"
+    },
+    {
+      "path": "plot_sf_supply.py",
+      "bytes": 2489,
+      "sha256": "87dd6b121add0ea05dc718271742d03a4747a6f784a2184220a8c840a599979b",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/plot_sf_supply.py"
+    },
+    {
+      "path": "prepare_1cta_sf_destination.py",
+      "bytes": 3250,
+      "sha256": "74b819cee48e16f6bbb368f8d5dcae5f13a00217a0d53e06dcc63218018d050c",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/prepare_1cta_sf_destination.py"
+    },
+    {
+      "path": "prepare_1cta_sf_supply.py",
+      "bytes": 5453,
+      "sha256": "12e062ea5c5a3b2ff022aaf2052910e7d365244162e00fa1aeba8eed8f6afcfb",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/prepare_1cta_sf_supply.py"
+    },
+    {
+      "path": "prepare_ordinary_counter_run.py",
+      "bytes": 20848,
+      "sha256": "6d4e8b1f9da2bdbc9a5dfadc6a55fa2227a52ed2e27bb0284a39e3241ee9277c",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/prepare_ordinary_counter_run.py"
+    },
+    {
+      "path": "prepare_recompiled_corr_policy.py",
+      "bytes": 17917,
+      "sha256": "7c0e0137843aa81d5f4c0b5c2b4a13535f913fa28d03c1566358693b6271a6cc",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/prepare_recompiled_corr_policy.py"
+    },
+    {
+      "path": "review_supply_cfg.py",
+      "bytes": 2480,
+      "sha256": "4a7c434653c49f13f442414747fae1ea96ea38b49e5b09f17acfe5d394354fee",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/review_supply_cfg.py"
+    },
+    {
+      "path": "run_keep_score_load_nop.py",
+      "bytes": 16628,
+      "sha256": "95a85b7e53765177ca8e468c0cde272051cb45f5079bd804ee09ef78cd5df76a",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/run_keep_score_load_nop.py"
+    },
+    {
+      "path": "summarize_sf_supply.py",
+      "bytes": 9711,
+      "sha256": "1a54a8048f9ae6f5bc260b329c0c18bccaaa3da1d0cc63a0db66e79cf54ab651",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/component_ablation_20261201/summarize_sf_supply.py"
+    },
+    {
+      "path": "support/ldred_model_20261127/run_ablation.py",
+      "bytes": 8878,
+      "sha256": "049a50bace3cd816a808bae2aa78a5bb3d5fdb2b0cabbd0b47a8ec6d21267cd0",
+      "source": "/workspace/oyhj/Bench/Benchmark_b300_ldred_model/B300/experiments/ldred_model_20261127/run_ablation.py"
+    }
+  ],
+  "caveat": "Original run eligibility labels and all raw samples retained. NCU files validate work/code; formal matrix clock64 intervals are the service performance evidence."
+}

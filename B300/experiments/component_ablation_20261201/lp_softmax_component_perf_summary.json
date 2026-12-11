@@ -1,0 +1,83 @@
+{
+  "shape_family": [
+    1,
+    40,
+    "S",
+    128
+  ],
+  "records": [
+    {
+      "sequence": 170100,
+      "policy": "skip",
+      "keep_ms": 247.78145,
+      "arms": {
+        "exp68": {
+          "best_ms": 240.728622,
+          "latency_reduction_pct": 2.8463906398158545,
+          "throughput_gain_pct": 2.9297837296638596
+        },
+        "packzero32": {
+          "best_ms": 236.446233,
+          "latency_reduction_pct": 4.574683455924566,
+          "throughput_gain_pct": 4.7939934826536135
+        }
+      }
+    },
+    {
+      "sequence": 170100,
+      "policy": "execute",
+      "keep_ms": 301.801457,
+      "arms": {
+        "exp68": {
+          "best_ms": 293.873796,
+          "latency_reduction_pct": 2.6267802279032693,
+          "throughput_gain_pct": 2.6976413371677443
+        },
+        "packzero32": {
+          "best_ms": 289.383542,
+          "latency_reduction_pct": 4.114597432178746,
+          "throughput_gain_pct": 4.2911614510544815
+        }
+      }
+    },
+    {
+      "sequence": 510300,
+      "policy": "skip",
+      "keep_ms": 2434.658732,
+      "arms": {
+        "exp68": {
+          "best_ms": 2408.998001,
+          "latency_reduction_pct": 1.053976504498455,
+          "throughput_gain_pct": 1.065203499104106
+        },
+        "packzero32": {
+          "best_ms": 2334.494111,
+          "latency_reduction_pct": 4.114113394353125,
+          "throughput_gain_pct": 4.290634982886865
+        }
+      }
+    },
+    {
+      "sequence": 510300,
+      "policy": "execute",
+      "keep_ms": 2853.388626,
+      "arms": {
+        "exp68": {
+          "best_ms": 2785.388408,
+          "latency_reduction_pct": 2.38313902916637,
+          "throughput_gain_pct": 2.4413190564265497
+        },
+        "packzero32": {
+          "best_ms": 2751.612659,
+          "latency_reduction_pct": 3.56684561200743,
+          "throughput_gain_pct": 3.6987752134047813
+        }
+      }
+    }
+  ],
+  "archive_sha256": "60e89b13ced2784120d7cbf7b42d332d0c39bc6e33be0128110e0e9ee39f007d",
+  "all_12_observed_gap_eligible": true,
+  "warmup": 10,
+  "samples_per_arm": 2,
+  "metric": "NSYS individual main GPU kernel duration; diagnostic altered math"
+}

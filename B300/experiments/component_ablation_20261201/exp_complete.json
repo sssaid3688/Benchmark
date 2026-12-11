@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "approved_arms": [
+    "original",
+    "poly_const_output_arithmetic_nop",
+    "poly_const_output_compute_kept"
+  ],
+  "runs": 25,
+  "time": 1796124545.2719026
+}

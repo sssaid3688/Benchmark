@@ -1,0 +1,42 @@
+--- qk0_deferred/cute/flash_fwd_sm100.py
++++ both_deferred/cute/flash_fwd_sm100.py
+@@ -2516,6 +2516,14 @@
+                                 0, s_full_producer_phase
+                             )
+ 
++                        # Prior iteration QK1 may overlap this PV0 only.
++                        # Observe its original phase before QK0 reuses S1/SF space.
++                        if const_expr(self.external_mx and self.blockscaled and self.q_stage == 2 and not self.is_causal and not self.is_local and not self.is_split_kv and not self.use_block_sparsity and stage == 0):
++                            if i > 0:
++                                pipeline_s_p_o.sync_object_full.wait(
++                                    1, s_full_producer_phase ^ Int32(1)
++                                )
++
+                         # GEMM_QK0i (Q0 * Ki -> S0)
+                         # 1. wait for Ki
+                         if const_expr(stage == 0):
+@@ -2601,8 +2609,8 @@
+                         # gemm_Si[stage](tCrB=tSrK[None, None, None, Ki_index])
+                         # 3. release S0 / S1
+                         pipeline_s_p_o.producer_commit_w_index(stage)
+-                        if const_expr(self.external_mx and not (self.external_mx and self.blockscaled and self.q_stage == 2 and not self.is_causal and not self.is_local and not self.is_split_kv and not self.use_block_sparsity and stage == 0)):
+-                            # Stage1 and every non-target path retain the original wait.
++                        if const_expr(self.external_mx and not (self.external_mx and self.blockscaled and self.q_stage == 2 and not self.is_causal and not self.is_local and not self.is_split_kv and not self.use_block_sparsity)):
++                            # Every non-target path retains the original wait.
+                             pipeline_s_p_o.sync_object_full.wait(
+                                 stage, s_full_producer_phase
+                             )
+@@ -2614,6 +2622,13 @@
+                     mma_kv_consumer_state.advance()
+                     P_full_O_rescaled_phase ^= 1
+                     O_should_accumulate = True
++                # The loop toggles the phase after the last QK1 commit.
++                # Drain the last deferred QK1 before Q release and final PV.
++                if const_expr(self.external_mx and self.blockscaled and self.q_stage == 2 and not self.is_causal and not self.is_local and not self.is_split_kv and not self.use_block_sparsity):
++                    if block_loop_count > 0:
++                        pipeline_s_p_o.sync_object_full.wait(
++                            1, s_full_producer_phase ^ Int32(1)
++                        )
+                 # End of seqlen_kv loop
+ 
+                 # release Q0 & Q1

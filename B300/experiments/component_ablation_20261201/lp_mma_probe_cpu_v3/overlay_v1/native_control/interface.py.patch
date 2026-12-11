@@ -1,0 +1,60 @@
+--- 
++++ 
+@@ -748,6 +748,8 @@
+     cu_seqlens_sf_k: Optional[torch.Tensor] = None,
+     broadcast_q: bool = False,
+     cpu_cu_seqlens_k: Optional[torch.Tensor] = None,
++    probe_tensor: Optional[torch.Tensor] = None,
++    probe_enabled: bool = False,
+ ) -> Tuple[torch.Tensor, torch.Tensor, Optional[torch.Tensor], Optional[torch.Tensor]]:
+     """Forward pass for FlashAttention.
+ 
+@@ -1360,6 +1362,20 @@
+         if total_sf_v != total_sf_k:
+             raise ValueError("sfv and sfk must describe the same padded K tokens")
+ 
++    if probe_tensor is not None:
++        if not (external_mx and broadcast_q and arch == 103 and (q_stage == 2 or max_seqlen_k < 32 * 128)
++                and not causal and not local and not use_block_sparsity and num_splits == 1):
++            raise ValueError("timeline probe supports only B300 broadcast external MX dual-Q dense noncausal")
++        if probe_tensor.dtype != torch.int64 or probe_tensor.ndim != 1 or probe_tensor.numel() != 96:
++            raise ValueError("timeline probe must be int64[96]")
++        if not probe_tensor.is_contiguous() or probe_tensor.device != v.device:
++            raise ValueError("timeline probe must be contiguous on the input device")
++        if tuple(cu_seqlens_q.shape) != (2,) or tuple(cu_seqlens_k.shape) != (2,):
++            raise ValueError("timeline probe requires B1")
++    elif probe_enabled:
++        raise ValueError("probe_enabled requires a real probe buffer")
++    timeline_probe_n = (int(max_seqlen_k) + 127) // 128 if probe_tensor is not None else 0
++
+     compile_key = (
+         dtype,
+         head_dim,
+@@ -1413,6 +1429,7 @@
+         use_persistent_scheduler,
+         use_jagged_fwd_lookup,
+         fa_logging.get_fa_log_level(),
++        ("timeline_mma_v3", probe_tensor is not None, bool(probe_enabled), timeline_probe_n),
+     )
+ 
+     if compile_key not in _flash_attn_fwd.compile_cache:
+@@ -1724,6 +1741,10 @@
+                     else AuxData(None, None)
+                 ),
+             ])
++            fa_fwd.timeline_probe_enabled = bool(probe_enabled)
++            fa_fwd.timeline_probe_n = timeline_probe_n
++            if arch // 10 in [10, 11] and not use_dedicated_hd256_kernel:
++                compile_args.append(to_cute_tensor(probe_tensor, assumed_align=8))
+             compile_args.append(current_stream)
+             _flash_attn_fwd.compile_cache[compile_key] = cute.compile(
+                 *compile_args, options="--enable-tvm-ffi"
+@@ -1821,6 +1842,8 @@
+                     else AuxData(None, None)
+                 ),
+             ])
++            if arch // 10 in [10, 11] and not use_dedicated_hd256_kernel:
++                call_args.append(probe_tensor)
+             _flash_attn_fwd.compile_cache[compile_key](*call_args)
+     if is_split_kv:
+         _flash_attn_fwd_combine(

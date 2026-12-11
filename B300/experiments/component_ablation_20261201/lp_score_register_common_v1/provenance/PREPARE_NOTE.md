@@ -1,0 +1,1 @@
+prepare.py gained only the ARMS constant after source/cubin creation, to support worker imports. The original builder is retained here; no source overlay or compiled binary was regenerated. Manifest builder hash binds prepare_initial.py.\n

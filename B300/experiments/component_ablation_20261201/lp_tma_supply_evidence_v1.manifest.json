@@ -1,0 +1,1976 @@
+{
+  "status": "FROZEN_ALL_FOUR_TMA_SUPPLY_VERSIONS",
+  "directories": [
+    "lp_1cta_tma_cpu_v1",
+    "lp_1cta_tma_sf32_cpu_v1",
+    "lp_1cta_tma_reuse_cpu_v1",
+    "lp_1cta_tma_reuse_unroll_v1"
+  ],
+  "files": {
+    "LP_H40_FINDINGS_20261202.md": {
+      "sha256": "1cba9ea0c108e1b12595fb3820d7ad68dac269dbc4de2af2989d7395e014b3bd",
+      "bytes": 57856
+    },
+    "NEXT_TMA_SUPPLY_DESIGN.md": {
+      "sha256": "f50b39fb3495d63377236e853002fb500cbe0dd408d4c4b31a756195e8468b83",
+      "bytes": 2776
+    },
+    "TMA_SUPPLY_FINDINGS_20261202.md": {
+      "sha256": "c51e8fec0b97bf77297a5594d3cf2a24e0cd46b2afbff2454a3e2ce7c5b3d091",
+      "bytes": 5928
+    },
+    "archive_tma_evidence.py": {
+      "sha256": "92ffca048d6c2458ff8527068bc5e347b7e96d17a2f48bb37f694568c5a5cfa3",
+      "bytes": 2604
+    },
+    "lp_1cta_tma_cpu_v1/DESIGN.md": {
+      "sha256": "93d800f087ba7762a16c08f5c7acb853a8fcc7c734b7541166af90d6ad269f40",
+      "bytes": 2624
+    },
+    "lp_1cta_tma_cpu_v1/RESULTS.md": {
+      "sha256": "b1944997d71d20195d553c2d84f300430d04e3c16e045953569cb5f7fd9087de",
+      "bytes": 3395
+    },
+    "lp_1cta_tma_cpu_v1/SUMMARY.json": {
+      "sha256": "778a992beeef338f1826a2a5aa4fce75dec7a9e7484de9d46dcc0dcbcf1ea536",
+      "bytes": 106459
+    },
+    "lp_1cta_tma_cpu_v1/audit.py": {
+      "sha256": "dca59bfbe48174116922efc4e685f6408894291f536e3f988346ae79b1bcbab3",
+      "bytes": 2967
+    },
+    "lp_1cta_tma_cpu_v1/build.log": {
+      "sha256": "479db49a093f576cf175d66fe97de14ae74e0a4ea664d8c14ccd7b0fd439dfe0",
+      "bytes": 1632
+    },
+    "lp_1cta_tma_cpu_v1/build.py": {
+      "sha256": "f3dd4998a2db3e0ead0a99476c63c89486456a92f7e033747454f0b34107766f",
+      "bytes": 1451
+    },
+    "lp_1cta_tma_cpu_v1/build_manifest.json": {
+      "sha256": "f25e9ec041ee545fe8a24e04383e3f0df4fed623dda9037b4a68f91d70c30b38",
+      "bytes": 1430
+    },
+    "lp_1cta_tma_cpu_v1/counter.py": {
+      "sha256": "c68c8e4b4675b84083da27e1f6d0bed288da2a9bd4fd9ea0d8318e1a0607e4ff",
+      "bytes": 6235
+    },
+    "lp_1cta_tma_cpu_v1/counter_ss_s4_tma_p1_v1/capture.csv": {
+      "sha256": "93055e18a35b245fa202e8d0778ae8411012e611a22f90c565933d5463dfd93b",
+      "bytes": 16341
+    },
+    "lp_1cta_tma_cpu_v1/counter_ss_s4_tma_p1_v1/profile/capture.ncu-rep": {
+      "sha256": "d0cd049b9283c13f582a9d542a8d491d356ea8963aa6bbe5a6eca1fbf1a458c8",
+      "bytes": 874334
+    },
+    "lp_1cta_tma_cpu_v1/counter_ss_s4_tma_p1_v1/profile/latest_telemetry.json": {
+      "sha256": "760922af3ac6758c261db729c13e398a1069e5767a476dba459b34445cf6b9f9",
+      "bytes": 1936
+    },
+    "lp_1cta_tma_cpu_v1/counter_ss_s4_tma_p1_v1/profile/run.log": {
+      "sha256": "7a856684a395b8a1ec3484f51970df2f45a1b715cc433a6ca97d2c737128670e",
+      "bytes": 3973
+    },
+    "lp_1cta_tma_cpu_v1/counter_ss_s4_tma_p1_v1/profile/status.json": {
+      "sha256": "fa66a2ebe9da5b23498d88dc328128dbbe83d4398a2f94139ed2babd12c08447",
+      "bytes": 2757
+    },
+    "lp_1cta_tma_cpu_v1/counter_ss_s4_tma_p1_v1/profile/telemetry.jsonl": {
+      "sha256": "6cd4ac76aaca03c5dda6e0bc94f55fa1a6cc4abebb6274ebfaaa5bb4614e2db7",
+      "bytes": 4477
+    },
+    "lp_1cta_tma_cpu_v1/counter_ss_s4_tma_p1_v1/result.json": {
+      "sha256": "e135f8b50629cc471151646e6842535ee5d8446c45191b1bcb4f087340fed0f7",
+      "bytes": 40804
+    },
+    "lp_1cta_tma_cpu_v1/first_tma_ss_1cta_v1/profile/latest_telemetry.json": {
+      "sha256": "39045525e42b3c1b814a7d6576605148222aca3fd78fca391d250f12a7d848af",
+      "bytes": 1520
+    },
+    "lp_1cta_tma_cpu_v1/first_tma_ss_1cta_v1/profile/run.log": {
+      "sha256": "629adb15338c96aefd46126a1f2b81128e74eff88023eb389c093f478e17a38c",
+      "bytes": 1239
+    },
+    "lp_1cta_tma_cpu_v1/first_tma_ss_1cta_v1/profile/status.json": {
+      "sha256": "0af00aec0b57220e0df12b20baf7922de76f808c43a4a49e08ed28d07379b3a7",
+      "bytes": 2752
+    },
+    "lp_1cta_tma_cpu_v1/first_tma_ss_1cta_v1/profile/telemetry.jsonl": {
+      "sha256": "eb658ec61b3ecc70b666fda81b0ece0f941e6365ecb1f17b04bd2636c7dea4f9",
+      "bytes": 2358
+    },
+    "lp_1cta_tma_cpu_v1/first_tma_ss_1cta_v1/result.json": {
+      "sha256": "bb3d0c9ce9943f2f411604faffea4254fbdf5aa4fc3a489e8ea9ed8fb3877136",
+      "bytes": 2967
+    },
+    "lp_1cta_tma_cpu_v1/layout.txt": {
+      "sha256": "1257cc7a4ce88794bcbb22995c13769cea912da31956d2e22e57b297f9efcd24",
+      "bytes": 255
+    },
+    "lp_1cta_tma_cpu_v1/matrix_v1/profile/latest_telemetry.json": {
+      "sha256": "b73c92209b496872b4d4a46b3c42cdb7cf1c76ff0d3500f0de34c288bee56fef",
+      "bytes": 1716
+    },
+    "lp_1cta_tma_cpu_v1/matrix_v1/profile/run.log": {
+      "sha256": "086ba07b06fbb70501df6066947a065261bcdbee9da268f25537cee906ba1903",
+      "bytes": 476140
+    },
+    "lp_1cta_tma_cpu_v1/matrix_v1/profile/status.json": {
+      "sha256": "5481bb36799a2ecf2560b517dcb87900602293d40336820a12184806bd49b99d",
+      "bytes": 2756
+    },
+    "lp_1cta_tma_cpu_v1/matrix_v1/profile/telemetry.jsonl": {
+      "sha256": "142593f7ba134080299cf8893882a2a156bb21fbb137f44a133a7204c94733e7",
+      "bytes": 18899
+    },
+    "lp_1cta_tma_cpu_v1/matrix_v1/result.json": {
+      "sha256": "650df8f5e19e34dc18c3433724c393216d39ee72b5ecbb745fdfe7a34585a818",
+      "bytes": 1091292
+    },
+    "lp_1cta_tma_cpu_v1/observation_review.json": {
+      "sha256": "9cc2c17a8db7d6363b53bf136f345bc265277a1193a18380f56364e96ea6e1f7",
+      "bytes": 3865
+    },
+    "lp_1cta_tma_cpu_v1/provenance/AUDIT_CORRECTIONS.md": {
+      "sha256": "83fbe0dbe35b87d0fa8335dab51c7a3cbdca1311b5086b6c4baff38d3fe68b51",
+      "bytes": 1132
+    },
+    "lp_1cta_tma_cpu_v1/provenance/counter_initial.py": {
+      "sha256": "e4b064a08b6e7e262987b497cd3773c4e39bde03599d680455f7c98f072700d1",
+      "bytes": 5332
+    },
+    "lp_1cta_tma_cpu_v1/resident_gap.py": {
+      "sha256": "8b90e891956cf9413eb8047953de6035fda4fc68eb9781ca81a2f807b7c6c6c6",
+      "bytes": 2619
+    },
+    "lp_1cta_tma_cpu_v1/resources.txt": {
+      "sha256": "2b854970168df26fa990a29e768ee7d7d6f3d08c703ee02277f9aa9d0c6e8d91",
+      "bytes": 1499
+    },
+    "lp_1cta_tma_cpu_v1/review_observation.py": {
+      "sha256": "723aeeff41efa55f16e0515a9a90857a4f07e4a413712b9901b6a71d7d136ea8",
+      "bytes": 3181
+    },
+    "lp_1cta_tma_cpu_v1/run.py": {
+      "sha256": "5f91d6ff60f0fbdf0dc474818782a24c3463020c815c49707c1ef38b1298dee6",
+      "bytes": 2652
+    },
+    "lp_1cta_tma_cpu_v1/sass.txt": {
+      "sha256": "1c04009c9ecd020863c0ece2a261fa215bb14e2613c1c26c217212e621724f4c",
+      "bytes": 3462397
+    },
+    "lp_1cta_tma_cpu_v1/smoke_v1/profile/latest_telemetry.json": {
+      "sha256": "19b34acfac8aa63036addb829c478da2fea30fac82792f3cac0f32d829d2e779",
+      "bytes": 1711
+    },
+    "lp_1cta_tma_cpu_v1/smoke_v1/profile/run.log": {
+      "sha256": "0ae18622f36d72c3d8dbab8bab03457651dae52014ec965d192f8129e487ef83",
+      "bytes": 225987
+    },
+    "lp_1cta_tma_cpu_v1/smoke_v1/profile/status.json": {
+      "sha256": "7a6b925f974dbcf26b4cac21395c288fc079eab8a81f7fae87e6c794fa487024",
+      "bytes": 2755
+    },
+    "lp_1cta_tma_cpu_v1/smoke_v1/profile/telemetry.jsonl": {
+      "sha256": "3b31255ff6c967ee8ece13776fb9671613e6def28f8cb09cc3fd20787d89f2d4",
+      "bytes": 9583
+    },
+    "lp_1cta_tma_cpu_v1/smoke_v1/result.json": {
+      "sha256": "c3f71b461a972f50cbac86c57d0304fa80fa09dfe7e7653b5ad8396c6814a957",
+      "bytes": 554530
+    },
+    "lp_1cta_tma_cpu_v1/static_audit.json": {
+      "sha256": "99dde74c2db0428915403167f3ea166f8e03ab8f32a70aaa0d0fae1858843707",
+      "bytes": 147377
+    },
+    "lp_1cta_tma_cpu_v1/tma_supply": {
+      "sha256": "c7599dd804a0760db0f1b4f43967aadd91169d051d5fb84ea94292fd6925f010",
+      "bytes": 1874040
+    },
+    "lp_1cta_tma_cpu_v1/tma_supply.cu": {
+      "sha256": "9a42da6237fe36fa313c26e770bdb476dc48dd3c4b357c04b96587cff4721389",
+      "bytes": 14474
+    },
+    "lp_1cta_tma_reuse_cpu_v1/DESIGN.md": {
+      "sha256": "a5320b532d311f2729f6a1b2213f9bb88d064b8069f2d307b657d6b5ff34c410",
+      "bytes": 1071
+    },
+    "lp_1cta_tma_reuse_cpu_v1/PREPARATION.json": {
+      "sha256": "664071f41428a408b4ba8523c832ea38d8de4256fa78093ed716e5dc82a990f7",
+      "bytes": 317
+    },
+    "lp_1cta_tma_reuse_cpu_v1/RESULTS.md": {
+      "sha256": "7e7e9fdcdf200cd800d665586087fefba5dd2c4e894c62a2b0c9d152e81e08b9",
+      "bytes": 4395
+    },
+    "lp_1cta_tma_reuse_cpu_v1/SUMMARY.json": {
+      "sha256": "fcc5ac215e8907d2e482fabd9bd1272b2c85a285b036b1dec478078e1928e633",
+      "bytes": 218208
+    },
+    "lp_1cta_tma_reuse_cpu_v1/audit.py": {
+      "sha256": "878ab6a1eb7401b27d2175af378c7a42b45e3ac75f8e9dc9114a0b3870bb2fe2",
+      "bytes": 2984
+    },
+    "lp_1cta_tma_reuse_cpu_v1/build.log": {
+      "sha256": "ce18441d47a1c385a2f189a00877af40b85a76f58204e8e1714f0ba99b969774",
+      "bytes": 1656
+    },
+    "lp_1cta_tma_reuse_cpu_v1/build.py": {
+      "sha256": "f3dd4998a2db3e0ead0a99476c63c89486456a92f7e033747454f0b34107766f",
+      "bytes": 1451
+    },
+    "lp_1cta_tma_reuse_cpu_v1/build_manifest.json": {
+      "sha256": "04c7c2bc8653989c43223749b14160639344d13075ae91fee3b217ffcf7d3e94",
+      "bytes": 1442
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter.py": {
+      "sha256": "64b69e2fc25f72a9901e1c493b89b65cd4c92f27beec6e2222d7fe3a642cf1ff",
+      "bytes": 6377
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_resident_p1_reuse2_v1/capture.csv": {
+      "sha256": "cd918a6f8a2381f9440db1eadd509cf75e3d5e55bb25a9de1508a5a79093dd0c",
+      "bytes": 16296
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_resident_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "0bcf6f73120d7dd7796d5aa4f508af4cbdb67133b4cbf3d487a1c2bc9ddf0122",
+      "bytes": 1187119
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_resident_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "d49656c7d43c39edfab2d12ec10b384e08868977dd9a00ae6fbcf0e9d02a0631",
+      "bytes": 1758
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_resident_p1_reuse2_v1/profile/run.log": {
+      "sha256": "a6d88ca3377f068dd90dc47a9c024a64fce3ea0754aa24a8de7c0573a7ea281e",
+      "bytes": 4183
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_resident_p1_reuse2_v1/profile/status.json": {
+      "sha256": "c611ddce942831c2407929f00c85bed4e6484736b7b7fcc7dd16a1fa6feef4a1",
+      "bytes": 2754
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_resident_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "743ad331d936106897664a96d135c7e0648fbcdf605575b8ef6b0f46e169eed9",
+      "bytes": 4301
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_resident_p1_reuse2_v1/result.json": {
+      "sha256": "00c39e08118d3a642f19fd46c32edefafe1671f0b68ad92d4bb206258bba8fa3",
+      "bytes": 40907
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_tma_p1_reuse2_v1/capture.csv": {
+      "sha256": "dfd2d7119a133ce7abe32a5ba8c05a561bb24d86ae066e35f827a9ad2a0fdb64",
+      "bytes": 16358
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_tma_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "cb823fc643cf76aceca0f6d854f32a71ec1894e6d51a8c4517de465f46cacd4f",
+      "bytes": 1187114
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_tma_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "ac1d414233be8a1e014b57ae486c7d2568eca9610102dd9b9060ab17a52f6769",
+      "bytes": 1758
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_tma_p1_reuse2_v1/profile/run.log": {
+      "sha256": "e6b4e02e6ceb7eaf9c9370260bc7a5b29969f83969bad68a51a7b3ab5cceb065",
+      "bytes": 4173
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_tma_p1_reuse2_v1/profile/status.json": {
+      "sha256": "43c60f16fa02d953997495f844820539a9a42752a3041da1e0b6c44a62fac600",
+      "bytes": 2753
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_tma_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "79917dad8e10ff8b0a9039ed8ba4fa7e0c2d2b6af57a1de38ebe47172c7a1253",
+      "bytes": 4298
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_tma_p1_reuse2_v1/result.json": {
+      "sha256": "70567903b777201c762e6ba4f52e17e3edb80c41878d007cb73b0c74081d3ffc",
+      "bytes": 40993
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_tma_p256_reuse2_v1/capture.csv": {
+      "sha256": "9ce576c889e36ce5cc1cb4781522c75e35aa19439985126aa9466ef60ca78bd5",
+      "bytes": 16382
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_tma_p256_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "9612d5f1fff9d4a82d23e1b9d853d199b5877c4074d717823f12784275c04320",
+      "bytes": 1187118
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_tma_p256_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "b05ef350a26869862b421b45cd0b2d51794fecf1c4691dc1d3f88e602c9d8515",
+      "bytes": 2120
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_tma_p256_reuse2_v1/profile/run.log": {
+      "sha256": "57d62a57008bbb69a139acee83272ceb31fd8bc9fbbfa4ff2726727a3879bd16",
+      "bytes": 4183
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_tma_p256_reuse2_v1/profile/status.json": {
+      "sha256": "0c04783a3432f9558e8f4f51a723be96bb54e16fa88436cc1dac59a73039d585",
+      "bytes": 2758
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_tma_p256_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "2669d61eba32f10fbc65d723f6f109915a442e3f4484a3157518cea1aa2b9100",
+      "bytes": 5520
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s1_tma_p256_reuse2_v1/result.json": {
+      "sha256": "fe2554bd36365afc2dfecef39388da24e77db71889825a051d9800ef2ec67a03",
+      "bytes": 41023
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_resident_p1_reuse1_v1/capture.csv": {
+      "sha256": "8d71001f12ff21782dba41ce85fb74b3cd813a5900bc7f2a363377151a222f30",
+      "bytes": 16287
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_resident_p1_reuse1_v1/profile/capture.ncu-rep": {
+      "sha256": "aab3b011b684e606d57ada71638ff30f57d37960a73c0ed39844051a19ccd6bd",
+      "bytes": 1187119
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_resident_p1_reuse1_v1/profile/latest_telemetry.json": {
+      "sha256": "eac522b8ec8489fdbf45ca9a5f6ce0cb654006e046d1c6e9037a11595b318266",
+      "bytes": 1760
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_resident_p1_reuse1_v1/profile/run.log": {
+      "sha256": "7dbac99aa7008733343a6332bd375eed7beef1eb10fe85b9925ca6d8146d0b1d",
+      "bytes": 4035
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_resident_p1_reuse1_v1/profile/status.json": {
+      "sha256": "73983284b1342786c42434e4c732f1aaf3f8e93d71693943d4925565fcc5e8a5",
+      "bytes": 2756
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_resident_p1_reuse1_v1/profile/telemetry.jsonl": {
+      "sha256": "bf13955fe0b953cf364a886b9df21ec42dbbcb993cad8befe02a5d4c3cad30b6",
+      "bytes": 4305
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_resident_p1_reuse1_v1/result.json": {
+      "sha256": "27cda65a21445e9924486b992e6f6aa085566585aa3f6ff1ed20bdb9d655df2a",
+      "bytes": 40749
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_resident_p1_reuse2_v1/capture.csv": {
+      "sha256": "a0fd0d7c68930f6ca35ef069b281f6314fb0f9affbab0a9e27a01c28a2d33de0",
+      "bytes": 16293
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_resident_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "fba0c522b9d0bcbbf7bbaddbfb5f488b70f2673f2a87692b8a9a29e67337305f",
+      "bytes": 1187119
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_resident_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "b847d1364c9665614f6f09606e9e5c438c0db53a29594294574af27bd5b58fab",
+      "bytes": 1758
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_resident_p1_reuse2_v1/profile/run.log": {
+      "sha256": "3a9e06ce2a783ced11f1d5ec2972ec823398c8ce55d5a886bb0b1caa30e561dd",
+      "bytes": 4035
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_resident_p1_reuse2_v1/profile/status.json": {
+      "sha256": "bf79d7b599951b60a15c10c4b675bd32d604638f2cc06c72c251a28ed895c5d7",
+      "bytes": 2753
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_resident_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "cb70e49073ee9c6e711b61601244187745f72625b13b428c9a09e9c2c1874697",
+      "bytes": 4299
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_resident_p1_reuse2_v1/result.json": {
+      "sha256": "abdbf0631e03519ab76d011cc3dc33fc5c1cc9884e453a2c65298705d12ab6bf",
+      "bytes": 40757
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p1_reuse1_v1/capture.csv": {
+      "sha256": "40803845ff77ed51ed5818debd9e42c0d24eac523d73e81959c078af0c38f35a",
+      "bytes": 16349
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p1_reuse1_v1/profile/capture.ncu-rep": {
+      "sha256": "4dbc6fc03d4c41509f1939353efc8a71097af1683258da549655191127831434",
+      "bytes": 1187114
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p1_reuse1_v1/profile/latest_telemetry.json": {
+      "sha256": "ca86a9a513ce2c4d782a6a27716c8cb60ab4f667b386bcb27004ad2ab6c3181f",
+      "bytes": 1942
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p1_reuse1_v1/profile/run.log": {
+      "sha256": "d9ad487eff5920024de5b8750b190421ecffcabe22996a689988c43d80d96bda",
+      "bytes": 4025
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p1_reuse1_v1/profile/status.json": {
+      "sha256": "47668d147e4fc38244c0cef851e7570cced7fef25cf990564cef3e9511f61a6e",
+      "bytes": 2760
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p1_reuse1_v1/profile/telemetry.jsonl": {
+      "sha256": "1f15932408a0b2965b7753bfeb217609646c72cf47885b77abc18c27e06a0314",
+      "bytes": 4487
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p1_reuse1_v1/result.json": {
+      "sha256": "392ab594920e28dea76c12d732a8ca7060783d2b4414fe6adcfc31b619067e12",
+      "bytes": 40836
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p1_reuse2_v1/capture.csv": {
+      "sha256": "10ab1547ae7ecca1714a6f997815c7143275d28cfb8524f0cdfd43af82add076",
+      "bytes": 16355
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "26f4845b8ed52293596f8a7f220bd2f83552a06ea97945c55578bc2def48e0bf",
+      "bytes": 1187114
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "14534c9a95bd9cd95e59f8b9725cf6ccc806763532a75e6276f9adff9b3c21a0",
+      "bytes": 1943
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p1_reuse2_v1/profile/run.log": {
+      "sha256": "a108f82f5cfdf2a04186b8ea1387781ae2260d4d9c8ae9fb6ee1356186297eba",
+      "bytes": 4025
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p1_reuse2_v1/profile/status.json": {
+      "sha256": "d95f0797114e8497c6730985abbce51dbec3d8e48a8b7b2b9b144a03fd4b3de9",
+      "bytes": 2758
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "2f962de97d395ea297550f44bde06c4fd3e7014efb1ae6312fa65e83790af417",
+      "bytes": 4486
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p1_reuse2_v1/result.json": {
+      "sha256": "b817051167060c7ce328e229ec2800f2892e181a36ab612e92f17072fe275d25",
+      "bytes": 40844
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p256_reuse1_v1/capture.csv": {
+      "sha256": "c53206f842288c227801d281fe034d087c671b1eb569eb0069fe361be8d9744c",
+      "bytes": 16373
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p256_reuse1_v1/profile/capture.ncu-rep": {
+      "sha256": "9db257aaf52c651f223b70b3c5ed2dee6366cae99746fc4d3b80e8e42c350009",
+      "bytes": 1187118
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p256_reuse1_v1/profile/latest_telemetry.json": {
+      "sha256": "9e0c79bb4a982f8cf62444e41ec2382a7b517a5ba625eec4282e4713eb6edef0",
+      "bytes": 2120
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p256_reuse1_v1/profile/run.log": {
+      "sha256": "8d812676f8f1530f0d7949384328e8e7f4aac90168bb069ada64011767f168f8",
+      "bytes": 4035
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p256_reuse1_v1/profile/status.json": {
+      "sha256": "0df0fd2536d8c2f46e3696e5e1e80bfde0625045af02a25e1d10349de3238eb8",
+      "bytes": 2759
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p256_reuse1_v1/profile/telemetry.jsonl": {
+      "sha256": "e4690a9046555a3a606aed821cbaf7621cef01c7fb5c51fe0c26f730a1c424c0",
+      "bytes": 5523
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p256_reuse1_v1/result.json": {
+      "sha256": "f7792c672cee538f56977393574d6044d7b6994a7eea1115525653af7c4a2a43",
+      "bytes": 40864
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p256_reuse2_v1/capture.csv": {
+      "sha256": "63a9ae2102b9063ee41903a2e16e40842eac0aa6fcf823f6ca9e7cb81572a299",
+      "bytes": 16378
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p256_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "0c9700bce5bcf72da6667f9ec157ba83ea116bf5cf6f8eb9b57bf8d2b2fb2f25",
+      "bytes": 1187118
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p256_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "d4acc7e986c540b596ee2aca5c5638c9c2e20ab588d86a043d4cfb5353e41ace",
+      "bytes": 2000
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p256_reuse2_v1/profile/run.log": {
+      "sha256": "18b73afc928253818e3efba05d9fb824c220ce429a0ab919b33a9111a0ec836a",
+      "bytes": 4035
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p256_reuse2_v1/profile/status.json": {
+      "sha256": "8b601cf271432b7c3ca91e23908e6943a5089182b2d6c1255a356f642d0c0f48",
+      "bytes": 2756
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p256_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "0ee45ef5f8757063d262a4419c64260450e0c39150ce4a5693145b2b164705a5",
+      "bytes": 5400
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ss_s4_tma_p256_reuse2_v1/result.json": {
+      "sha256": "c53ec42f0a0f33e81ecd727a4388e21f54139ba3b682dd6b5342c6c8ddaeab09",
+      "bytes": 40871
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_suite.py": {
+      "sha256": "f5c8163ec78bebcc1c0f2844d69877ea9953e6b9cee90e658a797d0afa1c233a",
+      "bytes": 944
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_resident_p1_reuse2_v1/capture.csv": {
+      "sha256": "b52e83359874dd5d902bd3e13b1c64f73b00977265206f613e2bf3f26286cafb",
+      "bytes": 16274
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_resident_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "0fd4e8e516900a991211e6b0d3a5ef11c5ae4754974b2d324c6920c390884026",
+      "bytes": 1187119
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_resident_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "4f80c6fb6db011b01b214aaa8b5be519816d5041b56ba641443e514fc58fe6af",
+      "bytes": 1758
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_resident_p1_reuse2_v1/profile/run.log": {
+      "sha256": "8fce432ca3324813bdee8597e994c63e15df62a99553b4f16d655065646070a0",
+      "bytes": 4035
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_resident_p1_reuse2_v1/profile/status.json": {
+      "sha256": "3467fd7db92d8c7f74780bcb28a2c1e60626a751aed68a199815db81b403e2d2",
+      "bytes": 2756
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_resident_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "e6e3d38b12836662688e30df515fb3205171d6140b3320ee48a4f067b99c9470",
+      "bytes": 4302
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_resident_p1_reuse2_v1/result.json": {
+      "sha256": "84dfef141cc542897fe3625009e885fcbabb0c5e082d55078b2f3417e09f7e98",
+      "bytes": 40731
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_tma_p1_reuse2_v1/capture.csv": {
+      "sha256": "58fac4d001d14d13cca2ff834d43b782da51a00d252032aa1df7e1dc345665f8",
+      "bytes": 16333
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_tma_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "2a574d9e6935cae9746af3f3ab2150de575dde20c6907ba2806f6608b86f794d",
+      "bytes": 1187114
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_tma_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "585422676ae5dfc7ffb84980ee4c16e24b282ec4ac05c15b23ca7340c2863f19",
+      "bytes": 1758
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_tma_p1_reuse2_v1/profile/run.log": {
+      "sha256": "43f7b534ab755a79f774d73b6234fe844a7477725171d560001ca514ef6c3145",
+      "bytes": 4173
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_tma_p1_reuse2_v1/profile/status.json": {
+      "sha256": "c4e6b1c8024de4e82c7794a3c5a719431e27867fb529ee7d33ec51ac85b3b09a",
+      "bytes": 2755
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_tma_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "3be6c044b0d45eb525d569b70ffe554123f07345bc57756d4b288b2c136f42ed",
+      "bytes": 4300
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_tma_p1_reuse2_v1/result.json": {
+      "sha256": "8c5b291e701681d14d050b3f480597b65eec750d8ef59bb4ef832f2d12e6d33d",
+      "bytes": 40961
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_tma_p256_reuse2_v1/capture.csv": {
+      "sha256": "7271b8a5fba6eba13f561104f369fc5c84ac95faf2803a4bf1150512d4489891",
+      "bytes": 16363
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_tma_p256_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "7bce9716071770848e983a4134d2a8d8ee6b1b38aef15121c59ff01cb25ad7dd",
+      "bytes": 1187118
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_tma_p256_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "e3e6922ae9257f4329b19ba307619b8c1613a22198712b868277ce8da5cca02c",
+      "bytes": 2118
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_tma_p256_reuse2_v1/profile/run.log": {
+      "sha256": "26448f03b8e14650b8b3c110816fa093a490a1729dc746365babb5ae39d5afd1",
+      "bytes": 4183
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_tma_p256_reuse2_v1/profile/status.json": {
+      "sha256": "94b40994cd836a556e05d250788b4ee9cf08178e0bb286e0c030d0de02ac2c29",
+      "bytes": 2758
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_tma_p256_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "b8eaffe8d9796703afc05c682e59756ce475ecd57b02626505b0ba75efc5ac8e",
+      "bytes": 5521
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s1_tma_p256_reuse2_v1/result.json": {
+      "sha256": "eb9fe628092e42e70482cb642cf4e7a82f396f462a0fbf9277e3031b49b4efe5",
+      "bytes": 40997
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_resident_p1_reuse1_v1/capture.csv": {
+      "sha256": "9d129b9eee185ca7505d10314b058041e2b06e03c1c54e5e7854ab33ef3503f3",
+      "bytes": 16265
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_resident_p1_reuse1_v1/profile/capture.ncu-rep": {
+      "sha256": "e59369c12ddc32edc7cdaa6d782f789c6b1e7fdec4f68b4e2cea6936a314755c",
+      "bytes": 1187119
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_resident_p1_reuse1_v1/profile/latest_telemetry.json": {
+      "sha256": "bf98f16ab6c82e4a3c9e324fc356639e82cf5ebe7a64237324688ba17986f642",
+      "bytes": 1757
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_resident_p1_reuse1_v1/profile/run.log": {
+      "sha256": "aee0477b5f0949a7e4b03be47161aaf9cab3305861a04e650e5eae031e2bd4c5",
+      "bytes": 4035
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_resident_p1_reuse1_v1/profile/status.json": {
+      "sha256": "c9d07a87e490fcbe958c9515a4f3fc97439ee6e087d51fa87b6453d2fec1ce14",
+      "bytes": 2756
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_resident_p1_reuse1_v1/profile/telemetry.jsonl": {
+      "sha256": "ab971e2da8b4453ada3b6e6dda443f95fd7a0acd496878928c8273ee0f8fb0d6",
+      "bytes": 4301
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_resident_p1_reuse1_v1/result.json": {
+      "sha256": "f8e43448710e2ea6a2f462763fd4e831843b8bddc7dfda3260506a2764453f9a",
+      "bytes": 40720
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_resident_p1_reuse2_v1/capture.csv": {
+      "sha256": "fa82764bf581b815b7023bacc40228c5130c9e7cf96210f84eb111fca80b3786",
+      "bytes": 16270
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_resident_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "0f5b1a9fb2cffd339a072f19f0fd7c2b8e01b29a8219f73505fadf405f41ba03",
+      "bytes": 1187119
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_resident_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "0dfd761a8aa6caa7f432bf4cf88495605926328ec7dd5aebf453425bc91d0411",
+      "bytes": 1942
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_resident_p1_reuse2_v1/profile/run.log": {
+      "sha256": "c57259750e417105957cf7e56072dbafa5c954a615d30ddd182b9618a6adc9ab",
+      "bytes": 4035
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_resident_p1_reuse2_v1/profile/status.json": {
+      "sha256": "ff653e0778db77d0cb18bae5c18834cb226ca7e946607dccfc03889558fd9e98",
+      "bytes": 2759
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_resident_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "4e7cafb29f3e1a80c41e4b2b25685945fda7b997e872a28a471e51b5a9e172df",
+      "bytes": 4485
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_resident_p1_reuse2_v1/result.json": {
+      "sha256": "26b01c41f96b5cd189d180f77a6880820506760305efcae082902b7ed7a45e17",
+      "bytes": 40729
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p1_reuse1_v1/capture.csv": {
+      "sha256": "25c55733698962b7467c1e68ffa9b3c7819ead3d2b0d25c5bf9d816195267e4d",
+      "bytes": 16327
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p1_reuse1_v1/profile/capture.ncu-rep": {
+      "sha256": "d8bf55ac5ee1449d3889d0f1f5bc03480620dafab8e2ca03ce3ed8ff6b714010",
+      "bytes": 1187114
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p1_reuse1_v1/profile/latest_telemetry.json": {
+      "sha256": "6705ca2c2f03691ad010a5ffa5eda0b9b6a6a1cd920b52a97e1d7754232ba4bf",
+      "bytes": 1944
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p1_reuse1_v1/profile/run.log": {
+      "sha256": "497538edcb18e236c49100b3fa79c1a8360e74d2a76bf0a6f5eb4d4263184489",
+      "bytes": 4025
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p1_reuse1_v1/profile/status.json": {
+      "sha256": "b2fb8b4a504ed0b8002a51ee0ba826362b72a6b374fc0512632209aa585f6411",
+      "bytes": 2758
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p1_reuse1_v1/profile/telemetry.jsonl": {
+      "sha256": "1ab0495506029791461283c425abbc694a92df2535b5fc880c5d766f34eef8c4",
+      "bytes": 4487
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p1_reuse1_v1/result.json": {
+      "sha256": "965446e31a43c745942d1ffa5428273fe1c9aed0f47cca2ef7aa21faa6cf4e69",
+      "bytes": 40807
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p1_reuse2_v1/capture.csv": {
+      "sha256": "47f7d139d009710d64f5d861cfec544676bef274a1efa006419699484b3795cb",
+      "bytes": 16332
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "750a0484e0fd45b1b2e56288043712935e7567e3f09ce781fc7882d1bdac2e8c",
+      "bytes": 1187114
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "98eaaef7476f8f869e940eedd54c0b865dfc5f6434ed5cb3081b8b067a8289e4",
+      "bytes": 1943
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p1_reuse2_v1/profile/run.log": {
+      "sha256": "7ffec657e077cea208a4ec213885c4534d3f49323cc96464605d89b7995d5da9",
+      "bytes": 4025
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p1_reuse2_v1/profile/status.json": {
+      "sha256": "5e678b29d13399bf42bb11b754f6f4d94b008f60fae20bbcccaef671aa7fbebb",
+      "bytes": 2759
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "e0481c25707ff9eaf82fe5c4361c21e5779f404b902ac9bfec12895119073a40",
+      "bytes": 4487
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p1_reuse2_v1/result.json": {
+      "sha256": "d548b75a4bcbf2906cfcda0fb16b8322e99abdce8487568a7ee6a8512607e5ab",
+      "bytes": 40814
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p256_reuse1_v1/capture.csv": {
+      "sha256": "62b33377b5fd3efdf13bb7efa22a669b053aba46a448d46ec35ab438f9075b3e",
+      "bytes": 16351
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p256_reuse1_v1/profile/capture.ncu-rep": {
+      "sha256": "379db161f4e31bb5a09160baaf1ce376820b3c2046e9596d9e0ddb786bafc729",
+      "bytes": 1187118
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p256_reuse1_v1/profile/latest_telemetry.json": {
+      "sha256": "3bea23d6bbd3c245db5348d6866e83acf7deac4f1e93e1b5946b497dddf96805",
+      "bytes": 2118
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p256_reuse1_v1/profile/run.log": {
+      "sha256": "41fb561760c9f7db75b3a0c78f90175ffcc235acae0676cf091dee9ecf7f4dc9",
+      "bytes": 4035
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p256_reuse1_v1/profile/status.json": {
+      "sha256": "81d208b0b1725fd7863b320f7143af778e450ea637038af5a94e8fe1af05e53c",
+      "bytes": 2759
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p256_reuse1_v1/profile/telemetry.jsonl": {
+      "sha256": "59b8079ae887936d621200090fb1bb9ab2bd087015b744cb50c267c0d44409d5",
+      "bytes": 5521
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p256_reuse1_v1/result.json": {
+      "sha256": "93cbb95b8cdd5a15dcfc2257e8849557f30881d6d63471a8ecf5d32b0ba44b40",
+      "bytes": 40835
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p256_reuse2_v1/capture.csv": {
+      "sha256": "609e7835a37b750a4d53b10f828d33859673388ce65acc500eb3d9c5cb1345eb",
+      "bytes": 16353
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p256_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "5b10da516aaa81a133a6fcb10fa4e1fec03a515df354fb7c315abff817a9f36c",
+      "bytes": 1187118
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p256_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "9243fdb1c7bbf80883f26325539a577239c078202220f0a2fe6b73cf69449270",
+      "bytes": 2120
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p256_reuse2_v1/profile/run.log": {
+      "sha256": "a2a51d2db3ab8bd55b2ef2ffcecc7dcec869c32b78dec855294b692069a2bb08",
+      "bytes": 4035
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p256_reuse2_v1/profile/status.json": {
+      "sha256": "3e006593d75659558a4d25fbccee652f41e96f170c61b30a63ac78a4d4ae0e7e",
+      "bytes": 2759
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p256_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "0b7edd9682d0bf47bf4f64f17d411e6591d5a6ee198faedbc5c30953da7e3740",
+      "bytes": 5526
+    },
+    "lp_1cta_tma_reuse_cpu_v1/counter_ts_s4_tma_p256_reuse2_v1/result.json": {
+      "sha256": "026262fcb1fd5fda96e66bb4cebedb1efb52017d0a3bf6bfbb5b10cc67a15745",
+      "bytes": 40838
+    },
+    "lp_1cta_tma_reuse_cpu_v1/layout.txt": {
+      "sha256": "1257cc7a4ce88794bcbb22995c13769cea912da31956d2e22e57b297f9efcd24",
+      "bytes": 255
+    },
+    "lp_1cta_tma_reuse_cpu_v1/matrix_v1/profile/latest_telemetry.json": {
+      "sha256": "93509d4ba68ec89445d99255e1ad437b3643fceb82cff43516bf788f27a0aa74",
+      "bytes": 1963
+    },
+    "lp_1cta_tma_reuse_cpu_v1/matrix_v1/profile/run.log": {
+      "sha256": "8921eb5c423202acbb6e2efb0031d30e8889c89bede9a2c1d5bc081cd6f496f4",
+      "bytes": 961424
+    },
+    "lp_1cta_tma_reuse_cpu_v1/matrix_v1/profile/status.json": {
+      "sha256": "bcd33114c98adccd0dc9cb5910f88bf5aeb0fcb228097b313aa49ac2407b3f4c",
+      "bytes": 2761
+    },
+    "lp_1cta_tma_reuse_cpu_v1/matrix_v1/profile/telemetry.jsonl": {
+      "sha256": "5dedfc0a3c2fad68b3217800438153574ee899dd5d2a77f75b476f6b0a28c764",
+      "bytes": 54571
+    },
+    "lp_1cta_tma_reuse_cpu_v1/matrix_v1/result.json": {
+      "sha256": "7f31665b483eec58e0b589fa1dcb1e7240077163d5abd9f930b0090a3dfddbc9",
+      "bytes": 2196492
+    },
+    "lp_1cta_tma_reuse_cpu_v1/observation_review.json": {
+      "sha256": "b1caecba5197039789e871d565478547128c7c0bbcf3158bb0b548fbb822e509",
+      "bytes": 14766
+    },
+    "lp_1cta_tma_reuse_cpu_v1/resident_gap.py": {
+      "sha256": "8b90e891956cf9413eb8047953de6035fda4fc68eb9781ca81a2f807b7c6c6c6",
+      "bytes": 2619
+    },
+    "lp_1cta_tma_reuse_cpu_v1/resources.txt": {
+      "sha256": "2b2ded0a5d085905fd3902dae6ec366809b5ce2e070ca15b88fffe28d96bf5d1",
+      "bytes": 1517
+    },
+    "lp_1cta_tma_reuse_cpu_v1/review_observation.py": {
+      "sha256": "723aeeff41efa55f16e0515a9a90857a4f07e4a413712b9901b6a71d7d136ea8",
+      "bytes": 3181
+    },
+    "lp_1cta_tma_reuse_cpu_v1/run.py": {
+      "sha256": "bb2662db079395bf1a56d4758f0ab661f2bcf6b289def036e6acb3335e987c47",
+      "bytes": 2752
+    },
+    "lp_1cta_tma_reuse_cpu_v1/sass.txt": {
+      "sha256": "d019534afbf1f6bf3ef0b146bf096734f1dc8cef47a8893d685a6059c2db372a",
+      "bytes": 4268815
+    },
+    "lp_1cta_tma_reuse_cpu_v1/smoke_v1/profile/latest_telemetry.json": {
+      "sha256": "b2d5e2f6657511f32d4e3b2403bb0ea69d329168557a829996dcd5bf32b703ae",
+      "bytes": 2076
+    },
+    "lp_1cta_tma_reuse_cpu_v1/smoke_v1/profile/run.log": {
+      "sha256": "d1298b8a3d420ac419ced61f875786268ea380234cf9ea910c2955ba66fd6e0c",
+      "bytes": 462825
+    },
+    "lp_1cta_tma_reuse_cpu_v1/smoke_v1/profile/status.json": {
+      "sha256": "3abccf23776f15003c3d2211b2b301f2b06b3d79cc5437d77bca2c0080a88766",
+      "bytes": 2757
+    },
+    "lp_1cta_tma_reuse_cpu_v1/smoke_v1/profile/telemetry.jsonl": {
+      "sha256": "2c6e5fdba389b6f078b57b8d36463875292342908973ac22f796dc65672cdf80",
+      "bytes": 27622
+    },
+    "lp_1cta_tma_reuse_cpu_v1/smoke_v1/result.json": {
+      "sha256": "6ee593e97925d70a1e24a57f609ee95064928116278ea10e445ab5ad1119fee7",
+      "bytes": 1121989
+    },
+    "lp_1cta_tma_reuse_cpu_v1/source.patch": {
+      "sha256": "285a488aa4b7c0c7615f57df36b61cc6ebf9993f833bd2b8c777f4655c3cddb2",
+      "bytes": 10271
+    },
+    "lp_1cta_tma_reuse_cpu_v1/static_audit.json": {
+      "sha256": "341cda5680d2235bea523d4b0dcee37bbdafc8624ad4b476581684436a94499a",
+      "bytes": 160019
+    },
+    "lp_1cta_tma_reuse_cpu_v1/tma_supply": {
+      "sha256": "7a1b33eb4c600ce532f19144fd067bb49ba194f0f59141cc2514818227428355",
+      "bytes": 2185392
+    },
+    "lp_1cta_tma_reuse_cpu_v1/tma_supply.cu": {
+      "sha256": "5288671412820c026960def0f3c374cb7db6c7134234218d802160cc1f98f6dc",
+      "bytes": 14889
+    },
+    "lp_1cta_tma_reuse_unroll_v1/DESIGN.md": {
+      "sha256": "5ea40d3c40d2154ad63ad1bc55b3e373f684cc447b63c7e5d23139901b991bd6",
+      "bytes": 1470
+    },
+    "lp_1cta_tma_reuse_unroll_v1/PREPARATION.json": {
+      "sha256": "7a9f85358a836d3addc4b07570a898c668a9c8469ef3a23481a20b73b688d579",
+      "bytes": 318
+    },
+    "lp_1cta_tma_reuse_unroll_v1/RESULTS.md": {
+      "sha256": "fb96ca2ffd25bcd778f41ce3646dfcfbf623f94c84685c56c0fbb2e7bb827ade",
+      "bytes": 4353
+    },
+    "lp_1cta_tma_reuse_unroll_v1/SUMMARY.json": {
+      "sha256": "6d27e72515e38304850337336b4ae97afa87e737cebaa75939cb94c28f0f190f",
+      "bytes": 218056
+    },
+    "lp_1cta_tma_reuse_unroll_v1/audit.py": {
+      "sha256": "c9090d97133a5521ad6b2058be8eb8ab367e3c7b0c846956b466469466845873",
+      "bytes": 2984
+    },
+    "lp_1cta_tma_reuse_unroll_v1/build.log": {
+      "sha256": "823e5bcdc53ed115274fe39ca5ca3ade7404b29bc761adf11563033b5f22ba3f",
+      "bytes": 1668
+    },
+    "lp_1cta_tma_reuse_unroll_v1/build.py": {
+      "sha256": "f3dd4998a2db3e0ead0a99476c63c89486456a92f7e033747454f0b34107766f",
+      "bytes": 1451
+    },
+    "lp_1cta_tma_reuse_unroll_v1/build_manifest.json": {
+      "sha256": "1d55cfe785229b8ae953d12e7ec5693b1590bfc7585a738f42e7bb14ccc4b0be",
+      "bytes": 1448
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter.py": {
+      "sha256": "64b69e2fc25f72a9901e1c493b89b65cd4c92f27beec6e2222d7fe3a642cf1ff",
+      "bytes": 6377
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_resident_p1_reuse2_v1/capture.csv": {
+      "sha256": "6b31d2dc96003cf9f82876df8684436c2433dd0578e57b663460f66287a786b2",
+      "bytes": 16296
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_resident_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "f184f013f866abb95df5449122e445651643924c9abd09cd7ffbd294fe229c4a",
+      "bytes": 1280088
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_resident_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "d020b5aab2763e8faf74dda030aa793d80b7354c14ad1fefbe86d1c4bee1fea2",
+      "bytes": 1947
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_resident_p1_reuse2_v1/profile/run.log": {
+      "sha256": "a1b41599eb6418f1c9f800daa16efec0a67a3e273f8628d5cf661b3f899a00f3",
+      "bytes": 4192
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_resident_p1_reuse2_v1/profile/status.json": {
+      "sha256": "20614a7f24c3412aa6962c4677503308228b2a31baf0d512cd61cd0141d4c897",
+      "bytes": 2758
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_resident_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "87b5cead6b37037a188e7c41010426f4e778e42d0742abb3dd35543ec8418366",
+      "bytes": 4490
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_resident_p1_reuse2_v1/result.json": {
+      "sha256": "0277237dca06824aba3709d1835d760651b4c9ffcab045e60ee4c0bd160a5bdb",
+      "bytes": 40909
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_tma_p1_reuse2_v1/capture.csv": {
+      "sha256": "389793fe719c14ea5d9ad2db25bf01db22a97f058c5db022857576d877c08bed",
+      "bytes": 16358
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_tma_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "d0595d93528b623174c186ebcf22ea11636b4bac756fee247db09bee8dd9dcfe",
+      "bytes": 1280083
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_tma_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "ff4d3e3438a453890374cda67406fa656b31c40c40d179796dd282e1baaf3603",
+      "bytes": 1945
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_tma_p1_reuse2_v1/profile/run.log": {
+      "sha256": "172cd7c445f2653523aee3a34b565305fe83f822acf31bd053a616b21904a519",
+      "bytes": 4182
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_tma_p1_reuse2_v1/profile/status.json": {
+      "sha256": "04fb78303618d6066794c438700e31be5f8182039ac60997a32e5b35543a55db",
+      "bytes": 2760
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_tma_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "a8b2dfcc3a6576ad76d4abc3f17d9ca5242bea3e51f0fa7e57d105eb48559511",
+      "bytes": 4490
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_tma_p1_reuse2_v1/result.json": {
+      "sha256": "cc32b0b9a979a6142defdb5330ae48b1ab87592abd3bd17047dda109a77ca220",
+      "bytes": 40995
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_tma_p256_reuse2_v1/capture.csv": {
+      "sha256": "09081eec1661b8280b4a9b20da253d18460a3dce608991ac04b56a59b8a23762",
+      "bytes": 16385
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_tma_p256_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "c195467e5d853420d6367cc878b5842a41e94c60c3500b11a507676a2b2a3e5e",
+      "bytes": 1280087
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_tma_p256_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "a95fffd279cd80e13817d8666860a2c25e684f7d590bd1914d2f615a937abfd5",
+      "bytes": 2127
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_tma_p256_reuse2_v1/profile/run.log": {
+      "sha256": "694f506cb3f212c5ae8565a98a44832de8ac3111a1fd195b8ff9d263b1dfd5f6",
+      "bytes": 4192
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_tma_p256_reuse2_v1/profile/status.json": {
+      "sha256": "2ca955390d47fd1caf5b6fe31d92e3cd0e3848af4eefd68e3469e4871e189d7d",
+      "bytes": 2758
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_tma_p256_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "5041a324ded8d074cea959c499d1ec9d1693f9cf0819b6d39d70e0561f55899c",
+      "bytes": 5532
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s1_tma_p256_reuse2_v1/result.json": {
+      "sha256": "3dfe7ce3697731f474b71771512d85e90f6e9a81455f964a7b6447045df73ba3",
+      "bytes": 41026
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_resident_p1_reuse1_v1/capture.csv": {
+      "sha256": "cd9be54dddb998a0d26218e5ff235128d01ed561283f4f67687ceb346f63cb64",
+      "bytes": 16287
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_resident_p1_reuse1_v1/profile/capture.ncu-rep": {
+      "sha256": "b6a5aee680bcc0e2bf77aed3ad061a032cd767bfbbc5f84330e72e264431dad2",
+      "bytes": 1280088
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_resident_p1_reuse1_v1/profile/latest_telemetry.json": {
+      "sha256": "48652dc09e2e1a935dbe27ef8c65d864ce045e63fcd498e9ecd4548b8ea2f3d9",
+      "bytes": 1946
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_resident_p1_reuse1_v1/profile/run.log": {
+      "sha256": "ae9b24e680e1e2184d1663b2238bb1ea12cca0c38625efc47cc8f53939dbd78f",
+      "bytes": 4044
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_resident_p1_reuse1_v1/profile/status.json": {
+      "sha256": "91f7fddf0ef5cecd68a350048d02d2efc2b7b113193b1b5b2fa6e419a5d8744f",
+      "bytes": 2759
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_resident_p1_reuse1_v1/profile/telemetry.jsonl": {
+      "sha256": "8dbf781d698295a9ba587579348efbc4f40788f5ce6d25ccb30cfa3e2a46de5a",
+      "bytes": 4491
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_resident_p1_reuse1_v1/result.json": {
+      "sha256": "307149c931efa8fa1b4cae8d65a5a164908b0570186b3660fe085a7429e73ba8",
+      "bytes": 40751
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_resident_p1_reuse2_v1/capture.csv": {
+      "sha256": "cbeb392290c2c0ad467916b063238ea1ca5181fb37b398231fe7449cf0aa427d",
+      "bytes": 16290
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_resident_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "e7a903b644242e570ab0b882ba14fb521d4fced9fc61d573018568b04b99ae3c",
+      "bytes": 1280088
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_resident_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "79957b492cde94bedef6a7df8e753df7d036ff2a3cc300cd88e1fed956ebf9b1",
+      "bytes": 1947
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_resident_p1_reuse2_v1/profile/run.log": {
+      "sha256": "64aee92217c175bb18c0658eecb634937acf0d056eca65aef6ac5808e6af7c44",
+      "bytes": 4044
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_resident_p1_reuse2_v1/profile/status.json": {
+      "sha256": "cda72b6a179881ae6a32753736cb2303de0f9411284edfdddc99680df9b98b2f",
+      "bytes": 2757
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_resident_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "176cce8f7e1b5c67b2c88b9605569ca82029dda3cc29c13ab4cf3ed61fe9635a",
+      "bytes": 4490
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_resident_p1_reuse2_v1/result.json": {
+      "sha256": "0715de83c941a818051cd9659903d23a101973a8eba174cfe7218cc1d001ef59",
+      "bytes": 40755
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p1_reuse1_v1/capture.csv": {
+      "sha256": "3ee926110734a2f9f868ab97d0ac041e2ff2fe42295a34cf5bf65e13ec150577",
+      "bytes": 16349
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p1_reuse1_v1/profile/capture.ncu-rep": {
+      "sha256": "cd4d4d49bad260926ec6652e12b3860da1d92ae8ae57bc352ba60c8f5a1828eb",
+      "bytes": 1280083
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p1_reuse1_v1/profile/latest_telemetry.json": {
+      "sha256": "adfe2ac414e75330fcb9df45296748252ae6adca087b662ee847528b3579e146",
+      "bytes": 1946
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p1_reuse1_v1/profile/run.log": {
+      "sha256": "2bf890f9c11e168ad8b7e52075cfeb44663380115478ab87afe499121ffafa80",
+      "bytes": 4034
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p1_reuse1_v1/profile/status.json": {
+      "sha256": "4cb558a582bfbd6a330b4cae9dc94b79d06f35405fbdfbae40872bbab6e489ce",
+      "bytes": 2757
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p1_reuse1_v1/profile/telemetry.jsonl": {
+      "sha256": "cd3e3ee29198c5eeb256925338f43216d4d8b07090d4b1338b7e556aaa6ac30d",
+      "bytes": 4487
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p1_reuse1_v1/result.json": {
+      "sha256": "f356ee66798aed32281853c62da53ea11cc1149775917bce269d2690ca546b5b",
+      "bytes": 40836
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p1_reuse2_v1/capture.csv": {
+      "sha256": "96782bc5a1a1d6fde018fed6b413fcf7886539f3472cd4aab895ff713b8d7691",
+      "bytes": 16355
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "bc7e98e1a6944ba01842baefeaedcbf68f497c8b5bad19dd0767b840d154330d",
+      "bytes": 1280083
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "203b23c66c9d6d7f727ac843adc504cf700bd1e192e963355b1c2a709fd67c71",
+      "bytes": 1763
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p1_reuse2_v1/profile/run.log": {
+      "sha256": "44b8b2663e71f1e420bb4ea03702f8f867d8156f16c4b4f43524be4c0279d7fb",
+      "bytes": 4034
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p1_reuse2_v1/profile/status.json": {
+      "sha256": "4a7b04d78d71906963cb5dae4f5d48fd062879eb1132981bbf2ca5dea1f1302c",
+      "bytes": 2756
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "ad262e4be61b5c501192e7c0e459a11a9082b1f52d7f13df5e18a4f97c8dd28d",
+      "bytes": 4307
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p1_reuse2_v1/result.json": {
+      "sha256": "3e0ac33dea6ba9a0a74f2c297a2e8ceb7f33df0617bafc47be54f90a0c163558",
+      "bytes": 40842
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p256_reuse1_v1/capture.csv": {
+      "sha256": "ee236730fcee7956bfcac591b8cd1e259b850d67d9cf3bcab158d737c11656a4",
+      "bytes": 16373
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p256_reuse1_v1/profile/capture.ncu-rep": {
+      "sha256": "39da74c0c4723fe87ae09c6494674382327527954d6c9b51db81ad57d2a2963c",
+      "bytes": 1280087
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p256_reuse1_v1/profile/latest_telemetry.json": {
+      "sha256": "c3938031ea1d6a9f38303c057e940a89092c7a59dcf3b43c08fa08a28589179b",
+      "bytes": 2004
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p256_reuse1_v1/profile/run.log": {
+      "sha256": "da6c1a09cdfc2cfe50347533860d517f4b6d5e0c85d42e94472e19159ffdcc78",
+      "bytes": 4044
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p256_reuse1_v1/profile/status.json": {
+      "sha256": "4533210112902856b50fe862e6c569af58fbd11be1ae2cbbc1f46f5ed72b044c",
+      "bytes": 2760
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p256_reuse1_v1/profile/telemetry.jsonl": {
+      "sha256": "6aca6e457d8dcf876aa93af1e04ecde9f45df9e54156968e1331cbea0d6685e8",
+      "bytes": 5410
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p256_reuse1_v1/result.json": {
+      "sha256": "21fd75637267ed9ddc7adf1b69eefd11fcd2326fe7fd02c199a9faf2780b26aa",
+      "bytes": 40864
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p256_reuse2_v1/capture.csv": {
+      "sha256": "07777991a033e449934bee6c9b9648ad114e44145d6701b22a8089bc065405ac",
+      "bytes": 16378
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p256_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "9edd680b329667e5d164b1980dc8a586b6c0bae4ff50d946f38c81ead5508698",
+      "bytes": 1280087
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p256_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "3670e194f015106f619aa308f1265958cea796043a618ba51400a739b72a3c0b",
+      "bytes": 2004
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p256_reuse2_v1/profile/run.log": {
+      "sha256": "a98cd06888178a19deb7574ad45e00298824fcdca508225f288d36266d10a298",
+      "bytes": 4044
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p256_reuse2_v1/profile/status.json": {
+      "sha256": "f5b61e5e9e52e545f7921dd3ca76ad504b04ebfa6b8a2682c73549a7e7534597",
+      "bytes": 2760
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p256_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "b8039237c44f3e86b92b5122884ce10e769d2a71a0c33f5534a809ca64e68e97",
+      "bytes": 5410
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ss_s4_tma_p256_reuse2_v1/result.json": {
+      "sha256": "5a76738a4c81ae82e81c47e219328d0e1341b09148151e056592f56966c28383",
+      "bytes": 40871
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_suite.py": {
+      "sha256": "f5c8163ec78bebcc1c0f2844d69877ea9953e6b9cee90e658a797d0afa1c233a",
+      "bytes": 944
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_resident_p1_reuse2_v1/capture.csv": {
+      "sha256": "9e5292f3a1a6367addd0fa06dcadd716a5a31a835aa50aa1e73c2d25183b8c48",
+      "bytes": 16271
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_resident_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "a4168025dab5f1b9097fa1c6137bc8c4d67c397952a10d8a565cd06bdf5ab307",
+      "bytes": 1280088
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_resident_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "03931d752a45bdfeb53a40176a9bbe0703ad39066d94ce4ab9e34e4b2a36a249",
+      "bytes": 1947
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_resident_p1_reuse2_v1/profile/run.log": {
+      "sha256": "18145ed901683f88179661539fa3f18c2e04052ffc000d348aa51a97d887e2d7",
+      "bytes": 4044
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_resident_p1_reuse2_v1/profile/status.json": {
+      "sha256": "0da5d4aed357867928a568b5f41daa402b2b97aedd904614498cc07276ec131c",
+      "bytes": 2758
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_resident_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "4254c46130f458f89823c67cb21d68c2ef48f70b9549f966a8d05f1e69624955",
+      "bytes": 4491
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_resident_p1_reuse2_v1/result.json": {
+      "sha256": "f1e3158c565d1717d2717f8b7f616ce62cb9d6f21c3a18c3845787f684e3024e",
+      "bytes": 40729
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_tma_p1_reuse2_v1/capture.csv": {
+      "sha256": "8632cc6cdbbb6e5e33e249d2cda1d333024c68e8221fd2bda400bfedff040c3e",
+      "bytes": 16336
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_tma_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "507e3f8f1a19fa89fce34a19daf28efca953a19386537ba765fdb6ebf5963009",
+      "bytes": 1280083
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_tma_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "e2281ae56ce522d74691469cbe8b42ee2af9c988ddbdd54b2753b21a77c9bd8f",
+      "bytes": 1944
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_tma_p1_reuse2_v1/profile/run.log": {
+      "sha256": "e833d5116797dc23279addd3284a941dbaa9b68f4719351958e161f257571c68",
+      "bytes": 4182
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_tma_p1_reuse2_v1/profile/status.json": {
+      "sha256": "7676b10b816555dce1d4a92005f30d3aa9aeee526ca9a33264b747e2e2c70c2f",
+      "bytes": 2759
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_tma_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "cef063c905017cf2628fb46dd0e5f712a987d6a4b24c081bf5d908c8b7ab0e9e",
+      "bytes": 4487
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_tma_p1_reuse2_v1/result.json": {
+      "sha256": "77c32c8e5d67ee51bf78d7de9cf9344097bf53f6d955fe1dd1ed24f62b182986",
+      "bytes": 40966
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_tma_p256_reuse2_v1/capture.csv": {
+      "sha256": "71093ddf90cab2d9e30f571ae5c2c73b6661c086632303d2d477b0a18a3ce9c4",
+      "bytes": 16363
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_tma_p256_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "a01d9e11709f08db4656746a02fedb2988085c06d4fa638f47c9736d57e0b683",
+      "bytes": 1280087
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_tma_p256_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "3bbb3fe9ac80983cefa7f82815d4ab3c7a3e9dc7a2cf2287af8ec828038dbd03",
+      "bytes": 1784
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_tma_p256_reuse2_v1/profile/run.log": {
+      "sha256": "dadbcd6f69e139a4e016cccb6d68da825da4630f66912a6dd2454267495bd37e",
+      "bytes": 4192
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_tma_p256_reuse2_v1/profile/status.json": {
+      "sha256": "4d3b03cacd60f35d8630d031038ba0edec4084fb421276bdb34dbcdecb8192c6",
+      "bytes": 2756
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_tma_p256_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "c389d96f1a2efe41a31f7dd088286441fb73e663a4871263470842d0d7bc2efd",
+      "bytes": 5191
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s1_tma_p256_reuse2_v1/result.json": {
+      "sha256": "de60d5e5030955df863fbaedecbe7f33b355a08cbbff11f7dedc2eab48f88766",
+      "bytes": 40994
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_resident_p1_reuse1_v1/capture.csv": {
+      "sha256": "01f44ce3a6f1922a7ca9359e057de2f5dacda2f7ef1061e5544808d8da2e9b04",
+      "bytes": 16265
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_resident_p1_reuse1_v1/profile/capture.ncu-rep": {
+      "sha256": "16121150c7f0a3b60150974cda6f72bdcef00ee5d096332acc1ff97b6da11773",
+      "bytes": 1280088
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_resident_p1_reuse1_v1/profile/latest_telemetry.json": {
+      "sha256": "cd43e885659524c3f55a0d5d98cb85b09b0238628a2bb769441f0378984f72b0",
+      "bytes": 1946
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_resident_p1_reuse1_v1/profile/run.log": {
+      "sha256": "3d51f0fbb4d0312080ee8b8f8a269bddc743811681081324eeed623881c26de7",
+      "bytes": 4044
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_resident_p1_reuse1_v1/profile/status.json": {
+      "sha256": "70b5c52ca33d8d8efd8e9fe79d14bc38cf7a96f1f09b79f3d4502b3989f6061c",
+      "bytes": 2760
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_resident_p1_reuse1_v1/profile/telemetry.jsonl": {
+      "sha256": "ccad51f20a3c27d7d3e22a8262a085305332a5a347f08ece5607ccfc4f57b61d",
+      "bytes": 4491
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_resident_p1_reuse1_v1/result.json": {
+      "sha256": "472bf302e9957b05d0470385373bf19f945e669f1c0db0f184f6692898c29039",
+      "bytes": 40722
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_resident_p1_reuse2_v1/capture.csv": {
+      "sha256": "c49bcd18d3f29fc3f6ccf67c6d3ba45ca45f1814a2e57947475ef60b1cc9e84c",
+      "bytes": 16270
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_resident_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "12c5dd56f53a39a04734a2f3f52719b5a5c04c9dc08de7ed43879deb38f949e2",
+      "bytes": 1280088
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_resident_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "55fecec86f57ffe80d6ce172af6da7033a2404b36282f942c7f8763859d82117",
+      "bytes": 1946
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_resident_p1_reuse2_v1/profile/run.log": {
+      "sha256": "e1a53b30aebbc2944ff79d52c4a6595a4c78b470593cd2dfd821f29bc858b09d",
+      "bytes": 4044
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_resident_p1_reuse2_v1/profile/status.json": {
+      "sha256": "0ee3eb8c7f869099cbf9fa0724eeac39de7f738e2f0724d24ce5e1be8eac5667",
+      "bytes": 2757
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_resident_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "6c9fd5184d6ed66d8d11a0775f8056a0abae4c221960422ff2e995bac4de63d6",
+      "bytes": 4489
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_resident_p1_reuse2_v1/result.json": {
+      "sha256": "127e09e2d79ecb646f1e8975a77c2bb21f15074f45274b35687b89c96c066039",
+      "bytes": 40729
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p1_reuse1_v1/capture.csv": {
+      "sha256": "a9903ed0e79ae8d46ba63a19a651736e45e326755df4553fccd6ca3c34a7708b",
+      "bytes": 16327
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p1_reuse1_v1/profile/capture.ncu-rep": {
+      "sha256": "2251d5ac80a7ff366e67a4a6871399c457f16bb981ae7be271cd34ddbda0fe93",
+      "bytes": 1280083
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p1_reuse1_v1/profile/latest_telemetry.json": {
+      "sha256": "1c85cd72a52d957836f6538949eeeeff8580e707ddc827d1849777d9466c9039",
+      "bytes": 1945
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p1_reuse1_v1/profile/run.log": {
+      "sha256": "6f01ce9292144067c11ba1e100fa814f3c9a185e4f2bb74cf1c42b0e1033a01a",
+      "bytes": 4034
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p1_reuse1_v1/profile/status.json": {
+      "sha256": "c50b3aecedc0a67a9abdb4e4dd5c86cb2a04fac5b0af3bbaa757ba68ac111284",
+      "bytes": 2760
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p1_reuse1_v1/profile/telemetry.jsonl": {
+      "sha256": "28f390169fc93520f4dd678d7f20f1b222b441cb116ed32804c5ca12dd99cda7",
+      "bytes": 4491
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p1_reuse1_v1/result.json": {
+      "sha256": "9f0064c1af8795280f8f1d2bf6a6a7fb7b3ca00ee8c563423a4b38424b7fea54",
+      "bytes": 40807
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p1_reuse2_v1/capture.csv": {
+      "sha256": "fcfb023bc65b92cd0220a815024ca6206416b555a41981b6c9719925992fa9ba",
+      "bytes": 16332
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p1_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "1447258612a7b34c42532115a684fc32d5aa403c623931f048cb970fa66655e9",
+      "bytes": 1280083
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p1_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "8f617c05d492a3fbc526ef17a439b5f9fc144ac06ac829297fce19d97c17c900",
+      "bytes": 1761
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p1_reuse2_v1/profile/run.log": {
+      "sha256": "d68168abe346639ee0fcc995353495ea5ad2bbc0bfba1e788033d44ad85583c5",
+      "bytes": 4034
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p1_reuse2_v1/profile/status.json": {
+      "sha256": "7467e22a0446fac0ef34612386fe82965e9c9f20e5713952613f9f70c628f01a",
+      "bytes": 2755
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p1_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "702fd2cf11c464f1accbe32d757d6640bdba90502c1cb25ed1ce3d215dc68abd",
+      "bytes": 4304
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p1_reuse2_v1/result.json": {
+      "sha256": "2ed04bd971c99e7de5f2a05dbf68f93ea99b5ceeccfb9c77489517d7f7593b58",
+      "bytes": 40812
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p256_reuse1_v1/capture.csv": {
+      "sha256": "d2e5fb2944d81cfe612cf0ebbc4f212a0da063cc2ab94b7aca8b43617ce9246a",
+      "bytes": 16351
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p256_reuse1_v1/profile/capture.ncu-rep": {
+      "sha256": "6115ba74817a778251fa80444a49e474f014cb08e211363f6b9e97792afd94ef",
+      "bytes": 1280087
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p256_reuse1_v1/profile/latest_telemetry.json": {
+      "sha256": "1918ab110827076f7c8f420871688a88c54d185eaea57b93a8ae7867ca35c57e",
+      "bytes": 1784
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p256_reuse1_v1/profile/run.log": {
+      "sha256": "96c1bb7ac7658a739ed580bf3b50a3387a2515d35b0b6cd9aef138c8eb5ec86a",
+      "bytes": 4044
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p256_reuse1_v1/profile/status.json": {
+      "sha256": "3e5d36a025983ec60b6233ea7ea2cf2e283f51899f4c7a0968f29b7d4cf10793",
+      "bytes": 2756
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p256_reuse1_v1/profile/telemetry.jsonl": {
+      "sha256": "36a9df54897b0fdf09cc84b5306c1c110ca1c21bd6f106045c91e344d26a9a2e",
+      "bytes": 5188
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p256_reuse1_v1/result.json": {
+      "sha256": "cdd4dd574cc896ec36a65fdad59cc929a50c5a57bc8d7957aa353ff161a9535b",
+      "bytes": 40833
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p256_reuse2_v1/capture.csv": {
+      "sha256": "c9889bff6f48e6a9a03cbdbc507bc0349f432a7d8fa5bf6030d28682ddf35c19",
+      "bytes": 16356
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p256_reuse2_v1/profile/capture.ncu-rep": {
+      "sha256": "f726a4aa3c5f7c541e0c9e8e5a13d7daaa2f15206242edb079455f0b65f89cc4",
+      "bytes": 1280087
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p256_reuse2_v1/profile/latest_telemetry.json": {
+      "sha256": "da798c9c70cc90d0e0583ec9d0a86ee00cec3da7160dbd94fb95361e861be64e",
+      "bytes": 1785
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p256_reuse2_v1/profile/run.log": {
+      "sha256": "dd7a4fbf84181928f0724fe016491efd0e0c9c1ccf556b5901ee5b43472c5dff",
+      "bytes": 4044
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p256_reuse2_v1/profile/status.json": {
+      "sha256": "77c47095aa34c26b9f230b1c94a3cd9378192dcc006e27b5e3b4ade7ed83fa74",
+      "bytes": 2757
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p256_reuse2_v1/profile/telemetry.jsonl": {
+      "sha256": "e4fea780a3e0a8060cac539c62519c687e6742c28a52b9a868d3a335dd8d4235",
+      "bytes": 5191
+    },
+    "lp_1cta_tma_reuse_unroll_v1/counter_ts_s4_tma_p256_reuse2_v1/result.json": {
+      "sha256": "6be2c8e11d206ec61508f3ba583302faf75af0bf43975fbede4df10c88e065bb",
+      "bytes": 40840
+    },
+    "lp_1cta_tma_reuse_unroll_v1/figures/tma_reuse_service.png": {
+      "sha256": "049c75c3da7a4ebf54bd8ca56c9591e414bdc491c1f266bec7a4f64325d36fbc",
+      "bytes": 259016
+    },
+    "lp_1cta_tma_reuse_unroll_v1/figures/tma_reuse_service.svg": {
+      "sha256": "7ded0786c8fa87e934a3f747024155a1b8ad2af1b86a505dad1f4eac4bf0b056",
+      "bytes": 129454
+    },
+    "lp_1cta_tma_reuse_unroll_v1/layout.txt": {
+      "sha256": "1257cc7a4ce88794bcbb22995c13769cea912da31956d2e22e57b297f9efcd24",
+      "bytes": 255
+    },
+    "lp_1cta_tma_reuse_unroll_v1/matrix_v1/profile/latest_telemetry.json": {
+      "sha256": "58a71c1ac646fedbad7875a4a877bb33b34a342210f3481f21c882c9a18f2f71",
+      "bytes": 2090
+    },
+    "lp_1cta_tma_reuse_unroll_v1/matrix_v1/profile/run.log": {
+      "sha256": "ed8fb4812e6f1bbdd8af49b7aa7c08ef072fb51bae4cac44bbb4c1d811fb3a6b",
+      "bytes": 960831
+    },
+    "lp_1cta_tma_reuse_unroll_v1/matrix_v1/profile/status.json": {
+      "sha256": "7b7e0cae0ae1300d536dcf9c08edb4f16cc5b7fc2f3c4f925b8d54b1197af247",
+      "bytes": 2761
+    },
+    "lp_1cta_tma_reuse_unroll_v1/matrix_v1/profile/telemetry.jsonl": {
+      "sha256": "002a40c024dc5a1ff00006e0f6edb48fb21092fd7fd94d73c9aa04df70f057ea",
+      "bytes": 52782
+    },
+    "lp_1cta_tma_reuse_unroll_v1/matrix_v1/result.json": {
+      "sha256": "41ab9e398ed1615a482550285fbaa779976d944151607def3337330dbe6b2ee9",
+      "bytes": 2195896
+    },
+    "lp_1cta_tma_reuse_unroll_v1/observation_review.json": {
+      "sha256": "0ca27fc4f9779b6a3318218c0d62225255c0348a6b28d1fc06c80020f9f4fd68",
+      "bytes": 13383
+    },
+    "lp_1cta_tma_reuse_unroll_v1/resident_gap.py": {
+      "sha256": "8b90e891956cf9413eb8047953de6035fda4fc68eb9781ca81a2f807b7c6c6c6",
+      "bytes": 2619
+    },
+    "lp_1cta_tma_reuse_unroll_v1/resources.txt": {
+      "sha256": "d4b78124f67612c3ea6b409ffcbe33b0315159b9f0f29c7e33fe196eeda3a659",
+      "bytes": 1523
+    },
+    "lp_1cta_tma_reuse_unroll_v1/review_observation.py": {
+      "sha256": "723aeeff41efa55f16e0515a9a90857a4f07e4a413712b9901b6a71d7d136ea8",
+      "bytes": 3181
+    },
+    "lp_1cta_tma_reuse_unroll_v1/run.py": {
+      "sha256": "bb2662db079395bf1a56d4758f0ab661f2bcf6b289def036e6acb3335e987c47",
+      "bytes": 2752
+    },
+    "lp_1cta_tma_reuse_unroll_v1/sass.txt": {
+      "sha256": "f13f00966c7ae66ce899b5e6794eddf3c3a0129910a9b9e83002f67fb479a077",
+      "bytes": 4967221
+    },
+    "lp_1cta_tma_reuse_unroll_v1/smoke_v1/profile/latest_telemetry.json": {
+      "sha256": "bab47b56e318a542f834db5c3b78372fef550c71028cc460297fb00e67fbb12a",
+      "bytes": 1720
+    },
+    "lp_1cta_tma_reuse_unroll_v1/smoke_v1/profile/run.log": {
+      "sha256": "354d045c2a7cfa1485535be16580cfe6ff908ea94752f7d6102a2f3022b12730",
+      "bytes": 462828
+    },
+    "lp_1cta_tma_reuse_unroll_v1/smoke_v1/profile/status.json": {
+      "sha256": "d0c1161d55ddeacd3e4ff51b1aed7401d262763946a2c043d238111ead8bef40",
+      "bytes": 2756
+    },
+    "lp_1cta_tma_reuse_unroll_v1/smoke_v1/profile/telemetry.jsonl": {
+      "sha256": "effe20bc74cb9f9edd7647deaec3d2b7d48c5bffe21778aa5488e9e89a810a31",
+      "bytes": 27326
+    },
+    "lp_1cta_tma_reuse_unroll_v1/smoke_v1/result.json": {
+      "sha256": "7247574bb40f721aecf66013f763f5998ac777f39ef79f928709927c7ab64a54",
+      "bytes": 1121987
+    },
+    "lp_1cta_tma_reuse_unroll_v1/source.patch": {
+      "sha256": "5dc72787b9338f05e6d654189c075346a91c7ae768aa8d8b95c9eec79fd053d2",
+      "bytes": 1263
+    },
+    "lp_1cta_tma_reuse_unroll_v1/static_audit.json": {
+      "sha256": "236724d2c8a164c052b1f267fe9b11b5a340291b65fe5034bfb093fd2e1ac58f",
+      "bytes": 201909
+    },
+    "lp_1cta_tma_reuse_unroll_v1/tma_supply": {
+      "sha256": "acf9f333bd72f839a02d6fa6ebd235a21986ccd130574f6bd4657f8ade52f062",
+      "bytes": 2279600
+    },
+    "lp_1cta_tma_reuse_unroll_v1/tma_supply.cu": {
+      "sha256": "17e734db1a80a29a7edf555ad035f3900dcafae4166ec3ea050c2e833f7ea348",
+      "bytes": 14905
+    },
+    "lp_1cta_tma_sf32_cpu_v1/DESIGN.md": {
+      "sha256": "fbce4787d444a773a456dc6bcca8d892730776436a6c547e24b15c23dcfdf645",
+      "bytes": 879
+    },
+    "lp_1cta_tma_sf32_cpu_v1/RESULTS.md": {
+      "sha256": "9606bd03d0faff9ca15e7b87aaf1cd7994aefcadf9833405726851baedeef4b9",
+      "bytes": 4633
+    },
+    "lp_1cta_tma_sf32_cpu_v1/SUMMARY.json": {
+      "sha256": "f658405a17c1b7eb40ecdf2abe49ce04bc3e9c2ab1f6231b81b2e56951daebfd",
+      "bytes": 122352
+    },
+    "lp_1cta_tma_sf32_cpu_v1/audit.py": {
+      "sha256": "dca59bfbe48174116922efc4e685f6408894291f536e3f988346ae79b1bcbab3",
+      "bytes": 2967
+    },
+    "lp_1cta_tma_sf32_cpu_v1/build.log": {
+      "sha256": "d1df257a6e0128396149d2058c6555b8aa089c368844735e82adaed654e11fe5",
+      "bytes": 1652
+    },
+    "lp_1cta_tma_sf32_cpu_v1/build.py": {
+      "sha256": "f3dd4998a2db3e0ead0a99476c63c89486456a92f7e033747454f0b34107766f",
+      "bytes": 1451
+    },
+    "lp_1cta_tma_sf32_cpu_v1/build_manifest.json": {
+      "sha256": "9fbae5b4bb141ea1f45688f3454e2a0a1d9d5cb481fd197486fbfbedfaed7dca",
+      "bytes": 1440
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter.py": {
+      "sha256": "c68c8e4b4675b84083da27e1f6d0bed288da2a9bd4fd9ea0d8318e1a0607e4ff",
+      "bytes": 6235
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_resident_p1_v1/capture.csv": {
+      "sha256": "1b31aa72bbcb3fffbb69ad2c7e0b1821c9ed803a4861e972918741a5d95225fb",
+      "bytes": 16277
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_resident_p1_v1/profile/capture.ncu-rep": {
+      "sha256": "a1d729961358563cf7d584596292da50c49b21d6f1633c907cc19fc833953617",
+      "bytes": 874412
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_resident_p1_v1/profile/latest_telemetry.json": {
+      "sha256": "c2bd060dd0af9e49c127c202ae12c1e067c782e2d7bce7f03b549d82432505fa",
+      "bytes": 1943
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_resident_p1_v1/profile/run.log": {
+      "sha256": "9952ea21115aadd6695f1a4248cb0a74783f5025a6409a1010a964328c6fe558",
+      "bytes": 3998
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_resident_p1_v1/profile/status.json": {
+      "sha256": "4c38028752e821b096d121957c3e5255a1f493b8ddeb8a19a7d66b4d5829150d",
+      "bytes": 2758
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_resident_p1_v1/profile/telemetry.jsonl": {
+      "sha256": "fa90814c3cd54acf7f0c183b46349cdb788e215f15e052e26415d3841a48e97c",
+      "bytes": 4486
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_resident_p1_v1/result.json": {
+      "sha256": "ffeeb49bc04e9175db598ed85a6799b7531b089d16d3ef2d1fc96e12ab4ee8b8",
+      "bytes": 40717
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_tma_p1_v1/capture.csv": {
+      "sha256": "699e843e06327f3a2f94bd631840a31b622b6a41a4e2ab13be9ac993573e6c1a",
+      "bytes": 16345
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_tma_p1_v1/profile/capture.ncu-rep": {
+      "sha256": "58620724a1582bd684bb8e7aa0a65b6ee3b10f94d509624818923280ef7eee5e",
+      "bytes": 874407
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_tma_p1_v1/profile/latest_telemetry.json": {
+      "sha256": "0ffc6cd30252310ed628e508f95ea32aa8b1ed997687dca27b3f3c118335189b",
+      "bytes": 1942
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_tma_p1_v1/profile/run.log": {
+      "sha256": "27dd94bde2755ef361ebf7be725891fa26d934f2a1fd503b9a216fb95b1d28ea",
+      "bytes": 4136
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_tma_p1_v1/profile/status.json": {
+      "sha256": "03aee54693aec93157aede5074eb3d7822a0de72315b72c5e28ddb6ee426ce74",
+      "bytes": 2758
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_tma_p1_v1/profile/telemetry.jsonl": {
+      "sha256": "d90a59b9d46a11522a346a5fdd943ac69b3ccfd3b3c9fba3639435140fbcc9bd",
+      "bytes": 4485
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_tma_p1_v1/result.json": {
+      "sha256": "3f7a09048bf399a2d89ae03ed614c3befb5a2c692f8a56c17528d946668befe6",
+      "bytes": 40955
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_tma_p256_v1/capture.csv": {
+      "sha256": "a62ba4520e199bc6225ccf88d1ac083c9759798aa65cc8df532018fb486da925",
+      "bytes": 16375
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_tma_p256_v1/profile/capture.ncu-rep": {
+      "sha256": "cba5b292718ba1a61852a3557c800c6ed74d2bd199949f58aff283a65dfba5a7",
+      "bytes": 874411
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_tma_p256_v1/profile/latest_telemetry.json": {
+      "sha256": "9259321132b825e8f274d50cacd5f2b8ae214ad5184cfd0dc1e69ae1e95a8e51",
+      "bytes": 2000
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_tma_p256_v1/profile/run.log": {
+      "sha256": "8f360f9dd213ae1043ca4aae3d25a2fe45809d165659d4721c60acabe5e9776a",
+      "bytes": 4146
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_tma_p256_v1/profile/status.json": {
+      "sha256": "9d618e6ccce312a0ea1951cfbd8d6596939e265831855fde5eb72b639f31933e",
+      "bytes": 2760
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_tma_p256_v1/profile/telemetry.jsonl": {
+      "sha256": "796a905556cdda2d9220ed5b2699626ba70368c4b51b0128b0debed512376421",
+      "bytes": 5405
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s1_tma_p256_v1/result.json": {
+      "sha256": "56d281c67a6e23e3667f29cd8c9ecd444436a85bf5bb1dfc686820b95f8320dc",
+      "bytes": 40990
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_resident_p1_v1/capture.csv": {
+      "sha256": "84300a82c3d63159ddb2da9dd0ac1f5a9aa659ee3da8c64ef514707d4db16a9e",
+      "bytes": 16276
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_resident_p1_v1/profile/capture.ncu-rep": {
+      "sha256": "ad5d40ef030e33ab4670b846902f2e8f3922398583e7e386bea04bb6d8cfae97",
+      "bytes": 874412
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_resident_p1_v1/profile/latest_telemetry.json": {
+      "sha256": "bec767e50a77ef7a3b5a3d5e96e759aa4a9e7c1397a077d09ee65bab9e45ddd1",
+      "bytes": 1942
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_resident_p1_v1/profile/run.log": {
+      "sha256": "85b14cada989931fa26b78bf655a5ceecbc7519af8c9593b0e5584fa72fcbef9",
+      "bytes": 3998
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_resident_p1_v1/profile/status.json": {
+      "sha256": "ac074a64dae17c150f3f6d2dd48c8edd50bbb3eaa491d72720d1cda6397aab20",
+      "bytes": 2753
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_resident_p1_v1/profile/telemetry.jsonl": {
+      "sha256": "2985f54601628746e29c210291901e810f58b2c48a6572dbceb5d0589bffa6b3",
+      "bytes": 4482
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_resident_p1_v1/result.json": {
+      "sha256": "493338e15b23adeb39b8d1a9732f7fddb5618b230b8875ab8eead1ca670dbbd1",
+      "bytes": 40714
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_tma_p1_v1/capture.csv": {
+      "sha256": "0d4fe577f9b1898cbd84edb17929e942f897de3a29cf7f3eb47475dcf5828649",
+      "bytes": 16340
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_tma_p1_v1/profile/capture.ncu-rep": {
+      "sha256": "b86e5b18421c77fac7812cd6836ac4b0c6155777f6fcabd66590f666c8629db7",
+      "bytes": 874407
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_tma_p1_v1/profile/latest_telemetry.json": {
+      "sha256": "63e19b4aa563837651a71e0eb5be4b8c449fa9fd69215dc10bc04ce29a1a6e5b",
+      "bytes": 1941
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_tma_p1_v1/profile/run.log": {
+      "sha256": "ac468eea8a06396c1037a89790d3875edffd1944046fad68fecbf6b7be92eb94",
+      "bytes": 3988
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_tma_p1_v1/profile/status.json": {
+      "sha256": "da01534cb6d0cb47677c88457cbc7855e43121860715954fed6d4b3b2935d75a",
+      "bytes": 2757
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_tma_p1_v1/profile/telemetry.jsonl": {
+      "sha256": "7a6d9fe567b55989d9e54a164f3ac8497778594689da047395e374d643cc6405",
+      "bytes": 4487
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_tma_p1_v1/result.json": {
+      "sha256": "72f907f3a7925aa1bd2bad5d6a8f0bf715225ffdbb96ba4aa6e18caa30a5ce53",
+      "bytes": 40801
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_tma_p256_v1/capture.csv": {
+      "sha256": "5d73aa15a99dca03714581a7ebee8a3955c1fdd8c8e111ddb04ee891d703f89b",
+      "bytes": 16368
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_tma_p256_v1/profile/capture.ncu-rep": {
+      "sha256": "14cfbed565af9502084b20ffee09dfc05d5261629ddd98a5e17e3ea2a631eea4",
+      "bytes": 874411
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_tma_p256_v1/profile/latest_telemetry.json": {
+      "sha256": "db1018e788acc1ee6646996e167e2e3a7d47d3e00896e17d0a9c7b7d57ad0664",
+      "bytes": 1760
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_tma_p256_v1/profile/run.log": {
+      "sha256": "f74b2ca5a1aa2e65eb4dfba616c0a70f57f1419abc5331f85f1fb29fe6bf2964",
+      "bytes": 3998
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_tma_p256_v1/profile/status.json": {
+      "sha256": "bf1b3e88315e7c34128012c239d2de385b484b352d99431eed8371495b1699c2",
+      "bytes": 2754
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_tma_p256_v1/profile/telemetry.jsonl": {
+      "sha256": "8fbb265be731a7f3594649e4fcc8c944b793b031e8c4864cd79132949ee953e1",
+      "bytes": 5162
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ss_s4_tma_p256_v1/result.json": {
+      "sha256": "f61850576e3ce079f3bf4903085a5b6cd2e123d50679eeabc2b0f02d615d285d",
+      "bytes": 40833
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_suite.py": {
+      "sha256": "651b87b234ba1d2caadd7dc7f9c3fe674e60fa02771ab32c2746d01f69615888",
+      "bytes": 909
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_resident_p1_v1/capture.csv": {
+      "sha256": "f29550e0d35fc2917516e5e21fa760145c5e4de5bc59de27a7c525fca4aeb8a2",
+      "bytes": 16255
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_resident_p1_v1/profile/capture.ncu-rep": {
+      "sha256": "25653df31fb1b8c4d27f03289bbca022be5b274a0d9fc0b61192adf85940ab09",
+      "bytes": 874412
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_resident_p1_v1/profile/latest_telemetry.json": {
+      "sha256": "90105acee317d44c45fd8e35069d063fb2c01bad5255f51065997984659fa7fd",
+      "bytes": 1942
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_resident_p1_v1/profile/run.log": {
+      "sha256": "9cd49ae73d3a86e0df09bc586895da06967caed3c6d74097b0ab74e677ac9750",
+      "bytes": 3998
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_resident_p1_v1/profile/status.json": {
+      "sha256": "a133608d9e6f00da48083857e3e1f85ace4f51b283f33721d31716b2b8510e96",
+      "bytes": 2757
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_resident_p1_v1/profile/telemetry.jsonl": {
+      "sha256": "4feaa59cd579eda456b8d3f2ec3a352c1bfebe8c49076931624b15eb585675cb",
+      "bytes": 4488
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_resident_p1_v1/result.json": {
+      "sha256": "594a1e9879b354552224febdb2bcfee14e6a05e52511806824f0d80e31cc9216",
+      "bytes": 40686
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_tma_p1_v1/capture.csv": {
+      "sha256": "27c6dcf6046416996881d3c34ad0cadcd8283b71d6982b7fe32f96a237d3fd38",
+      "bytes": 16322
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_tma_p1_v1/profile/capture.ncu-rep": {
+      "sha256": "e3e7effdf242f6756645dcf6d258035b011b868965682880aee3fa77f1c50df9",
+      "bytes": 874407
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_tma_p1_v1/profile/latest_telemetry.json": {
+      "sha256": "81171c85cba1623a642a927bba0847ddca57f94cee41bf63e0e9262e1f25fbe8",
+      "bytes": 1941
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_tma_p1_v1/profile/run.log": {
+      "sha256": "3e94f9faede0a1382f782afafcb61894b6ee6e6dd4d6b1fac155d844862a2c95",
+      "bytes": 4136
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_tma_p1_v1/profile/status.json": {
+      "sha256": "e6b8daf5a43a6ad46c4e82cac0313961a2e76d74d592f9e5d4b4b170f5b3cc10",
+      "bytes": 2759
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_tma_p1_v1/profile/telemetry.jsonl": {
+      "sha256": "6afeb546789890ddf0e58f7d3e0bdc2f408f36ba864ae73f733e9dcc6eabd547",
+      "bytes": 4485
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_tma_p1_v1/result.json": {
+      "sha256": "6120aa36d5a6e298643ec120f6d7091dad193e6701b5432361a3daa1d027116c",
+      "bytes": 40926
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_tma_p256_v1/capture.csv": {
+      "sha256": "c11ca35581289a589457284115cf51ab4726952222e05b97e7c76c56e28ec073",
+      "bytes": 16353
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_tma_p256_v1/profile/capture.ncu-rep": {
+      "sha256": "d7ec6f09a3d9baaf13853d615bfbfdecde0664c5d18826e8d67b1c5614a1c39a",
+      "bytes": 874411
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_tma_p256_v1/profile/latest_telemetry.json": {
+      "sha256": "e072fc04d27f08bf24ff6d2c8156cd128159d7d02fe72aff5fc47aa712faafbb",
+      "bytes": 1780
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_tma_p256_v1/profile/run.log": {
+      "sha256": "7fc35f217cecabbc8ecada657e65ce414c01e1c9368e3a384ee69eb97f53912f",
+      "bytes": 4146
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_tma_p256_v1/profile/status.json": {
+      "sha256": "dc74909d0ef4b04c63e73dee1833c6e1eda4d042fb6e4ee846112e5a7fcf0d80",
+      "bytes": 2756
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_tma_p256_v1/profile/telemetry.jsonl": {
+      "sha256": "12000081c6ee7cedf87658e02e209940dbe4257891feb67a376c6da4fcb11fbf",
+      "bytes": 5184
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s1_tma_p256_v1/result.json": {
+      "sha256": "9961c52ec19ee4301d242c2a73bde577c7937599e539afaf56bcef045dd20208",
+      "bytes": 40959
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_resident_p1_v1/capture.csv": {
+      "sha256": "1886b084bb71973570822d3407cc05cbc394e7d0826bfd87f08d13ced7e982ab",
+      "bytes": 16254
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_resident_p1_v1/profile/capture.ncu-rep": {
+      "sha256": "c0e110e255b525d48b3ffd1ec55770b9cbef8412e096afd2a9633df4fb811c64",
+      "bytes": 874412
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_resident_p1_v1/profile/latest_telemetry.json": {
+      "sha256": "b237190ecc5dec74e643e18cab3350ca193c809445c7fc26bcbd976217f64576",
+      "bytes": 1942
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_resident_p1_v1/profile/run.log": {
+      "sha256": "80f4c09f1a10eecc3723b5eacc275e63a16d017538cac34f14edf78c34c39847",
+      "bytes": 3998
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_resident_p1_v1/profile/status.json": {
+      "sha256": "ec20dab5eaa64d58149371fdde81ceb7f282c74ac28494412902b434001278e6",
+      "bytes": 2755
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_resident_p1_v1/profile/telemetry.jsonl": {
+      "sha256": "9146ed49678cfb58e6d297334f7d4bc31296943c4b93bf1d61988e4b4b6354a0",
+      "bytes": 4484
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_resident_p1_v1/result.json": {
+      "sha256": "e0c5b512ac682a86372cd26e9de06bce028ec3546fc6a7a673153951aea602ef",
+      "bytes": 40685
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_tma_p1_v1/capture.csv": {
+      "sha256": "1c7a4478932438391596dbdcd270de7d090b72aa61533e5b9bcfe58f8ebe59d3",
+      "bytes": 16318
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_tma_p1_v1/profile/capture.ncu-rep": {
+      "sha256": "fd97aa9be1b54a92ec2911de7635c21e223d6415a1c858023b91bfcfd57c35a8",
+      "bytes": 874407
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_tma_p1_v1/profile/latest_telemetry.json": {
+      "sha256": "0619f4bf4ca975286759e2881c3977b3f08a5118a12e090d65027d5d7eb05d9a",
+      "bytes": 1942
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_tma_p1_v1/profile/run.log": {
+      "sha256": "8cbdb9ad09465c30188c66bd76d517eabdda1a8c7bab4ab3c15d736aa56b6e6d",
+      "bytes": 3988
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_tma_p1_v1/profile/status.json": {
+      "sha256": "d4a745a4cc95ab9e3a772430f5544e9fa1dc2e1b548b2739393124fa1d64dc03",
+      "bytes": 2757
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_tma_p1_v1/profile/telemetry.jsonl": {
+      "sha256": "01dc05087fc1e051cbc1485e6721974fdbc771f3ba9e5cdbd0c85cefd7957810",
+      "bytes": 4487
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_tma_p1_v1/result.json": {
+      "sha256": "29aaf5245f675c8050acb2938e160f99fbadee84cc82808720f4e99fc7776804",
+      "bytes": 40772
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_tma_p256_v1/capture.csv": {
+      "sha256": "6ba9812bdd8b6833f9d8e8b8a690dfcf292f0228d03570099b0186d7d0db6edd",
+      "bytes": 16346
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_tma_p256_v1/profile/capture.ncu-rep": {
+      "sha256": "58633ed4eca49a187ef43cbbc6d53474010ee43bf390d10169f507e97f2fd718",
+      "bytes": 874411
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_tma_p256_v1/profile/latest_telemetry.json": {
+      "sha256": "0349a19c02142e9cc3e211c075ec70258940c48c5e755e421986ef558ade90c5",
+      "bytes": 1759
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_tma_p256_v1/profile/run.log": {
+      "sha256": "778c5ea6ef30ed3cbd547a98227d2cfd27a8fdd1dbf841919bdc62fdb4fec2de",
+      "bytes": 3998
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_tma_p256_v1/profile/status.json": {
+      "sha256": "10627b228f9de759a151cce327deb5b4fe5c58f8b375ba286e56b08772df3c7f",
+      "bytes": 2755
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_tma_p256_v1/profile/telemetry.jsonl": {
+      "sha256": "ec749d32c076194f0fc5a569fbb899fa87784da515a005529de68d3d6296ba7f",
+      "bytes": 5164
+    },
+    "lp_1cta_tma_sf32_cpu_v1/counter_ts_s4_tma_p256_v1/result.json": {
+      "sha256": "5e5e0e72dac078fe02bd427fe03b8cb23ae4777e38f3eca0b11b041233f24b0e",
+      "bytes": 40804
+    },
+    "lp_1cta_tma_sf32_cpu_v1/host_sf_map.patch": {
+      "sha256": "e1e8728492980137ac6e87f6b2c8bdb0ab3924eca8bc73c27a71fbb5ea16e6e5",
+      "bytes": 3351
+    },
+    "lp_1cta_tma_sf32_cpu_v1/layout.txt": {
+      "sha256": "1257cc7a4ce88794bcbb22995c13769cea912da31956d2e22e57b297f9efcd24",
+      "bytes": 255
+    },
+    "lp_1cta_tma_sf32_cpu_v1/matrix_v1/profile/latest_telemetry.json": {
+      "sha256": "18ed68ec785fae46993058b241876d76121f695a4b9cecd851352786c058ff38",
+      "bytes": 2082
+    },
+    "lp_1cta_tma_sf32_cpu_v1/matrix_v1/profile/run.log": {
+      "sha256": "05f5794732f8978935d42351386ef0224bec3b8f92a01b7be50930de9d3bb403",
+      "bytes": 476145
+    },
+    "lp_1cta_tma_sf32_cpu_v1/matrix_v1/profile/status.json": {
+      "sha256": "6fd663e628b0f0ca5009f8b7fc839aa18cf131749e624cb4eb316b3184a34a32",
+      "bytes": 2759
+    },
+    "lp_1cta_tma_sf32_cpu_v1/matrix_v1/profile/telemetry.jsonl": {
+      "sha256": "79df0a9dbcc398d839f1c4a6cc936aedcac3d4f1fbbf6d8f79db1946a5505704",
+      "bytes": 18296
+    },
+    "lp_1cta_tma_sf32_cpu_v1/matrix_v1/result.json": {
+      "sha256": "4f17ae9dc464b06ef3654d5f0b0368394de768904eda555a8802727212d915e3",
+      "bytes": 1091294
+    },
+    "lp_1cta_tma_sf32_cpu_v1/observation_review.json": {
+      "sha256": "80e1df4b5ecaa51e9da01fe2275b8a127b240e1b08db33fff2e29b5a0815904b",
+      "bytes": 7733
+    },
+    "lp_1cta_tma_sf32_cpu_v1/parent_identity.json": {
+      "sha256": "df134399e209d38c165d2f3817add9916429ccd09aae5cd7770fa7eb8e030091",
+      "bytes": 1481
+    },
+    "lp_1cta_tma_sf32_cpu_v1/resident_gap.py": {
+      "sha256": "8b90e891956cf9413eb8047953de6035fda4fc68eb9781ca81a2f807b7c6c6c6",
+      "bytes": 2619
+    },
+    "lp_1cta_tma_sf32_cpu_v1/resources.txt": {
+      "sha256": "2fd4e0f7bdde69c35b593bdb5376b6b2a3d529abb37229123e78ade9dc73a2f0",
+      "bytes": 1509
+    },
+    "lp_1cta_tma_sf32_cpu_v1/review_observation.py": {
+      "sha256": "723aeeff41efa55f16e0515a9a90857a4f07e4a413712b9901b6a71d7d136ea8",
+      "bytes": 3181
+    },
+    "lp_1cta_tma_sf32_cpu_v1/run.py": {
+      "sha256": "5f91d6ff60f0fbdf0dc474818782a24c3463020c815c49707c1ef38b1298dee6",
+      "bytes": 2652
+    },
+    "lp_1cta_tma_sf32_cpu_v1/sass.txt": {
+      "sha256": "7e1ccc93944bb4c2d16fd0b8c1c7651dd7372de018525e566e7f78e59210f7d5",
+      "bytes": 3462407
+    },
+    "lp_1cta_tma_sf32_cpu_v1/smoke_v1/profile/latest_telemetry.json": {
+      "sha256": "f82cb35dbe067b57fcc146575393be444c59b6336963260c50380f8706ee7baa",
+      "bytes": 1957
+    },
+    "lp_1cta_tma_sf32_cpu_v1/smoke_v1/profile/run.log": {
+      "sha256": "25cbb87fe3d71c88e5ea6e51de25b31e4e516edee25f3795365ce8dd1d09725c",
+      "bytes": 225992
+    },
+    "lp_1cta_tma_sf32_cpu_v1/smoke_v1/profile/status.json": {
+      "sha256": "df572bf017f31746fb2a8d9c031370ee8cdbd4922a066bce24bb3e2437b0fa96",
+      "bytes": 2757
+    },
+    "lp_1cta_tma_sf32_cpu_v1/smoke_v1/profile/telemetry.jsonl": {
+      "sha256": "553a946995a282205574bfafde80f8c3dda989b9bc7528124e531b486f606d7f",
+      "bytes": 9862
+    },
+    "lp_1cta_tma_sf32_cpu_v1/smoke_v1/result.json": {
+      "sha256": "74072d64b828dee5397ef13517d5a2bc214800db1aebda3ac5390408b8edb60b",
+      "bytes": 554532
+    },
+    "lp_1cta_tma_sf32_cpu_v1/static_audit.json": {
+      "sha256": "5cd6dd4ad631e55960ffb2b44ffae25e9719e972deeda89582603353f1ed1efa",
+      "bytes": 147387
+    },
+    "lp_1cta_tma_sf32_cpu_v1/tma_supply": {
+      "sha256": "b6d7b439589db7a227f4e97211d0c86ff59779b3b958a09b78bf5cb74030701c",
+      "bytes": 1874040
+    },
+    "lp_1cta_tma_sf32_cpu_v1/tma_supply.cu": {
+      "sha256": "873fd10a85ee325a81b9b0d013c479b77c31259c459d26267d28b90f9c52490b",
+      "bytes": 14482
+    },
+    "plot_tma_supply.py": {
+      "sha256": "deabfe859ef882bd23b547aa6a3540187ecb8540db0b331385d7d9c972148618",
+      "bytes": 2263
+    },
+    "prepare_tma_reuse2.py": {
+      "sha256": "c845ed2e7a3a57af0332a2a4fbea5a08e3a0fed1faa59da8d5e3cc93da034814",
+      "bytes": 5898
+    },
+    "prepare_tma_reuse_unroll.py": {
+      "sha256": "07bde2087c850d946a053c689d3561cfa5c174d1d2233a3af89b206d870a9b89",
+      "bytes": 2201
+    },
+    "summarize_tma_reuse.py": {
+      "sha256": "6fb1c63d3e291a0e13f2b88a9484409ddb24db645e70c58a5f1008cd41488763",
+      "bytes": 8401
+    },
+    "summarize_tma_supply.py": {
+      "sha256": "c7c7fa9e28006cb52b07eb9b50700588115cb9239e1b9c6a8a88d49e6d747478",
+      "bytes": 10188
+    },
+    "support/component_ablation_20261201/idle_resident_monitor.py": {
+      "sha256": "96309899f291793c0f44acfeb090fcfa2eff789e6ec86f0a0ab8eb1b699867be",
+      "bytes": 5908
+    },
+    "support/component_ablation_20261201/prepare_allhw_exp.py": {
+      "sha256": "47f7b7281ab05fbd2fa13b8baad200268f7854824aab76f7d0f5556b414b03b7",
+      "bytes": 21003
+    },
+    "support/component_ablation_20261201/prepare_ordinary_counter_run.py": {
+      "sha256": "6d4e8b1f9da2bdbc9a5dfadc6a55fa2227a52ed2e27bb0284a39e3241ee9277c",
+      "bytes": 20848
+    },
+    "support/component_ablation_20261201/prepare_recompiled_corr_policy.py": {
+      "sha256": "7c0e0137843aa81d5f4c0b5c2b4a13535f913fa28d03c1566358693b6271a6cc",
+      "bytes": 17917
+    },
+    "support/component_ablation_20261201/run_keep_score_load_nop.py": {
+      "sha256": "95a85b7e53765177ca8e468c0cde272051cb45f5079bd804ee09ef78cd5df76a",
+      "bytes": 16628
+    },
+    "support/component_ablation_20261201/run_p32_full.py": {
+      "sha256": "136a6131bd2ba6b58bfd629cf9a3bf98b9940c912435557f97b2633a488e2250",
+      "bytes": 15548
+    },
+    "support/component_ablation_20261201/run_softmax_bypass.py": {
+      "sha256": "9e99fdb4dc4ea0a0d0f51fcb61cf5711caf7697689b45905d6afb4ed40db4081",
+      "bytes": 29264
+    },
+    "support/component_ablation_20261201/summarize_tma_supply.py": {
+      "sha256": "c7c7fa9e28006cb52b07eb9b50700588115cb9239e1b9c6a8a88d49e6d747478",
+      "bytes": 10188
+    },
+    "support/ldred_model_20261127/run_ablation.py": {
+      "sha256": "049a50bace3cd816a808bae2aa78a5bb3d5fdb2b0cabbd0b47a8ec6d21267cd0",
+      "bytes": 8878
+    }
+  },
+  "note": "All raw reports, logs, excluded observations, first uncalibrated SF layout and runtime inner-loop control retained. Installed CUDA/CUTLASS/NCU tools not vendored; versions and CUTLASS pin recorded."
+}

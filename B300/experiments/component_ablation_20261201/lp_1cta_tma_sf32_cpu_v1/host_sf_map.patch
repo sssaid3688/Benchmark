@@ -1,0 +1,30 @@
+--- sf16x32/tma_supply.cu
++++ sf32x16/tma_supply.cu
+@@ -140,14 +140,14 @@
+ struct Source{
+  int grid,pool,pattern;unsigned char *b,*sf;alignas(64) CUtensorMap mb,ms;
+  Source(int g,int p,int pat):grid(g),pool(p),pattern(pat){
+-   size_t tiles=size_t(grid)*pool;std::vector<unsigned char> hb(tiles*AB),hs(tiles*SF);
++   size_t tiles=size_t(grid)*pool;std::vector<unsigned char> hb(tiles*AB),hs(tiles*SF*2);
+    for(size_t tile=0;tile<tiles;tile++){
+      int local=int(tile)%pool;for(int n=0;n<128;n++)for(int k=0;k<128;k++)hb[tile*AB+n*128+k]=fp8byte(bval(n,k,local,pattern));
+-     std::fill(hs.begin()+tile*SF,hs.begin()+(tile+1)*SF,(unsigned char)sfval(local,pattern));
++     std::fill(hs.begin()+tile*SF*2,hs.begin()+(tile+1)*SF*2,(unsigned char)sfval(local,pattern));
+    }
+    ck(cudaMalloc(&b,hb.size()));ck(cudaMalloc(&sf,hs.size()));ck(cudaMemcpy(b,hb.data(),hb.size(),cudaMemcpyHostToDevice));ck(cudaMemcpy(sf,hs.data(),hs.size(),cudaMemcpyHostToDevice));
+-   uint64_t dims_b[2]={128,tiles*128},strides_b[1]={128},dims_s[2]={16,tiles*32},strides_s[1]={16};
+-   uint32_t box_b[2]={128,128},box_s[2]={16,32},elem[2]={1,1};
++   uint64_t dims_b[2]={128,tiles*128},strides_b[1]={128},dims_s[2]={32,tiles*32},strides_s[1]={32};
++   uint32_t box_b[2]={128,128},box_s[2]={32,16},elem[2]={1,1};
+    drv(cuTensorMapEncodeTiled(&mb,CU_TENSOR_MAP_DATA_TYPE_UINT8,2,b,dims_b,strides_b,box_b,elem,CU_TENSOR_MAP_INTERLEAVE_NONE,CU_TENSOR_MAP_SWIZZLE_128B,CU_TENSOR_MAP_L2_PROMOTION_NONE,CU_TENSOR_MAP_FLOAT_OOB_FILL_NONE));
+    drv(cuTensorMapEncodeTiled(&ms,CU_TENSOR_MAP_DATA_TYPE_UINT8,2,sf,dims_s,strides_s,box_s,elem,CU_TENSOR_MAP_INTERLEAVE_NONE,CU_TENSOR_MAP_SWIZZLE_NONE,CU_TENSOR_MAP_L2_PROMOTION_NONE,CU_TENSOR_MAP_FLOAT_OOB_FILL_NONE));
+  }
+@@ -176,7 +176,7 @@
+    for(size_t i=0;i<values.size();i++)if(values[i]!=expected[i%(128*128)]){fprintf(stderr,"MISMATCH ts=%d stages=%d tma=%d groups=%d pool=%d pattern=%d rep=%d i=%zu got=%g expected=%g\n",TS,Stages,use_tma,groups,src.pool,src.pattern,rep,i,values[i],expected[i%(128*128)]);exit(2);}
+    if(rep>=10){
+      ck(cudaMemcpy(clocks.data(),ticks,grid*8,cudaMemcpyDeviceToHost));ck(cudaMemcpy(smids.data(),ids,grid*4,cudaMemcpyDeviceToHost));ck(cudaMemcpy(desc.data(),descs,22*8,cudaMemcpyDeviceToHost));std::set<unsigned> unique(smids.begin(),smids.end());
+-     printf("{\"ts\":%d,\"stages\":%d,\"tma\":%d,\"grid\":%d,\"threads\":512,\"smem\":%d,\"groups\":%d,\"pool\":%d,\"pattern\":%d,\"sample\":%d,\"warmup\":10,\"output_exact\":true,\"unique_sms\":%zu,\"source_bytes\":%llu,\"cycles\":[",TS,Stages,use_tma,grid,MATCHED_SMEM,groups,src.pool,src.pattern,rep-10,unique.size(),(unsigned long long)grid*src.pool*(AB+SF));
++     printf("{\"ts\":%d,\"stages\":%d,\"tma\":%d,\"grid\":%d,\"threads\":512,\"smem\":%d,\"groups\":%d,\"pool\":%d,\"pattern\":%d,\"sample\":%d,\"warmup\":10,\"output_exact\":true,\"unique_sms\":%zu,\"source_bytes\":%llu,\"cycles\":[",TS,Stages,use_tma,grid,MATCHED_SMEM,groups,src.pool,src.pattern,rep-10,unique.size(),(unsigned long long)grid*src.pool*(AB+2*SF));
+      for(int i=0;i<grid;i++)printf("%s%llu",i?",":"",clocks[i]);printf("],\"smids\":[");for(int i=0;i<grid;i++)printf("%s%u",i?",":"",smids[i]);printf("],\"descriptors\":[");for(int i=0;i<22;i++)printf("%s%llu",i?",":"",desc[i]);printf("]}\n");fflush(stdout);
+    }
+  }

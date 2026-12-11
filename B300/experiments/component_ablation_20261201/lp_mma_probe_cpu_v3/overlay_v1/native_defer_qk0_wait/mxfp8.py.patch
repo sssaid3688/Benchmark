@@ -1,0 +1,20 @@
+--- 
++++ 
+@@ -410,6 +410,8 @@
+     softmax_scale: float | None = None,
+     broadcast_q: bool = False,
+     return_lse: bool = True,
++    probe_tensor: torch.Tensor | None = None,
++    probe_enabled: bool = False,
+ ) -> tuple[torch.Tensor, torch.Tensor | None]:
+     """Run noncausal packed D128 MHA forward on prequantized operands."""
+     _validate_attention_metadata(q_meta, k_meta, broadcast_q=broadcast_q)
+@@ -440,6 +442,8 @@
+         cu_seqlens_sf_k=k_meta.cu_seqlens_sf,
+         broadcast_q=broadcast_q,
+         cpu_cu_seqlens_k=k_meta.cpu_cu_seqlens,
++        probe_tensor=probe_tensor,
++        probe_enabled=probe_enabled,
+     )
+     return out, lse
+ 
